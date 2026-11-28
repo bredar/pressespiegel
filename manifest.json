@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:15:00+01:00",
+  "updated": "2026-11-28T17:30:00+01:00",
   "days": [
     {
       "date": "2026-11-28",
@@ -729,6 +729,338 @@
                 {
                   "name": "Handelsblatt: Telekom und Rheinmetall planen Schutzplattform",
                   "url": "https://www.handelsblatt.com/technik/it-internet/kritische-infrastruktur-telekom-und-rheinmetall-planen-schutzplattform/100273336.html"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:30",
+          "articles": [
+            {
+              "id": "2026-11-28-mitte-akw-nein-parole-bregy-konkordanz",
+              "slug": "mitte-akw-nein-parole-bregy-konkordanz",
+              "title": "Mitte sagt Nein zur Aufhebung des AKW-Neubauverbots – Bregy erteilt grüner Sprengkandidatur eine Absage",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "schweiz",
+              "icon": "⚛️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/baaff4.jpg",
+              "kurz": "Mit 134 zu 85 Stimmen beschliesst die Mitte in Winterthur die Nein-Parole zur AKW-Vorlage vom 28. Februar 2027. Parteichef Bregy stellt sich bei der Bundesratswahl hinter die Konkordanz.",
+              "summary": "Die Delegierten der Mitte haben am Samstag in Winterthur nach langer Debatte mit 134 zu 85 Stimmen bei 13 Enthaltungen die Nein-Parole zur AKW-Vorlage beschlossen, über die am 28. Februar 2027 abgestimmt wird. Die Mitte-Frauen hatten ein Nein beantragt, die Sektion Ü60 ein Ja. Zum Freihandelsabkommen der EFTA mit Malaysia und zur Vorlage über allgemeinverbindliche Gesamtarbeitsverträge (AVEG) fasste die Partei die Ja-Parole.",
+              "gegenstimme": "Die unterlegene Minderheit forderte «Technologieoffenheit» und verwies auf den stark steigenden Stromverbrauch, etwa durch Rechenzentren. Die Gegner, etwa alt Nationalrätin Rosmarie Quadranti, warnten vor einer «Rösti-Falle», die zulasten der erneuerbaren Energien gehe. Bemerkenswert: Alt-Parteipräsident Gerhard Pfister begründete das Nein ausdrücklich auch wahltaktisch mit Blick auf die Wahlen 2027.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Die Mitte will keine neuen Atomkraftwerke zulassen",
+                  "url": "https://www.swissinfo.ch/ger/die-mitte-will-keine-neuen-atomkraftwerke-zulassen/92452220"
+                },
+                {
+                  "name": "SRF: Die Mitte will keine neuen Atomkraftwerke zulassen",
+                  "url": "https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen"
+                },
+                {
+                  "name": "Tages-Anzeiger: Mitte lehnt AKW-Neubau ab – und stellt sich hinter Doris Leuthards Erbe",
+                  "url": "https://www.tagesanzeiger.ch/mitte-delegierte-sagen-mit-134-zu-85-nein-zu-neuen-akw-225880697136"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-nvidia-zuerich-400-stellen-robotik",
+              "slug": "nvidia-zuerich-400-stellen-robotik",
+              "title": "Nvidia baut Zürcher Standort laut Bericht auf rund 400 Stellen aus – Fokus humanoide Roboter",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "kurz": "Der US-Chipkonzern soll an der Europaallee von gut 300 auf rund 400 Mitarbeitende wachsen und entwickelt dort Software für humanoide Roboter. Nvidia bestätigt die Zahlen nicht.",
+              "summary": "Nvidia beschäftigt an der Zürcher Europaallee laut «Schweiz am Wochenende» (CH Media) inzwischen mehr als 300 Personen; bald sollen es rund 400 sein, zusätzliche Büroflächen würden angemietet. In Zürich entwickelt der Konzern vor allem Simulationssoftware, mit der humanoide Roboter in virtuellen Umgebungen trainiert werden. Eine Bestätigung des Unternehmens liegt nicht vor.",
+              "gegenstimme": "Die Tech-Ansiedlungen werden nicht nur begrüsst: In Kommentarspalten überwiegt laut CH Media die Kritik, viele Einheimische sehen vor allem höhere Mieten und mehr Englisch im Alltag. Zudem verliert Zürich Bankstellen und wurde beim BIP von der Genferseeregion überholt. Befürworter verweisen auf hochbezahlte Arbeitsplätze und kräftig steigende Steuereinnahmen von natürlichen Personen.",
+              "sources": [
+                {
+                  "name": "Tages-Anzeiger: Nvidia baut seinen Zürcher Standort offenbar weiter aus",
+                  "url": "https://www.tagesanzeiger.ch/nvidia-zuerich-standort-waechst-auf-rund-400-stellen-360836167217"
+                },
+                {
+                  "name": "Blick: 400 Jobs – Nvidia tüftelt in Zürich an humanoiden Robotern",
+                  "url": "https://www.blick.ch/wirtschaft/400-jobs-nvidia-tueftelt-in-zuerich-an-humanoiden-robotern/b6l50yy"
+                },
+                {
+                  "name": "CH Media (Schweiz am Wochenende): Nvidia in Zürich – Standort wächst auf 400 Stellen",
+                  "url": "https://www.schweizheute.ch/schweiz/nvidia-in-zuerich-standort-waechst-auf-400-stellen-ld.4274268"
+                },
+                {
+                  "name": "CH Media (Bote der Urschweiz): Zürich schwächelt wirtschaftlich, wird aber zum KI-Standort",
+                  "url": "https://www.bote.ch/nachrichten/schweizundwelt/zuerich-schwaechelt-wirtschaftlich-wird-aber-zum-ki-standort-art-1734686"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-kanton-bern-mini-steuererklaerung-kleine-vereine",
+              "slug": "kanton-bern-mini-steuererklaerung-kleine-vereine",
+              "title": "Kanton Bern will kleinen Vereinen eine Mini-Steuererklärung ermöglichen – frühestens ab 2029",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "regional",
+              "icon": "🧾",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/af3515f3492ec55e4bfd4151be269cd31700039f-92452177.jpg?ver=e9cebfa9&fit=1200,900",
+              "kurz": "Kleine Vereine sollen in der Steuererklärung nur noch zwei bis vier Angaben machen müssen. Eine vollständige Befreiung lehnt der Berner Regierungsrat ab.",
+              "summary": "Kleine Vereine im Kanton Bern sollen künftig nur noch zwei bis vier Angaben in der Steuererklärung machen müssen. Das schreibt der Regierungsrat in seiner Antwort auf eine Anfrage von SVP-Grossrat Reto Zbinden (Mittelhäusern). Einen vollständigen Verzicht auf die jährliche Deklaration lehnt die Regierung aus rechtlichen Gründen ab; die Erleichterung soll frühestens ab der Steuerperiode 2029 gelten.",
+              "gegenstimme": "Zbinden verlangte mehr: Vereine mit weniger als 5000 Franken Gewinn und unter 80'000 Franken Eigenkapital sollten nach einer einmaligen Prüfung ganz von der jährlichen Steuererklärung befreit werden. Für ehrenamtlich geführte Vereine bleibt auch die Minimaldeklaration Aufwand, und sie kommt erst in drei Jahren. Die Regierung hält dagegen, ohne jährliche Angaben könne die Steuerverwaltung nicht prüfen, ob die Freigrenze überschritten werde; zudem gebe es mit TaxMe-Online schon heute einen elektronischen Weg.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Kanton Bern plant Mini-Steuererklärung für kleine Vereine",
+                  "url": "https://www.swissinfo.ch/ger/kanton-bern-plant-mini-steuererkl%c3%a4rung-f%c3%bcr-kleine-vereine/92452190"
+                },
+                {
+                  "name": "Der Bund: Bern plant Mini-Steuererklärung für kleine Vereine",
+                  "url": "https://www.derbund.ch/kanton-bern-mini-steuererklaerung-fuer-kleine-vereine-geplant-615877115244"
+                },
+                {
+                  "name": "Steuerverwaltung Kanton Bern: Gewinn und Kapital für Vereine angeben",
+                  "url": "https://www.sv.fin.be.ch/de/start/themen/juristische-personen/gewinn-und-kapital-fuer-vereine-angeben.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-bsw-parteitag-lehnt-afd-abgrenzung-ab-ernst-austritt",
+              "slug": "bsw-parteitag-lehnt-afd-abgrenzung-ab-ernst-austritt",
+              "title": "Update BSW: Parteitag stellt sich hinter Zusammenarbeit mit der AfD – Mitgründer Ernst und rund 30 Mitglieder treten aus",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/74b7863c-b6ee-4e9e-a1e6-9f9eb5892ade/AAABoiJ7oco/AAABnSSvrFg/16x9-big/bsw-336.jpg?width=1280",
+              "kurz": "Die Delegierten in Dresden lehnen eine schärfere Abgrenzung von der AfD ab und bestätigen den «Magdeburger Weg». Mitgründer Klaus Ernst verlässt die Partei.",
+              "summary": "Die Mehrheit der rund 600 Delegierten am BSW-Bundesparteitag in Dresden hat einen Antrag mehrerer Gründungsmitglieder für eine schärfere Abgrenzung von der AfD abgelehnt und damit den «Magdeburger Weg» bestätigt. Mitgründer Klaus Ernst kündigte im ZDF seinen Austritt an. Rund 30 Mitglieder erklärten in einer gemeinsamen Erklärung ihren Austritt, darunter der sächsische Landtagsabgeordnete Bernd Rudolph.",
+              "gegenstimme": "Sahra Wagenknecht und Parteichef Fabio De Masi argumentieren, die AfD habe die Unzufriedenen eingesammelt; Anträge müssten nach Inhalt beurteilt werden, friedenspolitisch stehe die AfD dem BSW so nahe wie keine andere Partei – ein langfristiger strategischer Partner sei sie aber nicht. Die Austretenden halten dagegen, die Annäherung nütze nur der AfD und ihrer Selbstdarstellung als Friedenspartei; Ernst nennt die AfD «völkisch», «nationalistisch» und «im Kern ausländerfeindlich». Gegner der Brandmauer-Politik sehen im Beschluss eine Bestätigung, dass sich eine Partei mit fast der Hälfte der Sitze im Landtag von Sachsen-Anhalt nicht dauerhaft ausgrenzen lässt.",
+              "sources": [
+                {
+                  "name": "tagesschau.de: BSW gegen Abgrenzung von AfD – mehrere Austritte",
+                  "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
+                },
+                {
+                  "name": "WELT: BSW unterstützt punktuelle Zusammenarbeit mit der AfD – 30 Mitglieder erklären Austritt",
+                  "url": "https://www.welt.de/politik/article6b0acdf5af2fc70dadffff00/dresden-bsw-unterstuetzt-punktuelle-zusammenarbeit-mit-der-afd-30-mitglieder-erklaeren-daraufhin-austritt.html"
+                },
+                {
+                  "name": "Spiegel: BSW lehnt Antrag auf schärfere Abgrenzung von AfD ab",
+                  "url": "https://www.spiegel.de/politik/deutschland/afd-bsw-lehnt-antrag-auf-schaerfere-abgrenzung-von-afd-ab-a-7498235e-a24f-464f-92ef-8e1194d23ce7"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-vrm-druckerei-nius-junge-welt-auftraege",
+              "slug": "vrm-druckerei-nius-junge-welt-auftraege",
+              "title": "Druckerei VRM beendet Auftrag für «Nius» – und lehnt auch die «Junge Welt» ab",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "politik",
+              "icon": "📰",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b0ac4e3d6d8a1d6fd2eb5fd/fd7a89a59aef0755c568a5771bb789d9/ci16x9-w1200/dpa-com-261125-935-1766942-jpg",
+              "kurz": "Nach Kritik von Verdi, SPD, Grünen und Linken kündigt die Mainzer VRM den Druck der neuen «Nius»-Wochenzeitung. Nun platzt auch ein Auftrag der marxistischen «Jungen Welt».",
+              "summary": "Die Mainzer Verlagsgruppe VRM beendet den Druckauftrag für die neue Wochenzeitung des Portals «Nius» spätestens per 31. März 2027 und nennt öffentlichen Druck als Grund. Laut dpa hat sie nun auch einen fast unterschriftsreifen Auftrag für die marxistische Tageszeitung «Junge Welt» abgelehnt. «Nius»-Chef Julian Reichelt spricht vom «grösstmöglichen Anschlag auf die Pressefreiheit».",
+              "gegenstimme": "VRM betont, sie stehe «uneingeschränkt für Pressefreiheit und Meinungspluralismus»; es sei aber nicht gelungen, die Trennung zwischen technischer Dienstleistung und der Haltung der eigenen Redaktionen glaubwürdig zu vermitteln. Die Gewerkschaft Verdi wirft «Nius» vor, auf Empörung und Vorurteile zu setzen und damit die demokratische Debatte zu gefährden; zudem ist ein privates Unternehmen nicht verpflichtet, jeden Auftrag anzunehmen. Die «Junge Welt» kommentiert, VRM habe wohl einer rechten Gegenkampagne vorbeugen wollen.",
+              "sources": [
+                {
+                  "name": "NZZ: Streit um «Nius» – Verlag will Reichelts Wochenzeitung nicht mehr drucken",
+                  "url": "https://www.nzz.ch/feuilleton/streit-um-nius-druckerei-will-julian-reichelts-wochenzeitung-nicht-mehr-drucken-aus-politischen-gruenden-ld.10077160"
+                },
+                {
+                  "name": "WELT: Nach Streit um «Nius» verzichtet Verlag auch auf Druckauftrag für «Junge Welt»",
+                  "url": "https://www.welt.de/wirtschaft/article6b0ac4e3d6d8a1d6fd2eb5fd/nius-nach-dem-druck-stopp-platzt-jetzt-auch-der-naechste-auftrag.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-albanien-tirana-krawalle-unabhaengigkeitstag-rama",
+              "slug": "albanien-tirana-krawalle-unabhaengigkeitstag-rama",
+              "title": "Albanien: Strassenschlachten in Tirana am Unabhängigkeitstag – Tausende fordern Ramas Rücktritt",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "international",
+              "icon": "🇦🇱",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/e6d11cce-7dfa-4525-a29e-1af79bc39364/AAABoiJYW2w/AAABnSSvrFg/16x9-big/protest-318.jpg?width=1280",
+              "kurz": "Demonstranten werfen Steine und Molotowcocktails, die Polizei setzt Tränengas und Wasserwerfer ein. Das Gesundheitsministerium meldet elf Verletzte.",
+              "summary": "Am 114. Jahrestag der Unabhängigkeitserklärung haben Tausende in Tirana gegen Ministerpräsident Edi Rama protestiert. Demonstranten warfen Steine, Molotowcocktails und Feuerwerkskörper auf Polizeiautos und Regierungsgebäude, die Polizei setzte Tränengas und Wasserwerfer ein. Laut Gesundheitsministerium wurden elf Menschen verletzt, acht davon kamen ins Spital.",
+              "gegenstimme": "Die Regierung hat der Polizei Ende Oktober erlaubt, Versammlungen bei öffentlichen Institutionen vorübergehend einzuschränken und Plünderer sowie Vermummte zu büssen; seither waren die Proteste kleiner. Die EU, der Albanien beitreten will, verlangt eine Untersuchung möglicher Polizeigewalt und ruft alle Seiten zur Deeskalation auf. Die Protestierenden werfen Rama vor, das Land mit Bauinvestoren und der Drogenmafia zu plündern – Belege dafür legen sie nicht vor, und eine politische Alternative hat die führerlose Bewegung bisher nicht.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Albania police, protesters clash as thousands rally against the government",
+                  "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+                },
+                {
+                  "name": "tagesschau.de: Krawalle bei Protesten in Albanien",
+                  "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html"
+                },
+                {
+                  "name": "20 Minuten: Elf Verletzte bei Ausschreitungen in Tirana",
+                  "url": "https://www.20min.ch/story/albanien-elf-verletzte-bei-ausschreitungen-in-tirana-103675227"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-falklandinseln-seegerichtshof-sea-lion-argentinien",
+              "slug": "falklandinseln-seegerichtshof-sea-lion-argentinien",
+              "title": "Falklandinseln: Seegerichtshof lehnt Argentiniens Antrag gegen britisches Ölprojekt ab",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/4b1e54b6-ab97-42c4-a8bb-6a986eb717f9/AAABoiKlC88/AAABnSSvrFg/16x9-big/seegerichtshof-132.jpg?width=1280",
+              "kurz": "Der Internationale Seegerichtshof in Hamburg stoppt das Ölfeld «Sea Lion» nicht. Milei spricht von «nicht dem letzten Wort», Buenos Aires droht mit Sanktionen.",
+              "summary": "Der Internationale Seegerichtshof in Hamburg hat mit 18 zu 3 Stimmen Argentiniens Antrag abgewiesen, das Ölprojekt «Sea Lion» nördlich der Falklandinseln vorläufig zu stoppen. Das Gericht erklärte, über Souveränitätsfragen könne es nicht entscheiden. Argentiniens Präsident Javier Milei sagte, der Entscheid sei «nicht das letzte Wort»; die Regierung kündigte Sanktionen gegen fünf Beteiligte an.",
+              "gegenstimme": "Argentinien betont, es habe gar kein Urteil über die Souveränität verlangt, sondern die Anwendung des UNO-Seerechts auf die «Ausbeutung unserer Ressourcen»; das Gericht habe immerhin das Bestehen eines Souveränitätsstreits anerkannt. Grossbritannien sieht keinen Zweifel an seiner Souveränität: Aussenminister Ed Miliband und Generalstaatsanwältin Ellie Reeves verlangen, Buenos Aires müsse das Recht der Inselbewohner respektieren, über ihre Zukunft selbst zu bestimmen, und seinen wirtschaftlichen Druck beenden.",
+              "sources": [
+                {
+                  "name": "BBC: Argentina's bid to stop Falklands oil drilling rejected",
+                  "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+                },
+                {
+                  "name": "tagesschau.de: Seegerichtshof weist Antrag Argentiniens ab",
+                  "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html"
+                },
+                {
+                  "name": "Al Jazeera: Court rejects Argentina's request to stop UK oil activity near Falklands",
+                  "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-taiwan-lokalwahlen-kmt-taipeh-chiang-wan-an",
+              "slug": "taiwan-lokalwahlen-kmt-taipeh-chiang-wan-an",
+              "title": "Taiwan: Kuomintang verteidigt Taipeh bei Lokalwahlen – DPP holt Taichung zurück",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "international",
+              "icon": "🇹🇼",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/28/4a6904a2-0101-4e5a-a837-cd235f76289c.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=2893,1627,x226,y167&wmark=nzz",
+              "kurz": "Taipehs Bürgermeister Chiang Wan-an (KMT) gewinnt mit rund 53 zu 45 Prozent gegen Puma Shen (DPP). Die Regierungspartei DPP dürfte landesweit gegenüber 2022 zulegen.",
+              "summary": "Bei den Lokalwahlen in Taiwan ist Taipehs Bürgermeister Chiang Wan-an von der Kuomintang (KMT), die traditionell engere Beziehungen zu Peking befürwortet, mit rund 53 zu 45 Prozent gegen Puma Shen von der regierenden DPP wiedergewählt worden. Die KMT dürfte auch New Taipei und Taoyuan halten, während die DPP laut Al Jazeera Taichung zurückgewinnt und Tainan sowie Kaohsiung verteidigt. Gewählt wurden rund 11'000 Ämter.",
+              "gegenstimme": "Die NZZ sieht Taipeh «zur Freude Pekings» in konservativer Hand. Der Wahlkampf drehte sich laut Al Jazeera aber vor allem um Verkehr, Kinderbetreuung und Umwelt, nicht um die China-Frage – als Votum über die Peking-Politik taugt das Resultat deshalb nur bedingt. Für die DPP fällt die Bilanz besser aus als 2022, als die KMT 14 und die DPP nur 5 von 22 Städten und Landkreisen gewann.",
+              "sources": [
+                {
+                  "name": "NZZ: Taiwans Hauptstadt Taipeh bleibt in konservativer Hand – zur Freude Pekings",
+                  "url": "https://www.nzz.ch/international/taiwans-hauptstadt-taipeh-bleibt-in-konservativer-hand-zur-freude-pekings-ld.10077154"
+                },
+                {
+                  "name": "Al Jazeera: Taiwan opposition party wins re-election in Taipei mayoral race",
+                  "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-lakenheath-drohnen-us-basis-iran-verdacht",
+              "slug": "lakenheath-drohnen-us-basis-iran-verdacht",
+              "title": "Drohnen über US-Luftwaffenbasis Lakenheath abgewehrt – Iran im Verdacht",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "international",
+              "icon": "🛩️",
+              "edition": "evening",
+              "image": "https://dam.mediacorp.sg/image/upload/s--rHL70NtO--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T052945Z_2_LYNXNPEMAR040_RTROPTP_3_BRITAIN-SECURITY.JPG?itok=7zsM2l44",
+              "kurz": "Rund sechs Drohnen kreisten am 13. November über der britischen Basis, die US-Kampfjets beherbergt. Sie wurden vertrieben, aber nicht geborgen.",
+              "summary": "US-Streitkräfte haben am 13. November rund sechs Drohnen über der britischen Basis RAF Lakenheath mit Abwehrtechnik vertrieben, wie die «Financial Times» berichtet. Das britische Verteidigungsministerium bestätigte den Einsatz wegen «unerlaubter Drohnenaktivität»; die Lage sei rasch bereinigt worden. Die Drohnen wurden nicht geborgen; Iran wird verdächtigt, Belege dafür sind nicht öffentlich.",
+              "gegenstimme": "Teheran bestreitet jede Beteiligung an Vorfällen auf britischen Basen und an anderen feindseligen Aktivitäten in Grossbritannien. Da keine Drohne sichergestellt wurde, sind Herkunft, Nutzlast und Zweck offen – ob Waffe, Spionage oder Test der Abwehr, lässt sich nicht sagen. Britische Behörden werfen Iran dagegen seit Jahren Anschlagspläne gegen Dissidenten sowie gegen israelische und jüdische Ziele vor.",
+              "sources": [
+                {
+                  "name": "The Guardian: Drones swarmed US base at RAF Lakenheath in November",
+                  "url": "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
+                },
+                {
+                  "name": "CNA/Reuters: US military repelled drones at UK airbase this month",
+                  "url": "https://www.channelnewsasia.com/world/us-military-repelled-drones-uk-airbase-6589176"
+                },
+                {
+                  "name": "Telegraph: US defended RAF base against drone attack",
+                  "url": "https://www.telegraph.co.uk/world-news/2026/11/28/us-defends-raf-base-against-drone-attack/"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-db-infrago-fahrplan-it-eu-standard-verzoegerungen",
+              "slug": "db-infrago-fahrplan-it-eu-standard-verzoegerungen",
+              "title": "Deutsche Bahn: Umstellung auf EU-Fahrplanstandard bringt Netztochter Infrago in Verzug",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "tech",
+              "icon": "🚆",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/4/4/Reisende_Bahn_Fahren_Reisen_Warten_Zeit_Smartphone_Nahverkehr-f0a15c6278ece9cb.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Seit der Einführung des EU-Datenstandards TAF/TAP-TSI kommen detaillierte Baufahrpläne verspätet an. Der Güterverkehr hat erst ein Drittel erhalten.",
+              "summary": "Die DB-Netztochter Infrago kämpft bei der Einführung des EU-Datenstandards TAF/TAP-TSI mit erheblichen Verzögerungen: Detaillierte Baufahrpläne erreichen die rund 500 Eisenbahnunternehmen verspätet. Bis 19. November hatte der Güterverkehr laut DB erst 33 Prozent der Pläne mit Frist bis Jahresende erhalten, der Fernverkehr 80 und der Regionalverkehr 94 Prozent. Laut «Süddeutscher Zeitung» drohen 2027 mehr Ausfälle.",
+              "gegenstimme": "Die DB betont, der Netzfahrplan 2027 sei erfolgreich im neuen System erstellt worden und der Fahrplanwechsel Mitte Dezember werde klappen. Berichte über Züge, die aus dem System verschwunden sein sollen, seien technisch kaum vorstellbar und eher auf IT-Probleme der Zugbetreiber zurückzuführen. Private Konkurrenten fürchten dagegen, dass die Panne 2027 die ohnehin schlechten Zustände auf der Schiene noch übertrifft.",
+              "sources": [
+                {
+                  "name": "heise online: IT-Panne bei DB Infrago – mit neuem Fahrplansystem droht Chaos",
+                  "url": "https://www.heise.de/news/IT-Panne-bei-DB-Infrago-Mit-neuem-Fahrplansystem-droht-Chaos-im-Bahnverkehr-11541622.html"
+                },
+                {
+                  "name": "Deutsche Bahn (Medienmitteilung): DB InfraGO führt neue Fahrplan-IT nach EU-Standard ein",
+                  "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/DB-InfraGO-fuehrt-neue-Fahrplan-IT-nach-EU-Standard-ein-Verzoegerungen-bei-Uebermittlung-von-Baufahrplaenen-14098344"
+                },
+                {
+                  "name": "DB InfraGO (Kundeninformation): Verzögerung beim Versand von Feinplanungsergebnissen",
+                  "url": "https://www.dbinfrago.com/web/aktuelles/kund-inneninformationen/kund-inneninformationen/2026-kw43-verzoegerung-beim-versand-von-feinplanungsergebnissen-14071100"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-weidel-zentralrat-juden-fremdgesteuert-schuster-brantner",
+              "slug": "weidel-zentralrat-juden-fremdgesteuert-schuster-brantner",
+              "title": "Weidel nennt Zentralrat der Juden «fremdgesteuert» – Schuster und Grüne weisen Vorwurf zurück",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "politik",
+              "icon": "🕍",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b0ae70d9ffaaa49e9c873e5/623367a39e107aa5ec952af734bc7ef2/ci16x9-w1200/dpa-com-261121-936-152059-jpg",
+              "kurz": "Die AfD-Chefin bezeichnet ihre Partei als «letzte Schutzmacht jüdischen Lebens» und wirft dem Zentralrat vor, von der CDU gesteuert zu sein.",
+              "summary": "AfD-Chefin Alice Weidel hat im neuen WELT-Podcast «Zur Wahrheit gehört» die AfD als «die einzige und letzte Schutzmacht jüdischen Lebens in Deutschland» bezeichnet und dem Zentralrat der Juden vorgeworfen, er werde «von der CDU fremdgesteuert» und «als Waffe gegen die AfD» eingesetzt. Zentralratspräsident Josef Schuster wies das zurück. Am Samstag nannte Grünen-Chefin Franziska Brantner Weidels Aussagen «an Zynismus nicht zu überbieten».",
+              "gegenstimme": "Weidel begründet ihren Vorwurf damit, der Zentralrat sei von der CDU politisiert und werde permanent gegen die AfD eingesetzt; die AfD sieht sich selbst als Schutz jüdischen Lebens. Schuster hält dagegen, die AfD suche ein «Feigenblatt für ihre ressentimentgeladene Politik», wolle die Religionsfreiheit einschränken und den erinnerungspolitischen Konsens zerstören; die jüdische Gemeinschaft handle «aus ganz eigenem Antrieb». Belege für eine Steuerung des Zentralrats durch die CDU hat Weidel nicht vorgelegt.",
+              "sources": [
+                {
+                  "name": "WELT: Grünen-Chefin kritisiert Weidels Aussagen zu jüdischem Leben",
+                  "url": "https://www.welt.de/politik/deutschland/article6b0ae70d9ffaaa49e9c873e5/afd-an-zynismus-nicht-zu-ueberbieten-gruenen-chefin-kritisiert-weidels-aussagen-zu-juedischem-leben.html"
+                },
+                {
+                  "name": "tagesschau.de: Zentralrat der Juden reagiert scharf auf Weidel-Kritik",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/zentralrat-der-juden-kritik-afd-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-28-el-nino-ueberschwemmungen-peru-ecuador-piura-manta",
+              "slug": "el-nino-ueberschwemmungen-peru-ecuador-piura-manta",
+              "title": "El Niño: Überschwemmungen in Peru und Ecuador – Ecuador zählt 34 Tote seit Ende August",
+              "date": "2026-11-28",
+              "time": "17:30",
+              "category": "international",
+              "icon": "🌧️",
+              "edition": "evening",
+              "image": "https://image.20min.ch/2026/11/28/6c36a79d-a5d7-4563-af3d-c68f98dcd50e.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=458%2C524%2C2935%2C1957&s=e5e8c68efe123532e9fc603faf0011ed",
+              "kurz": "Starkregen setzt Piura in Peru und Manta in Ecuador unter Wasser. Die oft genannten 34 Toten sind die Bilanz der gesamten El-Niño-Saison in Ecuador.",
+              "summary": "Starkregen im Zusammenhang mit einem aussergewöhnlich starken El Niño hat Städte im Norden Perus und im Westen Ecuadors überflutet. In Piura standen die Strassen nach zwölf Stunden Regen hüfthoch unter Wasser, rund 2000 Familien sind betroffen; im ecuadorianischen Manta traten zwei Flüsse über die Ufer. Ecuadors Risikobehörde zählt 34 Tote und 47'000 Betroffene.",
+              "gegenstimme": "Mehrere Medien, darunter 20 Minuten, verknüpfen die 34 Toten direkt mit den aktuellen Überschwemmungen; laut der ecuadorianischen Risikobehörde (zitiert von «El Tiempo») ist es die Bilanz seit Ausrufung des Notstands am 29. August. Perus Behörden verweisen auf den Einsatz von Armee und Pumpen, Anwohner in Piura kritisieren dagegen Verzögerungen, weil Maschinen mangels Treibstoff stillstanden.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: El Nino-linked deluges flood cities in Peru, Ecuador",
+                  "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+                },
+                {
+                  "name": "20 Minuten: Schwere Überschwemmungen fordern mindestens 34 Tote",
+                  "url": "https://www.20min.ch/story/ecuador-und-peru-schwere-ueberschwemmungen-fordern-mindestens-34-tote-103675115"
+                },
+                {
+                  "name": "El Tiempo: Inundaciones por El Niño dejan 34 muertos y 47.000 damnificados en Ecuador",
+                  "url": "https://www.eltiempo.com/mundo/latinoamerica/inundaciones-por-el-fenomeno-del-nino-ya-dejan-34-muertos-y-cerca-de-47-000-damnificados-en-ecuador-3604999"
                 }
               ]
             }
