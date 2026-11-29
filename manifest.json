@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:00:00+01:00",
+  "updated": "2026-11-29T12:00:00+01:00",
   "days": [
     {
       "date": "2026-11-29",
@@ -326,6 +326,341 @@
                 {
                   "name": "Spiegel/AFP: Google stoppt Bau von Rechenzentrum in Belgien",
                   "url": "https://www.spiegel.de/ausland/greenpeace-siegt-im-eilverfahren-google-stoppt-bau-von-rechenzentrum-in-belgien-a-d374bf81-12ae-4cf6-8d67-157939bbdc66"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-11-29-abstimmung-ahv-mehrwertsteuer-trend-nein",
+              "slug": "abstimmung-ahv-mehrwertsteuer-trend-nein",
+              "title": "AHV-Zusatzfinanzierung: SRG-Trend zeigt Nein zur höheren Mehrwertsteuer",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "midday",
+              "image": "https://www.watson.ch/imgdb/eef9/Z1200,675,928,467,105,105/5630991103304278",
+              "kurz": "Die Erhöhung der Mehrwertsteuer zur Finanzierung der 13. AHV-Rente dürfte laut erster SRG-Trendrechnung scheitern. Nötig wären Volks- und Ständemehr.",
+              "summary": "Laut der Trendrechnung des Forschungsinstituts gfs.bern im Auftrag der SRG zeichnet sich am Abstimmungssonntag ein Nein zur Zusatzfinanzierung der AHV ab. Vorgesehen war, den Mehrwertsteuer-Normalsatz um 0,4 Prozentpunkte auf 8,5 Prozent und den Sondersatz für Beherbergung um 0,2 Punkte auf 4,0 Prozent anzuheben, was rund 1,4 Milliarden Franken pro Jahr eingebracht hätte. Die Vorlage braucht als Verfassungsänderung Volks- und Ständemehr.",
+              "gegenstimme": "Bundesrat, Parlament und eine Allianz aus SP, Mitte, Grünen, GLP, EVP und Gewerkschaften warnen, ohne Zusatzgeld schwänden die Reserven des AHV-Ausgleichsfonds schneller, als das Gesetz es zulasse; über die Mehrwertsteuer würden die Kosten auf alle Generationen verteilt. Die Gegner wollen die 13. Rente in der nächsten Reform finanzieren, auch mit strukturellen Massnahmen wie einem höheren Rentenalter.",
+              "sources": [
+                {
+                  "name": "SRF: SRG-Trendrechnung – Finanzierung 13. AHV dürfte abgelehnt werden",
+                  "url": "https://www.srf.ch/news/abstimmungssonntag-sgr-trendrechnung-finanzierung-13-ahv-duerfte-abgelehnt-werden"
+                },
+                {
+                  "name": "NZZ: Nein-Trend bei der AHV-Finanzierung, das Kriegsmaterialgesetz steht auf der Kippe",
+                  "url": "https://www.nzz.ch/schweiz/die-spannung-am-abstimmungssonntag-steigt-erhaelt-die-mehrwertsteuererhoehung-fuer-die-ahv-eine-mehrheit-in-letzter-minute-ld.10076407"
+                },
+                {
+                  "name": "Watson: Alle Abstimmungsresultate vom 29. November 2026 live",
+                  "url": "https://www.watson.ch/schweiz/ahv/435497742-alle-abstimmungsresultate-vom-29-november-2026-live"
+                },
+                {
+                  "name": "ch.ch: Volksabstimmung vom 29. November 2026",
+                  "url": "https://www.ch.ch/de/abstimmungen-und-wahlen/abstimmungen/volksabstimmung-vom-29-november-2026/"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-abstimmung-feuerwerksinitiative-trend-ja",
+              "slug": "abstimmung-feuerwerksinitiative-trend-ja",
+              "title": "Feuerwerksinitiative: SRG-Trend sieht Ja zum Verbot von lautem Feuerwerk",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🎆",
+              "edition": "midday",
+              "kurz": "Die Volksinitiative gegen lautes Feuerwerk dürfte laut SRG-Trendrechnung angenommen werden. Es wäre eine der wenigen erfolgreichen Initiativen der Schweizer Geschichte.",
+              "summary": "Die Volksinitiative «Für eine Einschränkung von Feuerwerk» dürfte laut der SRG-Trendrechnung von gfs.bern angenommen werden. Sie verlangt ein Verkaufs- und Verwendungsverbot für lärmerzeugende Feuerwerkskörper; für Anlässe von überregionaler Bedeutung wie den 1. August könnten die Kantone Ausnahmen bewilligen, Privatpersonen dürften aber auch dort kein lautes Feuerwerk zünden. Für die Annahme braucht es Volks- und Ständemehr.",
+              "gegenstimme": "Bundesrat und Parlament empfehlen ein Nein: Die Initiative gehe zu weit, Feuerwerk gehöre für viele am 1. August und an Silvester zur Feier, die Belastung beschränke sich auf wenige Tage im Jahr und der Gebrauch sei schon heute stark reglementiert. Offen ist zudem, was genau als «lärmerzeugend» gilt; das müssten Bundesrat und Parlament erst festlegen.",
+              "sources": [
+                {
+                  "name": "SRF: Ja-Trend bei der Feuerwerksinitiative",
+                  "url": "https://www.srf.ch/news/abstimmungssonntag-ja-trend-bei-der-feuerwerksinitiative"
+                },
+                {
+                  "name": "NZZ: Nein-Trend bei der AHV-Finanzierung, das Kriegsmaterialgesetz steht auf der Kippe",
+                  "url": "https://www.nzz.ch/schweiz/die-spannung-am-abstimmungssonntag-steigt-erhaelt-die-mehrwertsteuererhoehung-fuer-die-ahv-eine-mehrheit-in-letzter-minute-ld.10076407"
+                },
+                {
+                  "name": "Watson: Liveticker zur Abstimmung im November 2026",
+                  "url": "https://www.watson.ch/schweiz/liveticker/686160887-alle-news-zur-abstimmung-im-november-2026-hier-im-liveticker"
+                },
+                {
+                  "name": "ch.ch: Volksabstimmung vom 29. November 2026",
+                  "url": "https://www.ch.ch/de/abstimmungen-und-wahlen/abstimmungen/volksabstimmung-vom-29-november-2026/"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-abstimmung-fairness-initiative-heiratsstrafe-trend-nein",
+              "slug": "abstimmung-fairness-initiative-heiratsstrafe-trend-nein",
+              "title": "Fairness-Initiative der Mitte: SRG-Trend zeigt Nein zur gemeinsamen Besteuerung von Ehepaaren",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "💍",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/27/a4f24416-dfed-4c8a-8ea1-0b79be71d9b2.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5712,3213,x0,y536&wmark=nzz",
+              "kurz": "Die Initiative gegen die Heiratsstrafe bei der Bundessteuer dürfte scheitern. Damit bliebe es bei der im März beschlossenen Individualbesteuerung.",
+              "summary": "Bei der Volksinitiative «Ja zu fairen Bundessteuern auch für Ehepaare» der Mitte zeichnet sich laut SRG-Trendrechnung ein Nein ab. Die Initiative wollte, dass Ehepaare bei der direkten Bundessteuer weiterhin gemeinsam veranlagt, gegenüber Unverheirateten aber nicht benachteiligt werden. Der Bund rechnete je nach Umsetzung mit Mindereinnahmen von 680 Millionen bis 3 Milliarden Franken pro Jahr.",
+              "gegenstimme": "Die Mitte argumentiert, Verheiratete würden bei der Bundessteuer seit Jahrzehnten diskriminiert, und die Initiative beseitige die Heiratsstrafe, ohne das Steuersystem auf die Individualbesteuerung umzustellen. Sie bestreitet auch die Lesart des Bundesrats, wonach Kantone und Gemeinden bei einem Ja trotzdem die Individualbesteuerung einführen müssten.",
+              "sources": [
+                {
+                  "name": "SRF: SRG-Trendrechnung zeigt Nein zu Initiative gegen Heiratsstrafe",
+                  "url": "https://www.srf.ch/news/abstimmungssonntag-srg-trendrechnung-zeigt-nein-zu-initiative-gegen-heiratsstrafe"
+                },
+                {
+                  "name": "NZZ: Nein-Trend bei der AHV-Finanzierung, das Kriegsmaterialgesetz steht auf der Kippe",
+                  "url": "https://www.nzz.ch/schweiz/die-spannung-am-abstimmungssonntag-steigt-erhaelt-die-mehrwertsteuererhoehung-fuer-die-ahv-eine-mehrheit-in-letzter-minute-ld.10076407"
+                },
+                {
+                  "name": "Watson: Alle Abstimmungsresultate vom 29. November 2026 live",
+                  "url": "https://www.watson.ch/schweiz/ahv/435497742-alle-abstimmungsresultate-vom-29-november-2026-live"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-abstimmung-kriegsmaterialgesetz-offen",
+              "slug": "abstimmung-kriegsmaterialgesetz-offen",
+              "title": "Kriegsmaterialgesetz: Noch kein klarer Trend bei der Lockerung der Waffenexporte",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-19T083816Z_883065645_RC2DQOAMHBV4_RTRMADP_3_SWISS-POLITICS-1795927746.jpg?resize=1920%2C1440",
+              "kurz": "Beim Referendum gegen gelockerte Exportregeln für Kriegsmaterial lässt die SRG-Trendrechnung noch keine Aussage zu. Es reicht das Volksmehr.",
+              "summary": "Für die Änderung des Kriegsmaterialgesetzes ist laut SRG-Trendrechnung von gfs.bern noch keine Trendaussage möglich; SRF spricht von einer Ja-Tendenz, NZZ und Watson von einem offenen Rennen. Die Revision würde Exporte an 36 Partnerstaaten mit vergleichbaren Exportkontrollen auch dann erlauben, wenn diese in einen bewaffneten Konflikt verwickelt sind. Weil die Linke das Referendum ergriffen hat, entscheidet allein das Volksmehr.",
+              "gegenstimme": "Linke Parteien und humanitäre Organisationen, die das Referendum ergriffen haben, warnen, die Lockerung erhöhe das Risiko, dass Schweizer Waffen in Konfliktgebieten oder bei Staaten mit Menschenrechtsverletzungen landen, und untergrabe die Neutralität. Befürworter wie SVP-Nationalrat Mauro Tuena halten dagegen, ohne Lockerung verliere die heimische Rüstungsindustrie den Zugang zu europäischen Lieferketten.",
+              "sources": [
+                {
+                  "name": "SRF: Noch kein Trend zur Änderung des Kriegsmaterialgesetzes",
+                  "url": "https://www.srf.ch/news/abstimmungssonntag-noch-kein-trend-zur-aenderung-des-kriegsmaterialgesetzes"
+                },
+                {
+                  "name": "Al Jazeera: Swiss vote on easing arms export rules amid debate over neutrality",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+                },
+                {
+                  "name": "NZZ: Nein-Trend bei der AHV-Finanzierung, das Kriegsmaterialgesetz steht auf der Kippe",
+                  "url": "https://www.nzz.ch/schweiz/die-spannung-am-abstimmungssonntag-steigt-erhaelt-die-mehrwertsteuererhoehung-fuer-die-ahv-eine-mehrheit-in-letzter-minute-ld.10076407"
+                },
+                {
+                  "name": "Watson: Liveticker zur Abstimmung im November 2026",
+                  "url": "https://www.watson.ch/schweiz/liveticker/686160887-alle-news-zur-abstimmung-im-november-2026-hier-im-liveticker"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-bern-thun-budget-bethlehem-gesamterneuerungswahlen",
+              "slug": "bern-thun-budget-bethlehem-gesamterneuerungswahlen",
+              "title": "Bern stimmt über Budget 2027 und Zentrum Bethlehem ab, Thun wählt Regierung und Parlament",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🏙️",
+              "edition": "midday",
+              "kurz": "Neben den eidgenössischen Vorlagen entscheidet die Stadt Bern über ihr Budget und eine Grossüberbauung in Bethlehem. In Thun geht es um die links-grüne Mehrheit in der Stadtregierung.",
+              "summary": "Die Stimmberechtigten der Stadt Bern entscheiden heute über das Budget 2027 mit einem Defizit von 8,9 Millionen Franken bei unveränderter Steueranlage von 1,54 sowie über die Überbauungsordnung Riedbachstrasse (Zentrum Bethlehem) mit einem Landtausch und 5,6 Millionen Franken Wertausgleich an die Migros Aare. In Thun finden die Gesamterneuerungswahlen für den 40-köpfigen Stadtrat und den fünfköpfigen Gemeinderat statt. Eine kantonale Vorlage gibt es nicht.",
+              "gegenstimme": "Gegen das Budget stimmten im Stadtrat 19 Mitglieder bei 10 Enthaltungen (44 Ja). Ihre Argumente laut Abstimmungsbotschaft: Die Stadt plane trotz rekordhoher Steuereinnahmen ein Defizit, erbringe Leistungen über das gesetzliche Minimum hinaus und investiere mehr, als sie selbst finanzieren könne, was künftige Generationen belaste. In Thun greifen SVP, FDP und Mitte-Gruppierungen die links-grüne Mehrheit im Gemeinderat an.",
+              "sources": [
+                {
+                  "name": "Stadt Bern: Aktuelle Abstimmungen",
+                  "url": "https://www.bern.ch/themen/stadt-recht-und-politik/abstimmungen-und-wahlen/abstimmungen/aktuelleabstimmungen"
+                },
+                {
+                  "name": "Abstimmungsbotschaft Stadt Bern vom 29. November 2026 (PDF)",
+                  "url": "https://www.infosperber.ch/wp-content/uploads/2026/11/Abstimmungsbotschaft-Stadt-Bern-vom-29.-November-2026.pdf"
+                },
+                {
+                  "name": "Staatskanzlei Bern: Nächste Abstimmungen",
+                  "url": "https://www.sta.be.ch/de/start/themen/wahlen-und-abstimmungen/abstimmungen/naechste-abstimmungen.html"
+                },
+                {
+                  "name": "Stadt Thun: Städtische Wahlen 2026",
+                  "url": "https://www.thun.ch/wahlenabstimmungen/55111"
+                },
+                {
+                  "name": "SRF: Thuner Wahlen – Angriff auf die links-grüne Mehrheit",
+                  "url": "https://www.srf.ch/news/wahlen-stadt-thun-thuner-wahlen-angriff-auf-die-links-gruene-mehrheit"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-spanien-vorgezogene-parlamentswahl-sanchez-feijoo-vox",
+              "slug": "spanien-vorgezogene-parlamentswahl-sanchez-feijoo-vox",
+              "title": "Spanien wählt vorzeitig: Sánchez gegen Feijóo, Vox könnte erstmals mitregieren",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇪🇸",
+              "edition": "midday",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T081016Z_2141965864_RC2KXOABTGT8_RTRMADP_3_SPAIN-ELECTION-1795939941.jpg?resize=1920%2C1440",
+              "kurz": "Acht Monate vor dem regulären Termin wählt Spanien ein neues Parlament. Umfragen sehen die konservative PP vorn, für eine Mehrheit bräuchte sie wohl die rechte Vox.",
+              "summary": "In Spanien läuft seit 9 Uhr eine vorgezogene Parlamentswahl; die Wahllokale schliessen um 20 Uhr, erste vorläufige Resultate werden rund eine Stunde später erwartet. Umfragen sehen die konservative Volkspartei (PP) von Alberto Núñez Feijóo knapp vor den Sozialisten von Ministerpräsident Pedro Sánchez, für die absolute Mehrheit von 176 der 350 Sitze wäre die PP aber voraussichtlich auf Vox angewiesen. Sánchez hatte die Wahl angesetzt, nachdem das Parlament seine Wohnungsgesetze abgelehnt hatte.",
+              "gegenstimme": "Sánchez' Anhänger verweisen auf das starke Wirtschaftswachstum und eine der liberalsten Migrationspolitiken Europas. Kritiker werfen ihm Korruptionsaffären im engsten Umfeld, überlastete öffentliche Dienste und die Wohnungsnot vor. Vox-Chef Santiago Abascal wirbt mit «nationaler Priorität» bei Sozialleistungen und «Remigration»; Kritiker sehen darin Anklänge an die Franco-Zeit, was Vox zurückweist.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Spain votes in snap election dominated by housing and immigration issues",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
+                },
+                {
+                  "name": "BBC: Polls open in Spanish general election",
+                  "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-netanyahu-prozess-herzog-gespraeche-einigung",
+              "slug": "netanyahu-prozess-herzog-gespraeche-einigung",
+              "title": "Netanyahu-Prozess: Verteidigung nimmt Herzogs Einladung zu Gesprächen über ein Ende an",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/741881",
+              "kurz": "Nach deutlichen Signalen der Richter will Israels Präsident eine Einigung im Korruptionsprozess gegen Netanyahu vermitteln. Beide Seiten sind gesprächsbereit.",
+              "summary": "Israels Präsident Isaac Herzog hat Premier Benjamin Netanyahus Verteidiger und die Anklage am Sonntag erneut in seine Residenz eingeladen, um eine Einigung zur Beendigung des Korruptionsprozesses zu suchen. Netanyahus Anwälte nahmen an; Generalstaatsanwältin Gali Baharav-Miara und Staatsanwalt Amit Aisman sind zu Gesprächen bereit, sobald sie die Hinweise der Richter geprüft haben. Die Anklage beantragte dafür eine Verhandlungspause von einer Woche.",
+              "gegenstimme": "Netanyahu und seine Verbündeten werten die Hinweise der Richter als Bestätigung; der Premier sagt, der Prozess habe seiner Familie und dem Land ein Jahrzehnt gestohlen und sei ein undemokratischer Versuch gewesen, ihn zu stürzen. Die Anklage betont dagegen, eine Einigung müsse die Art des vorgeworfenen Verhaltens und der Delikte widerspiegeln.",
+              "sources": [
+                {
+                  "name": "Times of Israel: Herzog invites Netanyahu, prosecution for talks on potential deal to end trial",
+                  "url": "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-for-talks-on-potential-deal-to-end-trial/"
+                },
+                {
+                  "name": "Jerusalem Post: Prosecution says talks with Herzog can follow review of judges' comments",
+                  "url": "https://www.jpost.com/israel-news/crime-in-israel/article-916436"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-ukraine-russland-1000-drohnen-tote-saporischschja-odessa",
+              "slug": "ukraine-russland-1000-drohnen-tote-saporischschja-odessa",
+              "title": "Russland meldet über 1000 abgefangene Drohnen, Tote bei russischen Angriffen in der Ukraine",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "midday",
+              "image": "https://cdn.prod.www.spiegel.de/images/383e3750-52df-4e6a-9b1d-b9e2da416dd8_w1200_r1.778_fpx35.34_fpy55.01.jpg",
+              "kurz": "Zum zweiten Mal in Folge meldet Moskau mehr als 1000 ukrainische Drohnen in einer Nacht. In Saporischschja und Odessa sterben Zivilisten.",
+              "summary": "Das russische Verteidigungsministerium meldet, in der Nacht auf Sonntag 1017 ukrainische Drohnen über mehr als einem Dutzend Regionen abgeschossen zu haben, Hunderte davon im Raum Moskau. Bei russischen Angriffen auf die Ukraine wurden laut ukrainischen Behörden mindestens drei Menschen getötet, darunter je eine Frau in Saporischschja und Odessa. Moskau meldet zudem die Einnahme des Dorfes Kolomijzi im Gebiet Dnipropetrowsk.",
+              "gegenstimme": "Russland stellt seine Angriffe als Schläge gegen Energieinfrastruktur und Militärflugplätze dar, die Ukraine verweist auf getroffene Wohnhäuser und Lager. Präsident Selenskyj sagt, Kiew sei zu einer Waffenruhe entlang der Front bereit, werde aber Russlands Annexionen nicht anerkennen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Russland will mehr als 1000 Drohnen abgefangen haben",
+                  "url": "https://www.spiegel.de/ausland/russland-will-mehr-als-1000-drohnen-abgefangen-haben-ukraine-meldet-tote-und-verletzte-a-8c1c2b73-92d0-42e6-a3ac-f5c8bec4f71e"
+                },
+                {
+                  "name": "Al Jazeera: Russian strikes on Ukraine kill three as Moscow claims to capture village",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-kreta-1200-migranten-zwei-tage-libyen",
+              "slug": "kreta-1200-migranten-zwei-tage-libyen",
+              "title": "Rund 1200 Migranten in zwei Tagen vor Kreta aufgegriffen, Athen macht Libyen verantwortlich",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🚤",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/df184fef-fa4c-4e59-af65-894eb2faff9c/AAABoiafQsA/AAABnSSvrFg/16x9-big/kreta-griechenland-migration-100.jpg?width=1280",
+              "kurz": "Griechische Küstenwache und Frontex haben vor Kreta und Gavdos binnen 48 Stunden rund 1200 Menschen aus über 30 Booten geholt. Mindestens zwei starben.",
+              "summary": "Die griechische Küstenwache und die EU-Grenzschutzagentur Frontex haben vor Kreta und der Insel Gavdos innerhalb von zwei Tagen rund 1200 Migranten aufgegriffen und gerettet, die in mehr als 30 Booten aus dem rund 300 Kilometer entfernten Libyen kamen. Mindestens zwei Menschen starben, vier wurden verletzt. Die meisten stammen aus dem Sudan und aus Bangladesh.",
+              "gegenstimme": "Migrationsminister Thanos Plevris wirft Libyen vor, Abfahrten nicht mehr zu verhindern. Die Gesamtzahlen relativieren den Ansturm: Übers ganze Mittelmeer kamen 2026 laut ARD vergleichsweise wenige Menschen nach Europa, etwa so viele wie im Corona-Jahr 2020. Eine Stellungnahme der libyschen Behörden zu den Vorwürfen liegt nicht vor.",
+              "sources": [
+                {
+                  "name": "tagesschau: Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+                  "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html"
+                },
+                {
+                  "name": "dpa via Yahoo News: Greek coastguard and EU's Frontex pick up 1,200 migrants off Crete",
+                  "url": "https://www.yahoo.com/news/world/articles/greek-coastguard-eus-frontex-pick-081831931.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-pakistan-schickt-truppen-saudi-arabien-huthi",
+              "slug": "pakistan-schickt-truppen-saudi-arabien-huthi",
+              "title": "Pakistan schickt Truppen nach Saudi-Arabien zum Schutz vor Huthi-Angriffen",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🪖",
+              "edition": "midday",
+              "image": "https://i.dawn.com/large/2026/11/2913151293336e8.webp",
+              "kurz": "Pakistans Armee verlegt Soldaten nach Saudi-Arabien. Grundlage ist ein neues Verteidigungsbündnis mit Riad und Ankara, das einen Angriff auf einen als Angriff auf alle wertet.",
+              "summary": "Die pakistanische Armee hat am Samstag Truppen mit einer Zeremonie nach Saudi-Arabien verabschiedet, wie ihr Pressedienst ISPR am Sonntag mitteilte; sie sollen die Verteidigung des Königreichs gegen Angriffe der jemenitischen Huthi stärken. Zahl, Auftrag und Dauer des Einsatzes wurden nicht genannt. Grundlage ist das Mekka-Verteidigungsabkommen zwischen Pakistan, Saudi-Arabien und der Türkei.",
+              "gegenstimme": "Pakistan betont, das Bündnis richte sich gegen kein Land und habe keine aggressiven Absichten; die Truppen würden die Grenze zu Jemen nicht überschreiten. Die pakistanische Zeitung «Dawn» weist darauf hin, dass das Bündnis weder Doktrin noch Kommandostruktur oder Regeln für eine gemeinsame militärische Reaktion öffentlich festgelegt hat.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+                },
+                {
+                  "name": "Dawn: Pakistani troops given send-off as they head to Saudi Arabia",
+                  "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-hagen-weihnachtsmarkt-verbot-islamistische-gefaehrder-syrer",
+              "slug": "hagen-weihnachtsmarkt-verbot-islamistische-gefaehrder-syrer",
+              "title": "Hagen: Weihnachtsmarktverbot für zwei syrische Brüder, die als islamistische Gefährder gelten",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🎄",
+              "edition": "midday",
+              "image": "https://www1.wdr.de/nrw/ruhrgebiet/hagen/verdaechtige-syrer-entlassen-100~_v-gseagaleriexl.jpg",
+              "kurz": "Die Polizei in Hagen verbietet zwei Syrern den Zutritt zu zwölf Weihnachtsmärkten. Sie stehen im Verdacht, mit zwei weiteren Männern islamistische Anschläge geplant zu haben.",
+              "summary": "Die Polizei im deutschen Hagen hat zwei syrischen Brüdern im Alter von 20 und 24 Jahren verboten, zwölf Weihnachtsmärkte und Teile der Innenstadt zu betreten; bei Verstössen drohen 500 Euro Zwangsgeld, bei Wiederholung höhere Beträge oder Gewahrsam. Die Polizei stuft die aus Aleppo stammenden Männer als islamistische Gefährder ein. Sie dürfen zudem keine Messer oder andere Waffen tragen.",
+              "gegenstimme": "Ein Anwalt der Brüder sagt laut «Bild»: «Die Ermittlungsbehörden können meinen Mandanten kein strafbares Verhalten nachweisen.» Sie hätten nie vorgehabt, die öffentliche Sicherheit zu gefährden. Das Amtsgericht hatte eine längere präventive Ingewahrsamnahme abgelehnt.",
+              "sources": [
+                {
+                  "name": "WDR: Weihnachtsmarkt-Verbot für syrische Brüder in Hagen",
+                  "url": "https://www1.wdr.de/nrw/ruhrgebiet/hagen/weihnachtsmarkt-hagen-verbot-syrische-brueder-100.html"
+                },
+                {
+                  "name": "n-tv (dpa): Zwölf Weihnachtsmärkte für mutmassliche Islamisten tabu",
+                  "url": "https://www.n-tv.de/regionales/nordrhein-westfalen/Zwoelf-Weihnachtsmaerkte-fuer-mutmassliche-Islamisten-tabu-id31590422.html"
+                },
+                {
+                  "name": "20 Minuten: Islamisten-Brüder haben Verbot auf 12 Weihnachtsmärkten",
+                  "url": "https://www.20min.ch/story/deutschland-islamisten-brueder-haben-verbot-auf-12-weihnachtsmaerkten-103675533"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-eu-verschiebt-co2-regeln-plug-in-hybride-2030",
+              "slug": "eu-verschiebt-co2-regeln-plug-in-hybride-2030",
+              "title": "EU-Kommission verschiebt strengere CO2-Berechnung für Plug-in-Hybride auf 2030",
+              "date": "2026-11-29",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🚗",
+              "edition": "midday",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/1/1/shutterstock_1516105634-7cb59c705d591983.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Die strengeren Regeln hätten ab heute gegolten. Nun will Brüssel den sogenannten Utility Factor für Plug-in-Hybride mit grosser elektrischer Reichweite bis 2030 einfrieren.",
+              "summary": "Die EU-Kommission will die Anpassung des sogenannten Utility Factor für Plug-in-Hybride mit mindestens 80 Kilometern elektrischer Reichweite auf den 1. Januar 2030 verschieben und ihn auf dem Stand von 2025 einfrieren. Eigentlich hätte der verschärfte Rechenfaktor ab diesem Sonntag, 29. November, gegolten; die Änderung soll rückwirkend ab diesem Datum greifen. Der Faktor bestimmt, welcher Anteil der Fahrleistung als elektrisch angenommen wird, und damit den offiziellen CO2-Ausstoss.",
+              "gegenstimme": "Die Umweltorganisation Transport & Environment kritisiert, ohne Korrektur werde der reale CO2-Ausstoss weiter unterschätzt, und Fahrerinnen und Fahrer zahlten mehr für Treibstoff als von den Herstellern angegeben. Der deutsche Autoverband VDA hatte dagegen vor dem Verlust von rund 50 000 Arbeitsplätzen allein in Deutschland gewarnt.",
+              "sources": [
+                {
+                  "name": "heise online (dpa): EU verschiebt strengere CO2-Regeln für Plug-in-Hybride",
+                  "url": "https://www.heise.de/news/EU-verschiebt-strengere-CO2-Regeln-fuer-Plug-in-Hybride-11541756.html"
+                },
+                {
+                  "name": "ANSA: Commissione Ue propone flessibilità temporanea per auto ibride plug-in",
+                  "url": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/11/28/commissione-ue-propone-flessibilita-temporanea-per-auto-ibride-plug-in_31eb97d6-1850-46b5-bfe9-0124db1efc8a.html"
                 }
               ]
             }
