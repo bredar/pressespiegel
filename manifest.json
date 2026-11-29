@@ -1,6 +1,338 @@
 {
-  "updated": "2026-11-28T17:30:00+01:00",
+  "updated": "2026-11-29T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-11-29",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-11-29-svp-ticket-koeppel-horrorcharakter-notfallplan",
+              "slug": "svp-ticket-koeppel-horrorcharakter-notfallplan",
+              "title": "SVP-Ticket: Köppel spricht von «Horrorcharakter» – Parteiführung bereitet Notfallplan für wilde Wahl vor",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/11/29/96257f84-3e77-4371-8c34-f22b561ecaa5.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C6000%2C4000&s=aa644bcd086f00f9562759d6e2952436",
+              "kurz": "Nach Blocher greift auch Roger Köppel das Bundesratsticket Aeschi/Graber an. Laut «SonntagsBlick» hat die SVP-Spitze durchgespielt, wie sie auf eine Wahl ausserhalb des Tickets reagiert.",
+              "summary": "Roger Köppel, Herausgeber der «Weltwoche» und früherer SVP-Nationalrat, nennt das offizielle SVP-Ticket mit Thomas Aeschi und Michael Graber in der «SonntagsZeitung» «fake» und mit «Horrorcharakter»; es sei «faktisch ein Dreierticket» mit dem Berner Regierungsrat Pierre Alain Schnegg. Laut «SonntagsBlick» sollen Fraktion und Parteivorstand am Morgen nach einer Wahl ausserhalb des Tickets über eine Wiederaufnahme der gewählten Person entscheiden, nötig wären je zwei Drittel der Stimmen. Graber sagt zum Video der Rangelei mit Bundespolizisten: «Ich habe mich damals falsch verhalten», er bleibe aber Kandidat.",
+              "gegenstimme": "Die Parteispitze und viele SVP-Parlamentarier halten am Zweierticket fest. Ständerat Werner Salzmann (BE) sagt: «Regeln dürfen nicht während eines Spiels gebrochen werden.» Nationalrat Thomas de Courten hält Blocher entgegen, wer von seinen Ämtern zurückgetreten sei, müsse keine Kommentare mehr abgeben. Die NZZ am Sonntag kommentiert, ehrlicher wäre ein Einerticket Aeschi gewesen.",
+              "sources": [
+                {
+                  "name": "20 Minuten: «Horrorcharakter»: Köppel legt mit Kritik am SVP-Ticket nach",
+                  "url": "https://www.20min.ch/story/bundesratswahlen-horror-koeppel-legt-mit-kritik-am-svp-ticket-nach-103675495"
+                },
+                {
+                  "name": "Blick: Wegen drohender Sprengkandidatur – SVP arbeitet an Notfallplan",
+                  "url": "https://www.blick.ch/politik/wegen-drohender-sprengkandidatur-svp-arbeitet-an-notfallplan/323xcdg"
+                },
+                {
+                  "name": "Nau.ch: Auch Roger Köppel kritisiert das Zweierticket und will Schnegg",
+                  "url": "https://www.nau.ch/politik/bundeshaus/svp-auch-roger-koppel-kritisiert-das-zweierticket-und-will-schnegg-67208376"
+                },
+                {
+                  "name": "NZZ am Sonntag (Kommentar): Die SVP im selbstverschuldeten Chaos",
+                  "url": "https://www.nzz.ch/nzz-am-sonntag/report-und-debatte/die-svp-im-selbst-verschuldeten-chaos-ld.10076642"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-starlink-iran-angriffe-us-truppen-bund-beschaffung",
+              "slug": "starlink-iran-angriffe-us-truppen-bund-beschaffung",
+              "title": "Bericht: Iran nutzte Starlink bei Angriffen auf US-Truppen – der Bund will Starlink für Botschaften einkaufen",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/e8546f16-ae15-497c-bbb0-74afa4da2d43_w1200_r1.778_fpx49_fpy58.jpg",
+              "kurz": "Die «Washington Post» berichtet, Irans Militär habe Musks Satelliteninternet gegen US-Stützpunkte eingesetzt. Gleichzeitig will der Bund Starlink für 170 Auslandsvertretungen beschaffen.",
+              "summary": "Irans Militär hat laut «Washington Post» in einer frühen Phase des Kriegs Starlink von SpaceX bei Angriffen auf US-Streitkräfte genutzt; Elon Musk sei über zwei Fälle unerlaubter Nutzung wütend gewesen. Ein als geheim eingestufter Bericht an Verteidigungsminister Pete Hegseth beschreibe den Einsatz, das Pentagon erklärte gegenüber Reuters, ein solcher Bericht sei ihm «nicht bekannt». Laut «SonntagsBlick» planen Bundeskanzlei, Bundesamt für Informatik und EDA, Starlink und den europäischen Anbieter Oneweb als Standarddienst für rund 170 Schweizer Auslandsvertretungen zu beschaffen.",
+              "gegenstimme": "Befürworter sehen Satelliteninternet als Absicherung, wo Bodeninfrastruktur fehlt oder ausfällt, etwa in Krisengebieten. Mitte-Ständerat Fabio Regazzi warnt dagegen vor neuen strategischen Abhängigkeiten von einem US-Konzern. SpaceX und das iranische Aussenministerium haben sich zum Bericht nicht geäussert.",
+              "sources": [
+                {
+                  "name": "Spiegel: Iran – Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
+                  "url": "https://www.spiegel.de/ausland/iran-militaer-soll-starlink-fuer-angriffe-auf-us-truppen-genutzt-haben-a-f885d5ea-15cf-43d6-9829-062d94477d19"
+                },
+                {
+                  "name": "WELT: Musk angeblich wütend – Iran nutzte Starlink gegen US-Truppen",
+                  "url": "https://www.welt.de/politik/ausland/article6b0b75f57df78695bac97543/hegseth-bericht-musk-angeblich-wuetend-iran-nutzte-starlink-gegen-us-truppen.html"
+                },
+                {
+                  "name": "20 Minuten: Bund setzt auf Starlink – Iran soll Dienst missbraucht haben",
+                  "url": "https://www.20min.ch/story/satelliteninternet-bund-setzt-auf-starlink-iran-soll-dienst-missbraucht-haben-103675498"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-thun-baelliz-jugendlicher-mit-spitzem-gegenstand-verletzt",
+              "slug": "thun-baelliz-jugendlicher-mit-spitzem-gegenstand-verletzt",
+              "title": "Thun: Mann verletzt Jugendlichen im Bälliz mit spitzem Gegenstand – mutmasslicher Täter festgenommen",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚔",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/9164f2d107becff79cc055d4aa24cffca6c5284f-92453795.jpg?ver=640e76d0&fit=1200,900",
+              "kurz": "Nach einem Streit mit einer Gruppe Jugendlicher hat ein Mann am Freitagabend in der Thuner Innenstadt zugestochen. Die Kantonspolizei Bern nahm ihn kurz darauf vorläufig fest.",
+              "summary": "Am Freitag kurz nach 22.30 Uhr ist im Bälliz in Thun ein Jugendlicher von einem Mann mit einem spitzen Gegenstand angegriffen und verletzt worden. Laut Kantonspolizei Bern war dem Angriff ein Wortgefecht zwischen dem Mann und einer Gruppe Jugendlicher vorausgegangen; einen weiteren Jugendlichen bedrohte der Mann mit dem Gegenstand. Der mutmassliche Täter wurde kurz darauf vorläufig festgenommen, der Verletzte kam ins Spital.",
+              "gegenstimme": "Die Polizei nennt bisher weder Alter noch Nationalität des Festgenommenen noch die Schwere der Verletzung oder ein Motiv. Bis zum Abschluss der Ermittlungen gilt die Unschuldsvermutung; Spekulationen über Hintergründe sind nicht belegt.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Thun – Mann nach Angriff auf Jugendlichen angehalten",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html?newsID=7c6aad68-f822-4575-a23a-b1b11835a875"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Jugendlicher bei Auseinandersetzung in Thun verletzt",
+                  "url": "https://www.swissinfo.ch/ger/jugendlicher-bei-auseinandersetzung-in-thun-verletzt/92453808"
+                },
+                {
+                  "name": "Der Bund: Mann verletzt Jugendlichen in Thun mit spitzem Gegenstand",
+                  "url": "https://www.derbund.ch/thun-jugendlicher-im-baelliz-mit-spitzem-gegenstand-verletzt-249621523782"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-bern-pflege-protest-300-personen-umsetzung-pflegeinitiative",
+              "slug": "bern-pflege-protest-300-personen-umsetzung-pflegeinitiative",
+              "title": "Fünf Jahre nach dem Ja: Rund 300 Personen fordern in Bern die Umsetzung der Pflegeinitiative",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🩺",
+              "edition": "morning",
+              "kurz": "Mit einem Protestrundgang zu Parteien, Krankenkassen und Kantonen haben Pflegende in Bern Druck vor der Ständeratsdebatte im Dezember gemacht.",
+              "summary": "Rund 300 Menschen haben am Samstag in der Stadt Bern die Umsetzung der Pflegeinitiative gefordert, die vor fünf Jahren angenommen worden war. Die Protestierenden verlangten mehr Personal, bessere Arbeitsbedingungen und genügend Geld für die Pflege. Aufgerufen hatte unter anderem die Gewerkschaft Unia mit einem Stadtrundgang zu den Sitzen bürgerlicher Parteien, Krankenkassen und Kantone.",
+              "gegenstimme": "Eine Stellungnahme der von der Unia kritisierten Parteien, Krankenkassen und Kantone zum Protest liegt nicht vor. Gegner strengerer Vorgaben argumentieren in der Debatte vor allem mit zusätzlichen Kosten für Betriebe und Prämienzahlende. Zudem ist der erste Teil der Initiative, die Ausbildungsoffensive, bereits umgesetzt.",
+              "sources": [
+                {
+                  "name": "Berner Zeitung: Rund 300 Menschen fordern in Bern die Umsetzung der Pflegeinitiative",
+                  "url": "https://www.bernerzeitung.ch/pflegeinitiative-300-personen-protestieren-in-bern-182740770258"
+                },
+                {
+                  "name": "Unia (Veranstalterin): Fünf Jahre Pflegeinitiative – Protest-Stadtrundgang in Bern",
+                  "url": "https://unia.ch/de/berufe-branchen/pflege-und-betreuung/aktuell-pflege-und-betreuung/artikel/a/24881"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-das-zelt-konkurs-neustart-firmenkonstrukt",
+              "slug": "das-zelt-konkurs-neustart-firmenkonstrukt",
+              "title": "Tourneetheater «Das Zelt» meldet Konkurs an – und will im März mit neuer Firma weiterspielen",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🎪",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/9d5ce34.jpg",
+              "kurz": "Gründer Adrian Steiner deponiert am Montag die Bilanz. Die Infrastruktur gehört einer anderen Firma, Gläubiger dürften Millionen verlieren.",
+              "summary": "Die Sanierung des Schweizer Tourneetheaters «Das Zelt» ist gescheitert: Gründer und Geschäftsführer Adrian Steiner will am Montag die Bilanz deponieren. Trotzdem soll am 12. März 2027 auf der Zürcher Kasernenwiese die Jubiläumstournee zum 25-jährigen Bestehen starten, getragen von der neuen «Das Zelt GmbH». Künstler, Angestellte und Ticketkäufer warten auf ausstehende Gagen, Löhne und Rückerstattungen; schon im Frühjahr war von offenen Forderungen über 2,5 Millionen Franken die Rede.",
+              "gegenstimme": "Steiner weist Kritik am Firmenkonstrukt zurück: Es sei in der Branche üblich, Geschäftsbereiche in eigene Gesellschaften zu trennen. «Das ist kein ‹Buebetrickli›. Das sind die gesetzlichen Spielregeln.» Rechtlich ist das Vorgehen grundsätzlich zulässig, solange keine Vermögenswerte zum Nachteil der Gläubiger verschoben wurden.",
+              "sources": [
+                {
+                  "name": "SRF: «Das Zelt» ist konkurs – die Show geht weiter",
+                  "url": "https://www.srf.ch/news/gesellschaft/neustart-dank-firmenkonstrukt-das-zelt-ist-konkurs-die-show-geht-weiter"
+                },
+                {
+                  "name": "Nau.ch: «Das Zelt» ist pleite – doch die Show soll trotzdem weitergehen",
+                  "url": "https://www.nau.ch/news/schweiz/das-zelt-ist-pleite-doch-die-show-soll-trotzdem-weitergehen-67208342"
+                },
+                {
+                  "name": "Blick: «Das Zelt» vor Konkurs – Gläubiger warten auf Millionen",
+                  "url": "https://www.blick.ch/schweiz/zuerich/das-zelt-vor-konkurs-glaeubiger-warten-auf-millionen/l0r2rsn"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-selenskyj-waffenruhe-frontlinie-libyen-angriff-nicht-abgesprochen",
+              "slug": "selenskyj-waffenruhe-frontlinie-libyen-angriff-nicht-abgesprochen",
+              "title": "Selenskyj: Waffenruhe entlang der Front ja – aber kein US-Deal, der die Ukraine für den Krieg zahlen lässt",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/bbaec3da-fb1a-4832-a911-da9d9c7d4c2d_w1200_r1.778_fpx50_fpy61.jpg",
+              "kurz": "Im Interview mit Al Jazeera zeigt sich der ukrainische Präsident offen für einen Waffenstillstand auf den aktuellen Linien. Zum Angriff in Libyen räumt er ein, dass es keine Absprache gab.",
+              "summary": "Der ukrainische Präsident Wolodymyr Selenskyj hat Al Jazeera gesagt, Kiew sei zu einer Waffenruhe entlang der aktuellen Frontlinien bereit, um Friedensgespräche zu ermöglichen; einen von den USA vermittelten Deal, der die Ukraine für Russlands Krieg bezahlen lasse, lehne er aber ab. Gleichzeitig bestätigte er Italiens Ministerpräsidentin Giorgia Meloni, dass der Angriff vom 22. November auf die russische Korvette «Merkury» im libyschen Bengasi nicht mit den europäischen Verbündeten abgesprochen war. Dabei waren auch zwei libysche Soldaten getötet worden.",
+              "gegenstimme": "Der Kreml wirft Selenskyj vor, er beleidige Putin und sei nicht zu einer Friedenslösung bereit. US-Präsident Trump verteidigte, Putin «Freund» zu nennen: «Wir wollen einen Deal machen. Wir wollen das Töten beenden.» Italien und die UNO-Mission in Libyen kritisierten den Angriff in Bengasi, Frankreich hielt ihn für legitim.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for"
+                },
+                {
+                  "name": "Spiegel: Ukrainischer Angriff auf russisches Schiff in Libyen war nicht abgesprochen",
+                  "url": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-ukrainischer-angriff-auf-russisches-schiff-in-libyen-war-nicht-abgesprochen-a-4aa43e5d-84d5-49a1-90f4-088a91b1d35c"
+                },
+                {
+                  "name": "CNBC/AP: Zelenskyy urges U.S. to pressure Putin after Trump calls him ‘friend’",
+                  "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-israel-netanyahu-bietet-eisenkot-rotation-erster-premier",
+              "slug": "israel-netanyahu-bietet-eisenkot-rotation-erster-premier",
+              "title": "Israel: Netanyahu bietet Eisenkot an, in einer Einheitsregierung zuerst Premier zu werden",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/f567a9bf-29d1-4471-a408-86116e27996e_w1200_r1.778_fpx25_fpy46.jpg",
+              "kurz": "Mit einem überraschenden Zugeständnis will der geschäftsführende Premier eine Regierung ohne den Likud verhindern. Am Sonntagmorgen treffen sich die beiden zu Gesprächen.",
+              "summary": "Israels geschäftsführender Ministerpräsident Benjamin Netanyahu hat am Samstag angeboten, in einer Rotationsregierung der nationalen Einheit Oppositionsführer Gadi Eisenkot den Vortritt als Premier zu lassen und selbst zunächst «stellvertretender Ministerpräsident» zu sein. Eisenkot gab dem Likud 24 Stunden, um die Ernsthaftigkeit zu beweisen; die beiden treffen sich am Sonntagmorgen. Eisenkots Bündnis kam bei der Wahl im Oktober auf 48 Sitze, Netanyahus Block auf 53; nötig sind 61, Eisenkots Mandat zur Regierungsbildung läuft am 6. Dezember ab.",
+              "gegenstimme": "Yair Lapid und Yair Golan aus Eisenkots Lager lehnen das Angebot als Trick ab, mit dem der Likud eine Regierung ohne Netanyahu verhindern wolle. Netanyahu begründet das Angebot mit einer «existenziellen Gefahr», falls eine Regierung mit Unterstützung arabischer Parteien zustande komme; diesen wirft er vor, Israels Zerstörung anzustreben.",
+              "sources": [
+                {
+                  "name": "BBC: Israeli leadership rivals to hold critical talks to break election deadlock",
+                  "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo"
+                },
+                {
+                  "name": "Times of Israel: Fearing he’ll lose power, Netanyahu offers Eisenkot first turn as PM",
+                  "url": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/"
+                },
+                {
+                  "name": "Spiegel: Netanyahu will sich mit Gadi Eisenkot als Ministerpräsident abwechseln",
+                  "url": "https://www.spiegel.de/ausland/regierungsbildung-in-israel-benjamin-netanyahu-will-sich-mit-gadi-eisenkot-als-ministerpraesident-abwechseln-a-7c2eef40-4759-479b-808a-2a66d3bb2eed"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-acht-staaten-fordern-palaestinenserwahlen-bis-maerz-2027",
+              "slug": "acht-staaten-fordern-palaestinenserwahlen-bis-maerz-2027",
+              "title": "Acht Staaten fordern von Abbas Palästinenserwahlen bis Ende März 2027",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/da7bb3b7-0883-4aa1-a68a-4d8c19cce53f_w1200_r1.778_fpx50_fpy41.jpg",
+              "kurz": "Frankreich, Grossbritannien, Kanada und fünf weitere Länder kritisieren die Verschiebung der Wahlen und knüpfen ihre Unterstützung an Reformen.",
+              "summary": "Die Aussenminister von Australien, Belgien, Frankreich, Grossbritannien, Kanada, Luxemburg, Norwegen und Polen haben die Palästinensische Autonomiebehörde aufgefordert, Parlaments- und Präsidentschaftswahlen bis spätestens Ende März 2027 abzuhalten. Präsident Mahmoud Abbas hatte die ursprünglich für diesen Samstag angesetzte Parlamentswahl, die erste seit 2006, auf den 11. September 2027 verschoben. Die Unterstützung der Autonomiebehörde gehe «Hand in Hand» mit Reformen und demokratischer Erneuerung, heisst es in der Erklärung.",
+              "gegenstimme": "Die von Abbas geführte PLO-Führung argumentiert, die Bedingungen für Wahlen seien nicht gegeben: Israel lasse weder Wahlmaterial noch internationale Beobachter nach Gaza, dazu kämen Militärbeschränkungen, Siedlungsausbau und Angriffe von Siedlern im Westjordanland. Kritiker in Israel verweisen darauf, dass die Hamas die letzte Parlamentswahl 2006 gewann und danach Gaza gewaltsam übernahm.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Eight European countries call on Palestinian Authority to hold elections",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections"
+                },
+                {
+                  "name": "Spiegel: Acht Staaten fordern Palästinenserwahl bis Ende März",
+                  "url": "https://www.spiegel.de/ausland/mahmoud-abbas-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-a-275c215b-1f4f-4227-a1a8-0a75867aef44"
+                },
+                {
+                  "name": "Times of Israel: UK, France, 6 other countries call on Abbas to hold postponed PA elections",
+                  "url": "https://www.timesofisrael.com/uk-france-6-other-countries-call-on-abbas-to-hold-postponed-pa-elections-in-early-2027/"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-myanmar-luftangriffe-hochzeit-schule-dutzende-tote",
+              "slug": "myanmar-luftangriffe-hochzeit-schule-dutzende-tote",
+              "title": "Myanmar: Luftangriffe der Armee auf Hochzeitsfeier und Schule fordern Dutzende Tote",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇲🇲",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/8ee91638-60c6-4474-8233-21e8cfa53e58_w1200_r1.778_fpx54.67_fpy50.jpg",
+              "kurz": "In Shan, Magway und Rakhine hat das Militär innert drei Tagen zivile Orte bombardiert. Die Junta schweigt, militärnahe Kanäle sprechen von Rebellentreffen.",
+              "summary": "Bei einem Luftangriff des Militärs auf eine Hochzeitsfeier im Dorf Moe Bye im südlichen Shan-Staat sind am Samstag laut Rettern mindestens 21 Menschen getötet und 35 verletzt worden. Bereits am Donnerstag traf ein Angriff einen Schul- und Klosterkomplex in der Region Magway; die Exilregierung NUG spricht von mindestens 30 Toten, darunter ein Baby, Schulkinder, junge Mönche und neun Rebellen. Am Samstagabend wurde zudem ein Wohngebiet in Mrauk-U im Rakhine-Staat bombardiert, mit mehr als zehn Toten.",
+              "gegenstimme": "Die Militärregierung hat sich zu den Angriffen nicht geäussert. In militärnahen Telegram-Kanälen heisst es, der Angriff in Magway habe einer Abschlussfeier und Versammlung von Rebellen gegolten. Die Angaben der NUG, einer Konfliktpartei, konnte Reuters nicht unabhängig überprüfen.",
+              "sources": [
+                {
+                  "name": "BBC: Dozens killed in Myanmar military strikes on wedding venue and school",
+                  "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+                },
+                {
+                  "name": "Spiegel/Reuters: Mindestens 30 Tote bei Luftangriff auf Dorfschule",
+                  "url": "https://www.spiegel.de/ausland/myanmar-mindestens-30-tote-bei-luftangriff-auf-dorfschule-a-f323ef48-0825-4ba2-865a-40d87f5476de"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-georgien-zehntausende-demonstrieren-fuer-eu-kurs",
+              "slug": "georgien-zehntausende-demonstrieren-fuer-eu-kurs",
+              "title": "Georgien: Zehntausende demonstrieren in Tiflis für den EU-Kurs – Regierung will Oppositionsparteien verbieten",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇬🇪",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/9fced61b-cbf1-409d-ab85-c6751e2be8bf/AAABoiVe5wA/AAABnSSvrFg/16x9-big/georgien-236.jpg?width=1280",
+              "kurz": "Zum zweiten Jahrestag der Massenproteste haben fünf Oppositionsparteien zur Kundgebung aufgerufen. Gegen genau diese Parteien läuft ein Verbotsantrag.",
+              "summary": "In der georgischen Hauptstadt Tiflis haben am Samstag laut AFP Zehntausende mit EU- und georgischen Flaggen gegen die Regierung und für eine Annäherung an die EU demonstriert. Aufgerufen hatten fünf proeuropäische Oppositionsparteien zum zweiten Jahrestag der Massenproteste von 2024. Die Organisatoren werfen der Regierungspartei «Georgischer Traum» vor, Georgiens «europäischen und euro-atlantischen Weg verraten» zu haben.",
+              "gegenstimme": "Ministerpräsident Irakli Kobachidse beteuerte am Freitag, die Regierung halte am Ziel eines EU-Beitritts fest und unternehme «alles», damit Georgien Mitglied werde. Er hoffe aber, dass die EU bis dahin zu ihren «traditionellen Werten» zurückkehre. Die Regierungspartei wirft Brüssel vor, mit liberalen Positionen etwa zu LGBTQ-Rechten traditionelle Familienwerte zu untergraben.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Zehntausende demonstrieren in Georgien",
+                  "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
+                },
+                {
+                  "name": "Spiegel/AFP: Zehntausende Menschen demonstrieren für Annäherung an EU",
+                  "url": "https://www.spiegel.de/ausland/georgien-zehntausende-menschen-demonstrieren-fuer-annaeherung-an-eu-a-f3fd3c30-c4f0-44ef-a6fb-528af66ca089"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-australien-victoria-wahl-liberale-erdrutschsieg-wilson",
+              "slug": "australien-victoria-wahl-liberale-erdrutschsieg-wilson",
+              "title": "Australien: Konservative gewinnen Wahl im Bundesstaat Victoria deutlich – Labor nach zwölf Jahren abgewählt",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇦🇺",
+              "edition": "morning",
+              "kurz": "Die liberal-nationale Koalition holt in der traditionellen Labor-Hochburg die absolute Mehrheit. Jess Wilson wird mit 36 Jahren jüngste Premierministerin des Bundesstaats.",
+              "summary": "Die liberal-nationale Koalition hat die Wahl im australischen Bundesstaat Victoria am Samstag klar gewonnen und laut Hochrechnungen des Senders ABC mindestens 49 der 88 Sitze im Unterhaus geholt. Labor verliert nach zwölf Jahren die Regierung; Premier Ben Carroll verlor seinen eigenen Sitz und übernahm die «volle Verantwortung». Die 36-jährige Liberale Jess Wilson wird erste gewählte Premierministerin und jüngste Regierungschefin Victorias.",
+              "gegenstimme": "Wilsons Sparpläne sind umstritten, etwa die teilweise Privatisierung des Abwassernetzes von Melbourne, Kürzungen bei Infrastrukturprojekten und den Verzicht auf den geplanten Ausbau kostenloser Kindergärten. Laut «Sydney Morning Herald» könnten die Grünen statt Labor zur stärksten Oppositionskraft werden.",
+              "sources": [
+                {
+                  "name": "ABC News: Jess Wilson to become 51st Victorian premier",
+                  "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
+                },
+                {
+                  "name": "Al Jazeera: Australia’s Labor suffers landslide defeat in Victoria state election",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election"
+                },
+                {
+                  "name": "Sydney Morning Herald: Victorian election 2026 results live",
+                  "url": "https://www.smh.com.au/national/victoria/victorian-election-2026-results-live-wilson-takes-victory-lap-labor-faces-greens-challenge-after-electoral-wipeout-20261129-p61i52.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-google-stoppt-bau-ki-rechenzentrum-belgien-farciennes",
+              "slug": "google-stoppt-bau-ki-rechenzentrum-belgien-farciennes",
+              "title": "Google stoppt Bau eines KI-Rechenzentrums in Belgien – Behörden sprechen von illegaler Baustelle",
+              "date": "2026-11-29",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🏗️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/fda772d3-a8db-4ee8-a514-dd5453d495b8_w1200_r1.778_fpx41.23_fpy49.85.jpg",
+              "kurz": "Die Wallonie wirft Google einen Bau ohne gültige Bewilligung vor, Greenpeace hatte ein Eilverfahren eingeleitet. Streitpunkt ist die Kühlung mit Wasser aus der Sambre.",
+              "summary": "Google hat den Bau eines KI-Rechenzentrums in Farciennes bei Charleroi gestoppt, nachdem die Regionalregierung der Wallonie dem Konzern eine «schwere Straftat» vorgeworfen hatte. Für die laufenden Arbeiten fehle eine gültige Baubewilligung. Google erklärte, die Arbeiten seien «im Einklang mit den Anweisungen der örtlichen Behörden» eingestellt, man halte sich seit über 15 Jahren an belgisches Recht.",
+              "gegenstimme": "Google verweist darauf, 2024 eine Bewilligung für das Rechenzentrum erhalten zu haben, und betont, sich an lokale Gesetze halten zu wollen. Greenpeace dagegen nennt den Weiterbau ohne Bewilligung «respektlos gegenüber Umwelt, Anwohnern und Gesetz».",
+              "sources": [
+                {
+                  "name": "BBC: Google halts ‘illegal construction’ of Belgian AI data centre",
+                  "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
+                },
+                {
+                  "name": "Spiegel/AFP: Google stoppt Bau von Rechenzentrum in Belgien",
+                  "url": "https://www.spiegel.de/ausland/greenpeace-siegt-im-eilverfahren-google-stoppt-bau-von-rechenzentrum-in-belgien-a-d374bf81-12ae-4cf6-8d67-157939bbdc66"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-11-28",
       "editions": {
