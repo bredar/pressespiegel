@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:00:00+01:00",
+  "updated": "2026-11-29T17:00:00+01:00",
   "days": [
     {
       "date": "2026-11-29",
@@ -661,6 +661,323 @@
                 {
                   "name": "ANSA: Commissione Ue propone flessibilità temporanea per auto ibride plug-in",
                   "url": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/11/28/commissione-ue-propone-flessibilita-temporanea-per-auto-ibride-plug-in_31eb97d6-1850-46b5-bfe9-0124db1efc8a.html"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-11-29-ahv-mehrwertsteuer-abgelehnt-schlussresultat",
+              "slug": "ahv-mehrwertsteuer-abgelehnt-schlussresultat",
+              "title": "AHV-Zusatzfinanzierung abgelehnt: 55,2 Prozent Nein zur höheren Mehrwertsteuer",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "evening",
+              "image": "https://www.watson.ch/imgdb/eef9/Z1200,675,928,467,105,105/5630991103304278",
+              "kurz": "Volk und Stände lehnen die Mehrwertsteuererhöhung für die 13. AHV-Rente ab. Nur Basel-Stadt und Neuenburg sagen Ja. Der Bundesrat spricht von einer ernsten Lage.",
+              "summary": "Laut vorläufigem amtlichem Endresultat haben 55,2 Prozent der Stimmenden die Erhöhung der Mehrwertsteuer um 0,4 Prozentpunkte zur Finanzierung der 13. AHV-Rente abgelehnt (1'494'116 Nein zu 1'212'496 Ja); nur Basel-Stadt und Neuenburg stimmten zu. Die Stimmbeteiligung lag bei 48,3 Prozent. Bundesrätin Elisabeth Baume-Schneider sagte, der AHV fehlten nun rund 4 Milliarden Franken pro Jahr, die Situation sei «ernst».",
+              "gegenstimme": "SP, Grüne, GLP und Travail Suisse betonen, das Nein gelte der Mehrwertsteuer, nicht der 13. Rente; sie fordern nun von FDP und SVP eine «gerechte» Finanzierung, etwa über eine Finanztransaktions- oder Erbschaftssteuer, und lehnen ein höheres Rentenalter ab. Die SVP dagegen sieht ein «Ausgabenproblem» und will bei Asyl, Entwicklungshilfe und Bundespersonal sparen; die FDP fordert eine Schuldenbremse mit automatischer Anpassung des Rentenalters.",
+              "sources": [
+                {
+                  "name": "admin.ch: Abstimmungsdashboard, Resultate 29.11.2026",
+                  "url": "https://popular-votes.admin.ch/details/2026-11-29"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: AHV-Finanzierung über die Mehrwertsteuer scheitert am Ständemehr",
+                  "url": "https://www.swissinfo.ch/ger/ahv-finanzierung-%C3%BCber-die-mehrwertsteuer-scheitert-am-st%C3%A4ndemehr/92455379"
+                },
+                {
+                  "name": "SRF: Nein zur Finanzierung der 13. AHV-Rente – die Reaktionen",
+                  "url": "https://www.srf.ch/news/abstimmungssonntag-finanzierung-der-13-ahv-rente-abgelehnt-die-reaktionen"
+                },
+                {
+                  "name": "20 Minuten: Bundesrat zu den Abstimmungsresultaten",
+                  "url": "https://www.20min.ch/story/medienkonferenz-das-sagt-der-bundesrat-zu-den-abstimmungsresultaten-103672958"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-kriegsmaterialgesetz-angenommen-54-prozent",
+              "slug": "kriegsmaterialgesetz-angenommen-54-prozent",
+              "title": "Kriegsmaterialgesetz: 54,3 Prozent Ja zur Lockerung der Waffenexporte",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🛡️",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/8f73d20a57a3a411000f78ad1cd4b0421bb9fbab-92455439.jpg?ver=3069f783&fit=1200,900",
+              "kurz": "Die Stimmbevölkerung nimmt die Lockerung der Waffenexportregeln an. Nein sagen nur vier lateinische Kantone und Basel-Stadt; die Stadt Bern lehnt mit 68,9 Prozent am deutlichsten ab.",
+              "summary": "Mit 54,3 Prozent Ja hat das Stimmvolk die Revision des Kriegsmaterialgesetzes angenommen, gegen die SP, Grüne, EVP, GSoA und Hilfswerke das Referendum ergriffen hatten. Exporte an derzeit 36 Partnerstaaten werden künftig auch dann möglich, wenn diese in einen Konflikt verwickelt sind, und die Nichtwiederausfuhr-Erklärung wird nur noch ausnahmsweise verlangt. Abgelehnt haben Neuenburg, Tessin, Jura, Genf und Basel-Stadt (58,4 Prozent Nein).",
+              "gegenstimme": "Die GSoA und die Allianz der Gegner warnen, Schweizer Waffen könnten nun ohne Auflagen weitergegeben werden und etwa bei Kriegsparteien oder Milizen landen, die Menschenrechte verletzen; die Revision schwäche die humanitäre Tradition und die Neutralität. Zynisch sei, dass ausgerechnet die Ukraine weiterhin keine Schweizer Rüstungsgüter erhalten dürfe.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Stimmende sagen mit 54,3 Prozent Ja zu neuen Waffenexportregeln",
+                  "url": "https://www.swissinfo.ch/ger/stimmende-sagen-mit-54,3-prozent-ja-zu-neuen-waffenexportregeln/92455452"
+                },
+                {
+                  "name": "RTS: Loi sur le matériel de guerre – les Suisses disent oui à 54%",
+                  "url": "https://www.rts.ch/info/suisse/2026/article/loi-sur-le-materiel-de-guerre-les-suisses-disent-oui-a-54-29431780.html"
+                },
+                {
+                  "name": "admin.ch: Abstimmungsdashboard, Resultate 29.11.2026",
+                  "url": "https://popular-votes.admin.ch/details/2026-11-29"
+                },
+                {
+                  "name": "Stadt Bern: Resultate Abstimmung 29. November 2026",
+                  "url": "https://www.bern.ch/themen/stadt-recht-und-politik/abstimmungen-und-wahlen/abstimmungen/aktuelleabstimmungen"
+                },
+                {
+                  "name": "GSoA: Offener Brief von NGO gegen das neue Kriegsmaterialgesetz (Meinung)",
+                  "url": "https://gsoa.ch/wp-content/uploads/2026/11/Neues-Kriegsmaterialgesetz-offener-Brief-von-NGO.pdf"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-feuerwerksinitiative-angenommen-alle-kantone",
+              "slug": "feuerwerksinitiative-angenommen-alle-kantone",
+              "title": "Feuerwerksinitiative angenommen: Lautes Privatfeuerwerk wird verboten",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🎆",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/068d8a2.jpg",
+              "kurz": "59,8 Prozent und alle Kantone sagen Ja zum Verbot von lautem Feuerwerk für Private. Bundesrat Rösti will die Initiative innert zwei Jahren umsetzen.",
+              "summary": "Die Volksinitiative «Für eine Einschränkung von Feuerwerk» ist mit 59,8 Prozent Ja und von allen Kantonen angenommen worden. Verkauf und Verwendung von lärmerzeugendem Feuerwerk werden für Private grundsätzlich verboten; bei Anlässen von überregionaler Bedeutung wie dem 1. August können die Kantone Ausnahmen für professionelle Feuerwerke bewilligen. Bundesrat und Parlament haben zwei Jahre Zeit für die Umsetzung.",
+              "gegenstimme": "Bundesrat, Parlament, SVP, FDP, Mitte, Gewerbeverband und die Feuerwerksbranche hatten ein Nein empfohlen: Ein Verbot auf Verfassungsstufe sei unverhältnismässig, greife in die persönliche Freiheit und in Brauchtum wie 1. August und Silvester ein, und Kantone und Gemeinden könnten selbst Einschränkungen erlassen. Die Branche sieht 300 bis 350 Vollzeitstellen existenziell bedroht.",
+              "sources": [
+                {
+                  "name": "SRF: Volk und Stände nehmen Feuerwerksinitiative deutlich an",
+                  "url": "https://www.srf.ch/news/abstimmungssonntag-volk-und-staende-nehmen-feuerwerksinitiative-deutlich-an"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: 59,8 Prozent der Stimmenden votieren für Feuerwerksinitiative",
+                  "url": "https://www.swissinfo.ch/ger/59,8-prozent-der-stimmenden-votieren-f%C3%BCr-feuerwerksinitiative/92455438"
+                },
+                {
+                  "name": "admin.ch: Abstimmungsdashboard, Resultate 29.11.2026",
+                  "url": "https://popular-votes.admin.ch/details/2026-11-29"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-fairness-initiative-abgelehnt-individualbesteuerung",
+              "slug": "fairness-initiative-abgelehnt-individualbesteuerung",
+              "title": "Fairness-Initiative abgelehnt: Weg für Individualbesteuerung endgültig frei",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "💍",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/edc0a755a3d4c41618c16794650b415ba9b46e9b-92455554.jpg?ver=3d6de8fb&fit=1200,900",
+              "kurz": "Die Mitte scheitert mit 41,1 Prozent Ja an Volk und Ständen. Ehepaare werden ab spätestens 2032 einzeln besteuert.",
+              "summary": "Die Volksinitiative der Mitte «Ja zu fairen Bundessteuern auch für Ehepaare» wurde mit 58,9 Prozent Nein abgelehnt; nur Appenzell Innerrhoden, Schaffhausen und Uri sagten knapp Ja. Damit bleibt es bei der im März 2026 angenommenen Individualbesteuerung: Bund, Kantone und Gemeinden veranlagen künftig jede Person einzeln, spätestens ab 1. Januar 2032. Finanzministerin Karin Keller-Sutter sprach von einer Bestätigung dieses Entscheids.",
+              "gegenstimme": "Mitte-Präsident Philipp Matthias Bregy ist enttäuscht und warnt, mit der Individualbesteuerung müssten manche Ehepaare künftig mehr Steuern zahlen. Mitte, SVP und EVP kritisierten, Familien mit einem Hauptverdiener würden stärker belastet und zusätzliche Steuererklärungen brächten Mehraufwand; wer sein Pensum für Kinder oder Angehörige reduziere, dürfe steuerlich nicht benachteiligt werden.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Stimmvolk macht Bahn endgültig frei für Individualbesteuerung",
+                  "url": "https://www.swissinfo.ch/ger/stimmvolk-macht-bahn-endg%C3%BCltig-frei-f%C3%BCr-individualbesteuerung/92455567"
+                },
+                {
+                  "name": "Swissinfo: Die Mitte scheitert mit ihrer «Fairness-Initiative»",
+                  "url": "https://www.swissinfo.ch/ger/abstimmungen/verheiratet-aber-getrennt-vor-dem-fiskus-die-mitte-scheitert-mit-ihrer-fairness-initiative/92449553"
+                },
+                {
+                  "name": "SRF: Stimmvolk sagt Nein zur Initiative gegen Heiratsstrafe",
+                  "url": "https://www.srf.ch/news/abstimmungssonntag-stimmvolk-sagt-nein-zur-initiative-gegen-heiratsstrafe"
+                },
+                {
+                  "name": "admin.ch: Abstimmungsdashboard, Resultate 29.11.2026",
+                  "url": "https://popular-votes.admin.ch/details/2026-11-29"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-stadt-bern-budget-2027-bethlehem-angenommen",
+              "slug": "stadt-bern-budget-2027-bethlehem-angenommen",
+              "title": "Stadt Bern: Ja zum Defizitbudget 2027 und zum Zentrum Bethlehem",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🏛️",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/8981bbcc0062b22e2a922519f0c500bd39f8792a-92457229.jpg?ver=d1343373&fit=1200,900",
+              "kurz": "Die Stadtberner sagen mit 67,3 Prozent Ja zum Budget mit 8,9 Millionen Franken Defizit und mit 87,1 Prozent Ja zur Überbauung Zentrum Bethlehem.",
+              "summary": "Die Stimmberechtigten der Stadt Bern haben das Budget 2027 mit 67,33 Prozent Ja angenommen (29'255 zu 14'195 Stimmen); es rechnet bei unveränderter Steueranlage von 1,54 mit einem Defizit von 8,9 Millionen Franken. Die Überbauungsordnung Riedbachstrasse (Zentrum Bethlehem) samt Landgeschäft mit der Migros Aare erhielt 87,13 Prozent Ja. Die Stimmbeteiligung lag bei 55,4 Prozent.",
+              "gegenstimme": "Mitte, FDP und SVP hatten das Budget abgelehnt: Die Stadt lebe trotz historisch hoher Steuereinnahmen auf zu grossem Fuss, die Schulden stiegen weiter. Das Ja ändere nichts daran, dass Bern rund 90 Millionen Franken neue Schulden aufnehmen müsse, um seine Investitionen zu finanzieren.",
+              "sources": [
+                {
+                  "name": "Stadt Bern: Resultate Abstimmung 29. November 2026",
+                  "url": "https://www.bern.ch/themen/stadt-recht-und-politik/abstimmungen-und-wahlen/abstimmungen/aktuelleabstimmungen"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Stadtberner Stimmvolk segnet Budget mit Millionendefizit ab",
+                  "url": "https://www.swissinfo.ch/ger/stadtberner-stimmvolk-segnet-budget-mit-millionendefizit-ab/92457242"
+                },
+                {
+                  "name": "RTS: Bienne approuve une hausse d'impôts, Berne accepte son budget",
+                  "url": "https://www.rts.ch/info/regions/berne/2026/article/bienne-hausse-d-impots-approuvee-a-61-voix-pres-29431858.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-biel-steuererhoehung-61-stimmen",
+              "slug": "biel-steuererhoehung-61-stimmen",
+              "title": "Biel erhöht die Steuern: 61 Stimmen geben den Ausschlag",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://img.rts.ch/articles/2026/image/eca13c3b-29431883.image?w=1200&h=630",
+              "kurz": "Hauchdünnes Ja in Biel: Das Budget 2027 mit höherer Steueranlage kommt mit 5832 zu 5771 Stimmen durch.",
+              "summary": "Die Stimmberechtigten der Stadt Biel haben das Budget 2027 mit 5832 Ja zu 5771 Nein angenommen, einer Differenz von 61 Stimmen bei 39 Prozent Beteiligung. Die Steueranlage für natürliche und juristische Personen steigt damit von 1,63 auf 1,73 Einheiten. Gleichzeitig werden erste Massnahmen des Sparpakets «Substance+» umgesetzt.",
+              "gegenstimme": "FDP, Parti radical romand, die Bewegung Zukunft Biel und regionale Wirtschaftskreise hatten den «Burgfrieden» aufgekündigt und Nein empfohlen, weil die höhere Steuerlast Biel als Wohn- und Firmenstandort schwäche. Die FDP will nun im Parlament kontrollieren, dass die zugesagten Einsparungen wirklich umgesetzt werden; das strukturelle Defizit bleibe bestehen.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Biel kann Steuern erhöhen – 61 Stimmen gaben den Ausschlag",
+                  "url": "https://www.swissinfo.ch/ger/biel-kann-steuern-erh%C3%B6hen-61-stimmen-gaben-den-ausschlag/92456892"
+                },
+                {
+                  "name": "RTS: Bienne – hausse d'impôts approuvée à 61 voix près",
+                  "url": "https://www.rts.ch/info/regions/berne/2026/article/bienne-hausse-d-impots-approuvee-a-61-voix-pres-29431858.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-freiburg-staatsrat-demierre-abgewaehlt",
+              "slug": "freiburg-staatsrat-demierre-abgewaehlt",
+              "title": "Freiburg: SVP-Staatsrat Demierre abgewählt, Linke holt dritten Sitz",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/595b503.jpg",
+              "kurz": "Im zweiten Wahlgang verliert die SVP ihren Sitz in der Freiburger Regierung um 233 Stimmen. Rot-Grün stellt neu drei von sieben Mitgliedern.",
+              "summary": "Im zweiten Wahlgang der Freiburger Staatsratswahl wurden Markus Julmy (Mitte, 43'442 Stimmen), Lise-Marie Graden (SP), Stephanie Tschopp (SP) und die bisherige Grüne Sylvie Bonvin-Sansonnens (34'878) gewählt. Der amtierende SVP-Staatsrat und Regierungspräsident Philippe Demierre verpasste die Wiederwahl mit 34'645 Stimmen um 233 Stimmen. Die bürgerliche Seite hält mit zwei FDP- und zwei Mitte-Sitzen knapp die Mehrheit, Rot-Grün hat neu drei Sitze.",
+              "gegenstimme": "Demierre akzeptiert das Verdikt, sieht sich aber teilweise als «Opfer» der Polemik um das SVP-Bundesratsticket, also nationaler statt kantonaler Gründe. Für die SVP ist das Ergebnis zwiespältig: Sie verliert zwar den Regierungssitz, legte aber bei den Wahlen ins Kantonsparlament um sechs Sitze zu.",
+              "sources": [
+                {
+                  "name": "Watson/SDA: Pleite für die SVP in Freiburg – Staatsrat Demierre abgewählt",
+                  "url": "https://www.watson.ch/schweiz/sp/705524839-pleite-fuer-die-svp-in-freiburg-staatsrat-demierre-abgewaehlt"
+                },
+                {
+                  "name": "SRF: Bisheriger Staatsrat Philippe Demierre nicht wiedergewählt",
+                  "url": "https://www.srf.ch/news/wahlen-kanton-freiburg-bisheriger-staatsrat-philippe-demierre-nicht-wiedergewaehlt"
+                },
+                {
+                  "name": "20 minutes: La droite sauve sa majorité, l'UDC perd Philippe Demierre",
+                  "url": "https://www.20min.ch/fr/story/elections-fribourgeoises-la-droite-sauve-sa-majorite-mais-l-udc-perd-philippe-demierre-103675560"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-eisenkot-netanyahu-einheitsregierung-gespraeche-gescheitert",
+              "slug": "eisenkot-netanyahu-einheitsregierung-gespraeche-gescheitert",
+              "title": "Israel: Eisenkot lässt Einheitsregierung mit Netanyahu abblitzen",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "evening",
+              "image": "https://www.reuters.com/resizer/v2/JZDA5OAWBZIEZK5QZKZ42PD2LA.jpg?auth=79367ff8022fd4a2d92daa59fd94f40d5906a47b6a9f66e7530f3bd41becd8d9&height=1005&width=1920&quality=80&smart=true",
+              "kurz": "Nach zweistündigem Treffen sind keine weiteren Gespräche geplant. Eisenkot will laut Kan eine Minderheitsregierung bilden; der Likud könne später beitreten.",
+              "summary": "Nach einem zweistündigen Treffen mit Premier Benjamin Netanyahu am Sonntag in Tel Aviv hat der designierte Regierungsbildner Gadi Eisenkot (Yashar) die Aussicht auf eine Einheitsregierung gedämpft. Laut Kanal 12, von seinem Sprecher bestätigt, sagte er Netanyahu: «Ich bin meinen Partnern im Block verpflichtet. Sie können nach der Regierungsbildung beitreten.» Laut dem Sender Kan will Eisenkot nun eine Minderheitsregierung anstreben.",
+              "gegenstimme": "Das Netanyahu-Lager hält eine Einheitsregierung für sicherheitspolitisch unerlässlich und wirft Eisenkot vor, sie gar nicht zu wollen, obwohl Netanyahu angeboten hatte, ihm in einer Rotation den Vortritt zu lassen. Likud und seine rechten und ultraorthodoxen Partner haben mit 53 Sitzen mehr Mandate als Eisenkots Block (48).",
+              "sources": [
+                {
+                  "name": "Reuters (via Investing.com): Eisenkot downplays unity government option after meeting Netanyahu",
+                  "url": "https://www.investing.com/news/world-news/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-5054509"
+                },
+                {
+                  "name": "Anadolu: Eisenkot to pursue minority government after Netanyahu talks stall",
+                  "url": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-to-pursue-minority-government-after-netanyahu-talks-stall/4142151"
+                },
+                {
+                  "name": "Times of Israel: Netanyahu-Eisenkot unity talks said to collapse",
+                  "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-huthi-drohen-dschidda-saudische-haefen-ras-isa",
+              "slug": "huthi-drohen-dschidda-saudische-haefen-ras-isa",
+              "title": "Huthi drohen mit Angriffen auf Dschidda und alle saudischen Rotmeerhäfen",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "international",
+              "icon": "⚓",
+              "edition": "evening",
+              "image": "https://image.cnbcfm.com/api/v1/image/108560386-1795956889812-gettyimages-1258300595-YEMEN-HODEIDAH-DECAYING_SUPER_OIL_TANKER-UN_VESSEL-RESCUE_PREPARATION.jpeg?v=1795959062&w=1920&h=1080",
+              "kurz": "Nach einem mutmasslich saudischen Angriff auf den Treibstoffhafen Ras Isa erklären die Huthi Dschidda und alle saudischen Rotmeerhäfen zu Zielen.",
+              "summary": "Die vom Iran unterstützten Huthi im Jemen haben angekündigt, den Hafen von Dschidda und alle saudischen Häfen am Roten Meer anzugreifen; sie riefen Reedereien zum Abzug ihrer Schiffe und Anwohner zur Evakuierung auf. Anlass ist laut Huthi-Sender Al Masirah ein saudischer Angriff auf Ras Isa, den wichtigsten Treibstoffimporthafen im Huthi-Gebiet. Die saudisch geführte Koalition bestätigt eine «militärische Antwort» auf Huthi-Angriffe, nicht aber ausdrücklich einen Schlag gegen Ras Isa.",
+              "gegenstimme": "Die Koalition stellt ihre Einsätze als Antwort auf Angriffe der «terroristischen Huthi-Miliz» auf Zivilisten dar und hatte Zivilisten vorab zur Räumung von Ras Isa aufgefordert. Koalitionssprecher Turki al-Maliki sagte zu Reuters, der Krieg könne «morgen» enden, wenn die Huthi einem UNO-Friedensplan zustimmten; um Aden habe Riad eine «rote Linie» gezogen.",
+              "sources": [
+                {
+                  "name": "RTÉ/Reuters: Houthis threaten Saudi Red Sea ports as coalition mounts response",
+                  "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
+                },
+                {
+                  "name": "CNBC: Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+                  "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+                },
+                {
+                  "name": "Al Jazeera: Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-bundeswehr-drohnenregiment-ukraine-flamingo",
+              "slug": "bundeswehr-drohnenregiment-ukraine-flamingo",
+              "title": "Bundeswehr plant erstes Drohnenregiment mit ukrainischer und US-Technik",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🛸",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/3/8/shutterstock_2316737931-273f7335ebda5409.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Laut internen Papieren soll das Regiment sechs Kompanien bis zum «Deep Strike» umfassen, inklusive ukrainischem Marschflugkörper Flamingo mit über 2000 km Reichweite.",
+              "summary": "Die Bundeswehr baut laut internen Planungsdokumenten, über die Politico berichtet, ihr erstes Drohnenregiment auf, ab 2027 mit rund 350 und bis 2029 mit etwa 600 Soldaten. Vorgesehen sind sechs Kompanien von der Nahaufklärung über Drohnenabwehr bis zu einer «Deep Strike»-Einheit; für mehrere tausend Systeme sind rund 150 Millionen Euro veranschlagt. Sieben der neun genannten Waffensysteme sind bereits in der Ukraine im Einsatz.",
+              "gegenstimme": "Das Heer betont, die endgültige Struktur sei noch in Arbeit; Heeresinspekteur Christian Freuding will das Regiment bewusst flexibel halten. Offen bleibt, ob die Bundeswehr tatsächlich Marschflugkörper mit über 2000 Kilometer Reichweite beschafft und wie stark sie sich von ausländischen Herstellern wie der von Ex-Google-Chef Eric Schmidt unterstützten US-Firma Perennial abhängig macht; eine öffentliche Stellungnahme von Kritikern fand sich in den geprüften Quellen nicht.",
+              "sources": [
+                {
+                  "name": "heise online: Drohnenregiment – Bundeswehr setzt auf ukrainische Kampferfahrung und US-Tech",
+                  "url": "https://www.heise.de/news/Drohnenregiment-Bundeswehr-setzt-auf-ukrainische-Kampferfahrung-und-US-Tech-11541810.html"
+                },
+                {
+                  "name": "Politico Europe: How Ukraine's drone war is reshaping Germany's army",
+                  "url": "https://www.politico.eu/article/how-ukraines-drone-war-is-reshaping-germanys-army/"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-29-trump-sec-super-intelligence-begriff-pflicht",
+              "slug": "trump-sec-super-intelligence-begriff-pflicht",
+              "title": "Trump: Börsenaufsicht soll «Super Intelligence» statt «KI» vorschreiben",
+              "date": "2026-11-29",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "image": "https://cassette.sphdigital.com.sg/image/straitstimes/674835815ccc264428b66b08f4f2e35511e665d8129b295005ecbb04a027823a?t=og",
+              "kurz": "Trump kündigt an, SEC-Chef Paul Atkins werde den Begriff «Super Intelligence» für Firmen verbindlich machen. Eine Regel der Behörde gibt es bisher nicht.",
+              "summary": "US-Präsident Donald Trump hat auf Truth Social angekündigt, die Börsenaufsicht SEC werde den Begriff «Super Intelligence» (SI) anstelle von «AI» für börsenkotierte Unternehmen verbindlich machen. Anlass war ein Fox-News-Moderator, der von «AI» gesprochen hatte. White House und SEC nannten auf Anfrage keine Details.",
+              "gegenstimme": "Laut Bloomberg bräuchte eine verbindliche Vorgabe ein formelles Regulierungsverfahren mit Kosten-Nutzen-Analyse und könnte als erzwungene Rede gegen den ersten Verfassungszusatz angefochten werden. Trump selbst begründet die Umbenennung mit «Genauigkeit in der Sprache»; erklärtes Ziel seines früheren Dekrets ist, das schlechte Image der Technologie zu verbessern.",
+              "sources": [
+                {
+                  "name": "The Straits Times/Bloomberg: Trump says US regulator plans to mandate use of «super intelligence» term",
+                  "url": "https://www.straitstimes.com/world/united-states/trump-says-us-regulator-plans-to-mandate-use-of-super-intelligence-term"
+                },
+                {
+                  "name": "Handelsblatt: Trump will Begriff «Super Intelligence» zur Pflicht machen",
+                  "url": "https://www.handelsblatt.com/politik/international/ki-trump-will-begriff-super-intelligence-zur-pflicht-machen/100273519.html"
                 }
               ]
             }
