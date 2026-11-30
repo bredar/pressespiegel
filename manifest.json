@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:00:00+01:00",
+  "updated": "2026-11-30T17:00:00+01:00",
   "days": [
     {
       "date": "2026-11-30",
@@ -776,6 +776,402 @@
                 {
                   "name": "The Decoder: Kryptografie-Experten bereiten gemeinsames Statement vor",
                   "url": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-11-30-wintersession-katja-christ-werner-salzmann-praesidien",
+              "slug": "wintersession-katja-christ-werner-salzmann-praesidien",
+              "title": "Wintersession eröffnet: Katja Christ erste grünliberale höchste Schweizerin, Berner Werner Salzmann präsidiert den Ständerat",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/09f672.jpg",
+              "kurz": "Die Basler GLP-Nationalrätin wurde mit 155 Stimmen gewählt, der Berner SVP-Ständerat will die kleine Kammer straffer führen. Erste grosse Aufgabe: die Bundesratswahl am 9. Dezember.",
+              "summary": "Zum Auftakt der Wintersession hat der Nationalrat die Basler Grünliberale Katja Christ (54) mit 155 Stimmen zur Präsidentin gewählt; erstmals ist damit eine GLP-Politikerin höchste Schweizerin. Im Ständerat übernimmt der Berner SVP-Politiker Werner Salzmann das Präsidium. Die Session dauert bis zum 18. Dezember.",
+              "gegenstimme": "Salzmann will die Debatten straffen («Im Ständerat wird eindeutig zu viel geredet»), betont aber, ein «Antrittsverlesen auf dem Bundesplatz» werde es nicht geben. Christs 155 Stimmen zeigen, dass ein Teil des 200-köpfigen Rats sie nicht wählte oder leer einlegte. Sie übernimmt das Amt in einer Phase, in der das SVP-Ticket für die Bundesratswahl auch in der eigenen Partei umstritten ist; als Ratspräsidentin muss sie die möglicherweise turbulente Wahlsitzung neutral leiten.",
+              "sources": [
+                {
+                  "name": "SRF: Katja Christ – «Mein grösster Skandal war Wahl in den Nationalrat»",
+                  "url": "https://www.srf.ch/news/schweiz/hoechste-schweizerin-katja-christ-mein-groesster-skandal-war-wahl-in-den-nationalrat"
+                },
+                {
+                  "name": "SRF: Werner Salzmann will die kleine Kammer straffer führen",
+                  "url": "https://www.srf.ch/news/schweiz/neuer-staenderatspraesident-werner-salzmann-will-die-kleine-kammer-straffer-fuehren"
+                },
+                {
+                  "name": "SRF: Sessionsticker Wintersession",
+                  "url": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-werner-salzmann-als-staenderatspraesident-gewaehlt"
+                },
+                {
+                  "name": "20 Minuten: Wintersession startet – GLP stellt erstmals höchste Schweizerin",
+                  "url": "https://www.20min.ch/story/sessionsticker-wintersession-startet-glp-stellt-erstmals-hoechste-schweizerin-103676375"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-buffat-verurteilt-svp-austritt-bleibt-im-nationalrat",
+              "slug": "buffat-verurteilt-svp-austritt-bleibt-im-nationalrat",
+              "title": "Nach Verurteilung wegen häuslicher Gewalt: Michaël Buffat verlässt die SVP – sitzt aber weiter im Nationalrat",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/f6f7c0.jpg",
+              "kurz": "Drei Jahre Freiheitsstrafe, davon sechs Monate unbedingt: Das Waadtländer Gericht spricht von «sehr schwerem» Verschulden. Die Partei fordert den Rücktritt, Buffat erscheint dennoch zur Session.",
+              "summary": "Ein Waadtländer Bezirksgericht hat SVP-Nationalrat Michaël Buffat am Montag in Renens zu drei Jahren Freiheitsstrafe verurteilt, davon sechs Monate unbedingt. Es sah als erwiesen an, dass er seine frühere Partnerin von 2015 bis 2024 geschlagen, bedroht, gedemütigt und kontrolliert hat, und sprach ihn unter anderem der Körperverletzung, Drohung, Nötigung und Freiheitsberaubung schuldig. Buffat trat danach aus der SVP Waadt und der Fraktion aus, nahm am Nachmittag aber an der Sitzung des Nationalrats teil.",
+              "gegenstimme": "Das Urteil ist erstinstanzlich und nicht rechtskräftig; für Buffat gilt bis zu einem rechtskräftigen Entscheid die Unschuldsvermutung. Er bestritt vor Gericht die Verantwortung, weder er noch seine Anwältin äusserten sich bis zum Nachmittag zum Urteil oder zu seiner politischen Zukunft. Ein Nationalratsmandat endet rechtlich nicht automatisch mit einer Verurteilung, ein Rücktritt ist sein eigener Entscheid.",
+              "sources": [
+                {
+                  "name": "NZZ: Trotz SVP-Appell – Buffat erscheint nach seiner Verurteilung im Nationalrat",
+                  "url": "https://www.nzz.ch/schweiz/der-svp-nationalrat-michael-buffat-wird-wegen-gewalt-gegen-seine-ex-partnerin-zu-drei-jahren-freiheitsstrafe-verurteilt-ld.10074500"
+                },
+                {
+                  "name": "SRF: Michaël Buffat zu drei Jahren Freiheitsstrafe verurteilt",
+                  "url": "https://www.srf.ch/news/schweiz/svp-nationalrat-vor-gericht-michael-buffat-zu-drei-jahren-freiheitsstrafe-verurteilt"
+                },
+                {
+                  "name": "SRF: Michaël Buffat tritt aus der SVP Waadt aus",
+                  "url": "https://www.srf.ch/news/schweiz/nach-verurteilung-michael-buffat-tritt-aus-der-svp-waadt-aus"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-bundesratswahl-hearings-bauern-aeschi-graber-schnegg-offen",
+              "slug": "bundesratswahl-hearings-bauern-aeschi-graber-schnegg-offen",
+              "title": "Bundesratswahl: Bauern halten Aeschi und Graber für wählbar – Berner Regierungsrat Schnegg lässt wilde Wahl offen",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/30/000a96c4-1a62-4380-829c-e7acd86f1473.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=3494,1965,x0,y364&wmark=nzz",
+              "kurz": "Die bäuerlichen Parlamentarier eröffnen die Hearings mit Lob für beide SVP-Kandidaten, geben aber keine Empfehlung ab. Pierre Alain Schnegg sagt nicht, ob er eine Wahl annehmen würde.",
+              "summary": "Die Konferenz der bäuerlichen Parlamentarier hat am Montag als erste Gruppe die SVP-Bundesratskandidaten Thomas Aeschi (ZG) und Michael Graber (VS) angehört. Bauernverbandspräsident Markus Ritter bezeichnete beide als «sehr gut vorbereitet» und wählbar, gab aber keine Empfehlung ab. Der Berner SVP-Regierungsrat Pierre Alain Schnegg liess gegenüber RTS offen, ob er eine Wahl ausserhalb des offiziellen Tickets annehmen würde.",
+              "gegenstimme": "Christoph Blocher hatte sich am Freitag für Schnegg ausgesprochen; viele verstanden das als Aufruf zu einer Sprengkandidatur. Aus der SVP kam Widerspruch: Vize-Fraktionschef Franz Grüter relativierte Blochers Aussagen, andere Exponenten kritisierten den Parteipatron offen. In der Waadt herrscht laut SRF «Wehmut und Frust», weil das Ticket keine Westschweizer Kandidatur enthält; die Grünen treten mit Delphine Klopfenstein Broggini an.",
+              "sources": [
+                {
+                  "name": "NZZ: Der Bauernverband stellt sich hinter Thomas Aeschi und Michael Graber",
+                  "url": "https://www.nzz.ch/schweiz/ein-lobgesang-nach-schwierigen-tagen-der-bauernverband-stellt-sich-hinter-thomas-aeschi-und-michael-graber-ld.10078427"
+                },
+                {
+                  "name": "SRF: Nach Hearing – Für Bauern sind Aeschi und Graber wählbar",
+                  "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-nach-hearing-fuer-bauern-sind-aeschi-und-graber-waehlbar"
+                },
+                {
+                  "name": "SRF: Wilde Bundesratswahl – Schnegg hält sich alle Optionen offen",
+                  "url": "https://www.srf.ch/news/dialog/bundesratswahlen-wilde-bundesratswahl-schnegg-haelt-sich-alle-optionen-offen"
+                },
+                {
+                  "name": "SRF: «Er hat seinen Dienst getan» – Kritik an Blocher innerhalb der SVP",
+                  "url": "https://www.srf.ch/news/schweiz/unruhe-vor-bundesratswahl-er-hat-seinen-dienst-getan-kritik-an-blocher-innerhalb-der-svp"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-trier-weihnachtsmarkt-geschlossen-gefaehrdungslage-gesuchter-student",
+              "slug": "trier-weihnachtsmarkt-geschlossen-gefaehrdungslage-gesuchter-student",
+              "title": "Trier: Polizei schliesst Weihnachtsmarkt und rät, die Innenstadt zu meiden – Fahndung nach 22-jährigem Studenten",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚨",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/09351175-f295-48b5-a9b5-cd5110fb096e/AAABoix8Qpg/AAABnSSvrFg/16x9-big/polizei-trier-100.jpg?width=1280",
+              "kurz": "Seit dem Morgen liegen der Polizei Hinweise auf eine Gefährdungslage vor. Ämter, Museen und alle Sparkassenfilialen sind zu. Gesucht wird laut Medien ein Student, der Drohungen geäussert haben soll.",
+              "summary": "Das Polizeipräsidium Trier hat am Montagmittag den Weihnachtsmarkt geschlossen und empfiehlt, die Innenstadt und grössere Menschenansammlungen zu meiden; die Gefährdung lasse sich örtlich nicht eingrenzen. Zuvor wurde eine Wohnung im Stadtteil Olewig durchsucht. Die Polizei sucht eine Person, deren Aufenthaltsort unbekannt ist; laut SWR handelt es sich um einen 22-jährigen Studenten.",
+              "gegenstimme": "Die Polizei betont, die Drohung beziehe sich nicht konkret auf den Weihnachtsmarkt; dieser sei als grösster Anziehungspunkt der Stadt vorsorglich geschlossen worden. Laut SWR befindet sich der Gesuchte möglicherweise in einer psychischen Ausnahmesituation. Zu Motiv und Hintergrund gibt es keine offiziellen Angaben; Ladenbetreiber durften selbst entscheiden, ob sie offen bleiben, und der Bahnverkehr lief normal.",
+              "sources": [
+                {
+                  "name": "Polizeipräsidium Trier (Presseportal): Weihnachtsmarkt vorübergehend geschlossen",
+                  "url": "https://www.presseportal.de/blaulicht/pm/117701/6400592"
+                },
+                {
+                  "name": "Stadt Trier: Ticker zur Gefährdungslage",
+                  "url": "https://www.trier.de/notfall"
+                },
+                {
+                  "name": "tagesschau: Polizei schliesst Weihnachtsmarkt in Trier",
+                  "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html"
+                },
+                {
+                  "name": "WELT: Trier schliesst Weihnachtsmarkt, Ämter, Sparkassenfilialen – Bericht über Drohvideo",
+                  "url": "https://www.welt.de/vermischtes/article6b0d685c8ded4969bbad5650/trier-stadtverwaltung-schliesst-weihnachtsmarkt-aemter-sparkassenfilialen-bericht-ueber-drohvideo.html"
+                },
+                {
+                  "name": "SWR: Liveblog Gefährdungslage Trier",
+                  "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/achtung-polizei-warnt-gefaehrdungslage-weihnachtsmarkt-trier-geschlossen-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-sarkozy-berufung-fuenf-jahre-haft-bestaetigt",
+              "slug": "sarkozy-berufung-fuenf-jahre-haft-bestaetigt",
+              "title": "Libyen-Affäre: Berufungsgericht bestätigt fünf Jahre Haft für Nicolas Sarkozy – vorerst muss er nicht ins Gefängnis",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/b6ac8a.jpg",
+              "kurz": "Schuldig wegen krimineller Vereinigung, freigesprochen von Bestechlichkeit und illegaler Wahlkampffinanzierung. Sarkozy zieht vor den Kassationshof.",
+              "summary": "Ein Pariser Berufungsgericht hat Frankreichs Ex-Präsidenten Nicolas Sarkozy am Montag wegen Bildung einer kriminellen Vereinigung erneut zu fünf Jahren Haft verurteilt. Es sieht ihn als treibende Kraft beim Versuch, für den Wahlkampf 2007 Geld vom libyschen Machthaber Muammar Gaddafi zu beschaffen. Von den Vorwürfen der Bestechlichkeit und der illegalen Wahlkampffinanzierung sprach es ihn frei; einen Haftbefehl erliess es nicht.",
+              "gegenstimme": "Sarkozy bestreitet jede Schuld: «Ich habe keinen Cent von Gaddafi erhalten», sagte er vor Gericht. Schon die erste Instanz fand keine Belege, dass tatsächlich libysches Geld in seinen Wahlkampf floss; verurteilt wurde er für den Versuch. Seine Anwälte kündigten Revision an, und bis zum rechtskräftigen Urteil gilt die Unschuldsvermutung. Die Staatsanwaltschaft hatte sieben Jahre gefordert und ist damit ebenfalls nicht durchgedrungen.",
+              "sources": [
+                {
+                  "name": "SRF: Schlappe für Sarkozy – Gericht bestätigt fünf Jahre Haft",
+                  "url": "https://www.srf.ch/news/international/berufungsprozess-in-frankreich-schlappe-fuer-sarkozy-gericht-bestaetigt-fuenf-jahre-haft"
+                },
+                {
+                  "name": "tagesschau: Gericht bestätigt Haftstrafe für Ex-Präsident Sarkozy",
+                  "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html"
+                },
+                {
+                  "name": "NZZ/dpa: Erneuter Schuldspruch für Ex-Präsident",
+                  "url": "https://www.nzz.ch/international/schlappe-fuer-sarkozy-erneuter-schuldspruch-fuer-ex-praesident-ld.10078724"
+                },
+                {
+                  "name": "Al Jazeera/AFP/Reuters: French appeals court confirms Sarkozy’s 5-year sentence",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-spanien-sanchez-tritt-als-psoe-chef-zurueck-pp-vox",
+              "slug": "spanien-sanchez-tritt-als-psoe-chef-zurueck-pp-vox",
+              "title": "Spanien: Sánchez tritt als Chef der Sozialisten zurück und verzichtet auf sein Mandat – Feijóo verhandelt mit Vox",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🇪🇸",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/16bcba8.jpg",
+              "kurz": "Einen Tag nach der Wahlniederlage legt Pedro Sánchez Parteivorsitz und Vorsitz der Sozialistischen Internationale nieder. Die PSOE wird bis Mai 2027 von einer Übergangsleitung geführt.",
+              "summary": "Pedro Sánchez hat am Montag seinen Rücktritt als Generalsekretär der PSOE und als Präsident der Sozialistischen Internationale bekanntgegeben; sein Abgeordnetenmandat für Madrid nimmt er nicht an. Das Wahlresultat mit einer «alternativen Mehrheit» sei «eindeutig», es zu ignorieren sei «keine Option». PP und Vox kommen zusammen auf 186 der 350 Sitze; Wahlsieger Alberto Núñez Feijóo braucht für die Wahl zum Regierungschef die Stimmen von Vox.",
+              "gegenstimme": "Sánchez sprach am Wahlabend von einer «traurigen Nacht für unser Land», SRF wertet seine Abwahl als Rückschlag für die Linke über Spanien hinaus. Ein Kommentar in der WELT sieht dagegen keinen Rechtsrutsch, sondern eine Rückkehr Europas «zur Vernunft». Der Tages-Anzeiger wiederum kritisiert das Bündnis mit Vox: Für Feijóo hätte es «auch eine vernünftigere Lösung gegeben».",
+              "sources": [
+                {
+                  "name": "SRF: Sozialist Pedro Sánchez tritt zurück",
+                  "url": "https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-tritt-zurueck"
+                },
+                {
+                  "name": "RTVE: Sánchez dimite como secretario general del PSOE",
+                  "url": "https://www.rtve.es/noticias/20261130/sanchez-dimite-tras-su-derrota-psoe-estara-dirigido-por-gestora-hasta-elecciones-autonomicas-municipales-mayo/17337035.shtml"
+                },
+                {
+                  "name": "El País: Sánchez dimite como secretario general del PSOE",
+                  "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html"
+                },
+                {
+                  "name": "WELT: Europa rutscht nicht nach rechts, sondern kommt zur Vernunft (Meinung)",
+                  "url": "https://www.welt.de/debatte/plus6b0d3b7139eb86163fa22fbb/wahl-in-spanien-europa-rutscht-nicht-nach-rechts-sondern-kommt-zur-vernunft.html"
+                },
+                {
+                  "name": "Tages-Anzeiger: Es hätte für den künftigen Premier auch eine vernünftigere Lösung gegeben (Meinung)",
+                  "url": "https://www.tagesanzeiger.ch/spanien-wahlsieger-feijoo-koaliert-mit-vox-61225059100"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-schweden-kristersson-wiedergewaehlt-minderheitsregierung",
+              "slug": "schweden-kristersson-wiedergewaehlt-minderheitsregierung",
+              "title": "Schweden: Ulf Kristersson bleibt Regierungschef – trotz Wahlsieg des linken Lagers",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🇸🇪",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/de13b30a-0e4b-4ae0-b319-ceff2d7fa190/AAABoiz3fW0/AAABnSSvrFg/16x9-big/schweden-kristersson-102.jpg?width=1280",
+              "kurz": "Nach 78 Tagen Blockade wechselt die Zentrumspartei die Seite. Kristersson führt eine Mitte-rechts-Minderheitsregierung, die auf die Schwedendemokraten angewiesen ist.",
+              "summary": "Der schwedische Reichstag hat Ulf Kristersson (Moderate) am Montag für eine zweite Amtszeit bestätigt. Er führt eine Minderheitsregierung aus Moderaten, Zentrumspartei, Liberalen und Christdemokraten. Nach schwedischem Recht ist gewählt, wer keine absolute Mehrheit von 175 Gegenstimmen gegen sich hat; gegen Kristersson stimmten 158 Abgeordnete, die Schwedendemokraten enthielten sich.",
+              "gegenstimme": "Das linke Lager hatte die Wahl im September mit 176 zu 173 Sitzen knapp gewonnen; Kritiker sehen in Kristerssons Wahl daher ein schwaches Mandat gegen die Mehrheit. Sozialdemokratin Magdalena Andersson scheiterte jedoch daran, dass die Zentrumspartei nicht mit der Linkspartei und diese nicht ohne eigene Regierungsbeteiligung zusammenarbeiten wollte. Die Schwedendemokraten sind nicht in der Regierung, die Koalition bleibt aber für Budget und Gesetze auf deren Duldung angewiesen.",
+              "sources": [
+                {
+                  "name": "tagesschau: Der Zweitplatzierte wird wieder Ministerpräsident",
+                  "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html"
+                },
+                {
+                  "name": "NZZ: Nach dem Wahlsieg der Linken kommen die Rechten an die Macht",
+                  "url": "https://www.nzz.ch/international/schweden-bekommt-eine-neue-regierung-nach-dem-wahlsieg-der-linken-kommen-die-rechten-an-die-macht-ld.10076266"
+                },
+                {
+                  "name": "20 Minuten: Trotz Wahlniederlage – Kristersson bleibt Schwedens Premier",
+                  "url": "https://www.20min.ch/story/ulf-kristersson-bleibt-schwedens-premier-trotz-mehr-gegenstimmen-103676636"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-trump-raet-israel-von-iran-angriff-ab-neue-regierung",
+              "slug": "trump-raet-israel-von-iran-angriff-ab-neue-regierung",
+              "title": "Trump: Israel soll den Iran erst nach Bildung einer neuen Regierung angreifen – kein grünes Licht für Netanyahu",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "evening",
+              "kurz": "Der US-Präsident sagt, man müsse zuerst wissen, «wer die Regierung ist». Netanyahu führt nur noch eine Übergangsregierung, Herausforderer Eisenkot steht kurz vor einer Koalition.",
+              "summary": "US-Präsident Donald Trump hat gegenüber Axios gesagt, Israel solle keine neuen Angriffe auf den Iran starten, bevor eine stabile Regierung mit klarem Mandat im Amt ist: «Man muss herausfinden, wer die Regierung ist, bevor man einen Schlag gegen den Iran führt.» Er habe Benjamin Netanyahu kein grünes Licht gegeben und zweifle, wie unmittelbar die von Netanyahu angeführte Gefahr iranischer Chemiewaffen sei.",
+              "gegenstimme": "Netanyahus Büro weist Berichte als «völlig falsch» zurück, er habe Herausforderer Gadi Eisenkot zu einem baldigen Angriff auch ohne US-Beteiligung gedrängt. Netanyahu begründet seinen Drang zu neuen Angriffen mit einer angeblichen iranischen Chemiewaffen-Gefahr. Avigdor Liberman, designierter Verteidigungsminister einer Eisenkot-Regierung, sagt, Israel habe ohnehin keine eigenständige Entscheidung: «Der Ball liegt in Washington.»",
+              "sources": [
+                {
+                  "name": "Axios: Trump says Israel shouldn’t attack Iran before new government is formed",
+                  "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+                },
+                {
+                  "name": "Times of Israel: Trump doesn’t support an Israeli strike on Iran until new government in place",
+                  "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/"
+                },
+                {
+                  "name": "SRF: Trump rät Israel vorerst von Angriffen auf den Iran ab",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-trump-raet-israel-vorerst-von-angriffen-auf-den-iran-ab"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-merz-gegen-ukrainische-angriffe-ostsee-meloni",
+              "slug": "merz-gegen-ukrainische-angriffe-ostsee-meloni",
+              "title": "Merz gegen ukrainische Angriffe auf russische Schiffe in der Ostsee: «Das mag legitim sein, aber wir wollen es nicht»",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b0d8a1b39eb86163fa23d71/1c39ef546621da861d1b06a29e559bb6/ci16x9-w1200/2026-11-30t135456z-137414257-rc2dyoawbw8z-rtrmadp-3-italy-germany-jpg",
+              "kurz": "Nach ukrainischen Angriffen auf einen russischen Frachter in der Ostsee und ein Kriegsschiff vor Libyen mahnen der Kanzler und Giorgia Meloni Kiew zur Zurückhaltung.",
+              "summary": "Bundeskanzler Friedrich Merz hat sich am Montag in Rom nach einem Treffen mit Italiens Ministerpräsidentin Giorgia Meloni gegen ukrainische Angriffe auf russische Schiffe in der Ostsee ausgesprochen. Deutschland wolle keine Ausweitung des Konflikts und keine Gefährdung der Seewege; das habe man Kiew «in hinreichender Klarheit» gesagt. Meloni erklärte, sie habe Wolodimir Selenski bereits am Freitag gesagt, dass dies auch für das Mittelmeer gelte.",
+              "gegenstimme": "Merz betonte zugleich, Russland sei der Aggressor: Wenn Moskau die Waffen schweigen lasse, sei der Krieg zu Ende, wenn die Ukraine aufhöre zu kämpfen, sei die Ukraine am Ende. Merz räumt selbst ein, die Angriffe einer sich verteidigenden Ukraine «mögen legitim sein». Eine Reaktion Kiews auf die Aussagen lag bis zum Abend nicht vor.",
+              "sources": [
+                {
+                  "name": "Spiegel: Merz will keine ukrainischen Angriffe in der Ostsee",
+                  "url": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-friedrich-merz-will-keine-ukrainischen-angriffe-in-der-ostsee-a-89db99ef-8974-4d87-a1c4-c35b9ecf0964"
+                },
+                {
+                  "name": "WELT: «Wir wollen es nicht» – Merz mahnt Ukraine nach Angriffen in der Ostsee",
+                  "url": "https://www.welt.de/politik/ausland/article6b0d8a1b39eb86163fa23d71/merz-mahnt-ukraine-nach-angriffen-in-der-ostsee-wir-wollen-es-nicht.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-kreta-3000-migranten-plevris-droht-asylstopp",
+              "slug": "kreta-3000-migranten-plevris-droht-asylstopp",
+              "title": "Kreta: 3000 Migranten aus Libyen in vier Tagen – Athen droht mit erneutem Asylstopp",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚤",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/29/35199bfc-75a6-4591-a2fb-46b517ea5ae8.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5808,3267,x0,y303&wmark=nzz",
+              "kurz": "Die Zahl der Ankünfte von Donnerstag bis Sonntag ist deutlich höher als zunächst gemeldet. Migrationsminister Plevris macht die libysche Küstenwache verantwortlich.",
+              "summary": "Zwischen Donnerstag und Sonntag sind rund 3000 Migranten von Libyen aus nach Kreta und auf die Nachbarinsel Gavdos gelangt, wie der griechische Migrationsminister Thanos Plevris am Montag sagte; mindestens zwei Menschen kamen ums Leben. Die meisten stammen laut Plevris aus dem Sudan und aus Bangladesh. Er droht, die Asylverfahren erneut auszusetzen, falls Libyen nicht wieder kooperiert.",
+              "gegenstimme": "Laut Plevris begründete die libysche Küstenwache ihr Ausbleiben damit, dass die Sicherung des Hafens von Bengasi nach dem ukrainischen Angriff auf ein russisches Kriegsschiff ihre Kräfte gebunden habe; eine eigene Stellungnahme Libyens liegt nicht vor. Als Griechenland 2025 schon einmal Asylverfahren für Ankünfte aus Nordafrika aussetzte, kritisierten UNHCR und Menschenrechtsorganisationen das als Verstoss gegen internationales Recht. Gemessen am ganzen Mittelmeer sind die Ankunftszahlen 2026 vergleichsweise tief; die Route Tobruk–Kreta gehört aber zu den wichtigsten.",
+              "sources": [
+                {
+                  "name": "NZZ: 3000 Migranten erreichen innerhalb weniger Tage Kreta",
+                  "url": "https://www.nzz.ch/international/fluechtlingsanstieg-auf-kreta-3000-neuankoemmlinge-binnen-weniger-tage-ld.10078392"
+                },
+                {
+                  "name": "Proto Thema: Plevris – 3000 Migranten seit Donnerstag auf Kreta",
+                  "url": "https://www.protothema.gr/politics/article/1919103/pleuris-3000-metanastes-eftasan-apo-tin-pebti-stin-kriti-euelpistoume-i-stasi-tis-livuis-na-einai-suguriaki/"
+                },
+                {
+                  "name": "Skai: Plevris – zwei Aufnahmezentren auf Kreta in Betrieb, Asylstopp möglich",
+                  "url": "https://www.skai.gr/news/greece/thanos-pleyris-se-pliri-leitourgia-dyo-domes-stin-kriti-anoixto-to-endexomeno-anastolis-as"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-libanon-verhaftet-assad-general-bassam-al-hassan-ghouta",
+              "slug": "libanon-verhaftet-assad-general-bassam-al-hassan-ghouta",
+              "title": "Libanon nimmt früheren Assad-Berater Bassam al-Hassan fest – Frankreich sucht ihn wegen der Giftgasangriffe von 2013",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🧪",
+              "edition": "evening",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/GettyImages-2290777255-1788454411-1-1796054269.jpg?resize=1920%2C1440",
+              "kurz": "Der pensionierte syrische General soll an den Sarin-Angriffen bei Damaskus mitschuldig sein. Libanesische Quellen sagen, er werde an Frankreich ausgeliefert.",
+              "summary": "Libanesische Sicherheitskräfte haben Bassam al-Hassan, einen pensionierten syrischen Generalmajor und früheren Berater von Bashar al-Assad, in Beirut festgenommen. Grundlage ist ein Interpol-Ersuchen, das auf einen Haftbefehl französischer Untersuchungsrichter von 2023 wegen mutmasslicher Beihilfe zu Kriegsverbrechen und Verbrechen gegen die Menschlichkeit zurückgeht. Es geht um die Giftgasangriffe vom August 2013 in der Ghouta bei Damaskus.",
+              "gegenstimme": "Al-Hassan hat sich zu den Vorwürfen öffentlich nicht geäussert, und es gilt die Unschuldsvermutung. Das Assad-Regime hatte die Verantwortung für die Angriffe stets bestritten und sie den Rebellen zugeschrieben. Die Pariser Justiz und die französische Anti-Terror-Staatsanwaltschaft gaben auf Anfrage keinen Kommentar ab; ein offizieller Auslieferungsentscheid ist nicht bekannt.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks"
+                },
+                {
+                  "name": "Jerusalem Post/Reuters: Former military adviser to Assad arrested in Beirut",
+                  "url": "https://www.jpost.com/middle-east/article-916615"
+                },
+                {
+                  "name": "MTV Lebanon: Bassam al-Hassan to be handed over to France in the coming days",
+                  "url": "https://www.mtv.com.lb/en/news/1763420"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-meta-instagram-facebook-dsa-meldungen-zwei-klicks",
+              "slug": "meta-instagram-facebook-dsa-meldungen-zwei-klicks",
+              "title": "Instagram und Facebook: Meta vereinfacht Meldung illegaler Inhalte, um einer EU-Busse zu entgehen",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "📱",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/5/0/3/shutterstock_2620925129-80ccb751d3e483b5.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Statt bis zu 20 Klicks sollen künftig zwei reichen. Die EU-Kommission hatte Meta im Oktober 2025 vorläufig einen Verstoss gegen den Digital Services Act vorgeworfen.",
+              "summary": "Meta hat sich gegenüber der EU-Kommission verpflichtet, das Melden illegaler Inhalte wie Gewaltverherrlichung oder Betrug auf Instagram und Facebook stark zu vereinfachen: Nutzer sollen nur noch zwei statt 11 bis 20 Klicks brauchen. Die Pflicht, eine rechtliche Begründung anzugeben, und der Hinweis, vorher einen Anwalt beizuziehen, fallen weg. Wer gegen das Löschen eigener Beiträge Einspruch erhebt, soll diesen künftig begründen können.",
+              "gegenstimme": "Kritiker des Digital Services Act, vor allem in den USA, sehen in solchen Auflagen ein Instrument, das zu vorsorglichem Löschen und damit zu Einschränkungen der Meinungsfreiheit führen kann; einfacheres Melden bedeutet auch mehr Meldungen gegen legale, aber unliebsame Inhalte. Mit verbindlichen Zusagen endet ein solches Verfahren ohne Feststellung eines Verstosses; ob Meta tatsächlich gegen den DSA verstiess, bleibt damit offen.",
+              "sources": [
+                {
+                  "name": "heise online: Änderungen bei Instagram und Facebook – EU-Strafe drohte",
+                  "url": "https://www.heise.de/news/Aenderungen-bei-Instagram-und-Facebook-EU-Strafe-drohte-11542719.html"
+                },
+                {
+                  "name": "tagesschau: Beschwerden auf Instagram und Facebook werden vereinfacht",
+                  "url": "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html"
+                },
+                {
+                  "name": "Golem: Nur noch 2 statt 20 Klicks für eine Beschwerde",
+                  "url": "https://www.golem.de/news/instagram-und-facebook-nur-noch-2-statt-20-klicks-fuer-eine-beschwerde-2611-215821.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-ghana-cyberangriffe-banken-zentralbank-begrenzt-abhebungen",
+              "slug": "ghana-cyberangriffe-banken-zentralbank-begrenzt-abhebungen",
+              "title": "Ghana: Nach Cyberangriffen auf Banken begrenzt die Zentralbank digitale Abhebungen und Mobile-Money-Zahlungen",
+              "date": "2026-11-30",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🏦",
+              "edition": "evening",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
+              "kurz": "Seit Tagen sind Banking-Apps und digitale Zahlungen gestört. Die Bank of Ghana senkt Tageslimits und sagt, Kundeneinlagen seien nicht betroffen.",
+              "summary": "Die Bank of Ghana hat nach Cyberangriffen auf mehrere Sektoren, darunter Finanzinstitute, die täglichen Transaktionslimits für Bankkonten und Mobile-Money-Wallets vorübergehend gesenkt. Für Mobile-Money-Agenten gelten neu Tages- und Monatslimits; wer mehr bewegen will, muss nach Verifikation am Bankschalter vorsprechen. Die Banken sollen ihre Öffnungszeiten verlängern.",
+              "gegenstimme": "Die Zentralbank betont, es gebe keine Hinweise, dass Kundeneinlagen kompromittiert seien, und das Finanzsystem sei solide. Kritik kommt von Kunden, die seit Tagen nicht an ihr Geld kommen: Einige Banken hatten die Ausfälle laut BBC zunächst mit «Wartungsarbeiten» begründet, worauf die Zentralbank sie zu mehr Transparenz verpflichtete. Die konkreten neuen Limits nennt die Mitteilung nicht.",
+              "sources": [
+                {
+                  "name": "Bank of Ghana: Press Release – Recent cyber attacks and service disruptions (29.11.2026)",
+                  "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf"
+                },
+                {
+                  "name": "BBC: Ghana limits bank withdrawals over cyber-attack targeting financial system",
+                  "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+                },
+                {
+                  "name": "Graphic Online: BoG temporarily cuts daily MoMo and bank limits after cyber attacks",
+                  "url": "https://www.graphic.com.gh/news/general-news/bog-temporarily-cuts-daily-momo-bank-limits-after-cyber-attacks-above-limit-customers-to-visit-branches-for-verification.html"
+                },
+                {
+                  "name": "3News: Bank of Ghana links payment outages to cyber attacks",
+                  "url": "https://3news.com/business/banking/bog-cyber-attacks-transaction-limits"
                 }
               ]
             }
