@@ -1,6 +1,415 @@
 {
-  "updated": "2026-11-29T17:00:00+01:00",
+  "updated": "2026-11-30T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-11-30",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-11-30-wintersession-start-budget-ruestungsfonds-bundesratswahl",
+              "slug": "wintersession-start-budget-ruestungsfonds-bundesratswahl",
+              "title": "Wintersession beginnt: Rüstungsfonds, wackliges Budget, EU-Verträge und Bundesratswahl am 9. Dezember",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/479b77.jpg",
+              "kurz": "Heute startet in Bern die dreiwöchige Wintersession – mit Rüstungsfonds, Budgetstreit, EU-Paket und der Wahl der Parmelin-Nachfolge.",
+              "summary": "National- und Ständerat beginnen heute, 30. November, die Wintersession. Der Nationalrat berät zum Auftakt den 24-Milliarden-Rüstungsfonds und ab 1. Dezember das Budget 2027, dessen Ablehnung seine Finanzkommission mit den Stimmen von SVP und Linken beantragt. Am 9. Dezember wählt die Bundesversammlung die Nachfolge von Bundesrat Guy Parmelin (SVP).",
+              "gegenstimme": "Die Kommissionen sind sich selbst nicht einig: Die Ständerats-Finanzkommission unterstützt das Budget mit grossem Mehr, und der Nationalratsplan, den Rüstungsfonds ohne zusätzliche Mehrwertsteuer und teils auf Kosten der Kantone zu füllen, stösst laut SRF auf breite Kritik. Beim SVP-Zweierticket Aeschi/Graber kommt Widerspruch von links und aus dem bürgerlichen Lager; die Grünen wollen die beiden nicht einmal anhören und schicken Delphine Klopfenstein Broggini ins Rennen.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Räte debattieren EU-Verträge und Budget und wählen einen Bundesrat",
+                  "url": "https://www.swissinfo.ch/ger/r%C3%A4te-debattieren-eu-vertr%C3%A4ge-und-budget-und-w%C3%A4hlen-einen-bundesrat/92458906"
+                },
+                {
+                  "name": "SRF: Das sind die Highlights der Wintersession",
+                  "url": "https://www.srf.ch/news/schweiz/parlament-vor-monsterdebatten-das-sind-die-highlights-der-wintersession"
+                },
+                {
+                  "name": "Parlament.ch: FK-N lehnt das Budget 2027 in der Gesamtabstimmung ab",
+                  "url": "https://www.parlament.ch/press-releases/Pages/mm-fk-n-2026-11-12.aspx?lang=1047"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-ahv-nachbefragung-junge-versenkten-mwst-baume-schneider-plan-b",
+              "slug": "ahv-nachbefragung-junge-versenkten-mwst-baume-schneider-plan-b",
+              "title": "AHV nach dem Nein: Junge gaben den Ausschlag – Mehrheit will lieber beim Bund sparen",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🧓",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/11/29/6f0b62c2-d9dd-40a1-b1a8-468888f36d05.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C5677%2C3785&s=2e1559f425f58be3049769bef0f294e3",
+              "kurz": "Laut Leewas-Nachbefragung lehnten 61 Prozent der 18- bis 34-Jährigen die Mehrwertsteuer für die 13. AHV-Rente ab. 53 Prozent wollen anderswo sparen.",
+              "summary": "Nach dem Nein zur höheren Mehrwertsteuer für die 13. AHV-Rente (55,2 Prozent Nein) zeigt die Leewas-Nachbefragung für 20 Minuten und Tamedia: 61 Prozent der 18- bis 34-Jährigen sagten Nein, Rentnerinnen und Rentner mit 52 Prozent Ja. 53 Prozent wollen, dass der Bund anderswo spart und das Geld der AHV gibt. Sozialministerin Elisabeth Baume-Schneider will «ohne Tabus» alle Optionen prüfen.",
+              "gegenstimme": "Das Nein ist kein klarer Sparauftrag: Laut SRF waren auch viele Linke unzufrieden, weil die von SP, Grünen und Mitte gewünschten Lohnbeiträge im Parlament gestrichen wurden; selbst die Westschweiz, die die 13. Rente deutlich angenommen hatte, sagte Nein. Für SP und Grüne bleibt ein höheres Rentenalter tabu, für die Bürgerlichen neue Steuern. Wo genau gespart werden soll, sagt die Umfrage nicht.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Nein zu Steuern & höherem Rentenalter – Volk will für AHV sparen",
+                  "url": "https://www.20min.ch/story/nachabstimmungsbefragung-nein-zu-steuern-hoeherem-rentenalter-volk-will-fuer-ahv-sparen-103675996"
+                },
+                {
+                  "name": "SRF: Die schwierige Suche nach einem AHV-Kompromiss",
+                  "url": "https://www.srf.ch/news/nein-zu-hoeherer-mehrwertsteuer-die-schwierige-suche-nach-einem-ahv-kompromiss"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: AHV-Zusatzfinanzierung wird von Volk und Ständen verworfen",
+                  "url": "https://www.swissinfo.ch/ger/ahv-zusatzfinanzierung-wird-von-volk-und-st%C3%A4nden-verworfen/92455379"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-zuerich-schulen-461-gewaltmeldungen-keine-meldepflicht",
+              "slug": "zuerich-schulen-461-gewaltmeldungen-keine-meldepflicht",
+              "title": "Zürcher Schulen: 461 Fälle bei der Gewaltprävention gemeldet – Dunkelziffer unbekannt",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏫",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/11/28/c715cb8d-fb5b-4f42-9220-48d7f6e3e9ac.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C6000%2C3375&s=d0f21ee616505d2325fd76403654122d",
+              "kurz": "Fünf Schuljahre, 461 gemeldete Fälle, am meisten in der Mittelstufe: Der Zürcher Stadtrat legt Zahlen vor, sieht aber keinen Bedarf für neue Massnahmen.",
+              "summary": "Städtische Zürcher Volksschulen haben in den Schuljahren 2021/22 bis 2025/26 der Fachstelle für Gewaltprävention 461 Fälle gemeldet, davon 233 aus der Mittelstufe (4. bis 6. Klasse). Das geht aus der Antwort des Stadtrats auf eine Anfrage von drei FDP-Gemeinderäten hervor. Im letzten Schuljahr waren es 106 Meldungen, vier Jahre zuvor 71.",
+              "gegenstimme": "Der Stadtrat betont, dass sich über die fünf Jahre keine klaren Trends zeigen und die Zahlen nur Fälle abbilden, bei denen Schulen freiwillig Hilfe holen; mehr Meldungen können also auch mehr Hilfesuche bedeuten. Die FDP-Fragesteller wollten dagegen gerade wissen, wie viel ungemeldet bleibt. Eine Antwort darauf gibt es nicht, und neue Massnahmen lehnt der Stadtrat ab.",
+              "sources": [
+                {
+                  "name": "Stadt Zürich: Stadtratsbeschluss Nr. 4118/2026 (Antwort auf Schriftliche Anfrage GR Nr. 2026/450)",
+                  "url": "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/stadtratsbeschluesse/2026/11/stzh-strb-2026-4118.html"
+                },
+                {
+                  "name": "20 Minuten: Hunderte Gewalt-Vorfälle – Zürcher Schulen holen öfter Hilfe",
+                  "url": "https://www.20min.ch/story/gewalt-an-zuercher-schulen-mittelstufe-meldet-am-meisten-vorfaelle-103675196"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-thun-svp-holt-mehrheit-zurueck-steffisburg-glp-28-stimmen",
+              "slug": "thun-svp-holt-mehrheit-zurueck-steffisburg-glp-28-stimmen",
+              "title": "Thun: SVP holt Mehrheit im Gemeinderat zurück – in Steffisburg verliert SVP-Präsident um 28 Stimmen",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🗳️",
+              "edition": "morning",
+              "image": "https://www.plattformj.ch/opengraph/gosimg00MD038400008080800000001201nmac.jpg",
+              "kurz": "Serge Lanz (SVP) verdrängt in Thun SP-Gemeinderat Claudius Domeyer. In Steffisburg schlägt der Grünliberale Yanick Ottmann Amtsinhaber Reto Jakob.",
+              "summary": "Bei den Thuner Gesamterneuerungswahlen hat Serge Lanz (SVP) den Sitz von Claudius Domeyer (SP) erobert; die SVP stellt damit wieder drei der fünf Gemeinderatsmitglieder, Eveline Salzmann (SVP) bleibt Stadtpräsidentin. Die Stimmbeteiligung lag bei 39,6 Prozent (2022: 32,8). In Steffisburg wurde der 29-jährige Yanick Ottmann (GLP) mit 2701 zu 2673 Stimmen gegen Gemeindepräsident und Grossrat Reto Jakob (SVP) gewählt.",
+              "gegenstimme": "Domeyer erzielte mit 6252 Stimmen deutlich mehr als Lanz (3843) und de Meuron (5985); entschieden hat der Proporz. Laut Plattform J fehlten Links-Grün nach SP-Angaben nur rund 140 Listenstimmen, die exakte Zahl lag am Wahlabend nicht vor. GLP-Kandidatin Vanessa Meier sagte, die SVP habe sehr stark mobilisiert. In Steffisburg verlor die SVP dagegen das Gemeindepräsidium.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Thuner Stadtregierung ist wieder bürgerlich",
+                  "url": "https://www.swissinfo.ch/ger/thuner-stadtregierung-ist-wieder-b%c3%bcrgerlich/92458236"
+                },
+                {
+                  "name": "Plattform J: Sportler Serge Lanz gewinnt für die SVP",
+                  "url": "https://www.plattformj.ch/artikel/249008/"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Grünliberaler gewinnt in Steffisburg Kampfwahl gegen SVP-Grossrat",
+                  "url": "https://www.swissinfo.ch/ger/gr%c3%bcnliberaler-gewinnt-in-steffisburg-kampfwahl-gegen-svp-grossrat/92458462"
+                },
+                {
+                  "name": "Berner Zeitung: Lanz wirft Domeyer aus dem Gemeinderat – die SVP holt die Mehrheit zurück",
+                  "url": "https://www.bernerzeitung.ch/wahlen-thun-serge-lanz-holt-svp-dritten-gemeinderatssitz-869867156010"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-spanien-pp-vox-absolute-mehrheit-sanchez-abgewaehlt",
+              "slug": "spanien-pp-vox-absolute-mehrheit-sanchez-abgewaehlt",
+              "title": "Spanien: PP und Vox holen absolute Mehrheit – Sánchez abgewählt",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇪🇸",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/8b2c7d10-fa57-4022-b2f6-4b9e5a47796d/AAABoim3Xzs/AAABnSSvrFg/16x9-big/feijoo-112.jpg?width=1280",
+              "kurz": "Die konservative PP von Feijóo und die rechtsnationale Vox kommen mit Verbündeten auf 186 von 350 Sitzen. Sánchez räumt die Niederlage ein.",
+              "summary": "Bei der vorgezogenen Parlamentswahl vom 29. November ist die Volkspartei (PP) von Alberto Núñez Feijóo mit 32,5 Prozent und 132 Sitzen stärkste Kraft geworden. Zusammen mit Vox (16,1 Prozent, 52 Sitze, plus 19) und den zwei Sitzen der navarresischen UPN kommt das rechte Lager auf 186 von 350 Mandaten; nötig sind 176. Die PSOE von Ministerpräsident Pedro Sánchez fiel auf 116 Sitze, die Beteiligung lag bei rund 79,6 Prozent.",
+              "gegenstimme": "Die PP selbst verlor fünf Sitze; gewonnen hat vor allem Vox, deren Chef Santiago Abascal laut Tagesschau eine Verurteilung der Franco-Diktatur verweigert und den Klimawandel leugnet. Politologen warnen bei Al Jazeera, Vox werde Migrations-, Klima- und Regionalpolitik prägen. Die Wahlsieger hatten Spanien dagegen im Wahlkampf als Land im Niedergang und voller Korruption beschrieben; Feijóo spricht von einem Votum für «klaren Wandel», Vox sieht ihre «Mission erfüllt».",
+              "sources": [
+                {
+                  "name": "Tagesschau: Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+                  "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+                },
+                {
+                  "name": "EFE: El PP gana las elecciones y suma mayoría absoluta con Vox",
+                  "url": "https://efe.com/espana/2026-11-30/pp-gana-elecciones-mayoria-vox/"
+                },
+                {
+                  "name": "RTVE: PP y Vox logran una holgada mayoría",
+                  "url": "https://www.rtve.es/noticias/20261129/resultados-elecciones-2026-cronica-ganador/17336304.shtml"
+                },
+                {
+                  "name": "Al Jazeera: Spain swings right as Vox comes within reach of power",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-fdp-kippt-brandmauer-beschluss-afd-abstimmungen",
+              "slug": "fdp-kippt-brandmauer-beschluss-afd-abstimmungen",
+              "title": "Deutschland: FDP kippt Brandmauer-Beschluss – Mehrheiten mit AfD-Stimmen künftig möglich",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/67b5eec4-cace-4233-9156-170fd151b046_w1200_r1.778_fpx31_fpy29.jpg",
+              "kurz": "Der FDP-Bundesvorstand hebt den Abgrenzungsbeschluss von 2020 auf: Abstimmungen sollen sich an der Sache richten, Absprachen mit «extremen Parteien» bleiben tabu.",
+              "summary": "Der Bundesvorstand der FDP hat am Sonntagabend einstimmig den Brandmauer-Beschluss vom Februar 2020 aufgehoben. Künftig richtet die Partei ihr Abstimmungsverhalten «an der Sache aus, unabhängig von der Zustimmung oder Ablehnung anderer Parteien»; Absprachen, Zusammenarbeit oder Koalitionen mit «extremen Parteien» bleiben ausgeschlossen. Ein Parteisprecher bestätigte einen Bericht von Politico.",
+              "gegenstimme": "Marie-Agnes Strack-Zimmermann hatte Parteichef Wolfgang Kubicki und Generalsekretär Martin Hagen vor dem Parteitag für eine «unsägliche Brandmauerdebatte» kritisiert. Die FDP-Spitze betont, es gebe weiterhin keine Zusammenarbeit; Kubicki spricht davon, «die Beschlusslage der Wirklichkeit anzupassen».",
+              "sources": [
+                {
+                  "name": "Spiegel: FDP gibt Brandmauer gegen AfD bei Abstimmungen auf",
+                  "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab"
+                },
+                {
+                  "name": "Tagesschau: FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+                },
+                {
+                  "name": "WELT: FDP kippt Brandmauer-Beschluss zur AfD",
+                  "url": "https://www.welt.de/politik/deutschland/article6b0c741f7df78695bac984ae/fdp-kippt-brandmauer-beschluss-zur-afd-neues-abstimmungsverhalten-moeglich.html"
+                },
+                {
+                  "name": "Deutschlandfunk: FDP verändert Brandmauer-Beschluss für Abstimmungen",
+                  "url": "https://www.deutschlandfunk.de/fdp-veraendert-brandmauer-beschluss-fuer-abstimmungen-betont-aber-weiterhin-keine-zusammenarbeit-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-israel-billigt-isf-friedenstruppe-gaza-pilot-hamas-entwaffnen",
+              "slug": "israel-billigt-isf-friedenstruppe-gaza-pilot-hamas-entwaffnen",
+              "title": "Israel billigt erste Entsendung der internationalen Stabilisierungstruppe nach Gaza",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕊️",
+              "edition": "morning",
+              "kurz": "Unter US-Druck gibt Israels Sicherheitskabinett grünes Licht für einen Pilot-Einsatz der ISF – mit dem einzigen Auftrag, die Hamas zu entwaffnen.",
+              "summary": "Israels Sicherheitskabinett hat am Sonntag einem ersten Pilot-Einsatz der International Stabilization Force (ISF) im Gazastreifen zugestimmt und ein Truppenstatut unterzeichnet. Laut Aussenministerium hat die Truppe «eine Mission: die Entwaffnung der Hamas»; ein Wiederaufbau beginne erst danach. Datum, Truppenstärke und Teilnehmerstaaten wurden nicht offiziell genannt.",
+              "gegenstimme": "Polizeiminister Itamar Ben-Gvir stimmte als einziger Minister dagegen: Ausländische Truppen dürften erst nach einer Entwaffnung der Hamas einrücken. Von der anderen Seite weist Axios darauf hin, dass der mit der Hamas vereinbarte 15-Punkte-Plan die Entwaffnung erst nach einer zweiwöchigen Waffenruhe vorsieht, die Israel bisher ablehnt; Israel greift fast täglich Ziele in Gaza an, dabei sterben auch Zivilisten.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+                },
+                {
+                  "name": "Axios: Under pressure from U.S., Israel approves Gaza peace force deployment",
+                  "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
+                },
+                {
+                  "name": "Jerusalem Post: Israel's Security Cabinet approves entry of international force to Gaza",
+                  "url": "https://www.jpost.com/israel-news/article-916523"
+                },
+                {
+                  "name": "Jerusalem Post: Security Cabinet decision is ‘turning point’ in Gaza peace plan",
+                  "url": "https://www.jpost.com/international/article-916536"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-israel-erste-anklage-todesstrafe-palaestinenser-samara",
+              "slug": "israel-erste-anklage-todesstrafe-palaestinenser-samara",
+              "title": "Israel: Militärankläger wollen erstmals Todesstrafe gegen Palästinenser beantragen",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://static-cdn.toi-media.com/www/uploads/2026/09/WhatsApp-Image-2026-09-20-at-14.28.58-e1789904359552.jpeg",
+              "kurz": "Qadri Samara soll im September einen israelischen Familienvater erschossen haben. Er ist der erste Angeklagte unter dem neuen Todesstrafen-Gesetz.",
+              "summary": "Die israelische Militärstaatsanwaltschaft will den Palästinenser Qadri Samara wegen Mordes anklagen und damit erstmals die neu eingeführte Todesstrafe anwenden. Samara soll am 20. September, am Vorabend von Jom Kippur, an einer Quelle bei der Siedlung Neve Tzuf im Westjordanland auf Badende geschossen und den sechsfachen Vater Netanel Shukrun getötet haben. Die Familie des Opfers wurde am Sonntag informiert.",
+              "gegenstimme": "UNO-Menschenrechtskommissar Volker Türk nennt das Gesetz «zutiefst diskriminierend» und unvereinbar mit dem Völkerrecht, weil die Todesstrafe nur Palästinenser vor Militärgerichten trifft, nicht Israelis, die Palästinenser töten. Gegner werfen der Militärjustiz vor, «den Tod zu heiligen». Befürworter wie Verteidigungsminister Israel Katz und Ben-Gvir sprechen von einem «historischen» und «moralischen» Schritt zur Abschreckung.",
+              "sources": [
+                {
+                  "name": "Times of Israel: In first, Palestinian accused of fatal terror attack to be eligible for death penalty",
+                  "url": "https://www.timesofisrael.com/in-first-palestinian-accused-of-lethal-terror-attack-to-be-eligible-for-death-penalty/"
+                },
+                {
+                  "name": "Al Jazeera: Israel to seek death penalty for Palestinian in first case under new law",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-hormuz-centcom-zerstoert-minendrohne-irgc-meldet-dritten-tanker",
+              "slug": "hormuz-centcom-zerstoert-minendrohne-irgc-meldet-dritten-tanker",
+              "title": "Strasse von Hormus: US-Militär zerstört iranische Minen-Drohne – Iran meldet dritten Tanker auf Mine",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚓",
+              "edition": "morning",
+              "image": "https://image.cnbcfm.com/api/v1/image/108553240-17949333922026-11-17t163422z_8978460_rc2spoab868l_rtrmadp_0_iran-crisis-tanker.jpeg?v=1794934694&w=1920&h=1080",
+              "kurz": "CENTCOM meldet die Zerstörung eines Revolutionsgarden-Bootes, das Minen legen sollte. Teheran sagt, erneut sei ein Tanker auf der «Südroute» explodiert.",
+              "summary": "Das US-Zentralkommando CENTCOM hat am 29. November nach eigenen Angaben eine unbemannte Überwasserdrohne der iranischen Revolutionsgarden zerstört, bevor sie in der Strasse von Hormus Minen legen konnte. Die Revolutionsgarden meldeten am Montagmorgen, vor der Insel Ghanam sei ein dritter Tanker auf eine Mine gelaufen und nach Explosion und Brand aufgegeben worden. Aussenminister Abbas Araghchi sieht in den indirekten Gesprächen mit den USA keinen Fortschritt.",
+              "gegenstimme": "Iran nennt die von der US-Marine überwachte «Südroute» entlang Omans Gewässern «illegal» und unsicher; die USA sagen, die Haupttransitrouten seien minenfrei. Unabhängig bestätigt sind weder die Tankertreffer noch Name und Flagge des Schiffs. Araghchi erklärt, Irans Zwei-Tage-Vorschlag liege auf dem Tisch: Öffnung der Meerenge gegen Ende der Angriffe, Aufhebung der Ölsanktionen und Freigabe eingefrorener Gelder.",
+              "sources": [
+                {
+                  "name": "CENTCOM via DVIDS: U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt",
+                  "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
+                },
+                {
+                  "name": "CNBC: Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+                  "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+                },
+                {
+                  "name": "Al Jazeera: Iran war live – US claims to destroy Iranian mine-laying drone in Hormuz",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+                },
+                {
+                  "name": "Al Jazeera: Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-spacex-dementiert-starlink-iran-pentagon-kein-bericht",
+              "slug": "spacex-dementiert-starlink-iran-pentagon-kein-bericht",
+              "title": "SpaceX nennt Bericht über iranische Starlink-Nutzung «eindeutig falsch» – Pentagon dementiert nur teilweise",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "image": "https://image.cnbcfm.com/api/v1/image/108114154-1741710289993-gettyimages-2203965898-porzycki-starlink250311_npDzQ.jpeg?v=1741710333&w=1920&h=1080",
+              "kurz": "SpaceX verlangt von der Washington Post Widerruf und Entschuldigung. Das Pentagon kennt den zitierten Geheimbericht nicht, schliesst die Nutzung aber nicht aus.",
+              "summary": "SpaceX hat den Bericht der Washington Post, Iran habe Starlink bei Angriffen auf US-Truppen genutzt, am Sonntag als «patently false» zurückgewiesen und einen Widerruf verlangt: Es gebe weder intern noch vom Pentagon Hinweise darauf. Pentagon-Sprecher Sean Parnell erklärte, es gebe keinen Bericht des Zentralkommandos an Verteidigungsminister Hegseth zu dem Thema. Präsident Trump sagte, eine Nutzung sei «möglich».",
+              "gegenstimme": "Das Pentagon bestritt nicht ausdrücklich, dass iranische Kräfte Starlink nutzten. Der designierte Vorsitzende des Geheimdienstausschusses, der Demokrat Jim Himes, sagt, SpaceX müsse dazu Rede und Antwort stehen. Die Post stützt sich auf vier anonyme Quellen und schreibt, SpaceX habe vor der Publikation nicht geantwortet; SpaceX sagt dagegen, man habe den Bericht schon Wochen zuvor bestritten.",
+              "sources": [
+                {
+                  "name": "CNBC: Musk's SpaceX denies Post report Iran used Starlink against U.S. forces",
+                  "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+                },
+                {
+                  "name": "Al Jazeera: ‘Patently false’ – SpaceX denies claims that Iran used Starlink to attack US",
+                  "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us"
+                },
+                {
+                  "name": "Spiegel: Iran hatte laut SpaceX bei Angriffen auf US-Truppen keinen Zugriff auf Starlink",
+                  "url": "https://www.spiegel.de/ausland/iran-hatte-laut-spacex-bei-angriffen-auf-us-truppen-keinen-zugriff-auf-starlink-a-271c9733-a810-4314-9281-ad1378139573"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-nvidia-huang-kongress-anhoerung-hassett-verteidigt-trump",
+              "slug": "nvidia-huang-kongress-anhoerung-hassett-verteidigt-trump",
+              "title": "Nvidia-Chef Huang muss vor den Kongress – Weisses Haus verteidigt Trumps Rolle bei seiner Rückkehr",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/23/a1febf96-86c1-4d73-9e5f-7f7355d05c1a/thumbnail/1200x630/1135f3e85a7b26251516abe837931b71/gettyimages-2288035170.jpg",
+              "kurz": "Am 1. Dezember befragen drei Ausschüsse Jensen Huang, am 3. Dezember folgt der Senat. Trumps Wirtschaftsberater Hassett nennt die Wiedereinsetzung einen Privatentscheid.",
+              "summary": "Nvidia-Chef Jensen Huang wird am 1. Dezember von den Geheimdienst-, Aussen- und China-Ausschüssen des Repräsentantenhauses befragt, am 3. Dezember sagt er öffentlich vor dem Bankenausschuss des Senats aus. Huang war im November nach Berichten über aussereheliche Affären, darunter eine mit einer mutmasslichen chinesischen Spionin, zurückgetreten und elf Tage später wieder eingesetzt worden. Trumps Wirtschaftsberater Kevin Hassett sagte am Sonntag, Trump habe dem Verwaltungsrat nur «korrekte Informationen» geliefert.",
+              "gegenstimme": "Der Republikaner Michael McCaul wirft Trump vor, Profit über die nationale Sicherheit zu stellen. Der Demokrat Robert Garcia sieht «ernste Fragen zu nationaler Sicherheit und Korruption», weil ein Präsident, der in eine Firma investiert habe, sich nicht in deren Personalentscheide einmischen dürfe. Hassett hält dagegen, Nvidia sei als führender Hersteller von Chips für «Superintelligenz» selbst eine Frage der nationalen Sicherheit, und man wolle nicht, dass jemand wegen falscher Fakten entlassen werde.",
+              "sources": [
+                {
+                  "name": "CBS News: Transcript – Kevin Hassett on Face the Nation, Nov. 29, 2026",
+                  "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/"
+                },
+                {
+                  "name": "CBS News: Jensen Huang still set to testify before Congress as lawmakers question his reinstatement",
+                  "url": "https://www.cbsnews.com/news/jensen-huang-congress-reinstatement-nvidia/"
+                },
+                {
+                  "name": "House Select Committee on the CCP: Statement on Jensen Huang's Reinstatement at NVIDIA",
+                  "url": "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-duterte-prozess-icc-beginnt-drogenkrieg",
+              "slug": "duterte-prozess-icc-beginnt-drogenkrieg",
+              "title": "Den Haag: Prozess gegen Ex-Präsident Duterte wegen des «Drogenkriegs» beginnt heute",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/552367c4-4470-457f-9090-ec0c83137e55/AAABoipTUjs/AAABnSSvrFg/16x9-big/duterte-170.jpg?width=1280",
+              "kurz": "Der 81-jährige Ex-Präsident der Philippinen ist wegen Mordes als Verbrechen gegen die Menschlichkeit angeklagt. Seine Verteidigung bezweifelt seine Verhandlungsfähigkeit.",
+              "summary": "Vor dem Internationalen Strafgerichtshof (IStGH) beginnt heute um 10 Uhr der Prozess gegen den früheren philippinischen Präsidenten Rodrigo Duterte (81). Die Anklage wirft ihm Mord und versuchten Mord als Verbrechen gegen die Menschlichkeit vor, begangen im Rahmen eines ausgedehnten und systematischen Angriffs auf die Zivilbevölkerung zwischen November 2011 und März 2019. Zuerst muss Duterte erklären, ob er sich schuldig bekennt.",
+              "gegenstimme": "Dutertes Verteidigung macht «kognitive Beeinträchtigungen» geltend: Er könne seinen Anwälten keine sinnvollen Anweisungen mehr geben; Tochter und Vizepräsidentin Sara Duterte nennt die tägliche Anwesenheitspflicht unfair. Das Gericht hat ihn mehrfach für verhandlungsfähig erklärt. Millionen Philippiner sahen in Duterte laut Tagesschau einen starken Mann gegen die Drogenkriminalität; für Opferfamilien und Aktivisten wie Aurora Parong ist der Prozess dagegen die Hoffnung auf Gerechtigkeit.",
+              "sources": [
+                {
+                  "name": "Internationaler Strafgerichtshof: Trial in the case of The Prosecutor v. Rodrigo Roa Duterte to open on 30 November",
+                  "url": "https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november"
+                },
+                {
+                  "name": "Tagesschau: Hoffnung auf Gerechtigkeit für Dutertes Opfer",
+                  "url": "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html"
+                },
+                {
+                  "name": "ABS-CBN: ICC opens historic trial as Duterte camp persists in raising health issues",
+                  "url": "https://www.abs-cbn.com/news/nation/2026/11/30/icc-opens-historic-trial-duterte-camp-continues-to-raise-his-health-issues-0700"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-toronto-polizei-loest-masar-badil-konferenz-auf-festnahmen",
+              "slug": "toronto-polizei-loest-masar-badil-konferenz-auf-festnahmen",
+              "title": "Toronto: Polizei löst Konferenz der neu als Terrororganisation gelisteten Masar Badil auf",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🚨",
+              "edition": "morning",
+              "image": "https://i.cbc.ca/ais/66bd0e1a-2381-46f4-823b-3a28d599d081,1795999093113/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+              "kurz": "Rund 70 Teilnehmende, mehrere Festnahmen: Kanadas Terrorabwehr greift wenige Tage nach der Listung der Samidoun-Tarnorganisation zu.",
+              "summary": "Die Polizei von Toronto hat am Sonntagnachmittag mit Unterstützung der Bundespolizei RCMP und der Provinzpolizei eine Zusammenkunft von rund 70 Personen aufgelöst, die laut Ermittlern von Masar Badil organisiert wurde. Teilnehmende wurden festgenommen und identifiziert, eine Gesamtzahl und Anklagen nannte die Polizei noch nicht. Kanada hatte Masar Badil am Donnerstag als Terrororganisation gelistet.",
+              "gegenstimme": "Die Polizei hat weder Inhalte der Veranstaltung noch eine konkrete Bedrohung genannt; ob einzelne Teilnehmende sich strafbar gemacht haben, ist offen. Samidoun bezeichnet sich als Kampagne für palästinensische Gefangene in israelischen Gefängnissen. Jüdische Organisationen und Abgeordnete wie Melissa Lantsman begrüssen den Einsatz und sprechen von einer «Pro-Terror-Konferenz».",
+              "sources": [
+                {
+                  "name": "CBC News: Toronto police, security units shut down event allegedly run by listed terrorist group",
+                  "url": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226"
+                },
+                {
+                  "name": "The Globe and Mail: Toronto police make arrests at downtown gathering",
+                  "url": "https://www.theglobeandmail.com/canada/article-toronto-police-arrests-downtown-event-terrorist-group/"
+                },
+                {
+                  "name": "Fox News: Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
+                  "url": "https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group"
+                }
+              ]
+            },
+            {
+              "id": "2026-11-30-sarkozy-berufungsurteil-libyen-affaere-heute",
+              "slug": "sarkozy-berufungsurteil-libyen-affaere-heute",
+              "title": "Libyen-Affäre: Heute fällt das Berufungsurteil gegen Nicolas Sarkozy",
+              "date": "2026-11-30",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇫🇷",
+              "edition": "morning",
+              "image": "https://images.handelsblatt.com/skNH0VDctKDr/cover/2048/1152/0/0/107/107/0.5/0.5/berufungsverfahren-sarkozy.jpg",
+              "kurz": "Die Anklage fordert sieben Jahre Haft für den Ex-Präsidenten. In erster Instanz waren es fünf Jahre – Sarkozy sass als erster Ex-Staatschef im Gefängnis.",
+              "summary": "Das Pariser Berufungsgericht verkündet heute ab 13.30 Uhr sein Urteil gegen Frankreichs früheren Präsidenten Nicolas Sarkozy (71) und neun Mitangeklagte in der Affäre um mutmassliche libysche Gelder für den Wahlkampf 2007. In erster Instanz war Sarkozy wegen krimineller Vereinigung zu fünf Jahren Haft verurteilt worden und sass 2025 rund drei Wochen im Gefängnis La Santé. Die Generalstaatsanwaltschaft fordert nun sieben Jahre.",
+              "gegenstimme": "Sarkozy bestreitet alles: «Ich habe keinen Cent von Gaddafi erhalten.» Seine Anwälte werfen der ersten Instanz vor, ihn für mögliche Gedanken statt für konkrete Taten zu bestrafen; tatsächlich fand das Gericht keinen Beleg, dass libysches Geld in den Wahlkampf floss. Die Zivilpartei Sherpa sieht im Urteil dagegen einen Prüfstein für die Korruptionsbekämpfung in Frankreich.",
+              "sources": [
+                {
+                  "name": "Handelsblatt/dpa: Urteil erwartet – Kommt Sarkozy erneut in Haft?",
+                  "url": "https://www.handelsblatt.com/politik/international/libyen-affaere-urteil-erwartet-kommt-sarkozy-erneut-in-haft/100273609.html"
+                },
+                {
+                  "name": "France 24/AFP: Financement libyen – la cour d'appel rend sa décision",
+                  "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-11-29",
       "editions": {
