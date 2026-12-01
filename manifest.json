@@ -1,6 +1,360 @@
 {
-  "updated": "2026-11-30T17:00:00+01:00",
+  "updated": "2026-12-01T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-01",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-01-terrorrazzia-neuhausen-hauptverdaechtiger-is-rueckkehrer-vedad",
+              "slug": "terrorrazzia-neuhausen-hauptverdaechtiger-is-rueckkehrer-vedad",
+              "title": "Terrorrazzia um Neuhausener Moschee: Einer der Festgenommenen ist ein bekannter IS-Rückkehrer aus Winterthur",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/a1c19f8.jpg",
+              "kurz": "Nach den sechs Festnahmen wegen IS- und Al-Qaïda-Propaganda werden Details bekannt: Ein 29-jähriger Winterthurer war schon mit 16 beim IS in Syrien und ist mehrfach vorbestraft.",
+              "summary": "Bei der Razzia vom Montag in Schaffhausen, Zürich und Thurgau hat Fedpol im Auftrag der Bundesanwaltschaft 19 Hausdurchsuchungen durchgeführt und sechs Männer zwischen 26 und 35 Jahren festgenommen; sie sollen im Umfeld einer Moschee in Neuhausen SH Propaganda für den IS und Al-Qaïda verbreitet haben. Laut Bundesanwaltschaft ist einer von ihnen mehrfach einschlägig vorbestraft. SRF identifiziert ihn als 29-jährigen Winterthurer, der in früheren Berichten «Vedad» genannt wurde.",
+              "gegenstimme": "Die Bundesanwaltschaft nennt keine Namen; für alle Festgenommenen gilt die Unschuldsvermutung, und der Vorwurf lautet Propaganda, nicht Anschlagsplanung. Offen ist dagegen die Frage, warum ein seit 2014 bekannter IS-Anhänger trotz Verurteilungen, Haft und Therapie weiter aktiv sein konnte – SRF schreibt, Gefängnisaufenthalte und eine verordnete Behandlung hätten «offenbar kaum Wirkung gezeigt».",
+              "sources": [
+                {
+                  "name": "Bundesanwaltschaft: Hausdurchsuchungen und Festnahmen wegen mutmasslicher Unterstützung von IS und Al-Qaïda",
+                  "url": "https://www.bundesanwaltschaft.ch/de/newnsb/uvW9Lo6sfCht"
+                },
+                {
+                  "name": "SRF: Mutmassliche IS-Unterstützer in der Schweiz – immer wieder «Vedad»",
+                  "url": "https://www.srf.ch/news/schweiz/anti-terror-razzien-mutmassliche-is-unterstuetzer-in-der-schweiz-immer-wieder-vedad"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Polizei nimmt sechs mutmassliche IS- und Al-Qaïda-Unterstützer fest",
+                  "url": "https://www.swissinfo.ch/ger/polizei-nimmt-sechs-mutmassliche-is-und-al-qa%c3%afda-unterst%c3%bctzer-fest/92460617"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-drei-schweizer-is-kaempfer-bagdad-inhaftiert-keine-todesstrafe",
+              "slug": "drei-schweizer-is-kaempfer-bagdad-inhaftiert-keine-todesstrafe",
+              "title": "Drei Schweizer IS-Kämpfer sitzen in Bagdad in Haft – Prozess frühestens 2027",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/134d1b.jpg",
+              "kurz": "Das EDA bestätigt: Drei Schweizer, die vor zehn Jahren zum IS gingen, wurden von Syrien in den Irak verlegt. Die Schweiz holt sie nicht zurück.",
+              "summary": "Drei Schweizer Staatsangehörige, die vor rund zehn Jahren nach Syrien gereist waren, um für den IS zu kämpfen, sind im Gefängnis al-Karkh in Bagdad inhaftiert. Das EDA hat entsprechende Recherchen von RTS bestätigt. Ein Prozesstermin steht nicht fest; laut EDA dürfte er nicht vor 2027 stattfinden, und es gebe keine Hinweise auf eine Todesstrafe.",
+              "gegenstimme": "RTS berichtet von schlechten Haftbedingungen; Angehörige schilderten der Sendung ihre Ungewissheit, ob die Männer noch leben. Gegner der Schweizer Praxis argumentieren, die Schweiz könne ihre Staatsangehörigen auch selbst vor Gericht stellen. Der Bund hält dagegen, eine Rückführung gefährde die Bevölkerung, und Täter sollen dort bestraft werden, wo sie ihre Verbrechen begangen haben.",
+              "sources": [
+                {
+                  "name": "SRF: Drei Schweizer Dschihadisten sind im Irak",
+                  "url": "https://www.srf.ch/news/schweiz/terrorismus-drei-schweizer-dschihadisten-sind-im-irak"
+                },
+                {
+                  "name": "RTS: Les trois djihadistes suisses emprisonnés en Irak ne risquent pas la peine de mort, selon le DFAE",
+                  "url": "https://www.rts.ch/info/suisse/2026/article/djihadistes-suisses-en-irak-pas-de-peine-de-mort-selon-berne-29432924.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-guenael-mettraux-erster-schweizer-icc-richter",
+              "slug": "guenael-mettraux-erster-schweizer-icc-richter",
+              "title": "Guénaël Mettraux wird erster Schweizer Richter am Internationalen Strafgerichtshof",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇨🇭",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/65aa3e.jpg",
+              "kurz": "Die Vertragsstaaten haben den Völkerrechtler für neun Jahre nach Den Haag gewählt. Er tritt das Amt 2027 an.",
+              "summary": "Die Vertragsstaaten des Römischen Statuts haben am Montag den Schweizer Völkerrechtler Guénaël Mettraux (Jahrgang 1968) zum Richter am Internationalen Strafgerichtshof (ICC) in Den Haag gewählt. Er ist der erste Schweizer in diesem Amt und tritt die neunjährige Amtszeit 2027 an. Das EDA hatte die Kandidatur unterstützt.",
+              "gegenstimme": "Der ICC ist politisch hoch umstritten: Die US-Regierung kritisiert ihn scharf, Israel und Russland anerkennen seine Zuständigkeit nicht, und Kritiker werfen ihm Doppelstandards und politische Prioritäten vor – etwa beim Vorgehen gegen Israels Premier Netanyahu. Befürworter sehen darin den einzigen ständigen Weg, Kriegsverbrechen und Völkermord ohne Ansehen der Person zu verfolgen.",
+              "sources": [
+                {
+                  "name": "SRF: Schweizer Guénaël Mettraux wird ICC-Richter",
+                  "url": "https://www.srf.ch/news/international/zum-ersten-mal-ein-schweizer-schweizer-guenael-mettraux-wird-icc-richter"
+                },
+                {
+                  "name": "Nau.ch/Keystone-SDA: Schweizer Richter am Internationalen Strafgerichtshof gewählt",
+                  "url": "https://www.nau.ch/news/europa/schweizer-richter-am-internationalen-strafgerichtshof-gewahlt-67209040"
+                },
+                {
+                  "name": "Swissinfo: Le Suisse Guénaël Mettraux élu juge à la Cour pénale internationale",
+                  "url": "https://www.swissinfo.ch/fre/le-suisse-gu%C3%A9na%C3%ABl-mettraux-%C3%A9lu-juge-%C3%A0-la-cour-p%C3%A9nale-internationale/92463845"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-ta-swiss-studie-social-scoring-behoerden-schweiz",
+              "slug": "ta-swiss-studie-social-scoring-behoerden-schweiz",
+              "title": "Studie: Auch Schweizer Behörden testen Punktesysteme für Verhalten – TA-Swiss warnt vor «Social Scoring»",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "📊",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/1bbbbb.jpg",
+              "kurz": "Bonusprogramme im ÖV, Klima-Apps, KI bei der Asylverteilung: Laut TA-Swiss setzen staatliche Stellen schleichend auf Verhaltens-Scores, oft ohne es so zu nennen.",
+              "summary": "Die Stiftung TA-Swiss, ein Kompetenzzentrum der Akademien der Wissenschaften, hat eine Studie zu «Social Scoring» in der Schweiz veröffentlicht. Sie stellt fest, dass öffentliche und staatsnahe Stellen zunehmend Punktesysteme erproben, die erwünschtes Verhalten belohnen oder unerwünschtes sanktionieren. Die Autoren sehen darin Risiken für Grundrechte und Demokratie und fordern klare gesetzliche Grundlagen.",
+              "gegenstimme": "Die genannten Beispiele sind bisher harmlos und freiwillig – etwa eine Kampagne der Basler Verkehrsbetriebe, bei der Fahrgäste gemeinsam Punkte für Höflichkeit sammelten und eine Fahrt im historischen Tram gewannen. Befürworter solcher Anreize sehen darin ein mildes Mittel, um Verhalten ohne Verbote zu steuern. Die Studie selbst räumt Chancen ein; der Vorwurf gilt vor allem dem schleichenden Einsatz ohne demokratische Debatte.",
+              "sources": [
+                {
+                  "name": "SRF: Studie warnt – Behörden nutzen vermehrt Punktesystem",
+                  "url": "https://www.srf.ch/news/dialog/social-scoring-in-der-schweiz-studie-warnt-behoerden-nutzen-vermehrt-punktesystem"
+                },
+                {
+                  "name": "Le Temps: In der Schweiz tauchen erste Social-Scoring-Systeme auf",
+                  "url": "https://www.letemps.ch/de/cyber/personendaten/die-versuchung-ist-sehr-gross-in-der-schweiz-tauchen-erste-social-scoring-systeme-auf"
+                },
+                {
+                  "name": "TA-Swiss: Social-Scoring-Systeme (Studie)",
+                  "url": "https://www.ta-swiss.ch/social-scoring"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-grosser-rat-bern-budget-2027-sparliste-regierung",
+              "slug": "grosser-rat-bern-budget-2027-sparliste-regierung",
+              "title": "Berner Grosser Rat verlangt Sparliste: Regierung soll Aufgaben streichen, trotz 269 Millionen Überschuss",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/8e523749e7810c3bcb3194ebf0cb0e4638320ba9-92461514.jpg?ver=30d30c10&fit=1200,900",
+              "kurz": "Die bürgerliche Mehrheit verpflichtet den Regierungsrat gegen dessen Willen, mit dem Budget eine Liste verzichtbarer Aufgaben vorzulegen. Ab 2028 drohen Defizite.",
+              "summary": "Der Berner Grosse Rat hat am Montag in der Budgetdebatte mit 88 zu 65 Stimmen eine Planungserklärung überwiesen: Der Regierungsrat muss eine Liste von Aufgaben vorlegen, die gestrichen, reduziert, zusammengelegt oder an Dritte übertragen werden können, samt Sparpotenzial. Das Budget 2027 weist noch einen Überschuss von rund 269 Millionen Franken aus, ab 2028 rechnet der Kanton aber mit Defiziten von 243 bis 342 Millionen pro Jahr.",
+              "gegenstimme": "SP und Grüne warnen vor «Steuergeschenken» und falschen Prioritäten: Der Kanton senke Steuern, obwohl Defizite absehbar seien, und spare dann beim Personal und bei Leistungen. Die Regierung wollte keine Sparliste. SVP, FDP, Mitte, EDU und GLP halten dagegen, Bern müsse im Steuerwettbewerb ins Mittelfeld kommen und die Ausgaben in Gesundheit und Sozialem wüchsen zu schnell.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Links-Rechts-Graben prägt Budgetdebatte im Berner Rathaus",
+                  "url": "https://www.swissinfo.ch/ger/links-rechts-graben-pr%c3%a4gt-budgetdebatte-im-berner-rathaus/92461527"
+                },
+                {
+                  "name": "Swissinfo/Keystone-ATS: Le Grand Conseil bernois s’attaque au budget bénéficiaire 2027",
+                  "url": "https://www.swissinfo.ch/fre/le-grand-conseil-bernois-s%27attaque-au-budget-b%C3%A9n%C3%A9ficiaire-2027/92463219"
+                },
+                {
+                  "name": "Kanton Bern: Finanzkommission fordert Massnahmen (Medienmitteilung)",
+                  "url": "https://www.be.ch/de/start/dienstleistungen/medien/medienmitteilungen.html?newsID=60070bb4-781c-42ff-a2fc-f15826cce7eb"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-bern-regierung-verteidigt-fotofahndung-gaza-demo-15-identifiziert",
+              "slug": "bern-regierung-verteidigt-fotofahndung-gaza-demo-15-identifiziert",
+              "title": "Gaza-Demo-Krawalle: Berner Regierung verteidigt Fahndung mit unverpixelten Fotos – 15 Personen identifiziert",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🔎",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/fd548930d7ed14d25d97b841321aae1913f7703c-92463054.jpg?ver=ba4b90ba&fit=1200,900",
+              "kurz": "SP und Grüne sehen einen schweren Eingriff in Grundrechte. Der Regierungsrat hält dagegen: Die Ausschreitungen vom 11. Oktober 2025 seien massive Gewalt gewesen, keine friedliche Versammlung.",
+              "summary": "Der Berner Regierungsrat hat die Öffentlichkeitsfahndung nach den Ausschreitungen an der unbewilligten Pro-Palästina-Demonstration vom 11. Oktober 2025 in der Stadt Bern verteidigt. Dank der Fahndung seien bisher 15 Personen identifiziert worden, schreibt er in Antworten auf zwei Vorstösse von SP und Grünen. In allen Fällen habe ein dringender Tatverdacht bestanden.",
+              "gegenstimme": "Die Vorstösserinnen kritisieren die Fahndung als schweren Eingriff in die Grundrechte, stellen Verhältnismässigkeit und Unschuldsvermutung infrage und bemängeln, dass Private und Rechtsextreme die Bilder mit Gesichtssuchmaschinen ausgewertet hätten. Die SP warnt vor einer abschreckenden Wirkung auf politische Kundgebungen.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Berner Regierungsrat verteidigt Öffentlichkeitsfahndung",
+                  "url": "https://www.swissinfo.ch/ger/berner-regierungsrat-verteidigt-%C3%96ffentlichkeitsfahndung/92463067"
+                },
+                {
+                  "name": "SRF: Unverpixelte Bilder von Berner Demo – «Hat es so noch nie gegeben» (März 2026)",
+                  "url": "https://www.srf.ch/news/schweiz/pro-palaestina-demo-unverpixelte-bilder-von-berner-demo-hat-es-so-noch-nie-gegeben"
+                },
+                {
+                  "name": "Kantonspolizei Bern: Publikation unverpixelter Bilder mutmasslicher Täter",
+                  "url": "https://www.police.be.ch/fr/start/themen/news/fahndung.html?newsID=673af34c-a30c-4f7d-a199-aa8c5c43c9c9"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-anthropic-quanten-algorithmus-gitter-kryptografie-ml-kem",
+              "slug": "anthropic-quanten-algorithmus-gitter-kryptografie-ml-kem",
+              "title": "Anthropic legt Angriff auf Post-Quanten-Kryptografie vor – Experten: keine praktische Gefahr",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1796085133_4d9aa1-1796094181.jpg?resize=1200%2C630&quality=80",
+              "kurz": "Nach tagelangen Gerüchten über eine geknackte Verschlüsselung veröffentlicht Anthropic einen theoretischen Quantenangriff auf Gitterverfahren. Eine Expertengruppe gibt für die heutigen Standards Entwarnung.",
+              "summary": "Die KI-Firma Anthropic hat am Montag vier Forschungsarbeiten veröffentlicht, darunter einen Quantenalgorithmus, der bestimmte Probleme der Gitter-Kryptografie theoretisch schneller lösen kann. Diese Mathematik steckt hinter den NIST-Standards ML-KEM und ML-DSA, die Daten vor künftigen Quantencomputern schützen sollen. Anthropic sagt selbst, es bestehe keine «praktische» Gefahr, die Ergebnisse senkten aber das langfristige Vertrauen in sogenannte strukturierte Gitter.",
+              "gegenstimme": "Die neu gegründete Expertengruppe CIRG relativiert: Der Angriff wirke nur, wenn ein bestimmter Parameter wächst, den ML-KEM fest auf 256 setzt; bei realen Schlüsselgrössen sei er langsamer als bekannte Angriffe. Klassische Angriffe verbessere die Arbeit nicht. Die CIRG begrüsst zugleich, dass Anthropic die Resultate vorab Fachleuten offengelegt hat; dass eine KI-Firma solche Funde öffentlich macht, kann die Unsicherheit aber auch vergrössern, wie die vorangegangenen Gerüchte zeigten.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Anthropic unveils method to theoretically break post-quantum encryption",
+                  "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
+                },
+                {
+                  "name": "CIRG: Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+                  "url": "https://cirg.org/statements/1/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-anthropic-verschiebt-naechstes-ki-modell-amodei-gesetze",
+              "slug": "anthropic-verschiebt-naechstes-ki-modell-amodei-gesetze",
+              "title": "Anthropic verschiebt Training seines nächsten KI-Modells um mindestens sechs Wochen",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0da7698bde4-1796056937.jpg?resize=1920%2C1350",
+              "kurz": "CEO Dario Amodei begründet die Pause mit Sicherheit und schlägt fünf Grundsätze für KI-Gesetze vor. Die Aktie steigt um fast 16 Prozent.",
+              "summary": "Anthropic-Chef Dario Amodei hat am Montag angekündigt, das Training des nächsten grossen KI-Modells von November auf Januar zu verschieben, um mindestens sechs Wochen. Die Zeit soll genutzt werden, um die Modellgewichte besser zu schützen und die Sicherheit zu verbessern. Zugleich schlägt er fünf Grundsätze für eine Regulierung vor, darunter verbindliche Risikoprüfungen, unabhängige Prüfer in den Firmen und Massnahmen gegen eine vollständig selbstverbessernde KI.",
+              "gegenstimme": "Sicherheitsforscher wie der frühere DeepMind-Mitarbeiter Alex Turner begrüssen den Schritt und hoffen, dass andere folgen. CNBC ordnet den Schritt politisch ein: Das Essay erscheine, während sich Anthropic darauf vorbereite, dass die Demokraten im Januar den Kongress übernehmen. Ob die Pause mehr ist als eine Verzögerung um einige Wochen, ist offen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Anthropic delays AI model release to focus on safer technology",
+                  "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+                },
+                {
+                  "name": "CNBC: Anthropic delays AI model pretraining until January",
+                  "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-kanada-ki-cyberangriffe-regierungsnetz-websites-offline",
+              "slug": "kanada-ki-cyberangriffe-regierungsnetz-websites-offline",
+              "title": "Kanada meldet mutmasslich KI-gestützte Cyberangriffe auf Regierungsnetze – Websites könnten offline gehen",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛡️",
+              "edition": "morning",
+              "image": "https://i.cbc.ca/ais/cb435d88-7e44-40c5-800d-54934ad7472a,1796092900164/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C313%2C5964%2C3354%29%3BResize%3D620",
+              "kurz": "Ottawa hat seit Wochen unbefugte Aktivität in seinen Netzen entdeckt. Ein Exportkontroll-Portal war bereits offline. Es reiht sich in eine Welle von Angriffen ein.",
+              "summary": "Das Büro des obersten Informatikverantwortlichen der kanadischen Regierung hat am Montag mitgeteilt, in den vergangenen Wochen unbefugte Aktivitäten in den Netzen des Bundes entdeckt zu haben, offenbar von Angreifern, die KI einsetzen. Einige öffentliche Websites könnten vorsorglich vom Netz genommen werden, während Sicherheitslücken geschlossen werden. Aussenministerin Anita Anand bestätigte, dass ein Portal für Export- und Importbewilligungen nach einem Einbruch vorübergehend offline war.",
+              "gegenstimme": "Die Regierung nennt weder Täter noch betroffene Departemente und sagt nicht, ob Daten abgeflossen sind; ob tatsächlich KI im Spiel war, beruht allein auf ihrer Einschätzung und ist nicht unabhängig belegt. Andererseits berichtete Reuters laut CBC am selben Tag von einer starken Zunahme KI-gestützter Angriffe weltweit.",
+              "sources": [
+                {
+                  "name": "CBC: Federal government says it has detected suspected AI-assisted cyberattack",
+                  "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795"
+                },
+                {
+                  "name": "Al Jazeera: Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+                  "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
+                },
+                {
+                  "name": "heise: Hinweise auf Cyberattacke – Deutschlandticket-App und weitere noch offline",
+                  "url": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-pakistan-truppen-saudi-arabien-huthis-angriff-khamis-mushait",
+              "slug": "pakistan-truppen-saudi-arabien-huthis-angriff-khamis-mushait",
+              "title": "Pakistan schickt Truppen nach Saudi-Arabien – Huthis greifen erneut saudisches Gebiet an",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🪖",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T155926Z_1779417948_RC2DYOAAZ3M2_RTRMADP_3_IRAN-CRISIS-YEMEN-HOUTHIS-1796097072_450f47-1796097121.jpg?resize=1200%2C630&quality=80",
+              "kurz": "Die Atommacht stellt erstmals Soldaten unter dem neuen Verteidigungspakt mit Riad und Ankara. Gleichzeitig trifft eine Huthi-Drohne eine Tankstelle, und im Jemen sind 370’000 Menschen auf der Flucht.",
+              "summary": "Pakistans Armee hat die Entsendung von Truppen nach Saudi-Arabien bestätigt, um das Königreich gegen anhaltende Raketen- und Drohnenangriffe der vom Iran unterstützten Huthis aus Jemen zu verteidigen; Zahl, Einsatzort und Dauer nannte sie nicht. Am Montag griffen die Huthis mit einer Drohne eine Tankstelle in Khamis Mushait im Südwesten Saudi-Arabiens an; laut der saudisch geführten Koalition entstand ein begrenzter Brand ohne zivile Opfer. Seit dem Wiederaufflammen des Kriegs im Sommer wurden im Jemen über 370’000 Menschen vertrieben.",
+              "gegenstimme": "Die Huthis bezeichnen ihre Angriffe als Vergeltung für saudische Schläge gegen Tankstellen und zivile Ziele im Jemen und haben über Oman nach eigenen Angaben ein Angebot für eine umfassende Waffenruhe übermittelt; Riad und Maskat äusserten sich zunächst nicht. In Pakistan selbst wird laut Al Jazeera diskutiert, ob die Soldaten in den Krieg im Jemen hineingezogen werden könnten, obwohl der Einsatz offiziell nur defensiv ist.",
+              "sources": [
+                {
+                  "name": "DW: Pakistan confirms Saudi Arabia troop deployment under defense pact",
+                  "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629"
+                },
+                {
+                  "name": "Spiegel: Atommacht Pakistan sendet erstes Expeditionskorps nach Saudi-Arabien",
+                  "url": "https://www.spiegel.de/ausland/pakistan-sendet-erstes-expeditionskorps-nach-saudi-arabien-krieg-gegen-huthis-im-jemen-a-4702fd2f-166c-4940-ac5a-fb418eb88345"
+                },
+                {
+                  "name": "Al Jazeera: Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-polen-nawrocki-veto-lockerung-abtreibungsrecht",
+              "slug": "polen-nawrocki-veto-lockerung-abtreibungsrecht",
+              "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts per Veto",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇵🇱",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/94a0de59-d851-4de3-9e59-b1c4428778ca_w1200_r1.778_fpx44_fpy46.jpg",
+              "kurz": "Der konservative Präsident blockiert zwei Gesetze der Regierung Tusk. Damit scheitert ein zentrales Wahlversprechen der Koalition.",
+              "summary": "Polens Präsident Karol Nawrocki hat am Montag sein Veto gegen zwei vom Parlament im Oktober beschlossene Gesetze eingelegt. Sie hätten Abtreibungen bei schweren Fehlbildungen des Ungeborenen wieder erlaubt und die Beihilfe zur Abtreibung straffrei gemacht. «Ich entscheide mich immer für das Leben», sagte Nawrocki in einer Videobotschaft und berief sich auf das in Artikel 38 der Verfassung garantierte Recht auf Leben.",
+              "gegenstimme": "Regierungschef Donald Tusk und die Sejm-Spitze kritisierten das Veto scharf; für die Mitte-Regierung scheitert ein zentrales Wahlversprechen, und Polens Abtreibungsrecht bleibt eines der strengsten Europas. Nawrocki und das konservative Lager halten dagegen, der Lebensschutz sei verfassungsrechtlich geboten. Zudem fragt Nawrocki, wie es logisch sei, Abtreibung teilweise verboten zu lassen, die Beihilfe aber straffrei zu stellen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Polens Präsident blockiert Lockerung des Abtreibungsrechts",
+                  "url": "https://www.spiegel.de/ausland/polen-praesident-karol-nawrocki-blockiert-lockerung-des-abtreibungsrechts-a-009dde9c-f6e7-4ec3-bb91-d67da6946e9e"
+                },
+                {
+                  "name": "Al Jazeera: Poland’s president blocks bid to ease restrictions on abortion",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-rima-hassan-verurteilt-terror-verherrlichung-okamoto-post",
+              "slug": "rima-hassan-verurteilt-terror-verherrlichung-okamoto-post",
+              "title": "EU-Abgeordnete Rima Hassan wegen Verherrlichung von Terror zu sechs Monaten bedingt verurteilt",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://www.franceinfo.fr/pictures/k6QfwlH2yd6T28tn5Gw6r3XdIEA/0x59:1024x635/1500x843/2026/11/30/6b0d2b0602923771879449.jpg",
+              "kurz": "Die LFI-Politikerin hatte auf X den Attentäter des Massakers am Flughafen Lod 1972 zitiert. Eine Unwählbarkeit verhängte das Pariser Gericht nicht.",
+              "summary": "Ein Pariser Strafgericht hat die Europaabgeordnete Rima Hassan von La France insoumise am Montag wegen öffentlicher Verherrlichung von Terrorismus zu sechs Monaten Gefängnis bedingt verurteilt. Sie hatte im März auf X ein Zitat von Kozo Okamoto verbreitet, dem einzigen überlebenden Täter des Anschlags der Japanischen Roten Armee auf den Flughafen Lod bei Tel Aviv 1972 mit 26 Toten. Die Staatsanwaltschaft hatte zehn Monate bedingt und zwei Jahre Unwählbarkeit gefordert.",
+              "gegenstimme": "Hassans Anwalt Vincent Brengarth hält das Urteil für «klar anfechtbar»; aus seiner Sicht hat sie nur ein Zitat geteilt. Das Gericht sah darin dagegen eine öffentliche Billigung eines Massakers an Zivilisten, in dem «Widerstand» zur «Pflicht» erklärt wird. Die Anklage hatte eine härtere Strafe samt Unwählbarkeit verlangt; das Gericht blieb deutlich darunter.",
+              "sources": [
+                {
+                  "name": "franceinfo: Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+                  "url": "https://www.franceinfo.fr/faits-divers/l-eurodeputee-de-la-france-insoumise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-d-ineligibilite_8306607.html"
+                },
+                {
+                  "name": "Al Jazeera: French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism"
+                },
+                {
+                  "name": "Tribunal judiciaire de Paris: Communiqué de presse (30.11.2026)",
+                  "url": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-11/CP%202026.11.30%2010%C3%A8me%20chambre.pdf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-usa-warnen-firmen-vor-investitionsklima-china-dekrete",
+              "slug": "usa-warnen-firmen-vor-investitionsklima-china-dekrete",
+              "title": "US-Regierung warnt Firmen vor «deutlicher Verschlechterung» des Investitionsklimas in China",
+              "date": "2026-12-01",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🏭",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b095ec3-1795776195.jpg?resize=1920%2C1440",
+              "kurz": "Aussenministerium, Heimatschutz und Handelsbeauftragter verweisen auf sechs neue Dekrete aus Peking. Die Warnung kommt kurz vor einem geplanten Treffen Trump–Xi.",
+              "summary": "Das US-Aussenministerium, das Heimatschutzministerium und der Handelsbeauftragte Jamieson Greer haben am Montag eine gemeinsame Warnung an Unternehmen veröffentlicht: Das Geschäftsumfeld in China habe sich deutlich verschlechtert. Sie verweisen auf sechs Dekrete, die China seit April erlassen hat. Firmen drohten die Beschlagnahmung von Know-how und Produkten, Strafen für die Einhaltung von US-Exportgesetzen und Ausreisesperren für Mitarbeitende.",
+              "gegenstimme": "Eine Reaktion Pekings lag in den geöffneten Berichten nicht vor. Die kritisierten Dekrete richten sich laut Al Jazeera ausdrücklich gegen die Befolgung ausländischer Sanktionen – China stellt sie damit als Antwort auf US-Exportkontrollen dar, die auch Washington selbst als Druckmittel einsetzt. Zudem steht die Warnung im Kontrast zu Trumps Betonung seines guten Verhältnisses zu Xi Jinping.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: US warns of ‘significant deterioration in China’s investment climate’",
+                  "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
+                },
+                {
+                  "name": "Spiegel: Trump-Regierung warnt US-Firmen vor neuen Gefahren in China",
+                  "url": "https://www.spiegel.de/ausland/trump-regierung-warnt-us-firmen-vor-neuen-gefahren-in-china-a-db937eb9-4444-49fb-bd40-85df31685c67"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-11-30",
       "editions": {
