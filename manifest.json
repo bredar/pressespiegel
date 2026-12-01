@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:00:00+01:00",
+  "updated": "2026-12-01T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-01",
@@ -609,6 +609,374 @@
                 {
                   "name": "NBC News: North Korea’s Kim Jong Un arrives in China on his first state visit",
                   "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-01-sonko-berufung-lebenslang-bundesstrafgericht",
+              "slug": "sonko-berufung-lebenslang-bundesstrafgericht",
+              "title": "Bundesstrafgericht verschärft Urteil: Gambias Ex-Innenminister Ousman Sonko muss lebenslang in Haft",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/8f1143.jpg",
+              "kurz": "Im Berufungsprozess erhöht die Berufungskammer in Bellinzona die Strafe für Ousman Sonko von 20 Jahren auf lebenslänglich – wegen Verbrechen gegen die Menschlichkeit.",
+              "summary": "Die Berufungskammer des Bundesstrafgerichts hat den früheren gambischen Innenminister Ousman Sonko am Dienstag zu einer lebenslangen Freiheitsstrafe verurteilt; die erste Instanz hatte 2024 auf 20 Jahre entschieden. Schuldig gesprochen wurde er wegen mehrfacher Tötungen, Vergewaltigungen und Folter als Verbrechen gegen die Menschlichkeit. Zudem wird er für 15 Jahre des Landes verwiesen; das Urteil kann ans Bundesgericht weitergezogen werden.",
+              "gegenstimme": "Sonko hat jede Schuld stets bestritten und einen Freispruch verlangt. Er kann das Urteil noch ans Bundesgericht weiterziehen; bis zu einem rechtskräftigen Entscheid gilt die Unschuldsvermutung.",
+              "sources": [
+                {
+                  "name": "SRF: Bundesstrafgericht – Lebenslange Freiheitsstrafe für Ousman Sonko",
+                  "url": "https://www.srf.ch/news/schweiz/urteil-im-berufungsprozess-bundesstrafgericht-lebenslange-freiheitsstrafe-fuer-ousman-sonko"
+                },
+                {
+                  "name": "NZZ: Bundesstrafgericht verhängt lebenslängliche Freiheitsstrafe für Ousman Sonko (Meldungen Schweiz)",
+                  "url": "https://www.nzz.ch/schweiz/schweiz-die-neuesten-meldungen-ld.10054175"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-svp-fraktion-fordert-buffat-ruecktritt-nationalrat",
+              "slug": "svp-fraktion-fordert-buffat-ruecktritt-nationalrat",
+              "title": "Kehrtwende: Jetzt fordert auch die SVP-Fraktion Michaël Buffats Rücktritt aus dem Nationalrat",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/56cfcc.jpg",
+              "kurz": "Nach allen anderen Fraktionen verlangt nun auch die SVP-Fraktion, dass der wegen häuslicher Gewalt verurteilte Waadtländer sein Mandat sofort abgibt. Absetzen kann ihn niemand.",
+              "summary": "Die SVP-Bundeshausfraktion hat am Dienstag beschlossen, den wegen häuslicher Gewalt zu drei Jahren Freiheitsstrafe (davon sechs Monate unbedingt) verurteilten Nationalrat Michaël Buffat zum sofortigen Rücktritt aufzufordern. Zuvor hatten die Fraktionsspitzen von FDP, Mitte, SP, Grünen und GLP sowie die SVP Waadt dasselbe verlangt. Buffat, der am Montag aus Partei und Fraktion ausgetreten war, fehlte am Dienstag unentschuldigt im Bundeshaus.",
+              "gegenstimme": "Das Urteil ist erstinstanzlich und nicht rechtskräftig; für Buffat gilt die Unschuldsvermutung, und ob er Berufung einlegt, ist offen. Staatsrechtler Andreas Glaser verweist darauf, dass der fehlende Amtsenthebungsmechanismus bewusst gewählt ist: Strafverfahren sollen nicht als politisches Druckmittel gegen Parlamentarier eingesetzt werden können.",
+              "sources": [
+                {
+                  "name": "watson: SVP ruft verurteilten Nationalrat Buffat zum Rücktritt auf",
+                  "url": "https://www.watson.ch/schweiz/gesellschaft-politik/951344177-svp-ruft-verurteilten-nationalrat-buffat-zum-ruecktritt-auf"
+                },
+                {
+                  "name": "Zürcher Oberländer/CH Media: SVP-Bundeshausfraktion verlangt Buffats Rücktritt",
+                  "url": "https://www.bote.ch/nachrichten/schweizundwelt/svp-bundeshausfraktion-verlangt-buffats-ruecktritt-art-1735195"
+                },
+                {
+                  "name": "SRF: «Eine Verurteilung hat keine Auswirkungen auf das politische Amt»",
+                  "url": "https://www.srf.ch/news/schweiz/fall-michael-buffat-eine-verurteilung-hat-keine-auswirkungen-auf-das-politische-amt"
+                },
+                {
+                  "name": "SVP Schweiz: Stellungnahme zum Urteil gegen Nationalrat Buffat (30.11.)",
+                  "url": "https://www.svp.ch/aktuell/publikationen/medienmitteilungen/stellungnahme-zum-urteil-gegen-nationalrat-buffat/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-bernexpo-liquiditaetsengpass-darlehen-stadt-bern-reorganisation",
+              "slug": "bernexpo-liquiditaetsengpass-darlehen-stadt-bern-reorganisation",
+              "title": "Bernexpo in Geldnot: Stadt Bern stundet Mieten in Millionenhöhe, Messe baut weiter Stellen ab",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🏢",
+              "edition": "evening",
+              "kurz": "Die neue Festhalle belastet die Berner Messegesellschaft. Die Stadt wandelt offene Forderungen in ein Darlehen um – bis zu gut einer Million Franken.",
+              "summary": "Der Berner Gemeinderat hat offene Mietzinse und Gebühren der Bernexpo AG aus dem Jahr 2026 von 356’792 Franken in ein Darlehen umgewandelt und beantragt dem Stadtrat, es für 2027 und 2028 auf insgesamt 1’036’792 Franken aufzustocken. Es fliesst kein Geld, es werden nur Forderungen gestundet; der Zins beträgt 2 Prozent, die Rückzahlung beginnt 2029. Parallel dazu reorganisiert sich Bernexpo unter dem neuen Chef Roger Schnegg und baut weitere Stellen ab.",
+              "gegenstimme": "Die Stadt begründet die Hilfe mit der Bedeutung der Bernexpo als Arbeitgeberin und Messestandort; laut Verwaltungsratspräsident Pascal Jenny schafft die Restrukturierung die Voraussetzung für eine Rückkehr zu den Stärken. Kritisch zu fragen bleibt, warum ein mit 30 Millionen Franken Steuergeld mitfinanziertes Projekt schon nach anderthalb Jahren zusätzliche Hilfe braucht – der Stadtrat muss der Aufstockung noch zustimmen.",
+              "sources": [
+                {
+                  "name": "Stadt Bern (via Nau.ch): BERNEXPO erhält Überbrückungsdarlehen von der Stadt",
+                  "url": "https://www.nau.ch/ort/bern/bern-bernexpo-erhalt-uberbruckungsdarlehen-von-der-stadt-67209342"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Messe- und Eventveranstalterin Bernexpo packt Reorganisation an",
+                  "url": "https://www.swissinfo.ch/ger/messe-und-eventveranstalterin-bernexpo-packt-reorganisation-an/92468962"
+                },
+                {
+                  "name": "Berner Zeitung: Krisenmanagerin soll Bernexpo wieder auf Kurs bringen",
+                  "url": "https://www.bernerzeitung.ch/bernexpo-krisenmanagerin-wucher-fuehrt-die-neue-festhalle-943371304002"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-eth-sitzstreik-zehn-verurteilt-hausfriedensbruch",
+              "slug": "eth-sitzstreik-zehn-verurteilt-hausfriedensbruch",
+              "title": "Pro-Palästina-Sitzstreik an der ETH: Bezirksgericht Zürich verurteilt zehn Personen wegen Hausfriedensbruchs",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🎓",
+              "edition": "evening",
+              "image": "https://media.20min.ch/6/image/2024/05/31/0e13e523-3ea9-488c-a810-efff1a4bc211.jpeg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1170%2C1129&s=2ba386b35fee40abf85f292b16476c0d",
+              "kurz": "Sie blieben im Mai 2024 trotz Aufforderung in der ETH-Haupthalle und wurden weggetragen. Nun gab es bedingte Geldstrafen – die Verurteilten ziehen weiter.",
+              "summary": "Das Bezirksgericht Zürich hat am Dienstag zehn Teilnehmende eines propalästinensischen Sitzstreiks vom 7. Mai 2024 in der ETH-Haupthalle wegen Hausfriedensbruchs zu bedingten Geldstrafen verurteilt. Sie hatten das Gebäude trotz Aufforderung der Schulleitung nicht verlassen und mussten von der Polizei weggetragen werden. Die Beschuldigten ziehen das Urteil ans Obergericht weiter.",
+              "gegenstimme": "Die Gruppe «Students Against Genocide» akzeptiert das Urteil nicht: Das Gericht habe nur das Hausrecht der ETH ins Zentrum gestellt und sei auf ihre Anliegen nicht eingegangen. Sie wirft der Hochschule vor, «dem Genozid» an den Palästinensern Beihilfe zu leisten – eine politische Wertung, die das Gericht nicht zu beurteilen hatte.",
+              "sources": [
+                {
+                  "name": "20 Minuten: ETH-Sitzstreik – 10 Personen wegen Hausfriedensbruchs verurteilt",
+                  "url": "https://www.20min.ch/story/eth-sitzstreik-zehn-personen-wegen-hausfriedensbruchs-verurteilt-103676907"
+                },
+                {
+                  "name": "Tsüri.ch: Pro-Palästina-Protest an ETH – Zürcher Bezirksgericht spricht Angeklagte schuldig",
+                  "url": "https://tsri.ch/a/protest-an-eth-zuercher-bezirksgericht-spricht-angeklagte-schuldig"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-tamedia-ceo-peppel-schulz-tritt-zurueck",
+              "slug": "tamedia-ceo-peppel-schulz-tritt-zurueck",
+              "title": "Tamedia-Chefin Jessica Peppel-Schulz tritt per Ende Jahr zurück",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "📰",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2024/08/23/1b3eae90-2ecc-470e-bc41-48780bd1dd0b.jpeg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=7000,3937,x0,y188&wmark=nzz",
+              "kurz": "Nach gut drei Jahren verlässt die CEO den grössten Schweizer Zeitungsverlag. Eine Nachfolge gibt es noch nicht, vorerst führt die Geschäftsleitung.",
+              "summary": "Jessica Peppel-Schulz gibt ihr Amt als CEO von Tamedia per Ende 2026 ab, wie das Medienunternehmen am Dienstag mitteilte. Bis eine Nachfolge gefunden ist, übernimmt die Geschäftsleitung gemeinsam die operative Verantwortung und berichtet direkt an Verleger und Verwaltungsratspräsident Pietro Supino. Peppel-Schulz nennt die «epochalen Veränderungen» der Branche und persönliche Gründe.",
+              "gegenstimme": "Supino würdigt, sie habe wichtige Grundlagen für die Zukunft gelegt: Investitionen in neue Technologien, neue Produktionsstrukturen und eine digitale Vermarktungsplattform. Ihre Amtszeit war aber auch von Stellenabbau geprägt, zuletzt im Oktober mit 34 Vollzeitstellen bei den Medientiteln; ob der Abgang damit zusammenhängt, sagt das Unternehmen nicht.",
+              "sources": [
+                {
+                  "name": "NZZ: Tamedia-CEO Jessica Peppel-Schulz tritt zurück",
+                  "url": "https://www.nzz.ch/wirtschaft/tamedia-ceo-jessica-peppel-schulz-tritt-zurueck-ld.10080049"
+                },
+                {
+                  "name": "blue News: Tamedia-CEO Jessica Peppel-Schulz geht",
+                  "url": "https://www.bluewin.ch/de/news/schweiz/tamedia-ceo-jessica-peppel-schulz-geht-li.3694656"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-lagarde-soll-wef-praesidentin-werden-regelaenderung",
+              "slug": "lagarde-soll-wef-praesidentin-werden-regelaenderung",
+              "title": "Christine Lagarde soll Präsidentin des WEF werden – dafür wird eine Amtszeitregel gelockert",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🌐",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/30/b76baf30-0ea8-4fdf-82f8-841e48ed8184.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=8256,4644,x0,y430&wmark=nzz",
+              "kurz": "Die abtretende EZB-Präsidentin ist laut Bloomberg und Reuters einzige Kandidatin für die Spitze des Genfer Weltwirtschaftsforums. Der Stiftungsrat dürfte am Freitag entscheiden.",
+              "summary": "Christine Lagarde soll laut Bloomberg und Reuters noch diese Woche zur Präsidentin des Weltwirtschaftsforums (WEF) mit Sitz in Genf gewählt werden; der Stiftungsrat dürfte am Freitag abstimmen. Weil Lagarde dem Gremium schon seit 2008 angehört, muss das WEF dafür seine Amtszeitbeschränkung lockern. Das WEF äussert sich nicht zu vertraulichen Vorgängen, kündigt aber eine Vollversammlung des Stiftungsrats vor Jahresende an.",
+              "gegenstimme": "Offiziell ist nichts: Das WEF bestätigt die Kandidatur nicht. Kritisch ist die Regeländerung eigens für eine Person, die das Forum seit 18 Jahren mitprägt. Zudem wird Lagarde schon als designierte WEF-Chefin in Davos auftreten können, während sie formell noch die EZB führt – ein möglicher Rollenkonflikt, den die Berichte nicht thematisieren.",
+              "sources": [
+                {
+                  "name": "NZZ/Reuters: Christine Lagarde soll nach einer Regeländerung die Leitung des WEF übernehmen",
+                  "url": "https://www.nzz.ch/wirtschaft/christine-lagarde-soll-nach-regelaenderung-die-leitung-des-wef-uebernehmen-ld.10079558"
+                },
+                {
+                  "name": "Spiegel: Christine Lagarde soll Präsidentin des Weltwirtschaftsforums werden",
+                  "url": "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-westjordanland-angriffe-kirchen-taybeh-aboud-kloster-faran",
+              "slug": "westjordanland-angriffe-kirchen-taybeh-aboud-kloster-faran",
+              "title": "Westjordanland: Extremisten greifen zwei Kirchen und ein Kloster an – «Religionskrieg» an die Wand gesprüht",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "international",
+              "icon": "✝️",
+              "edition": "evening",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+              "kurz": "In Taybeh, dem einzigen ganz christlichen Dorf im Westjordanland, brannte die Kirche. US-Botschafter Huckabee spricht von «israelischen Terroristen».",
+              "summary": "In der Nacht auf Dienstag haben Unbekannte im Westjordanland zwei katholische Kirchen und ein orthodoxes Kloster angegriffen. In Taybeh legten sie mit brennenden Reifen Feuer in der griechisch-katholischen Kirche und sprühten auf Hebräisch «Religionskrieg» an die Wand; in Aboud versuchten sie die lateinische Pfarrkirche anzuzünden und setzten das Auto des Pfarrers in Brand, im Kloster Faran beschmierten sie Ikonen. Verletzt wurde niemand.",
+              "gegenstimme": "Wer die Täter sind, ist offiziell nicht geklärt; die Dorfbewohner machen extremistische Siedler verantwortlich, Israels Sicherheitskräfte ermitteln. Israels Führung verurteilte die Taten deutlich: Netanyahu und Eisenkot ebenso wie Aussenminister Gideon Saar, der eine Million Schekel für den Wiederaufbau der Kirche in Taybeh zusagte und Festnahmen ankündigte.",
+              "sources": [
+                {
+                  "name": "BBC: Israeli extremists set fire to West Bank churches as US envoy condemns «disgusting acts»",
+                  "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+                },
+                {
+                  "name": "Fox News: West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests",
+                  "url": "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists"
+                },
+                {
+                  "name": "NZZ: Anarchie im Westjordanland – Siedler attackieren zwei Kirchen und ein Kloster",
+                  "url": "https://www.nzz.ch/international/anarchie-im-westjordanland-siedler-attackieren-zwei-kirchen-und-ein-kloster-ld.10079599"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-trier-jordanier-kuendigte-selbstmordattentat-an-u-haft",
+              "slug": "trier-jordanier-kuendigte-selbstmordattentat-an-u-haft",
+              "title": "Trier: Festgenommener 22-jähriger Jordanier kündigte Selbstmordattentat an – Untersuchungshaft",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚨",
+              "edition": "evening",
+              "image": "https://cdn.prod.www.spiegel.de/images/308388b4-c9de-4b03-8963-636028ac74cf_w1200_r1.778_fpx30.25_fpy45.jpg",
+              "kurz": "Nach der Schliessung des Trierer Weihnachtsmarkts ist klar: Ein Austauschstudent soll auf Instagram einen Selbstmordanschlag angekündigt haben. Er sitzt in U-Haft.",
+              "summary": "Gegen den am Montag in Trier festgenommenen 22-Jährigen wird wegen des Verdachts des Androhens einer terroristischen Gewalttat ermittelt, wie die Generalstaatsanwaltschaft Koblenz mitteilte. Der Jordanier soll auf einem öffentlichen Instagram-Profil ein Selbstmordattentat angekündigt und sich von seiner Mutter verabschiedet haben; Waffen trug er bei der Festnahme nicht. Ein Haftrichter ordnete am Dienstag Untersuchungshaft an.",
+              "gegenstimme": "Laut Ermittlern gibt es keine Hinweise auf eine islamistische Radikalisierung; das Landeskriminalamt beschreibt den Mann als psychisch instabil. Die Polizei hält sich zum Motiv bedeckt, und ob es konkrete Anschlagspläne gab, wird noch geprüft.",
+              "sources": [
+                {
+                  "name": "Spiegel: Tatverdächtiger von Trier kündigte Selbstmordattentat an",
+                  "url": "https://www.spiegel.de/panorama/justiz/trier-tatverdaechtiger-kuendigte-selbstmordattentat-an-a-480695dc-3b1f-4c4c-9caa-6c008aee27fa"
+                },
+                {
+                  "name": "SRF: Polizei nimmt 22-jährigen Austauschstudent nach Bedrohung fest",
+                  "url": "https://www.srf.ch/news/international/entwarnung-in-trier-polizei-nimmt-22-jaehrigen-austauschstudent-nach-bedrohung-fest"
+                },
+                {
+                  "name": "WELT: Terrorermittlungen in Trier – 22-jähriger Jordanier kündigte Selbstmordattentat an",
+                  "url": "https://www.welt.de/politik/deutschland/video6b0ed0b5dc1375407706caff/weihnachtsmarkt-geschlossen-terrorermittlungen-in-trier-22-jaehriger-jordanier-kuendigte-selbstmordattentat-an.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-nvidia-huang-kongress-alice-huang-keine-geheimnisse",
+              "slug": "nvidia-huang-kongress-alice-huang-keine-geheimnisse",
+              "title": "Nvidia-Chef Huang vor dem US-Kongress: «Ich habe schwere Fehler gemacht» – aber keine Geheimnisse verraten",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "evening",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
+              "kurz": "In einer nicht öffentlichen Anhörung bestreitet Jensen Huang, seiner mutmasslich für China spionierenden Ex-Geliebten vertrauliche Informationen gegeben zu haben.",
+              "summary": "Nvidia-Chef Jensen Huang hat sich am Dienstag in einer nicht öffentlichen Anhörung zweier Ausschüsse des US-Repräsentantenhauses den Fragen zu seiner Affäre mit Alice Huang gestellt, einer früheren Managerin des Nvidia-Kunden Megaspeed, die mit dem chinesischen Geheimdienst zusammengearbeitet haben soll. In seiner vorab veröffentlichten Erklärung sagt er, er glaube nicht, ihr je sensible Informationen gegeben zu haben, und habe sie nicht für eine Spionin gehalten. Er räumt «schwere Fehler» im Privatleben ein.",
+              "gegenstimme": "Die Abgeordneten wollen wissen, ob Nvidias Hochleistungschips über Megaspeed in Singapur nach China gelangt sind; Huang sagt, das sei nach seinem «besten Wissen» nicht der Fall. Politisch heikel ist die Sache für Präsident Trump, der sich persönlich für Huangs Rückkehr an die Firmenspitze eingesetzt hatte – Kritiker fragen, ob dabei Sicherheitsbedenken übergangen wurden.",
+              "sources": [
+                {
+                  "name": "BBC: Jensen Huang tells US Congress he doesn’t believe he gave sensitive information to alleged China spy",
+                  "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+                },
+                {
+                  "name": "The Verge: Read Jensen Huang’s opening remarks to Congress",
+                  "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+                },
+                {
+                  "name": "WELT: «Ich hatte nicht den Eindruck, dass sie eine Spionin war»",
+                  "url": "https://www.welt.de/politik/ausland/article6b0edbe6741a4ef94785ad39/nvidia-chef-jensen-huang-ich-hatte-nicht-den-eindruck-dass-sie-eine-spionin-war.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-nvidia-spacex-kyber-galaxy-ki-rechenzentren-all",
+              "slug": "nvidia-spacex-kyber-galaxy-ki-rechenzentren-all",
+              "title": "Nvidia und SpaceX entwickeln KI-Server für Rechenzentren im Erdorbit – Start ab 2027 geplant",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/6/1/4/shutterstock_360478484-c33ebae461af6297.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Das System «Kyber Galaxy» soll auf solarbetriebenen Satelliten KI-Anfragen von der Erde bearbeiten. Astronomen warnen vor den Folgen für den Nachthimmel.",
+              "summary": "Nvidia hat an seiner Konferenz GTC in Washington mit «Kyber Galaxy» ein gemeinsam mit SpaceX entwickeltes KI-Serversystem für Satelliten vorgestellt. Es verbindet wie die Erdversion 72 Rubin-Grafikprozessoren und 36 Vera-Prozessoren, soll aber bei gleicher Rechenleistung nur ein Drittel so gross sein. Das erste System soll laut den Firmen nächstes Jahr ins All starten.",
+              "gegenstimme": "Die American Astronomical Society kritisiert, dass die stark reflektierenden Starmind-Satelliten den Nachthimmel und die astronomische Forschung beeinträchtigen könnten; zudem wächst die Sorge vor einem überfüllten Erdorbit. Ob Rechenzentren im All wirtschaftlich und technisch mit solchen auf der Erde mithalten können, ist bisher nicht erwiesen.",
+              "sources": [
+                {
+                  "name": "heise: Nvidia und SpaceX planen Hardware für KI-Rechenzentren im All",
+                  "url": "https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html"
+                },
+                {
+                  "name": "The Verge: Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+                  "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-ford-beendet-autoproduktion-koeln-2028-2300-jobs",
+              "slug": "ford-beendet-autoproduktion-koeln-2028-2300-jobs",
+              "title": "Ford beendet nach fast 100 Jahren die Autoproduktion in Deutschland – 2300 Stellen in Köln betroffen",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🏭",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/7e7e16e7-9ec4-495d-8d6d-65a695c643c2/AAABojHDmf8/AAABnSSvrFg/16x9-big/ford-werk-koeln-112.jpg?width=1280",
+              "kurz": "Das für Elektroautos umgebaute Werk in Köln-Niehl ist nur zu 22 Prozent ausgelastet. Ford nennt hohe Kosten in Deutschland und chinesische Konkurrenz.",
+              "summary": "Ford stellt die Fahrzeugproduktion in seinem Kölner Werk Mitte 2028 ein; rund 2300 Arbeitsplätze fallen weg. Verwaltung, Ersatzteilproduktion und Entwicklung bleiben in Köln. Ford begründet den Schritt mit anhaltenden Verlusten in Europa, hohen Arbeits-, Energie- und Materialkosten sowie Regulierungskosten in Deutschland und mit staatlich unterstützter chinesischer Konkurrenz.",
+              "gegenstimme": "NRW-Ministerpräsident Hendrik Wüst (CDU) spricht von einem «erneuten Schlag» für die Beschäftigten und verlangt, dass Ford auf betriebsbedingte Kündigungen verzichtet. Ford verweist darauf, mit den Arbeitnehmervertretern einen Sozialplan mit Abfindungsangeboten umzusetzen und 45 Millionen Euro in den Standort zu investieren.",
+              "sources": [
+                {
+                  "name": "tagesschau: US-Hersteller Ford beendet 2028 Autoproduktion in Köln",
+                  "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+                },
+                {
+                  "name": "BBC: Ford to end car production in Germany after more than 100 years",
+                  "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko"
+                },
+                {
+                  "name": "WELT: Wüst verlangt von Ford Verzicht auf betriebsbedingte Kündigungen",
+                  "url": "https://www.welt.de/wirtschaft/article6b0ee2a839eb86163fa31e0e/ford-in-koeln-wuest-verlangt-stellenabbau-ohne-betriebsbedingte-kuendigungen.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-israel-eisenkot-koalitionsvertrag-bennett-noch-keine-mehrheit",
+              "slug": "israel-eisenkot-koalitionsvertrag-bennett-noch-keine-mehrheit",
+              "title": "Israel: Eisenkot schliesst Koalitionsvertrag mit Bennett – für eine Mehrheit fehlen weiter Sitze",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🇮🇱",
+              "edition": "evening",
+              "image": "https://cdn.prod.www.spiegel.de/images/dd4528a2-e27a-4b29-a1b5-9a068bff7908_w1200_r1.778_fpx33.34_fpy50.jpg",
+              "kurz": "Der frühere Armeechef will «rasch» eine Regierung vorstellen. Ohne Netanyahus Lager oder die arabischen Parteien reicht es rechnerisch aber nicht.",
+              "summary": "Gadi Eisenkots Partei Yashar hat am Dienstag eine Koalitionsvereinbarung mit B’Yachad, der Mitte-rechts-Partei von Ex-Premier Naftali Bennett, geschlossen; Bennetts Partei bestätigte dies. Damit hat Eisenkot Verträge mit mehreren Parteien seines Blocks, darunter Israel Beitenu und die linken Demokraten, erreicht aber noch nicht die nötigen 61 der 120 Knesset-Sitze. Er wolle der Knesset «rasch» eine Regierung vorlegen und die Koalition danach erweitern.",
+              "gegenstimme": "Netanyahu kämpft um den Machterhalt; sein Lager ist mit 53 Sitzen weiterhin das grösste, Eisenkot und Netanyahu konnten sich am Sonntag nicht auf eine Einheitsregierung einigen. Eine Regierung ohne Mehrheit oder mit Unterstützung arabischer Parteien wäre für Teile beider Lager ein Tabu – genau daran hängt Eisenkots Rechnung.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+                },
+                {
+                  "name": "Spiegel: Eisenkot kommt Regierungsbildung mit weiterem Bündnis näher",
+                  "url": "https://www.spiegel.de/politik/israel-gadi-eisenkot-kommt-mit-bennetts-partei-der-regierungsbildung-naeher-a-2a2a1094-6ae5-4a44-866d-b819fffd1d46"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-egmr-verurteilt-russland-verschleppte-kinder-krim",
+              "slug": "egmr-verurteilt-russland-verschleppte-kinder-krim",
+              "title": "Menschenrechtsgerichtshof verurteilt Russland wegen verschwundener ukrainischer Kinder von der Krim",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/83cad9e8-b93e-4499-a8ed-de9343a4b52d/AAABojIbvT8/AAABnSSvrFg/16x9-big/egmr-122.jpg?width=1280",
+              "kurz": "Zehn Waisenkinder wurden nach der Annexion 2014 zu Russen erklärt und zur Adoption freigegeben. Von ihnen fehlt seither jede Spur.",
+              "summary": "Der Europäische Gerichtshof für Menschenrechte (EGMR) in Strassburg hat Russland einstimmig wegen Verletzung des Rechts auf Freiheit und auf Familienleben verurteilt. Russland habe zehn ukrainischen Kleinkindern von der Krim nach der Annexion 2014 die russische Staatsbürgerschaft aufgezwungen, sie zur Adoption freigegeben und mindestens vier nach Russland gebracht; Informationen über ihren Verbleib halte es bewusst zurück. Russland muss jedem Kläger 20’000 Euro zahlen.",
+              "gegenstimme": "Russland bestreitet seit Jahren, ukrainische Kinder zu verschleppen, und spricht von Schutz und Evakuierung; Moskau ist seit 2022 nicht mehr Mitglied des Europarats und anerkennt EGMR-Urteile nicht. Die Durchsetzung ist deshalb praktisch ausgeschlossen. Das Urteil betrifft nur zehn Einzelfälle, nicht die Gesamtzahl der Betroffenen.",
+              "sources": [
+                {
+                  "name": "tagesschau: Russland entzog ukrainischen Kindern Freiheit und Identität",
+                  "url": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html"
+                },
+                {
+                  "name": "Spiegel: Russland wegen Verschwindens von Kindern nach Krim-Annexion verurteilt",
+                  "url": "https://www.spiegel.de/ausland/krim-annexion-gerichtshof-fuer-menschenrechte-verurteilt-russland-wegen-verschwinden-von-kindern-a-08e30bd7-8967-4cba-a87e-b67d85217f0e"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-mauretanien-migrantenboot-gekentert-ueber-100-tote",
+              "slug": "mauretanien-migrantenboot-gekentert-ueber-100-tote",
+              "title": "Über 100 Tote: Migrantenboot aus Senegal kentert auf dem Weg zu den Kanaren vor Mauretanien",
+              "date": "2026-12-01",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚢",
+              "edition": "evening",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b0ecdc6a664-1796132294.jpg?resize=1920%2C1440",
+              "kurz": "Rund 300 Menschen waren an Bord. Die Atlantikroute nach Spanien boomt: Im November kamen so viele Migranten auf die Kanaren wie seit Langem nicht.",
+              "summary": "Vor der Küste Mauretaniens sind beim Kentern eines Bootes mit rund 300 Menschen an Bord mehr als 100 Migranten ums Leben gekommen. Das Holzboot war im senegalesischen Fischerort Bargny bei Dakar Richtung Spanien gestartet und lief bei Nouadhibou auf Grund, wie Bargnys Bürgermeister Djibril Faye sagte. Es ist das jüngste einer Serie tödlicher Unglücke auf der Atlantikroute.",
+              "gegenstimme": "Senegals Präsident Bassirou Diomaye Faye hat Schleppern ein hartes Durchgreifen angekündigt; Befürworter strengerer Grenzpolitik sehen in den steigenden Ankunftszahlen einen Anreiz für die gefährliche Überfahrt. Hilfsorganisationen und SRF verweisen dagegen auf Wirtschaftskrise, Jugendarbeitslosigkeit, leergefischte Gewässer und fehlende legale Wege nach Europa als Ursachen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: More than 100 killed after boat carrying migrants capsizes off Mauritania",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
+                },
+                {
+                  "name": "SRF: Zahlreiche Geflüchtete sterben bei Bootsunglück vor Mauretanien",
+                  "url": "https://www.srf.ch/news/international/migration-aus-dem-senegal-zahlreiche-gefluechtete-sterben-bei-bootsunglueck-vor-mauretanien"
                 }
               ]
             }
