@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:00:00+01:00",
+  "updated": "2026-12-01T12:00:00+01:00",
   "days": [
     {
       "date": "2026-12-01",
@@ -348,6 +348,267 @@
                 {
                   "name": "Spiegel: Trump-Regierung warnt US-Firmen vor neuen Gefahren in China",
                   "url": "https://www.spiegel.de/ausland/trump-regierung-warnt-us-firmen-vor-neuen-gefahren-in-china-a-db937eb9-4444-49fb-bd40-85df31685c67"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-01-nationalrat-mwst-0-2-prozent-sicherheitsfonds-armee",
+              "slug": "nationalrat-mwst-0-2-prozent-sicherheitsfonds-armee",
+              "title": "Auch der Nationalrat will die Mehrwertsteuer für die Armee um 0,2 Prozentpunkte erhöhen",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🛡️",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/27/d0533e64-ce63-4a94-9b3d-0c9f1aacebbd.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=7673,4316,x0,y399&wmark=nzz",
+              "kurz": "Für einen 24-Milliarden-Fonds für Sicherheit und Verteidigung folgt der Nationalrat dem Ständerat. Das letzte Wort hätte das Stimmvolk.",
+              "summary": "Der Nationalrat hat am Dienstag entschieden, einen Fonds für Sicherheit und Verteidigung über 24 Milliarden Franken zu schaffen, der sich verschulden darf und unter anderem aus einer um 0,2 Prozentpunkte höheren Mehrwertsteuer gespeist wird. Wie der Ständerat lehnte er die vom Bundesrat vorgeschlagenen 0,5 Prozentpunkte ab. Durchgesetzt hat sich eine knappe Mehrheit aus SP, Grünen, Mitte und GLP.",
+              "gegenstimme": "Die Mehrheit der Sicherheitspolitischen Kommission (SIK-N) sowie FDP und SVP unterlagen: Sie wollten die Rüstungsausgaben ohne neue Einnahmen finanzieren, über Mittelverschiebungen und Einsparungen im Bundeshaushalt. Von links kommt grundsätzliche Kritik: Die SP stösst sich laut NZZ in der Budgetdebatte an den zusätzlichen Geldern für die Armee.",
+              "sources": [
+                {
+                  "name": "NZZ: Die Armee soll 24 Milliarden zusätzlich erhalten – auch über die Mehrwertsteuer",
+                  "url": "https://www.nzz.ch/schweiz/die-armee-soll-24-milliarden-zusaetzlich-erhalten-auch-ueber-die-mehrwertsteuer-ld.10079428"
+                },
+                {
+                  "name": "cash/AWP: Nationalrat will für Rüstung Mehrwertsteuer um 0,2 Prozentpunkte erhöhen",
+                  "url": "https://www.cash.ch/news/top-news/nationalrat-will-fur-rustung-mehrwertsteuer-um-02-prozentpunkte-erhohen-989428"
+                },
+                {
+                  "name": "NZZ: Briefing am Dienstagmorgen (Budgetdebatte)",
+                  "url": "https://www.nzz.ch/briefing/briefing-am-dienstagmorgen-ld.10079358"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-status-s-staenderat-kantonswechsel-arbeitsvermittlung",
+              "slug": "status-s-staenderat-kantonswechsel-arbeitsvermittlung",
+              "title": "Status S: Auch der Ständerat erleichtert den Zugang zum Arbeitsmarkt – mit Pflicht zur Stellensuche",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "💼",
+              "edition": "midday",
+              "image": "https://c.nau.ch/i/RPr6wL/1360/680/schutzstatus-s.jpg",
+              "kurz": "Erwerbstätige mit Schutzstatus S sollen den Kanton wechseln dürfen, Arbeitslose müssen sich bei der öffentlichen Arbeitsvermittlung anmelden.",
+              "summary": "Der Ständerat hat am Dienstag mit 42 zu 1 Stimmen eine Vorlage des Bundesrates angenommen, die Personen mit Schutzstatus S, meist Geflüchtete aus der Ukraine, rascher in den Arbeitsmarkt bringen soll. Wer seit mindestens zwölf Monaten arbeitet und keine Sozialhilfe bezieht, erhält Anspruch auf einen Kantonswechsel, wenn der Verbleib im Wohnkanton wegen Arbeitsweg oder Arbeitszeiten nicht zumutbar ist. Arbeitslose mit Status S müssen sich neu bei der öffentlichen Arbeitsvermittlung anmelden.",
+              "gegenstimme": "Pirmin Schwander (SVP/SZ) bekämpfte die Vorlage: Er sieht keinen Mehrwert für die Wirtschaft und befürchtet bei der Zulassung von in der Schweiz Ausgebildeten einen Ansturm auf Bildungseinrichtungen mit hohem Missbrauchspotenzial. Kommissionssprecher Andrea Caroni (FDP/AR) hielt dagegen, das Kontingent bleibe bestehen und werde meist nicht ausgeschöpft; das SEM rechnet mit einem Anstieg der Gesuche im zweistelligen Bereich pro Jahr.",
+              "sources": [
+                {
+                  "name": "nau.ch/Keystone-SDA: Parlament gewährt Personen mit Status S leichteren Jobmarkt-Zugang",
+                  "url": "https://www.nau.ch/politik/bundeshaus/parlament-gewahrt-personen-mit-status-s-leichteren-jobmarkt-zugang-67209266"
+                },
+                {
+                  "name": "Swissinfo/Keystone-ATS: Les statuts S pourront changer de canton pour travailler",
+                  "url": "https://www.swissinfo.ch/fre/les-statuts-s-pourront-changer-de-canton-pour-travailler/92466175"
+                },
+                {
+                  "name": "Parlament.ch: Mitteilung SPK-S vom 6.11.2026 zur Vorlage 26.045",
+                  "url": "https://www.parlament.ch/press-releases/Pages/mm-spk-s-2026-11-06.aspx?lang=1031"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-schweigepflicht-gefaelligkeitszeugnisse-staenderat-22-21",
+              "slug": "schweigepflicht-gefaelligkeitszeugnisse-staenderat-22-21",
+              "title": "Gegen Gefälligkeitszeugnisse: Parlament will die ärztliche Schweigepflicht lockern",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🩺",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/e766128f4325c0e01cde2ec5e673995fd18dfb0d-92467295.jpg?ver=f44a822b&fit=1200,900",
+              "kurz": "Mit 22 zu 21 Stimmen überweist der Ständerat knapp eine Motion: Ärzte sollen Arbeitgebern konkrete Einschränkungen nennen müssen, aber keine Diagnosen.",
+              "summary": "Nach dem Nationalrat hat am Dienstag auch der Ständerat mit 22 zu 21 Stimmen bei einer Enthaltung eine Motion der Gesundheitskommission des Nationalrats (SGK-N) angenommen. Behandelnde Ärztinnen und Ärzte sollen auf Anfrage von Arbeitgebern und Sozialhilfebehörden Angaben zu konkreten gesundheitlichen Einschränkungen machen und dazu, welche Tätigkeiten jemand ausüben kann. Diagnosen und Krankengeschichten bleiben geschützt.",
+              "gegenstimme": "Bundesrat und zahlreiche Ratsmitglieder lehnten die Motion ab. «Die Schwächung des Arztgeheimnisses gefährdet die Patientensicherheit», sagte Flavia Wasserfallen (SP/BE); Arbeitgeber könnten schon heute ein Attest bei einem Vertrauensarzt verlangen. Erich Ettlin (Mitte/OW) warnte, man dürfe die Hausärzte nicht wegen «einiger schwarzer Schafe» mit viel mehr Aufwand belasten. Der Bundesrat hält das geltende Recht für ausreichend.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Parlament will ärztliche Schweigepflicht lockern",
+                  "url": "https://www.swissinfo.ch/ger/parlament-will-%C3%A4rztliche-schweigepflicht-lockern/92467308"
+                },
+                {
+                  "name": "Blick: Assouplir le secret médical pour mieux lutter contre les certificats de complaisance",
+                  "url": "https://www.blick.ch/fr/suisse/sante-a-la-chasse-aux-certificats-medicaux-douteux/sn0zhqy"
+                },
+                {
+                  "name": "laRegione: Anche il Consiglio degli Stati approva una mozione contro i certificati medici compiacenti",
+                  "url": "https://www.laregione.ch/svizzera/svizzera/1966168/lavoro-medici-mozione-segreto-certificati-consiglio-stati"
+                },
+                {
+                  "name": "Watson: Parlament will ärztliche Schweigepflicht lockern",
+                  "url": "https://www.watson.ch/schweiz/gesundheit/131751467-schweiz-parlament-will-aerztliche-schweigepflicht-lockern"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-junkfood-werbung-kinder-selbstregulierung-2027",
+              "slug": "junkfood-werbung-kinder-selbstregulierung-2027",
+              "title": "Lebensmittelbranche verzichtet ab 2027 freiwillig auf gezielte Junkfood-Werbung für Kinder",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🍫",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/898b8070619e10a2285b7f6183a19ace2791568d-92467615.jpg?ver=29ae8edd&fit=1200,900",
+              "kurz": "Über 30 Firmen unterzeichnen eine Selbstregulierung unter Aufsicht des BLV. Haribo, Trolli, Camille Bloch und Maestrani machen nicht mit.",
+              "summary": "Lebensmittelindustrie und Detailhandel verpflichten sich ab 1. Januar 2027 freiwillig, Werbung für zu süsse, salzige, fettige und kalorienreiche Produkte nicht mehr gezielt an Kinder unter 13 Jahren zu richten. Untersagt sind etwa Werbung auf Websites, Gaming-Plattformen und sozialen Netzwerken mit mindestens 30 Prozent Publikum unter 13, TV-Spots im Umfeld von Kindersendungen und Plakate in Schulnähe. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) hat die Vereinbarung am Dienstag publiziert.",
+              "gegenstimme": "Nicht die ganze Branche zieht mit: Auf der Unterzeichnerliste fehlen laut Keystone-SDA namhafte Süsswarenhersteller wie Haribo und Trolli sowie die Schweizer Produzenten Camille Bloch und Maestrani; einzelne Firmen hatten vergeblich Ausnahmen für das Weihnachts- und Ostergeschäft verlangt. Offen bleibt, wie viel eine freiwillige Lösung ohne Bussen bewirkt, wenn bekannte Hersteller abseitsstehen. Umgekehrt betont das BLV, Lebensmittelwerbung werde nicht verboten.",
+              "sources": [
+                {
+                  "name": "BLV: Lebensmittelindustrie reduziert Kinderwerbung für ungesunde Produkte",
+                  "url": "https://www.blv.admin.ch/de/lebensmittelindustrie-reduziert-kinderwerbung-fuer-ungesunde-produkte"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Schluss mit TV-Spots und Plakaten für Junkfood an Kinder",
+                  "url": "https://www.swissinfo.ch/ger/schluss-mit-tv-spots-und-plakaten-f%C3%BCr-junkfood-an-kinder/92467628"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-bern-grosser-rat-steuersenkung-0-45-steuerzehntel",
+              "slug": "bern-grosser-rat-steuersenkung-0-45-steuerzehntel",
+              "title": "Kanton Bern senkt 2027 die Steuern: Grosser Rat folgt der Regierung mit 98 zu 55 Stimmen",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "💰",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/dd5590bce333d3564d530579db582ba46f960d7e-92466799.jpg?ver=3cfd413a&fit=1200,900",
+              "kurz": "Die Steueranlage für natürliche Personen sinkt um 0,45 Steuerzehntel. Die Ratslinke wollte die Senkung verschieben.",
+              "summary": "Der Berner Grosse Rat hat am Dienstag mit 98 zu 55 Stimmen beschlossen, die Steueranlage für natürliche Personen 2027 um 0,45 Steuerzehntel zu senken, und sich damit hinter den Regierungsrat gestellt. Die Ratslinke unterlag mit dem Antrag, die Senkung zu verschieben und den Budgetsaldo 2027 um 80 Millionen Franken zu verbessern. Auch die Pläne für weitere Senkungen 2028 bis 2030 blieben unangetastet.",
+              "gegenstimme": "Die Ratslinke wollte die Senkung mindestens verschieben und die geplanten weiteren Steuersenkungen für natürliche und juristische Personen 2028 bis 2030 fallen lassen oder hinauszögern; ihr Antrag hätte den Budgetsaldo 2027 um 80 Millionen Franken verbessert. Die Mehrheit hält dagegen, Bern dürfe steuerlich den Anschluss an andere Kantone nicht verlieren.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Berns Grosser Rat stärkt Regierung bei Steuersenkungen den Rücken",
+                  "url": "https://www.swissinfo.ch/ger/berns-grosser-rat-st%C3%A4rkt-regierung-bei-steuersenkungen-den-r%C3%BCcken/92466812"
+                },
+                {
+                  "name": "SRF Regionaljournal Bern Freiburg Wallis: Kanton Bern kann Steuern senken",
+                  "url": "https://www.srf.ch/audio/regionaljournal-bern-freiburg-wallis/kanton-bern-kann-steuern-fuer-senken?id=AUDI20261201_NR_0050"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-eurozone-inflation-november-3-7-prozent",
+              "slug": "eurozone-inflation-november-3-7-prozent",
+              "title": "Inflation in der Eurozone sinkt im November auf 3,7 Prozent – EZB-Zinserhöhung bleibt wahrscheinlich",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "📉",
+              "edition": "midday",
+              "image": "https://image.cnbcfm.com/api/v1/image/108254052-1768890973736-gettyimages-2253332247-AFP_89BK4ZQ.jpeg?v=1768890986&w=1920&h=1080",
+              "kurz": "Die Teuerung fällt stärker als erwartet, doch Energie bleibt mit 18,1 Prozent der grosse Preistreiber.",
+              "summary": "Die Jahresteuerung im Euroraum ist laut Schnellschätzung von Eurostat im November auf 3,7 Prozent gesunken, nach 4,0 Prozent im Oktober. Von Reuters befragte Ökonomen hatten 3,9 Prozent erwartet. Energie verteuerte sich um 18,1 Prozent (Oktober: 21,0 Prozent), die Kerninflation ohne Energie, Lebensmittel, Alkohol und Tabak sank auf 2,4 Prozent.",
+              "gegenstimme": "Die EZB selbst sah im Oktober keine Anzeichen, dass sich der Energiepreisdruck auf Löhne und die zugrunde liegende Teuerung überträgt; mit einer Kernrate von 2,4 Prozent und sinkenden Dienstleistungspreisen wird die Begründung für eine weitere Zinserhöhung dünner. Gleichzeitig warnt die EZB vor höheren Inflations- und tieferen Wachstumsrisiken, solange die Energiepreise so hoch bleiben.",
+              "sources": [
+                {
+                  "name": "Eurostat: Euro area annual inflation down to 3.7% (Flash estimate)",
+                  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+                },
+                {
+                  "name": "CNBC: Euro zone inflation eases from three-year high — but rate hike still looms",
+                  "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-pmi-schweiz-november-56-7-industrie",
+              "slug": "pmi-schweiz-november-56-7-industrie",
+              "title": "Schweizer Industrie weiter im Wachstum: Einkaufsmanagerindex bleibt bei 56,7 Punkten",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "📊",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/632ccd9deb555aa3de71dee5c7ee99b862ed3f1e-92466523.jpg?ver=f7f29000&fit=1200,900",
+              "kurz": "Zum neunten Mal in Folge liegt der PMI über der Wachstumsschwelle von 50 Punkten. Die Produktion gab allerdings leicht nach.",
+              "summary": "Der Einkaufsmanagerindex (PMI) der Schweizer Industrie ist im November unverändert bei 56,7 Punkten geblieben, wie Procure.ch und UBS am Dienstag mitteilten. Er liegt damit den neunten Monat in Folge über 50 Punkten, ab denen die befragten Firmen mit Wachstum rechnen. Von AWP befragte Ökonomen hatten 55,5 bis 57,5 Punkte erwartet.",
+              "gegenstimme": "Ausgerechnet die Produktionskomponente, die die laufende Aktivität am direktesten abbildet, gab nach; Keystone-SDA spricht zudem von einem «anspruchsvollen Umfeld». Ein Gesamtindex sagt wenig darüber, wie stark einzelne Branchen unter hohen Energiepreisen, dem starken Franken oder Zöllen leiden.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Stimmung in Schweizer Industrie bleibt im November gut",
+                  "url": "https://www.swissinfo.ch/ger/stimmung-in-schweizer-industrie-bleibt-im-november-gut/92466536"
+                },
+                {
+                  "name": "procure.ch: PMI November 2026 – PMI Schweiz im November stabil",
+                  "url": "https://www.procure.ch/magazin"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-deutschlandticket-app-ausfall-init-sicherheitsvorfall",
+              "slug": "deutschlandticket-app-ausfall-init-sicherheitsvorfall",
+              "title": "Deutschlandticket-App seit Tagen gestört: Betreiber Init meldet Sicherheitsvorfall, vieles deutet auf Cyberangriff",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🎫",
+              "edition": "midday",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/8/9/8/Reisende_Bahn_Fahren_Reisen_Warten_Zeit_Smartphone_Nahverkehr-f0a15c6278ece9cb.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Init hat betroffene Systeme abgeschaltet und die Cyberversicherung eingeschaltet. Laut heise könnten auch Kundendaten betroffen sein.",
+              "summary": "Seit vergangenem Donnerstag zeigen die «Deutschlandticket App» und Apps mehrerer deutscher Verkehrsverbünde gekaufte Fahrkarten nicht richtig an. Betroffen sind Apps, deren Ticketverwaltung die Init Cloud Solutions GmbH betreibt. Die börsenkotierte Muttergesellschaft init SE teilte am Dienstag mit, Monitoringsysteme hätten «Unregelmässigkeiten» festgestellt; die betroffenen Teilsysteme seien vorübergehend ausser Betrieb genommen und die Cyberversicherung eingeschaltet worden.",
+              "gegenstimme": "Init betont, der Vorfall beschränke sich nach heutigem Stand ausschliesslich auf Teilsysteme einer Tochterfirma, und der Schaden sei gering. Die zurückhaltende Wortwahl kontrastiert allerdings mit einer tagelangen Störung für Pendlerinnen und Pendler; ob Kundinnen und Kunden rechtzeitig über einen möglichen Datenabfluss informiert werden, ist offen.",
+              "sources": [
+                {
+                  "name": "heise online: Hinweise auf Cyberattacke – Deutschlandticket-App und weitere noch offline",
+                  "url": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html"
+                },
+                {
+                  "name": "init SE via EQS: Unregelmässigkeiten in Teilsystemen einer Tochtergesellschaft",
+                  "url": "https://www.eqs-news.com/de/news/corporate/init-innovation-in-traffic-systems-se-unregelmasigkeiten-in-teilsystemen-einer-tochtergesellschaft-innerhalb-der-business-unit-cloud-solutions/0a920e91-5b9e-4394-aa58-ff16984fda0f_de"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-google-ki-training-suchverlauf-separat-abschalten",
+              "slug": "google-ki-training-suchverlauf-separat-abschalten",
+              "title": "Google lässt Nutzer das KI-Training mit ihrem Suchverlauf künftig separat abschalten",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔍",
+              "edition": "midday",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/9/6/1/shutterstock_1612871302-a3a22aedd8d40353.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Bisher musste den ganzen Suchverlauf deaktivieren, wer nicht wollte, dass Google damit seine KI trainiert. Das ändert sich.",
+              "summary": "Google führt eine neue Einstellung ein, mit der Nutzerinnen und Nutzer ihren Suchverlauf behalten und trotzdem verhindern können, dass künftige Aktivitäten in Suche, Maps und Shopping zum Training generativer KI-Modelle verwendet werden. Der Konzern hat das am Montag in einem kurzen Blogbeitrag angekündigt. Die Option wird in den kommenden Monaten weltweit schrittweise eingeführt.",
+              "gegenstimme": "Google stellt die Neuerung als feinere Kontrolle über die eigenen Daten dar. Aus Datenschutzsicht bleibt es ein Opt-out: Wer nichts unternimmt, liefert weiterhin Trainingsdaten, und die Einstellung wirkt laut Ankündigung nur für künftige Aktivitäten.",
+              "sources": [
+                {
+                  "name": "Google Blog: Opt out of AI training for Google Search history",
+                  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+                },
+                {
+                  "name": "heise online: Google nimmt Abstand von umstrittener Richtlinie zum KI-Training",
+                  "url": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-01-kim-jong-un-in-peking-xi-empfang-gespraeche",
+              "slug": "kim-jong-un-in-peking-xi-empfang-gespraeche",
+              "title": "Kim Jong Un in Peking eingetroffen: Xi empfängt ihn zum ersten nordkoreanischen Staatsbesuch seit 1982",
+              "date": "2026-12-01",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇨🇳",
+              "edition": "midday",
+              "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-kim-jong-un-rs-ba75ef.jpg",
+              "kurz": "Nach über 20 Stunden im Panzerzug wurde Kim in der Grossen Halle des Volkes empfangen. Die Gespräche mit Xi haben begonnen.",
+              "summary": "Nordkoreas Machthaber Kim Jong Un ist am Dienstag zu seinem ersten Staatsbesuch in Peking eingetroffen und von Chinas Präsident Xi Jinping mit einer Zeremonie in der Grossen Halle des Volkes empfangen worden; anschliessend begannen die Gespräche. Es ist der erste Staatsbesuch eines nordkoreanischen Führers in China seit 1982, als Kims Grossvater Kim Il Sung Deng Xiaoping traf. Kim soll bis Donnerstag bleiben.",
+              "gegenstimme": "NBC deutet den Besuch vor allem als Versuch Pekings, seinen Einfluss auf das atomar bewaffnete Nordkorea zu festigen und sich als unverzichtbarer Vermittler gegenüber den USA zu positionieren. Nordkoreas Atomprogramm, das gegen UN-Resolutionen verstösst, und die Menschenrechtslage kommen in den bisherigen offiziellen Angaben beider Seiten nicht vor.",
+              "sources": [
+                {
+                  "name": "Kyodo: Xi holds talks with N. Korean leader Kim on his 1st state visit to China",
+                  "url": "https://english.kyodonews.net/articles/-/93064"
+                },
+                {
+                  "name": "NBC News: North Korea’s Kim Jong Un arrives in China on his first state visit",
+                  "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
                 }
               ]
             }
