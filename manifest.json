@@ -1,6 +1,367 @@
 {
-  "updated": "2026-12-01T17:00:00+01:00",
+  "updated": "2026-12-02T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-02",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-02-junge-svp-luzern-sechs-weitere-ausschluesse-junge-tat",
+              "slug": "junge-svp-luzern-sechs-weitere-ausschluesse-junge-tat",
+              "title": "Junge SVP schliesst sechs weitere Luzerner Mitglieder aus – Vorwurf: Unterwanderung durch die rechtsextreme «Junge Tat»",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🚫",
+              "edition": "morning",
+              "image": "https://www.watson.ch/imgdb/cb27/Z1200,675,1012,281,132,132/7404780590041683",
+              "kurz": "Nach zehn Ausschlüssen letzte Woche wirft JSVP-Präsident Nils Fiechter sechs weitere Luzerner hinaus. Der abgesetzte Kantonalpräsident verlangt Beweise.",
+              "summary": "An einer ausserordentlichen Generalversammlung der Jungen SVP Luzern in Hildisrieden hat JSVP-Schweiz-Präsident Nils Fiechter am Dienstagabend sechs weitere Mitglieder ausgeschlossen, wie er nach der Versammlung sagte. Er begründet dies wie bei den zehn Ausschlüssen der Vorwoche mit einer Unterwanderung durch die rechtsextreme Gruppierung «Junge Tat». Die 21 Stimmberechtigten wählten Adrian Locher einstimmig zum neuen Kantonalpräsidenten.",
+              "gegenstimme": "Der abgesetzte Luzerner Präsident Joel Bucher weist die Vorwürfe als haltlos zurück, wirft Fiechter vor, die Versammlung «gekapert» zu haben, und sieht Fragen zur innerparteilichen Demokratie; er habe selbst Anfang November den Ausschluss eines Junge-Tat-Sympathisanten unterstützt. Fiechter hat seine Beweise bisher nur parteiintern dargelegt, nicht öffentlich.",
+              "sources": [
+                {
+                  "name": "watson/Keystone-SDA: Junge SVP Schweiz schliesst weitere Mitglieder aus Partei aus",
+                  "url": "https://www.watson.ch/schweiz/svp/857570207-junge-svp-schweiz-schliesst-weitere-mitglieder-aus-partei-aus"
+                },
+                {
+                  "name": "SRF: Weitere Ausschlüsse aus Junger SVP Luzern",
+                  "url": "https://www.srf.ch/news/schweiz/unterwanderung-durch-junge-tat-weitere-ausschluesse-aus-junger-svp-luzern"
+                },
+                {
+                  "name": "20 Minuten/CH Media: Junge Tat verspottet JSVP-Chef – Grenzschutz prüft Mitarbeiter",
+                  "url": "https://www.20min.ch/story/aspirant-unter-der-lupe-junge-tat-verspottet-jsvp-chef-grenzschutz-prueft-mitarbeiter-103677184"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-bundesratswahl-fdp-empfiehlt-svp-ticket-glp-verlangt-mehr-umfrage",
+              "slug": "bundesratswahl-fdp-empfiehlt-svp-ticket-glp-verlangt-mehr-umfrage",
+              "title": "Bundesratswahl: FDP empfiehlt das SVP-Zweierticket, GLP hält Aeschi und Graber für nicht wählbar",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://www.watson.ch/imgdb/9e2c/Z1200,675,3282,1606,1089,1088/3413710442210742",
+              "kurz": "Eine Woche vor der Wahl spalten sich die Fraktionen am SVP-Ticket. Eine Umfrage zeigt: Zwei Drittel wünschen sich jemand anderen – auch viele SVP-Wähler.",
+              "summary": "Nach den Fraktionsanhörungen vom Dienstag empfiehlt das Präsidium der FDP-Fraktion, einen der beiden offiziellen SVP-Kandidaten Thomas Aeschi oder Michael Graber zu wählen; eine verbindliche Fraktionsposition gibt es nicht. Die GLP unterstützt keinen der beiden und verlangt von der SVP eine Erweiterung des Tickets. In einer Leewas-Umfrage für 20 Minuten und Tamedia wünschen sich 66 Prozent eine andere Person, unter SVP-Sympathisanten 42 Prozent.",
+              "gegenstimme": "FDP-Fraktionschef Damien Cottier argumentiert mit der Konkordanz: Es gehe um einen SVP-Sitz, deshalb sei einer der offiziellen Kandidaten zu wählen. Zudem wählt nicht das Volk, sondern die Bundesversammlung; die Online-Umfrage mit modellierten Antworten bildet die Stimmung ab, nicht die Mehrheiten im Parlament. In der SVP-Basis liegt Aeschi mit 32 Prozent klar vor Graber.",
+              "sources": [
+                {
+                  "name": "watson/Keystone-SDA: FDP-Fraktion stellt sich hinter das offizielle SVP-Bundesratsticket",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/436938978-fdp-fraktion-stellt-sich-hinter-das-offizielle-svp-bundesratsticket"
+                },
+                {
+                  "name": "SRF: FDP will sich ans offizielle Ticket halten – die GLP nicht",
+                  "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-fdp-will-sich-ans-offizielle-ticket-halten-die-glp-nicht"
+                },
+                {
+                  "name": "20 Minuten: Bundesrats-Ticket fällt beim Volk durch – selbst SVPler gespalten",
+                  "url": "https://www.20min.ch/story/parmelin-nachfolge-bundesrats-ticket-faellt-beim-volk-durch-selbst-svpler-gespalten-103676891"
+                },
+                {
+                  "name": "watson/Keystone-SDA: Zwei Drittel wollen eine Alternative zu Aeschi und Graber",
+                  "url": "https://www.watson.ch/schweiz/umfrage/714138446-umfrage-zwei-drittel-wollen-eine-alternative-zu-aeschi-und-graber"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-terrorwarnung-weihnachtsmaerkte-grossbritannien-schweiz-ndb",
+              "slug": "terrorwarnung-weihnachtsmaerkte-grossbritannien-schweiz-ndb",
+              "title": "Grossbritannien warnt vor Terror auf Weihnachtsmärkten – auch in der Schweiz. NDB: Bedrohung bleibt erhöht, vor allem dschihadistisch",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚠️",
+              "edition": "morning",
+              "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/EUROPE-CHRISTMAS-TERRORISM-WARNING-TRAVEL-4.jpg",
+              "kurz": "London hat die Reisehinweise für über 20 Länder ergänzt, darunter die Schweiz. Der Nachrichtendienst des Bundes gibt keine eigene Warnung heraus.",
+              "summary": "Das britische Aussenministerium warnt seit dem 1. Dezember in seinen Reisehinweisen für die Schweiz und rund 20 weitere Länder, Weihnachtsmärkte und grosse Veranstaltungen könnten Ziele von Terroranschlägen sein. Der Nachrichtendienst des Bundes (NDB) gibt keine spezielle Warnung heraus, bezeichnet die Terrorbedrohung aber weiterhin als erhöht. Sie gehe primär von der dschihadistischen Bewegung aus, vor allem von IS-Sympathisanten und von Dschihadpropaganda inspirierten Einzeltätern.",
+              "gegenstimme": "Die britische Warnung ist allgemein gehalten: Derselbe Text gilt für alle betroffenen Länder, die Schweiz wird nicht speziell hervorgehoben, und schon zuvor hiess es nur, Anschläge in der Schweiz könnten «nicht ausgeschlossen werden». Ein konkreter Hinweis auf eine Gefahr in der Schweiz ist nicht bekannt; über Schutzmassnahmen entscheiden die kantonalen Polizeibehörden.",
+              "sources": [
+                {
+                  "name": "GOV.UK: Switzerland travel advice – Safety and security",
+                  "url": "https://www.gov.uk/foreign-travel-advice/switzerland/safety-and-security"
+                },
+                {
+                  "name": "20 Minuten: Briten warnen vor Terror in der Schweiz – das sagt der NDB",
+                  "url": "https://www.20min.ch/story/terrorwarnung-fuer-weihnachtsmaerkte-briten-nennen-auch-die-schweiz-103677034"
+                },
+                {
+                  "name": "Fox News: Christmas markets could be terror targets across Europe, UK officials warn",
+                  "url": "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-grosser-rat-bern-streicht-24-stellen-budget-2027",
+              "slug": "grosser-rat-bern-streicht-24-stellen-budget-2027",
+              "title": "Berner Grosser Rat bremst Verwaltungswachstum: 24,3 von 64,3 beantragten neuen Stellen gestrichen",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🏢",
+              "edition": "morning",
+              "kurz": "Mit 95 zu 52 Stimmen folgt das Kantonsparlament seiner Finanzkommission. Finanzdirektorin Bärtschi warnte vergeblich vor Lücken bei den Aufgaben.",
+              "summary": "Der Grosse Rat des Kantons Bern hat am Dienstag 24,3 der 64,3 von der Regierung neu beantragten Vollzeitstellen gestrichen, die nicht vollständig refinanziert sind. Der Entscheid fiel mit 95 zu 52 Stimmen auf Antrag der Finanzkommission und verbessert die Erfolgsrechnung um knapp 3,2 Millionen Franken. Dagegen stimmten SP/Juso, Grüne und EVP.",
+              "gegenstimme": "Finanzdirektorin Astrid Bärtschi (Mitte) argumentierte, die Stellen seien nötig für neue Bundesvorgaben, gesetzliche Aufgaben, steigende Fallzahlen sowie Informationssicherheit und Datenschutz. Die EVP erinnerte daran, dass viele neue Stellen auf Vorstösse des Parlaments selbst zurückgehen; SP und Grüne halten zahlreiche Bereiche schon heute für unterdotiert.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Berner Kantonsparlament begrenzt Stellenwachstum",
+                  "url": "https://www.swissinfo.ch/ger/berner-kantonsparlament-begrenzt-stellenwachstum/92468820"
+                },
+                {
+                  "name": "Kanton Bern: Bericht der Finanzkommission an den Grossen Rat (Budget 2027)",
+                  "url": "https://www.rrgr-service.apps.be.ch/api/gr/documents/document/23182ee7cacb497eb9a3f9ac5a21b4a9-332/13/2025.FINGS.251-Beilage-D-644826.pdf"
+                },
+                {
+                  "name": "Plattform J: Grosser Rat durchkreuzt Bärtschis Stellenpläne",
+                  "url": "https://www.plattformj.ch/artikel/249084/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-warren-buffett-gestorben-96",
+              "slug": "warren-buffett-gestorben-96",
+              "title": "Warren Buffett ist tot – das «Orakel von Omaha» starb mit 96 Jahren",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "💼",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/e6e63371-fc30-457e-aef4-54841bacde49/AAABojQSfd0/AAABnSSvrFg/16x9-big/buffett-138.jpg?width=1280",
+              "kurz": "Der wohl bekannteste Investor der Welt ist gestorben. Aus einer kriselnden Textilfirma machte er Berkshire Hathaway, einen der wertvollsten Konzerne der Welt.",
+              "summary": "Warren Buffett ist am Dienstag im Alter von 96 Jahren gestorben, wie seine Beteiligungsgesellschaft Berkshire Hathaway mitteilte; er sei «friedlich eingeschlafen», weitere Angaben gab es nicht. Buffett übernahm Berkshire 1965 und baute die Textilfirma zu einem Konglomerat mit Geico, der Bahn BNSF, Duracell und grossen Beteiligungen an Apple und Coca-Cola aus. Sein Vermögen wurde zuletzt auf über 150 Milliarden Dollar geschätzt.",
+              "gegenstimme": "Buffett forderte öffentlich höhere Steuern für Reiche, zahlte selbst aber wenig: Laut den 2021 von ProPublica ausgewerteten Steuerdaten stieg sein Vermögen von 2014 bis 2018 um 24,3 Milliarden Dollar, während er 23,7 Millionen Dollar Steuern entrichtete – legal, weil nicht realisierte Kursgewinne nicht als Einkommen besteuert werden. Kein anderer der 25 Reichsten der USA vermied gemessen daran so viel Steuern.",
+              "sources": [
+                {
+                  "name": "tagesschau: US-Investor Warren Buffett ist tot",
+                  "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html"
+                },
+                {
+                  "name": "SRF: US-Investor Warren Buffett ist tot",
+                  "url": "https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot"
+                },
+                {
+                  "name": "Al Jazeera: Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+                  "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
+                },
+                {
+                  "name": "WELT: Warren Buffett ist tot",
+                  "url": "https://www.welt.de/wirtschaft/article6b0f55a8741a4ef94785b76c/legendaerer-us-investor-warren-buffett-ist-tot-er-starb-im-alter-von-96-jahren.html"
+                },
+                {
+                  "name": "ProPublica (2021): The Secret IRS Files",
+                  "url": "https://www.propublica.org/article/the-secret-irs-files-trove-of-never-before-seen-records-reveal-how-the-wealthiest-avoid-income-tax"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-iran-droht-golf-oelexporte-trump-kein-abkommen",
+              "slug": "iran-droht-golf-oelexporte-trump-kein-abkommen",
+              "title": "Iran droht mit Angriffen auf Ölexporte am Golf – Trump: «Wir suchen kein Abkommen mehr»",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🛢️",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
+              "kurz": "Teheran will die US-Seeblockade mit Druck auf die Ölexporte der Nachbarn brechen. Behauptete Minentreffer bei drei Tankern bestreiten die USA.",
+              "summary": "Irans Parlamentspräsident und Chefunterhändler Mohammad Bagher Ghalibaf hat gedroht, wenn Iran kein Öl exportieren könne, werde niemand am Persischen Golf Öl exportieren – ob auf Schiffen, an Docks oder in Pipelines. US-Präsident Donald Trump sagte gleichentags, die USA suchten «in keiner Weise» ein Abkommen mit Teheran. Die Revolutionsgarden behaupten, drei Tanker seien in der Strasse von Hormus auf Minen gelaufen.",
+              "gegenstimme": "Iran stellt die US-Blockade als «Kriegsverbrechen» dar und betont, nie präventiv einen Krieg zu beginnen; Teheran bietet an, Hormus binnen zwei Tagen zu öffnen, wenn die USA sieben Bedingungen erfüllen, darunter die Aufhebung von Blockade und Sanktionen. Aus US-Sicht hat Iran seine Zusagen aus der Absichtserklärung vom Juni nicht eingehalten; Katar vermittelt nach eigenen Angaben weiter.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
+                  "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+                },
+                {
+                  "name": "ABC News: Trump says US 'not looking' for agreement with Iran",
+                  "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+                },
+                {
+                  "name": "AAP: US is not looking for an agreement with Iran: Trump",
+                  "url": "https://aapnews.aap.com.au/news/us-is-not-looking-for-an-agreement-with-iran-trump"
+                },
+                {
+                  "name": "Press TV (iranischer Staatssender): If Iran cannot export oil, nobody else in Persian Gulf can",
+                  "url": "https://www.presstv.co.uk/Detail/2026/12/01/782086/if-iran-cant-export-oil-nobody-else-can-in-persian-gulf-parliament-speaker"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-russland-grossangriff-kiew-tscherkassy-bruecke-britische-residenz",
+              "slug": "russland-grossangriff-kiew-tscherkassy-bruecke-britische-residenz",
+              "title": "Russischer Tagesangriff auf die Ukraine: Tote in Kiew, Dnipro-Brücke getroffen, britische Botschafterresidenz beschädigt",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🚀",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
+              "kurz": "Russland feuerte Raketen und rund 100 Drohnen ab. Moskau rät ausländischen Diplomaten erneut, Kiew zu verlassen; London bestellt Russlands Vertreter ein.",
+              "summary": "Russland hat die Ukraine am Dienstag am helllichten Tag mit vier ballistischen Raketen, 36 Marschflugkörpern und bis zu 100 Drohnen angegriffen. In Kiew wurden laut Behörden fünf Menschen getötet und 54 verletzt, in der Region Kiew ein weiterer Mann. Getroffen wurde auch eine der grössten Dnipro-Brücken bei Tscherkassy; Splitter beschädigten die Residenz des britischen Botschafters.",
+              "gegenstimme": "Russland spricht von einer verstärkten Kampagne gegen die militärische Infrastruktur der Ukraine; die Botschaft in London erinnerte daran, dass Moskau dem gesamten diplomatischen Korps bereits im Mai geraten habe, Kiew zu verlassen. Dass zivile Wohngebiete, Verkehrswege und eine Diplomatenresidenz getroffen wurden, widerspricht dieser Darstellung zumindest teilweise.",
+              "sources": [
+                {
+                  "name": "BBC: Russia strikes key Ukrainian bridge in major daytime attack",
+                  "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+                },
+                {
+                  "name": "Fox News: Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
+                  "url": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home"
+                },
+                {
+                  "name": "SRF: Massive russische Luftangriffe auf Ukraine – fünf Tote in Kiew",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-massive-russische-luftangriffe-auf-ukraine-fuenf-tote-in-kiew"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-israel-erster-haeftling-todestrakt-qadri-samara",
+              "slug": "israel-erster-haeftling-todestrakt-qadri-samara",
+              "title": "Israel eröffnet Trakt für Todesstrafe-Fälle: Erster Häftling ist ein Palästinenser, der einen Israeli erschossen haben soll",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/rJm89a4n1me/rJm89a4n1me_264_63_945_533_0_large.jpg",
+              "kurz": "Erstmals nach dem neuen Gesetz zur Todesstrafe für Terroristen will die Militärstaatsanwaltschaft die Höchststrafe beantragen. Ben-Gvir spricht von einem «historischen» Tag.",
+              "summary": "Die israelische Gefängnisbehörde hat einen eigenen Trakt für Angeklagte eingerichtet, gegen die die Todesstrafe beantragt wird, und am Dienstag den ersten Häftling in roter Uniform dorthin verlegt. Es handelt sich um den Palästinenser Qadri Samara, der im September im Westjordanland den Israeli Netanel Shukrun erschossen haben soll. Die Militärstaatsanwaltschaft hat angekündigt, die Todesstrafe zu beantragen; Samara wird vor einem Militärgericht angeklagt.",
+              "gegenstimme": "Befürworter wie der Minister für nationale Sicherheit Itamar Ben-Gvir und Verteidigungsminister Israel Katz sehen in der Todesstrafe ein nötiges Abschreckungsmittel gegen Terrormorde. UNO-Menschenrechtskommissar Volker Türk nennt das Gesetz «zutiefst diskriminierend» und unvereinbar mit dem Völkerrecht, weil es faktisch nur Palästinenser trifft: Israelis, die Palästinenser töten, droht diese Strafe nicht.",
+              "sources": [
+                {
+                  "name": "Ynetnews: Footage from pre-death row wing: Terrorist transferred to designated cell in red uniform",
+                  "url": "https://www.ynetnews.com/article/n1i27a8oz"
+                },
+                {
+                  "name": "Spiegel: Israel verlegt ersten Häftling in Todesstrafentrakt",
+                  "url": "https://www.spiegel.de/ausland/israel-verlegt-ersten-haeftling-in-todesstrafentrakt-a-7a14172e-32af-4e91-b5b9-f289ad0e1095"
+                },
+                {
+                  "name": "Al Jazeera: Israel to seek death penalty for Palestinian in first case under new law",
+                  "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law"
+                },
+                {
+                  "name": "Israel National News: Israel Prison Service opens dedicated row wing for terrorists",
+                  "url": "https://www.israelnationalnews.com/news/437569"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-epstein-files-transparency-act-ii-repraesentantenhaus-419-4",
+              "slug": "epstein-files-transparency-act-ii-repraesentantenhaus-419-4",
+              "title": "Epstein-Akten: US-Repräsentantenhaus will Opfern das Recht geben, das Justizministerium zu verklagen",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "📂",
+              "edition": "morning",
+              "image": "https://i.abcnewsfe.com/a/392087b5-1914-4462-a02a-a95379d3877e/epstein-main_1796129113910_hpMain_16x9.jpg?w=1600",
+              "kurz": "Mit 419 zu 4 Stimmen verabschiedet die Kammer ein zweites Transparenzgesetz. Es zielt auf zurückgehaltene und fehlerhaft geschwärzte Akten.",
+              "summary": "Das US-Repräsentantenhaus hat am Dienstag den «Epstein Files Transparency Act II» mit 419 zu 4 Stimmen angenommen. Er erlaubt Epstein-Opfern, Generalstaatsanwälten der Bundesstaaten und Kongressmitgliedern, den US-Justizminister wegen unrechtmässig zurückgehaltener oder geschwärzter Akten zu verklagen, und erzwingt die Freigabe weiterer Unterlagen. Opfer sollen zudem ungeschwärzte Akten über sich und ihre Familien einsehen können.",
+              "gegenstimme": "Das Justizministerium hatte im Januar erklärt, rund drei Millionen Seiten würden zurückgehalten, weil sie Darstellungen sexuellen Kindesmissbrauchs enthielten oder Opferrechte schützen müssten, weitere 200'000 wegen rechtlicher Privilegien. Die vier Republikaner Clay Higgins, Tom McClintock, John Rutherford und Pete Sessions stimmten dagegen.",
+              "sources": [
+                {
+                  "name": "NPR: Epstein Files Transparency Act II passes in House",
+                  "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
+                },
+                {
+                  "name": "ABC News: House overwhelmingly passes 2nd Epstein files transparency bill",
+                  "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+                },
+                {
+                  "name": "US House Clerk: Roll Call Vote 333",
+                  "url": "https://clerk.house.gov/Votes/2026333"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-texas-brandanschlaege-moscheen-edinburg-weslaco",
+              "slug": "texas-brandanschlaege-moscheen-edinburg-weslaco",
+              "title": "Texas: Zwei Moscheen innerhalb weniger Stunden in Brand – Gemeinde spricht von gezielter Brandstiftung",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🔥",
+              "edition": "morning",
+              "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-Rio-Grande-Valley-Islamic-Center-vsb-2332-19c39f.jpg",
+              "kurz": "Eine Moschee in Edinburg wurde zerstört, ein Islamzentrum in Weslaco schwer beschädigt. Ein Video zeigt eine maskierte Person beim Einbruchsversuch.",
+              "summary": "Im Süden von Texas nahe der mexikanischen Grenze haben am Dienstag zwei muslimische Gotteshäuser gebrannt: Die Al Khair Islamic Society in Edinburg wurde zerstört, das rund 27 Kilometer entfernte Rio Grande Valley Islamic Center in Weslaco schwer beschädigt. Beide Gebäude waren leer, verletzt wurde niemand. Die Gemeinde spricht von offenbar vorsätzlicher Brandstiftung; das FBI ist vor Ort, die Brandursache wird untersucht.",
+              "gegenstimme": "Offiziell ist Brandstiftung noch nicht festgestellt, ein Tatverdächtiger ist nicht bekannt. Der muslimische Verband CAIR führt die Taten auf «antimuslimische Hetze» von Politikern in Texas zurück – das ist eine politische Deutung, für die es bisher keine Ermittlungsergebnisse gibt.",
+              "sources": [
+                {
+                  "name": "NBC News: Two Texas mosques are damaged by fires, leading to calls for hate crime investigation",
+                  "url": "https://www.nbcnews.com/news/us-news/two-texas-mosques-are-damaged-fires-leading-calls-hate-crime-investiga-rcna612283"
+                },
+                {
+                  "name": "KRGV: Fires at Edinburg mosque and Weslaco Islamic center under investigation",
+                  "url": "https://www.krgv.com/news/fires-at-2-valley-mosques-under-investigation/"
+                },
+                {
+                  "name": "CAIR: Reward for info on fires at two Texas mosques (Interessenvertretung)",
+                  "url": "https://www.cair.com/press_releases/breaking-cair-cair-texas-offer-10k-for-info-on-fires-at-two-texas-mosques-call-on-political-leaders-to-stop-stoking-anti-muslim-hate/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-china-exportkontrolle-laufroboter-humanoide",
+              "slug": "china-exportkontrolle-laufroboter-humanoide",
+              "title": "China stellt Export grosser Laufroboter, Robotergelenke und Steuerungssoftware unter Genehmigungspflicht",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/7/7/4/shutterstock_2678673009-bdc1bb0a9125a29f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Ab 29. Dezember brauchen chinesische Firmen für bestimmte Roboter eine Ausfuhrbewilligung. Peking verweist auf militärische Nutzung, Beobachter sehen eine Antwort auf die USA.",
+              "summary": "Chinas Handelsministerium und die Zollbehörde haben am 30. November Exportkontrollen für bestimmte Lauf- und Rad-Bein-Roboter, Komponenten sowie Software und Technologie dafür angekündigt; sie gelten ab dem 29. Dezember. Betroffen sind Roboter, die eines von mehreren Kriterien erfüllen, etwa mindestens 80 Kilo Gewicht mit Akku, 20 km/h Tempo, 15 Kilometer Reichweite oder Funk- bzw. Satellitenkommunikation. Ein generelles Exportverbot ist es nicht.",
+              "gegenstimme": "Peking betont, die Güter könnten für Aufklärung und Kampfmittelbeseitigung genutzt werden, die Kontrolle entspreche internationaler Praxis, und regelkonforme Gesuche würden bewilligt. Dass es sich um eine Gegenmassnahme zum US-Importverbot für ausländische Roboter vom Juli handelt, ist eine naheliegende Deutung, wird von China aber nicht so begründet.",
+              "sources": [
+                {
+                  "name": "Chinesisches Handelsministerium (MOFCOM): Sprecher zu Exportkontrollen für Laufroboter",
+                  "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html"
+                },
+                {
+                  "name": "heise online: China bremst Export humanoider Roboter sowie einiger Komponenten und Software",
+                  "url": "https://www.heise.de/news/China-beschraenkt-Export-humanoider-Roboter-sowie-einiger-Bauteile-und-Software-11545227.html"
+                },
+                {
+                  "name": "Startup Fortune: China's Robot Export Controls Spare Some Humanoids but Not Their Software",
+                  "url": "https://startupfortune.com/chinas-robot-export-controls-spare-some-humanoids-but-not-their-software/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-02-eu-2-ghz-satellitenfrequenzen-spacex-begrenzt",
+              "slug": "eu-2-ghz-satellitenfrequenzen-spacex-begrenzt",
+              "title": "Satellitenfunk aufs Handy: EU-Staaten bevorzugen europäische Anbieter und begrenzen SpaceX trotz US-Drohungen",
+              "date": "2026-12-02",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "image": "https://techgefrickel.com/medien/aufmacher/2-ghz-satellitenfrequenzen-eu-staaten-begrenzen-anteil-fuer--odnbjr.webp",
+              "kurz": "Die Telekom-Minister teilen das 2-GHz-Satellitenband in drei Teile. SpaceX und AST SpaceMobile kommen höchstens für das letzte Drittel infrage.",
+              "summary": "Die EU-Telekommunikationsminister haben am 1. Dezember ihre Position zur Neuvergabe der 2-GHz-Frequenzen für mobile Satellitendienste festgelegt. Ein Drittel geht an ein abgesichertes System für staatliche Nutzer unter europäischer Kontrolle, ein Drittel bevorzugt an neue EU-Anbieter, nur das letzte Drittel steht auch Firmen aus Drittstaaten wie SpaceX oder AST SpaceMobile offen. Kein kommerzieller Anbieter darf mehr als zweimal 10 MHz erhalten.",
+              "gegenstimme": "Die USA sehen darin eine Diskriminierung ihrer Firmen: FCC-Chef Brendan Carr warnte, «Gegenseitigkeit» bleibe der Massstab, und US-EU-Botschafter Andrew Puzder drohte mit Gegenmassnahmen, die für betroffene Unternehmen «sehr verheerend» wären. Auch unter den EU-Staaten gibt es Vorbehalte, etwa von Italien.",
+              "sources": [
+                {
+                  "name": "Golem.de: EU-Staaten begrenzen Frequenzanteil für SpaceX und AST Spacemobile",
+                  "url": "https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html"
+                },
+                {
+                  "name": "TechGefrickel: 2-GHz-Band: EU begrenzt Satellitenfrequenzen für SpaceX",
+                  "url": "https://techgefrickel.com/artikel/2-ghz-satellitenfrequenzen-eu-staaten-begrenzen-anteil-fuer-spacex-und-ast-spacemobile"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-01",
       "editions": {
