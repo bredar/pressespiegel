@@ -1,6 +1,351 @@
 {
-  "updated": "2026-12-02T17:00:00+01:00",
+  "updated": "2026-12-03T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-03-osze-ministerrat-lugano-ohne-lawrow-und-rubio",
+              "slug": "osze-ministerrat-lugano-ohne-lawrow-und-rubio",
+              "title": "OSZE-Ministerrat in Lugano beginnt – ohne Lawrow und Rubio, Cassis telefonierte vorab mit Moskau",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🕊️",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/eb6dce4daa7ed65500f936f030e3f06ec1e3d591-92477214.jpg?ver=e334f442&fit=1200,900",
+              "kurz": "Höhepunkt des Schweizer OSZE-Vorsitzes: Rund 1000 Delegierte aus 57 Staaten treffen sich heute und morgen in Lugano. Russland und die USA schicken nur Stellvertreter.",
+              "summary": "In Lugano beginnt heute Donnerstag um 10 Uhr der zweitägige Ministerrat der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE), der Höhepunkt des Schweizer Vorsitzes 2026. Erwartet werden Delegationen der 57 Teilnehmerstaaten und 12 Partner, rund 1000 Personen. Russlands Aussenminister Sergej Lawrow und US-Aussenminister Marco Rubio kommen nicht; Russland schickt Vizeaussenminister Alexander Gruschko. Am Vorabend telefonierte Bundespräsident und Aussenminister Ignazio Cassis mit Lawrow.",
+              "gegenstimme": "Moskau bekräftigte im Telefonat laut eigener Mitteilung nur seine «Einschätzungen zu den Ursachen der sich weiter verschärfenden Krisensituation» der OSZE, die seit Jahren blockiert ist, weil alle Entscheide einstimmig fallen müssen. Mit den Absagen von Lawrow und Rubio ist offen, ob Lugano mehr bringt als Erklärungen. Cassis hält dagegen, der Wert des Treffens liege gerade darin, den Dialog auch zwischen Gegnern offenzuhalten – unabhängig von prominenten Namen.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Bundesrat Cassis und Lawrow haben sich über OSZE ausgetauscht",
+                  "url": "https://www.swissinfo.ch/ger/bundesrat-cassis-und-lawrow-haben-sich-%c3%bcber-osze-ausgetauscht/92477227"
+                },
+                {
+                  "name": "Ticinonews: OSCE a Lugano, la Russia manda il vice ministro Grushko",
+                  "url": "https://www.ticinonews.ch/ticino/osce-a-lugano-la-russia-manda-il-vice-ministro-grushko-447791"
+                },
+                {
+                  "name": "Deutschlandfunk: OSZE berät ab Donnerstag in Lugano über Ukraine-Krieg und Friedensbemühungen",
+                  "url": "https://www.deutschlandfunk.de/osze-beraet-ab-donnerstag-in-lugano-ueber-ukraine-krieg-und-friedensbemuehungen-100.html"
+                },
+                {
+                  "name": "Russisches Aussenministerium: Telefongespräch Lawrow–Cassis (Primärquelle)",
+                  "url": "https://mid.ru/de/foreign_policy/news/2170639/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-staatsverweigerer-pfaeffikon-vier-jahre-entfuehrung-betreibungsbeamter",
+              "slug": "staatsverweigerer-pfaeffikon-vier-jahre-entfuehrung-betreibungsbeamter",
+              "title": "Entführter Betreibungsbeamter: Staatsverweigerer muss vier Jahre ins Gefängnis – Mordvorbereitung nicht erwiesen",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/7cb0d4.jpg",
+              "kurz": "Das Bezirksgericht Zürich verurteilt einen 66-Jährigen wegen Entführung, Drohung und Waffendelikten. Vom Vorwurf der Mordvorbereitung spricht es ihn frei.",
+              "summary": "Das Bezirksgericht Zürich hat am Mittwoch einen 66-jährigen Staatsverweigerer aus dem Zürcher Oberland zu vier Jahren Freiheitsstrafe verurteilt, dazu eine bedingte Geldstrafe und eine Busse. Er hatte im Februar 2025 in Pfäffikon ZH einen Betreibungsbeamten mit vorgehaltener Waffe entführt, um die Pfändung des Hauses seiner Partnerin zu verhindern. Vom Vorwurf der Vorbereitungshandlungen zu Mord sprach ihn das Gericht frei; das Urteil ist nicht rechtskräftig.",
+              "gegenstimme": "Die Verteidigung hatte nur eine bedingte Strafe von 24 Monaten verlangt: Ihr Mandant habe keinen Mord geplant, mit einer «Käpslipistole» statt einer echten Glock gedroht und die Tat bereut. Die Staatsanwaltschaft dagegen sah einen «waffenaffinen und gewaltbereiten» Täter mit hoher krimineller Energie und forderte sechseinhalb Jahre. Das Gericht blieb deutlich unter dieser Forderung.",
+              "sources": [
+                {
+                  "name": "SRF: Staatsverweigerer muss vier Jahre ins Gefängnis",
+                  "url": "https://www.srf.ch/news/schweiz/entfuehrungsfall-pfaeffikon-zh-staatsverweigerer-muss-vier-jahre-ins-gefaengnis"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Zürcher Bezirksgericht verurteilt 66-jährigen Staatsverweigerer",
+                  "url": "https://www.swissinfo.ch/ger/z%c3%bcrcher-bezirksgericht-verurteilt-66-j%c3%a4hrigen-staatsverweigerer/92472735"
+                },
+                {
+                  "name": "20 Minuten: Staatsverweigerer entführt Betreibungsbeamten – 4 Jahre Gefängnis",
+                  "url": "https://www.20min.ch/story/kanton-zuerich-staatsverweigerer-entfuehrt-betreibungsbeamten-4-jahre-gefaengnis-103677857"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-nvidia-chefjurist-teter-widerspricht-huang-kongress",
+              "slug": "nvidia-chefjurist-teter-widerspricht-huang-kongress",
+              "title": "Nvidia-Affäre: Chefjurist Tim Teter widerspricht Jensen Huang – Huang wollte Geliebte offenbar für China-Posten anstellen",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/656162ef-12f9-4b8b-9989-9b9b877bbc9d_w1200_r1.778_fpx35_fpy17.jpg",
+              "kurz": "Nach Huangs elfstündiger Befragung voller Erinnerungslücken redet Nvidias oberster Jurist offener – und belastet seinen früheren Chef.",
+              "summary": "Nvidia-Chefjurist Tim Teter ist am Mittwoch rund neun Stunden lang hinter verschlossenen Türen von Spitzen des aussenpolitischen und des China-Ausschusses des US-Repräsentantenhauses befragt worden. Republikaner und Demokraten sagten danach, Teters Aussagen widersprächen in mehreren Punkten jenen des zurückgetretenen Nvidia-Chefs Jensen Huang vom Vortag. Laut dem Demokraten Gregory Meeks erwog Huang, die Managerin Alice Huang – mit der er eine Affäre hatte – für einen Regierungsbeziehungs-Posten in China anzustellen.",
+              "gegenstimme": "Nvidia und Huang selbst haben sich zu Teters Aussagen bisher nicht geäussert; die Abschriften beider Befragungen sind noch nicht veröffentlicht, die Darstellung stammt allein von den Abgeordneten. Meeks merkte zudem an, Teter sei offenbar nicht der Entscheidungsträger gewesen, als den Huang ihn dargestellt hatte – was die Verantwortung wieder auf Huang zurückverweist.",
+              "sources": [
+                {
+                  "name": "The Verge: Nvidia’s head lawyer just made Jensen Huang look even worse",
+                  "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+                },
+                {
+                  "name": "Spiegel: Nvidia-Chefjurist sagt im Kongress aus – und bringt Jensen Huang unter Druck",
+                  "url": "https://www.spiegel.de/ausland/nvidia-affaere-tim-teter-sagt-aus-druck-auf-jensen-huang-waechst-a-5bbf47f0-c1d1-45c5-bb11-d306eb5b77cf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-google-gemini-4-live-sprach-ki-schneller",
+              "slug": "google-gemini-4-live-sprach-ki-schneller",
+              "title": "Google stellt Gemini 4 Live vor: Sprach-KI antwortet in 0,39 Sekunden und soll von sich aus reden, wenn sich das Bild ändert",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🗣️",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/6/8/1/shutterstock_2536325833-abe179e06af8d17d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Dreimal schneller als der Vorgänger, Übersetzung in über 70 Sprachen in unter zwei Sekunden: Google rüstet seine Sprach-KI kurz vor dem Start seiner Brillen auf.",
+              "summary": "Google hat am Mittwoch die Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate vorgestellt. Gemini 4 Live soll laut Google mehr als dreimal schneller antworten als Gemini 3.8 Live; die erste gesprochene Antwort komme nach 0,39 Sekunden. Die Übersetzungsversion für über 70 Sprachen beginnt laut Google nach 1,83 statt 3,2 Sekunden.",
+              "gegenstimme": "Alle Leistungsangaben stammen von Google selbst und sind nicht unabhängig geprüft. Ein Teil der gefühlten Geschwindigkeit ist laut Ars Technica ein Kunstgriff: Bei aufwendigen Anfragen bestätigt das Modell sofort und arbeitet im Hintergrund weiter. Eine KI, die einen Kamera-Livestream laufend auswertet und sich ungefragt meldet, wirft zudem Datenschutzfragen auf – gerade bei Brillen, die auch Unbeteiligte filmen.",
+              "sources": [
+                {
+                  "name": "Ars Technica: Google reveals Gemini 4 Live and Gemini 4 Live Translate",
+                  "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+                },
+                {
+                  "name": "Heise: Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
+                  "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html"
+                },
+                {
+                  "name": "The Verge: Google says its new Gemini 4 voice model is faster — and can speak before you do",
+                  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-fort-hood-attentaeter-nidal-hasan-hinrichtung-berufungsgericht",
+              "slug": "fort-hood-attentaeter-nidal-hasan-hinrichtung-berufungsgericht",
+              "title": "Fort-Hood-Attentäter Nidal Hasan: Berufungsgericht macht Weg für Erschiessung durch das Militär frei",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/c110cef.jpg",
+              "kurz": "Der Islamist, der 2009 auf dem Stützpunkt Fort Hood 13 Menschen erschoss, soll am Samstag hingerichtet werden. Der Fall dürfte noch vor den Supreme Court gehen.",
+              "summary": "Ein US-Bundesberufungsgericht (10th Circuit) hat am Mittwoch den Aufschub der Hinrichtung von Nidal Hasan aufgehoben, den ein unteres Gericht erst am Montag gewährt hatte. Der frühere Militärpsychiater hatte im November 2009 auf dem Stützpunkt Fort Hood in Texas 13 Menschen getötet und 32 verletzt; ein Militärgericht verurteilte ihn 2013 zum Tod. Die Erschiessung ist laut SRF nun für Samstag angesetzt – es wäre die erste Hinrichtung durch ein Erschiessungskommando des US-Militärs seit dem Zweiten Weltkrieg.",
+              "gegenstimme": "Hasans Anwälte von der Bürgerrechtsorganisation ACLU argumentieren, Präsident Trump und Verteidigungsminister Hegseth hätten das Verfahren mit «Feindseligkeit» unrechtmässig beeinflusst – Hegseth hatte eine öffentliche Übertragung der Hinrichtung angekündigt, die Trump nach parteiübergreifender Kritik absagte. Das Berufungsgericht nannte diese Argumente «offenkundig unbegründet»: Trump und Hegseth hätten höchstens Methode und Zeitpunkt beeinflusst, nicht das Urteil.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: US appeals court clears the way for Nidal Hasan’s execution",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution"
+                },
+                {
+                  "name": "Spiegel: Attentäter von Fort Hood kann nun doch hingerichtet werden",
+                  "url": "https://www.spiegel.de/ausland/fort-hood-gericht-erlaubt-hinrichtung-von-attentaeter-nidal-hasan-a-c45a0445-ea7c-4232-b92c-3d6aae849b47"
+                },
+                {
+                  "name": "SRF: Gericht erlaubt Erschiessung durch US-Militär – jetzt also doch?",
+                  "url": "https://www.srf.ch/news/international/usa/attentaeter-von-fort-hood-gericht-erlaubt-erschiessung-durch-us-militaer-jetzt-also-doch"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-epstein-gesetz-senat-trump-muss-unterschreiben-vergleich-35-millionen",
+              "slug": "epstein-gesetz-senat-trump-muss-unterschreiben-vergleich-35-millionen",
+              "title": "Epstein-Akten: Auch der Senat stimmt zu – Trump muss über Klagerecht für Opfer entscheiden",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "international",
+              "icon": "📂",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/88e443e6-ce65-4c18-87c7-7b5f587635a0/AAABojnec5A/AAABnSSvrFg/16x9-big/epstein-gesetz-100.jpg?width=1280",
+              "kurz": "Nach dem Repräsentantenhaus hat auch der Senat den «Epstein Files Transparency Act II» angenommen. Gleichzeitig genehmigte ein Richter 35 Millionen Dollar für Opfer.",
+              "summary": "Der US-Senat hat am Mittwoch den «Epstein Files Transparency Act II» verabschiedet, den das Repräsentantenhaus am Dienstag mit 419 zu 4 Stimmen angenommen hatte. Das Gesetz würde Epstein-Opfern, Generalstaatsanwälten der Bundesstaaten und Kongressmitgliedern erlauben, das Justizministerium wegen zurückgehaltener oder geschwärzter Akten vor Bundesgericht zu verklagen. Es liegt nun bei Präsident Trump, ob er unterschreibt; das Weisse Haus liess das offen.",
+              "gegenstimme": "Trump bestreitet jedes Fehlverhalten im Zusammenhang mit Epstein und sagt, er habe nichts vom Missbrauch gewusst; das Weisse Haus hat sich zum neuen Gesetz nicht festgelegt. Initiant Thomas Massie (Republikaner) musste die Abstimmung im Repräsentantenhaus per Sonderverfahren (Discharge Petition) erzwingen und wirft dem Justizministerium vor, das erste Gesetz nur unvollständig umgesetzt zu haben. Er sei erst zufrieden, «wenn die Überlebenden zufrieden sind».",
+              "sources": [
+                {
+                  "name": "tagesschau: Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+                  "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+                },
+                {
+                  "name": "Al Jazeera: US Congress passes a new Epstein files bill. What would it do?",
+                  "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do"
+                },
+                {
+                  "name": "tagesschau: US-Richter billigt Vergleich über 35 Millionen Dollar für Epstein-Opfer",
+                  "url": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-syrischer-general-bassam-al-hassan-frankreich-sarin-angriffe",
+              "slug": "syrischer-general-bassam-al-hassan-frankreich-sarin-angriffe",
+              "title": "Sarin-Angriffe von 2013: Libanon liefert früheren Assad-Berater an Frankreich aus",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🧪",
+              "edition": "morning",
+              "kurz": "Bassam al-Hassan soll die Verbindung zwischen Assads Palast und dem Chemiewaffenprogramm gewesen sein. In Paris wurde er bei der Ankunft festgenommen.",
+              "summary": "Der frühere syrische Brigadegeneral Bassam al-Hassan, Leiter des militärischen und sicherheitspolitischen Büros im Präsidentenpalast von Baschar al-Assad, ist am Mittwoch vom Libanon an Frankreich ausgeliefert worden. Die französische Gendarmerie nahm ihn bei der Ankunft am Flughafen Paris-Charles de Gaulle fest, wie die Anti-Terror-Staatsanwaltschaft PNAT mitteilte. Ihm wird Beihilfe zu Verbrechen gegen die Menschlichkeit und Kriegsverbrechen im Zusammenhang mit den Sarin-Angriffen bei Damaskus im August 2013 vorgeworfen.",
+              "gegenstimme": "Hassan hat sich zu den Vorwürfen nicht öffentlich geäussert. Das Assad-Regime hatte den Angriff stets bewaffneten islamistischen Gruppen zugeschrieben; westliche Geheimdienste und Menschenrechtsorganisationen sahen die Regierungstruppen als Täter. Kritiker der universellen Gerichtsbarkeit wenden zudem ein, solche Verfahren im Ausland seien selektiv und kämen den Opfern in Syrien selbst wenig zugute.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Lebanon extradites Syrian general to France over 2013 chemical attacks",
+                  "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks"
+                },
+                {
+                  "name": "DW: Syrian Assad ally extradited to France on war crime charges",
+                  "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821"
+                },
+                {
+                  "name": "Le Figaro/AFP: Extradé par le Liban, l’ex-général syrien Bassam al-Hassan est arrivé en France",
+                  "url": "https://www.lefigaro.fr/flash-actu/extrade-par-le-liban-l-ex-general-syrien-bassam-al-hassan-est-arrive-en-france-et-a-ete-place-en-retention-20261202"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-spanien-guardia-civil-will-ermittlungen-gegen-sanchez-caso-leire",
+              "slug": "spanien-guardia-civil-will-ermittlungen-gegen-sanchez-caso-leire",
+              "title": "Spanien: Guardia Civil verlangt Ermittlungen gegen den abgewählten Premier Sánchez – er spricht von «absolut falschen» Vorwürfen",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇪🇸",
+              "edition": "morning",
+              "image": "https://i.guim.co.uk/img/media/f82216284f236ad63c5b740ca3215eeb546c6803/589_71_3671_2936/master/3671.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fdc0c3946b4de38112f3cfa4acccb533",
+              "kurz": "Ein Polizeibericht sieht Indizien, dass Sánchez eine «relevante Rolle» in einem Netzwerk spielte, das Ermittlungen gegen sein Umfeld sabotieren wollte.",
+              "summary": "Die Ermittlungseinheit UCO der Guardia Civil hat einem Richter am Nationalen Gerichtshof am Mittwoch einen 156-seitigen Bericht vorgelegt, der Ermittlungen gegen Spaniens geschäftsführenden Ministerpräsidenten Pedro Sánchez verlangt. Sánchez habe im «caso Leire» eine «relevante Rolle mit Verantwortung» gehabt – einem mutmasslichen Netzwerk um die frühere PSOE-Mitarbeiterin Leire Díez, das belastendes Material über Richter, Staatsanwälte und Polizisten suchte, um Korruptionsverfahren zu torpedieren. Weil Sánchez Immunität geniesst, müsste der Oberste Gerichtshof ein Verfahren eröffnen.",
+              "gegenstimme": "Sánchez nennt die Vorwürfe «absolut falsch»: Er habe die genannten Personen nie getroffen, und der Bericht enthalte keine Nachricht von ihm und kein Gespräch, an dem er teilgenommen habe. Die PSOE nennt den Bericht «inakzeptabel» aus Sicht der Wahrheit und rechtsstaatlicher Standards. Tatsächlich räumt die UCO selbst ein, sie könne nicht genau bestimmen, wer an welchen Treffen teilnahm; viele Indizien sind Aussagen Dritter.",
+              "sources": [
+                {
+                  "name": "RTVE: La UCO pide investigar a Pedro Sánchez por el caso Leire",
+                  "url": "https://www.rtve.es/noticias/20261202/uco-ve-indicios-pedro-sanchez-tuvo-papel-relevante-caso-leire-pide-investigarle/17341017.shtml"
+                },
+                {
+                  "name": "Europa Press: La UCO apunta que Sánchez tuvo un «papel relevante y de responsabilidad»",
+                  "url": "https://www.europapress.es/nacional/noticia-uco-apunta-sanchez-tuvo-papel-relevante-responsabilidad-caso-leire-diez-20261202140142.html"
+                },
+                {
+                  "name": "The Guardian: Pedro Sánchez denies role in alleged plot targeting corruption investigations",
+                  "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations"
+                },
+                {
+                  "name": "El Español: La UCO pide a Pedraz investigar a Sánchez como «conocedor y beneficiario» de la trama",
+                  "url": "https://www.elespanol.com/espana/tribunales/20261202/uco-pide-pedraz-investigar-sanchez-conocedor-beneficiario-trama-bloqueo-causas-judiciales-afectaban/1003744480712_0.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-israel-bennett-lehnt-eisenkot-regierung-mit-joint-list-ab",
+              "slug": "israel-bennett-lehnt-eisenkot-regierung-mit-joint-list-ab",
+              "title": "Israel: Bennett lehnt Regierung ab, die auf arabische Joint List angewiesen ist – Eisenkots Weg zur Macht wird enger",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b109856-1796249686.jpg?resize=1920%2C1440",
+              "kurz": "Einen Tag nach seinem Koalitionsvertrag mit Eisenkot schliesst Ex-Premier Bennett eine Minderheitsregierung mit Duldung der Joint List aus. Die Frist läuft bis Sonntag.",
+              "summary": "Der frühere Ministerpräsident Naftali Bennett hat am Mittwoch erklärt, seine Partei B’Yachad (12 Sitze) werde keine Minderheitsregierung mittragen, die auf die Stimmen der arabisch geführten Joint List angewiesen ist. Damit fällt Gadi Eisenkots Plan weg, mit 48 der 120 Sitze eine Vertrauensabstimmung zu gewinnen, bei der sich die Joint List und andere Parteien enthalten. Eisenkot hat von Präsident Herzog bis Sonntag Zeit, eine Regierung zu bilden.",
+              "gegenstimme": "Die Joint List wirft Bennett «Hetze» und Rassismus gegen über eine halbe Million arabische Wähler vor und sagt, er diene faktisch Netanyahu. Ahmad Tibi meint, Bennett gehe es nicht um die Joint List, sondern um das Amt des Premiers. Bennett hält dagegen, Israels arabische Bürger seien «nicht unsere Feinde»; er lehne aber einzelne Abgeordnete ab, die «die Interessen des Feindes über unsere stellen» und den Gazakrieg als «Völkermord» bezeichnen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Israel’s Bennett rejects an Eisenkot government backed by Joint List",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+                },
+                {
+                  "name": "Jerusalem Post: Bennett rules out minority gov’t backed by Joint List",
+                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913"
+                },
+                {
+                  "name": "Times of Israel: Bennett rules out minority gov’t reliant on Joint List",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/bennett-rules-out-minority-govt-reliant-on-joint-list-but-also-raises-bar-for-utj/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-november-2026-erster-monat-ueber-zwei-grad-copernicus",
+              "slug": "november-2026-erster-monat-ueber-zwei-grad-copernicus",
+              "title": "Erstmals lag ein Monat weltweit mehr als 2 Grad über dem vorindustriellen Niveau",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌡️",
+              "edition": "morning",
+              "image": "https://i.guim.co.uk/img/media/1b07f3ea6fdb0a7a65440c62ea01cc8c10f28569/584_0_5840_4672/master/5840.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=94eea294ea43ceece4e44a7affa0dac8",
+              "kurz": "Laut vorläufigen Copernicus-Daten war der November im Schnitt 2,05 Grad wärmer als 1850–1900. Getrieben wird der Rekord auch von einem starken El Niño.",
+              "summary": "Die globale Durchschnittstemperatur lag im November 2026 laut vorläufigen Daten des EU-Klimadienstes Copernicus bei 14,53 Grad, rund 2,05 Grad über dem Mittel von 1850 bis 1900. Es ist der erste Kalendermonat über der 2-Grad-Marke; der bisherige Rekord für eine Monatsabweichung lag bei 1,78 Grad im Dezember 2023. Der November war zudem 0,30 Grad wärmer als der bisher wärmste November 2023.",
+              "gegenstimme": "Ein einzelner Monat sagt wenig über die langfristige Erwärmung aus, an der das Pariser Abkommen gemessen wird: Diese liegt über 30 Jahre gemittelt bei rund 1,4 Grad. Ein grosser Teil des aktuellen Ausschlags geht auf einen ungewöhnlich starken El Niño zurück, der Wärme aus dem Pazifik freisetzt und wieder abklingt. Klimaforscher Zeke Hausfather erwartet, dass die Temperaturen bereits Ende Woche wieder sinken.",
+              "sources": [
+                {
+                  "name": "The Guardian: November first month ever where average world temperature was 2C above preindustrial era",
+                  "url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era"
+                },
+                {
+                  "name": "Xinhua: November 2026 likely first month to exceed 2 degrees above preindustrial levels",
+                  "url": "https://english.news.cn/20261203/b4bed12a06394ba889e976e86de1bcb0/c.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-deutschland-kabinett-spritpreisdeckel-ab-januar",
+              "slug": "deutschland-kabinett-spritpreisdeckel-ab-januar",
+              "title": "Deutschland: Kabinett beschliesst Spritpreisdeckel ab Januar – Ökonomen erwarten kaum Entlastung",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "⛽",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/0c5e6e78-38fc-4c7f-8b28-ff202b479d3b/AAABojc6dZI/AAABnSSvrFg/16x9-big/tankstelle-autobahn-100.jpg?width=1280",
+              "kurz": "Nach wochenlangem Streit zwischen Wirtschafts- und Finanzministerium soll ein staatlicher Höchstpreis für Benzin und Diesel den Wegfall des Tankrabatts abfedern.",
+              "summary": "Das deutsche Bundeskabinett hat am Mittwoch das Kraftstoffhöchstpreisgesetz beschlossen: Für Super E5, E10 und Diesel sollen ab Januar 2027 bundesweite Obergrenzen gelten, die werktäglich aus Grosshandelspreisen und festen Aufschlägen berechnet werden. Erstmals gelten sollen sie am 5. Januar ab 12 Uhr, zunächst befristet bis Ende März; an Autobahntankstellen liegt der Deckel 35 Cent höher. Bundestag und Bundesrat sollen bis 18. Dezember zustimmen.",
+              "gegenstimme": "Wirtschaftsministerin Katherina Reiche (CDU) warnt selbst vor Versorgungsproblemen: «Ein niedriger Preis hilft niemandem, wenn die Tankstelle geschlossen bleibt.» Der Tankstellen-Interessenverband spricht laut WELT von einem «Subventionspaket für die Mineralölwirtschaft». RWI-Ökonom Manuel Frondel schätzt laut ARD (zitiert von Apollo News, Meinung) die Ersparnis auf rund einen Cent pro Liter, weil der Deckel wegen der bestehenden 12-Uhr-Regel selten greife.",
+              "sources": [
+                {
+                  "name": "tagesschau: Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+                },
+                {
+                  "name": "onvista/Reuters: Bundesregierung beschliesst Spritpreisdeckel – Reiche warnt vor Risiken",
+                  "url": "https://www.onvista.de/news/2026/12-02-bundesregierung-beschliesst-spritpreisdeckel-reiche-warnt-vor-risiken-0-20-26584885"
+                },
+                {
+                  "name": "WELT: «Ein Subventionspaket für die Mineralölwirtschaft» (Video)",
+                  "url": "https://www.welt.de/wirtschaft/video6b10616f901e76113b465432/tankstelleninteressenverband-spricht-sich-gegen-spritpreisbremse-aus.html"
+                },
+                {
+                  "name": "Apollo News (Inspirationsquelle, Meinung): Nur ein Cent pro Liter",
+                  "url": "https://apollo-news.net/nur-ein-cent-pro-liter-bundesregierung-einigt-sich-auf-beinahe-wirkungslosen-spritpreisdeckel/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-03-bbc-unabhaengige-ueberpruefung-nahost-berichterstattung",
+              "slug": "bbc-unabhaengige-ueberpruefung-nahost-berichterstattung",
+              "title": "BBC lässt ihre Berichterstattung über Gaza, Westjordanland und Libanon unabhängig überprüfen",
+              "date": "2026-12-03",
+              "time": "06:00",
+              "category": "international",
+              "icon": "📺",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/672d0265-953f-4a04-8b0a-3bc4980118a0_w1200_r1.778_fpx48_fpy54.jpg",
+              "kurz": "Ein fünfköpfiges Gremium soll ein Jahr lang prüfen, ob der britische Sender über den Nahostkonflikt korrekt, fair und mit Kontext berichtet hat.",
+              "summary": "Der Verwaltungsrat der BBC hat am Mittwoch eine unabhängige Überprüfung ihrer Berichterstattung über den Konflikt in Israel, Gaza, im Westjordanland und im Südlibanon angekündigt. Geleitet wird sie vom früheren hohen Beamten Sir Jonathan Stephens; untersucht werden Beiträge von unmittelbar vor dem Hamas-Überfall vom 7. Oktober 2023 bis Oktober 2025. Zum Gremium gehört auch der frühere Deutschlandradio-Intendant Willi Steul.",
+              "gegenstimme": "Die Kritik kommt von beiden Seiten: Über 100 BBC-Mitarbeitende und Medienbeobachter wie die Centre for Media Monitoring werfen dem Sender vor, Israel zu bevorzugen. Pro-israelische Kritiker verweisen dagegen auf eine Gaza-Dokumentation, deren jugendlicher Erzähler Sohn eines Hamas-Funktionärs war – die BBC räumte dabei selbst einen Verstoss gegen ihre Sorgfaltspflicht ein –, und auf die ungeschnittene Live-Übertragung von «Tod der IDF»-Rufen am Glastonbury-Festival 2025. Al Jazeera selbst bezeichnet den Krieg in seinem Bericht als «genozidal» – eine Wertung, die umstritten ist.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: BBC launches independent review of its coverage of Israel and Palestine",
+                  "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine"
+                },
+                {
+                  "name": "Spiegel: BBC lässt eigene Berichterstattung über Gazakrieg untersuchen",
+                  "url": "https://www.spiegel.de/ausland/gazakrieg-bbc-laesst-berichterstattung-auf-unparteilichkeit-untersuchen-a-21f3e177-d5c0-4c6b-91f3-3556adaef740"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-02",
       "editions": {
