@@ -1,6 +1,361 @@
 {
-  "updated": "2026-12-03T17:00:00+01:00",
+  "updated": "2026-12-04T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-04-nationalrat-lehnt-bundesbudget-2027-ab-notbudget-droht",
+              "slug": "nationalrat-lehnt-bundesbudget-2027-ab-notbudget-droht",
+              "title": "Nationalrat lehnt Bundesbudget 2027 ab – erstmals seit 1975 droht ein Notbudget",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "Eine «unheilige Allianz» aus SVP, SP und Grünen versenkt den Voranschlag von rund 94 Milliarden Franken. Jetzt ist der Ständerat am Zug.",
+              "summary": "Der Nationalrat hat am Donnerstag das Bundesbudget 2027 mit 113 zu 65 Stimmen bei 7 Enthaltungen abgelehnt, nach drei Tagen Debatte über rund 100 Änderungsanträge. Dafür stimmten FDP, Mitte und GLP, dagegen die SVP sowie SP und Grüne. Alle Entscheide der grossen Kammer zum Voranschlag von rund 94 Milliarden Franken sind damit hinfällig.",
+              "gegenstimme": "Die SVP lehnt das Budget ab, weil sie bei Auslandhilfe, Asyl und Bundespersonal sparen und mehr für Armee und Sicherheit ausgeben wollte. SP und Grüne kritisieren Kürzungen bei Klima, Umwelt, Bildung und Entwicklungszusammenarbeit und wollten weniger für Rüstung. Die Mitte-Parteien werfen beiden Polen Wahlkampfgeplänkel vor; GLP-Fraktionschefin Corina Gredig spricht von einem «höchst bedenklichen Signal».",
+              "sources": [
+                {
+                  "name": "SRF: Nationalrat kippt Bundesbudget 2027 – Ständerat am Zug",
+                  "url": "https://www.srf.ch/news/schweiz/nein-zum-voranschlag-2027-nationalrat-kippt-bundesbudget-2027-staenderat-am-zug"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Nationalrat lehnt Voranschlag 2027 mit klarem Mehr ab",
+                  "url": "https://www.swissinfo.ch/ger/nationalrat-lehnt-voranschlag-2027-mit-klarem-mehr-ab/92484137"
+                },
+                {
+                  "name": "NZZ: Der Nationalrat bleibt auf Crashkurs – er lehnt das Budget ab",
+                  "url": "https://www.nzz.ch/wirtschaft/der-nationalrat-bleibt-auf-crashkurs-er-lehnt-das-budget-ab-ld.10082124"
+                },
+                {
+                  "name": "20 Minuten: Nationalrat sagt Nein – «Notbudget» droht erstmals seit 1975",
+                  "url": "https://www.20min.ch/story/finanzschlacht-nationalrat-lehnt-bundesbudget-ab-droht-jetzt-ein-shutdown-103678432"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-bundesratswahl-schnegg-romand-streit-de-quattro-berner-jura",
+              "slug": "bundesratswahl-schnegg-romand-streit-de-quattro-berner-jura",
+              "title": "Bundesratswahl: Streit, ob der Berner Pierre Alain Schnegg als Romand gilt – französischsprachige Grossräte sprechen von Skandal",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🗳️",
+              "edition": "morning",
+              "kurz": "FDP-Nationalrätin Jacqueline de Quattro sagt, Schnegg werde in der Westschweiz nicht als Romand wahrgenommen. Die frankophone Delegation im Berner Grossen Rat reagiert empört.",
+              "summary": "Fünf Tage vor der Bundesratswahl vom 9. Dezember wird heftig gestritten, ob der Berner Regierungspräsident Pierre Alain Schnegg (SVP) die Westschweiz vertreten könnte. Die Waadtländer FDP-Nationalrätin Jacqueline de Quattro sagte der «Sonntagszeitung», Schnegg werde in der Romandie nicht als Romand wahrgenommen. Die französischsprachige Delegation des Berner Grossen Rats nennt das «falsch und verletzend». Schnegg ist Bernjurassier mit Muttersprache Französisch, steht aber nicht auf dem offiziellen SVP-Ticket mit Thomas Aeschi und Michael Graber.",
+              "gegenstimme": "De Quattro begründet ihre Aussage damit, dass Schnegg als Berner Regierungsrat bei nationalen Themen zwangsläufig weniger präsent sei. Die NZZ hält fest, dass sich Schnegg als Sprengkandidat «denkbar schlecht» für die Linke eigne, weil er als SVP-Hardliner gilt – auch wenn er im Kanton von politischen Gegnern auffallend viel Lob erhält. Er selbst hatte eine Erklärung unterschrieben, eine wilde Wahl auszuschlagen.",
+              "sources": [
+                {
+                  "name": "SRF: Streit um Schneggs Identität: Wer gilt als Romand?",
+                  "url": "https://www.srf.ch/news/schweiz/vertretung-im-bundesrat-streit-um-schneggs-identitaet-wer-gilt-als-romand"
+                },
+                {
+                  "name": "NZZ: Pierre Alain Schnegg, der Schattenkandidat im Bundesratswahlkampf",
+                  "url": "https://www.nzz.ch/schweiz/pierre-alain-schnegg-der-schattenkandidat-im-bundesratswahlkampf-ld.10081998"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-roche-hackergruppe-inception-drei-millionen-datensaetze",
+              "slug": "roche-hackergruppe-inception-drei-millionen-datensaetze",
+              "title": "Hackergruppe behauptet Datendiebstahl bei Roche – angeblich drei Millionen Datensätze, Veröffentlichung für heute angedroht",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🔓",
+              "edition": "morning",
+              "image": "https://images.blick.ch/1/42gk9l4aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL21DNWt0a3VUVVJCWHk5bE4ySXhORGhtWVMwMU16Qm1MVFF3TVRZdE9XTmpaUzA1WlRneU1HUm1ZV1psTW1FdWFuQmxaNUdWQXdBR3pRZUF6UVE0kIGhMAc",
+              "kurz": "Die Gruppe Inception will Daten von Patienten, Mitarbeitenden und Fachpersonal des Basler Pharmakonzerns erbeutet haben. Roche untersucht einen «möglichen Cybersecurity-Vorfall».",
+              "summary": "Die Hackergruppe Inception behauptet auf ihrer Leak-Seite im Darknet, beim Basler Pharmakonzern Roche rund drei Millionen Datensätze gestohlen zu haben, darunter von Patientinnen und Patienten, Mitarbeitenden und medizinischem Fachpersonal. Sie droht, die Daten am heutigen Freitag zu veröffentlichen; eine Datei soll 169 Gigabyte umfassen. Roche bestätigt nur, Kenntnis von Berichten über einen möglichen Vorfall zu haben, und untersucht diesen mit internen und externen Fachleuten.",
+              "gegenstimme": "Roche hat einen Datenabfluss bisher nicht bestätigt; Erpressergruppen übertreiben ihre Beute erfahrungsgemäss oft, um Druck aufzubauen. Der Konzern betont, die Versorgung mit Medikamenten und Diagnostik sei sichergestellt und die Sicherheit der Patienten habe oberste Priorität. Zu einer allfälligen Lösegeldforderung äusserte er sich nicht.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Daten von 3 Millionen Patienten: Gruppe will Roche gehackt haben",
+                  "url": "https://www.20min.ch/story/inception-daten-von-3-millionen-patienten-gruppe-will-roche-gehackt-haben-103678604"
+                },
+                {
+                  "name": "Blick: Roche: Hacker wollen 3 Millionen Datensätze erbeutet haben",
+                  "url": "https://www.blick.ch/schweiz/roche-hacker-wollen-3-millionen-datensaetze-erbeutet-haben/ndqcqjg"
+                },
+                {
+                  "name": "Ransomware.live: Eintrag F. Hoffmann-La Roche AG (Inception)",
+                  "url": "https://ransomware.live/id/Ri4gSG9mZm1hbm4tTGEgUm9jaGUgQUdASW5jZXB0aW9u"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-ubs-milliardaersbericht-3302-milliardaere-rekord-schweiz-zweite-europa",
+              "slug": "ubs-milliardaersbericht-3302-milliardaere-rekord-schweiz-zweite-europa",
+              "title": "UBS-Bericht: So viele Milliardäre wie nie – Schweiz überholt Grossbritannien und ist Nummer zwei in Europa",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "💰",
+              "edition": "morning",
+              "kurz": "Weltweit zählt die UBS 3302 Dollar-Milliardäre mit zusammen fast 20 Billionen Dollar Vermögen. Treiber sind KI-Firmen und grosse Börsengänge.",
+              "summary": "Die Zahl der Dollar-Milliardäre ist laut dem am Donnerstag veröffentlichten «Billionaire Ambitions Report» der UBS innert eines Jahres um gut 13 Prozent auf 3302 gestiegen, so stark wie seit fünf Jahren nicht mehr. Ihr Gesamtvermögen wuchs um fast 25 Prozent auf knapp 20 Billionen Dollar. In Europa liegt Deutschland mit 193 Milliardären vorne, die Schweiz hat Grossbritannien überholt und ist neu Zweite.",
+              "gegenstimme": "Die Entwicklungsorganisation Oxfam sieht in solchen Zahlen vor allem wachsende Ungleichheit: Die zwölf reichsten Milliardäre besässen mehr als die ärmere Hälfte der Menschheit. Die UBS betont dagegen, über zwei Drittel des Milliardärsvermögens gehörten Selfmade-Unternehmern; am schnellsten wachse allerdings die Gruppe der Erben.",
+              "sources": [
+                {
+                  "name": "BBC: Number of billionaires hits record high, banking giant says",
+                  "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
+                },
+                {
+                  "name": "tagesschau: Zahl der Milliardäre weltweit auf Rekordhoch",
+                  "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-dunkelflaute-strompreis-rekord-994-euro-schweizer-stauseen",
+              "slug": "dunkelflaute-strompreis-rekord-994-euro-schweizer-stauseen",
+              "title": "Dunkelflaute: Börsenstrompreis in Deutschland auf Rekord von 994 Euro – Schweizer Stauseen verdienen mit",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "⚡",
+              "edition": "morning",
+              "image": "https://www.n-tv.de/img/31605817/1796293588/Img_16_9/1200/503205986.jpg",
+              "kurz": "Kein Wind, keine Sonne, Kälte und teures Gas: Am Donnerstagabend kostete Strom kurzzeitig fast einen Euro pro Kilowattstunde. Haushalte spüren davon vorerst nichts.",
+              "summary": "Wegen einer Dunkelflaute ist der Börsenstrompreis in Deutschland am Donnerstag für die Viertelstunde ab 16.45 Uhr auf 994,19 Euro pro Megawattstunde gestiegen, den höchsten Wert seit Einführung der deutsch-luxemburgischen Preiszone 2018. Die Windkraft fiel laut Bloomberg von 20 auf etwa 2 Gigawatt, Solarstrom fehlte, gleichzeitig stieg der Verbrauch wegen der Kälte. Auch in der Schweiz und anderen Ländern war Strom an der Börse sehr teuer.",
+              "gegenstimme": "Laut SRF bekommen Haushalte und die meisten Firmen keine böse Überraschung, weil Versorger den Strom Monate bis Jahre im Voraus zu Fixpreisen einkaufen; teuer wird es für Kunden mit dynamischen Tarifen und für Händler, die kurzfristig einkaufen müssen. Die WELT sieht in der Preisspitze dagegen die «neue Strompreis-Realität» eines Systems, das bei einem gewöhnlichen Wintertag auf Krisenniveau springt.",
+              "sources": [
+                {
+                  "name": "n-tv: Dunkelflaute treibt Börsenstrompreis auf historisches Hoch",
+                  "url": "https://www.n-tv.de/wirtschaft/Dunkelflaute-treibt-Boersenstrompreis-auf-historisches-Hoch-id31605800.html"
+                },
+                {
+                  "name": "SRF: Warum Europas Strompreise gerade durch die Decke gehen",
+                  "url": "https://www.srf.ch/news/wirtschaft/situation-dunkelflaute-warum-europas-strompreise-gerade-durch-die-decke-gehen"
+                },
+                {
+                  "name": "WELT: Deutschland im Dunkelflauten-Modus – so sieht die neue Strompreis-Realität aus",
+                  "url": "https://www.welt.de/wirtschaft/plus6b117603d08af517bfabbf36/deutschland-im-dunkelflauten-modus-so-sieht-die-neue-strompreis-realitaet-aus.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-china-regeln-humanoide-roboter-emotionale-bindung-abschaltknopf",
+              "slug": "china-regeln-humanoide-roboter-emotionale-bindung-abschaltknopf",
+              "title": "China will emotionale Bindung an Roboter begrenzen – Pflicht zu Erinnerung «Ich bin kein Mensch» und Abschaltknopf für Gefühlsmodus",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "kurz": "Das Industrieministerium schlägt ethische Standards für humanoide Roboter vor: Einwilligung vor Körperkontakt, ständige Hinweise und ein Knopf, der den «emotionalen Modus» abschaltet.",
+              "summary": "Chinas Ministerium für Industrie und Informationstechnologie (MIIT) hat am Mittwoch Entwürfe für ethische Standards für humanoide Roboter veröffentlicht. Sie sollen «übermässige emotionale Begleitung» und Abhängigkeit verhindern: Roboter müssten Nutzer wiederholt daran erinnern, dass sie Maschinen sind, vor «intimen körperlichen Interaktionen» eine aktive Einwilligung einholen und einen Ein-Klick-Schalter haben, der den Gefühlsmodus abstellt. Die Vorschläge gehen in eine öffentliche Vernehmlassung.",
+              "gegenstimme": "Peking fördert die Robotik zugleich massiv als Wachstumsmotor und als Antwort auf die alternde Bevölkerung; die Regeln sollen laut Ministerium vor allem Vertrauen in die Branche schaffen. Am selben Tag zeigte China laut Guardian ein Werbevideo eines humanoiden Soldaten-Prototyps – ethische Schranken für den Alltag und militärische Nutzung laufen parallel. Wie streng die Regeln am Ende sind und ob sie durchgesetzt werden, ist offen.",
+              "sources": [
+                {
+                  "name": "BBC: China seeks to regulate relationships between humans and robots",
+                  "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o"
+                },
+                {
+                  "name": "Guardian: China proposes «emotions kill switch» for robot companions",
+                  "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-gaza-isf-500-soldaten-rafah-60-tage-jeffers",
+              "slug": "gaza-isf-500-soldaten-rafah-60-tage-jeffers",
+              "title": "Gaza: Internationale Stabilisierungstruppe will innert 60 Tagen bis zu 500 Soldaten nach Rafah schicken",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🪖",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/cf5a6cb4-f97a-4168-8d77-90bf01d9ba33_w1200_r1.778_fpx48_fpy48.jpg",
+              "kurz": "Der US-General Jasper Jeffers kündigt den ersten Einsatz der ISF an. Welche Länder die Soldaten stellen, bleibt offen; US-Truppen sollen nicht vor Ort sein.",
+              "summary": "Die von den USA geführte internationale Stabilisierungstruppe (ISF) wird nach Angaben ihres Kommandeurs, US-Generalmajor Jasper Jeffers, innerhalb von 60 Tagen bis zu 500 Soldaten in den Gazastreifen entsenden. Sie sollen zunächst in der von Israel kontrollierten Stadt Rafah stationiert werden und das Gebiet sichern und entmilitarisieren; Kontakt zur Zivilbevölkerung ist kaum vorgesehen. Israels Premier Benjamin Netanyahu hatte den begrenzten Testeinsatz auf Druck der USA gebilligt.",
+              "gegenstimme": "Laut Guardian bringt die vage Mission den Palästinensern im vierten Winter der Vertreibung keine spürbare Erleichterung; seit der nominellen Waffenruhe seien über 1400 Menschen durch israelische Angriffe getötet worden, und UNO-Generalsekretär Guterres fordert Israel auf, Hindernisse für Hilfe zu beseitigen. Israel betont umgekehrt, der Auftrag der ISF sei einzig die Entwaffnung der Hamas – die ihre Waffen bisher nicht abgegeben hat.",
+              "sources": [
+                {
+                  "name": "Spiegel: Internationale Truppe entsendet 500 Soldaten nach Gaza",
+                  "url": "https://www.spiegel.de/ausland/gaza-internationale-truppe-entsendet-bis-zu-500-soldaten-a-d4408ff8-f3d2-4466-b776-8af61e2b9608"
+                },
+                {
+                  "name": "Guardian: US plans to send 500 international troops to Gaza",
+                  "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+                },
+                {
+                  "name": "tagesschau: Internationale Truppe in Gaza kurz vor erstem Einsatz",
+                  "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-venezuela-edmundo-gonzalez-rueckkehr-exil-caracas",
+              "slug": "venezuela-edmundo-gonzalez-rueckkehr-exil-caracas",
+              "title": "Venezuela: Oppositionsführer Edmundo González nach zwei Jahren Exil zurück – Menge fordert «Wahlen jetzt»",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇻🇪",
+              "edition": "morning",
+              "kurz": "Der 77-Jährige, den viele Staaten als Sieger der Wahl 2024 anerkannten, landete in Caracas und wurde von María Corina Machado empfangen.",
+              "summary": "Edmundo González Urrutia ist am Donnerstagabend (Ortszeit) nach über zwei Jahren Exil in Spanien nach Venezuela zurückgekehrt. Am Flughafen Maiquetía bei Caracas empfingen ihn María Corina Machado und eine grosse Menge, die «Wahlen jetzt» und «Freiheit» skandierte; die Behörden hielten ihn bei der Einreise nicht fest. Der 77-Jährige war nach der umstrittenen Wahl 2024 vor der Verfolgung durch das Regime von Nicolás Maduro geflohen, das im Januar von US-Truppen gestürzt wurde.",
+              "gegenstimme": "Das Regime hatte González nach der Wahl Verschwörung und Urkundenfälschung vorgeworfen, gegen ihn lag ein Haftbefehl vor, und die Polizei setzte laut EFE 100’000 Dollar Belohnung für Hinweise auf seinen Aufenthalt aus. Ob die heutige Führung freie Wahlen zulässt, ist offen: Das Gesetz, das Oppositionelle von Ämtern ausschliesst, soll laut Parlamentspräsident Jorge Rodríguez zwar aufgehoben werden, einen Wahltermin gibt es aber nicht.",
+              "sources": [
+                {
+                  "name": "BBC: Exiled opposition leader Edmundo González returns to Venezuela",
+                  "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+                },
+                {
+                  "name": "EFE: Edmundo González Urrutia aterriza en Venezuela tras más de dos años en el exilio",
+                  "url": "https://efe.com/mundo/2026-12-04/edmundo-gonzalez-regresa-venezuela-exilio/"
+                },
+                {
+                  "name": "Al Jazeera: Rapturous scenes as Venezuela opposition leader returns from exile",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-bka-lagebericht-tuerkeistaemmige-mafia-unterwanderung-behoerden",
+              "slug": "bka-lagebericht-tuerkeistaemmige-mafia-unterwanderung-behoerden",
+              "title": "BKA warnt in vertraulichem Bericht vor türkeistämmiger Mafia – Bestechung von Polizisten und Mordpläne gegen Ermittler",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🚨",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/8f679443-5bc0-4a7d-b2b3-c3628572e041_w1200_r1.778_fpx47_fpy58.jpg",
+              "kurz": "Laut WDR, NDR und SZ sieht das Bundeskriminalamt türkeistämmige Banden auf dem Vormarsch und spricht von einer Gefahr für die «Funktionsfähigkeit des Staates».",
+              "summary": "Das deutsche Bundeskriminalamt (BKA) warnt laut einem vertraulichen Lagebericht, der WDR, NDR und «Süddeutscher Zeitung» vorliegt, vor türkeistämmigen Mafiagruppen. Ihre Gewaltbereitschaft und Konkurrenzkämpfe gingen «mit erheblichen Gefahren für die öffentliche Sicherheit» einher, ihr Machtstreben bedrohe sogar die «Funktionsfähigkeit des Staates». Zwischen 2024 und Frühling 2026 seien mehrere Fälle bekannt geworden, in denen Polizisten und Staatsanwälte bestochen worden sein sollen; gegen einen Ermittler seien Mordpläne geschmiedet worden.",
+              "gegenstimme": "Das BKA äussert sich grundsätzlich nicht zu internen Dokumenten; der Bericht ist nicht öffentlich, die Zitate stammen aus den Medienrecherchen. Die Opfer der Schutzgelderpressungen sind laut den Berichten häufig selbst türkeistämmige Geschäftsleute. Im offiziellen Bundeslagebild Organisierte Kriminalität stellten türkische Staatsangehörige 664 von 7988 Tatverdächtigen – Deutsche mit türkischen Wurzeln sind darin nicht gesondert erfasst.",
+              "sources": [
+                {
+                  "name": "tagesschau (NDR/WDR): BKA warnt vor türkischer Mafia in Deutschland",
+                  "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html"
+                },
+                {
+                  "name": "Spiegel: BKA warnt vor gewaltbereiten türkischen Banden",
+                  "url": "https://www.spiegel.de/panorama/justiz/organisierte-kriminalitaet-bka-warnt-vor-gewaltbereiten-tuerkischen-banden-a-c44739c4-7a59-4f82-b7f1-94a9b0cce9d9"
+                },
+                {
+                  "name": "DW: BKA warnt vor Ausbreitung türkischer Mafia in Deutschland",
+                  "url": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-t%C3%BCrkischer-mafia-in-deutschland/a-80129675"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-russland-bestellt-botschafter-ein-gefaelschtes-burnham-macron-protokoll",
+              "slug": "russland-bestellt-botschafter-ein-gefaelschtes-burnham-macron-protokoll",
+              "title": "Moskau bestellt britischen und französischen Botschafter ein – wegen eines Protokolls, das London und Paris als Fälschung bezeichnen",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "international",
+              "icon": "📜",
+              "edition": "morning",
+              "kurz": "Ein angebliches Telefonat zwischen Andy Burnham und Emmanuel Macron über eine Verlängerung des Ukrainekriegs wird vom Kreml übernommen. Grossbritannien und Frankreich sprechen von Fälschung.",
+              "summary": "Das russische Aussenministerium hat am Donnerstag die Botschafter Grossbritanniens und Frankreichs einbestellt. Anlass ist ein angebliches Protokoll eines Telefonats zwischen Premierminister Andy Burnham und Präsident Emmanuel Macron, in dem die beiden geplant haben sollen, den Krieg in der Ukraine zu verlängern und Kaliningrad einzunehmen. Kremlsprecher Dmitri Peskow sagte, man zweifle nicht an der Echtheit; London nennt das Papier gefälscht, Paris spottet über eine Fälschung.",
+              "gegenstimme": "Für den Kreml belegt das Protokoll, dass London und Paris den Krieg verlängern wollten und nur «die Illusion» von Friedensinteresse schafften; laut Peskow verlangt es «unbedingt eine Antwort». BBC und Guardian halten den Text dagegen für offensichtlich gefälscht und sehen darin den Versuch, Frankreich und Grossbritannien als feindliche Mächte darzustellen, während Europa einen Platz in den Friedensgesprächen verlangt.",
+              "sources": [
+                {
+                  "name": "Guardian: Russia summons UK and French ambassadors over dubious «transcript»",
+                  "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
+                },
+                {
+                  "name": "BBC: Why is Russia making a big deal over a fake Burnham-Macron call?",
+                  "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+                },
+                {
+                  "name": "Fox News: Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+                  "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-daenemark-frankreich-nukleare-abschreckung-absichtserklaerung",
+              "slug": "daenemark-frankreich-nukleare-abschreckung-absichtserklaerung",
+              "title": "Dänemark rückt unter den französischen Atomschirm – Frederiksen und Macron unterzeichnen Absichtserklärung",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "☢️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/16a21e75-ff57-423d-afad-2c12081a364b_w1200_r1.778_fpx51.41_fpy45.jpg",
+              "kurz": "Gemeinsame Übungen ab 2027 und besserer Zugang zu Geheimdienstinformationen, aber keine Atomwaffen auf dänischem Boden.",
+              "summary": "Dänemark und Frankreich haben am Donnerstag in Paris eine Absichtserklärung über eine Zusammenarbeit bei der nuklearen Abschreckung unterzeichnet. Laut Élysée vertiefen beide Länder ihre strategische Abstimmung und entwickeln neue konkrete Kooperationen zwischen ihren Streitkräften. Ministerpräsidentin Mette Frederiksen kündigte gemeinsames Training und gemeinsame Übungen Anfang 2027 sowie besseren Zugang zu Geheimdienstinformationen an; Atomwaffen werden nicht in Dänemark stationiert.",
+              "gegenstimme": "Beide Regierungen betonen, die Zusammenarbeit ergänze die nukleare Abschreckung der Nato und bleibe im Rahmen der dänischen Atomwaffenpolitik. Offen bleibt laut Spiegel, ob Europas Abschreckung ohne die USA tragfähig wäre: Die Entscheidung über einen Einsatz französischer Atomwaffen bleibt allein beim französischen Präsidenten.",
+              "sources": [
+                {
+                  "name": "Spiegel: Dänemark kooperiert mit Frankreich bei atomarer Abschreckung",
+                  "url": "https://www.spiegel.de/ausland/daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-a-09a978df-0a96-4f96-9339-149179482819"
+                },
+                {
+                  "name": "DR (Ritzau): Danmark underskriver aftale med Frankrig om atomafskrækkelse",
+                  "url": "https://www.dr.dk/nyheder/udland/danmark-underskriver-aftale-med-frankrig-om-atomafskraekkelse"
+                },
+                {
+                  "name": "Élysée: Déclaration conjointe sur la coopération franco-danoise en matière de dissuasion avancée",
+                  "url": "https://www.elysee.fr/emmanuel-macron/2026/12/03/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-danoise-en-matiere-de-dissuasion-avancee"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-sachsen-anhalt-afd-rausch-vorsitz-kontrollgremium-verfassungsschutz",
+              "slug": "sachsen-anhalt-afd-rausch-vorsitz-kontrollgremium-verfassungsschutz",
+              "title": "Sachsen-Anhalt: AfD-Politiker leitet das Gremium, das den Verfassungsschutz kontrolliert – der die AfD als rechtsextrem einstuft",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "morning",
+              "image": "https://image.stern.de/38649236/t/OS/v1/w1440/r1.7778/-/03--vmfzdkxw4ov5axs2048jpeg---cce0a42fae7f4fcc.jpg",
+              "kurz": "Landtagspräsident Tobias Rausch (AfD) wurde einstimmig zum Vorsitzenden des Parlamentarischen Kontrollgremiums gewählt. Zwei der vier Mitglieder kommen von der AfD.",
+              "summary": "Im Landtag von Sachsen-Anhalt ist Landtagspräsident Tobias Rausch (AfD) einstimmig zum Vorsitzenden des Parlamentarischen Kontrollgremiums gewählt worden, das die Arbeit des Landesverfassungsschutzes überwacht; Stellvertreter ist Thomas Schulze (BSW). Dem vierköpfigen Gremium gehören zudem AfD-Innenpolitiker Matthias Büttner und Chris Schulenburg (CDU) an. Der Landesverfassungsschutz stuft den AfD-Landesverband seit November 2023 als gesichert rechtsextremistisch ein.",
+              "gegenstimme": "Die Besetzung ist demokratisch zustande gekommen: Der AfD-Wahlvorschlag erhielt am 19. November 44 Stimmen, 42 waren nötig; die Partei stellt 39 der 83 Abgeordneten. Die AfD klagt gegen ihre Einstufung durch den Verfassungsschutz. Kritiker sehen einen Interessenkonflikt, weil Vertreter der beobachteten Partei nun vertrauliche Informationen über die Behörde erhalten, die sie beobachtet.",
+              "sources": [
+                {
+                  "name": "tagesschau: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html"
+                },
+                {
+                  "name": "stern/dpa: AfD-Politiker führt Kontrollgremium für Verfassungsschutz",
+                  "url": "https://www.stern.de/gesellschaft/regional/sachsen-anhalt/geheimdienst-kontrolle--afd-politiker-fuehrt-kontrollgremium-fuer-verfassungsschutz-38649234.html"
+                },
+                {
+                  "name": "Apollo News (Einordnung): Verfassungsschutz will offenbar V-Leute abziehen",
+                  "url": "https://apollo-news.net/vor-moeglicher-afd-regierung-verfassungsschutz-will-offenbar-v-leute-abziehen/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-trump-63-begnadigungen-strafumwandlungen-clean-air-act",
+              "slug": "trump-63-begnadigungen-strafumwandlungen-clean-air-act",
+              "title": "Trump begnadigt 63 Menschen an einem Tag – darunter Drogentäter und Verurteilte nach dem Luftreinhaltegesetz",
+              "date": "2026-12-04",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Es ist Trumps grösster Gnadenakt an einem Tag seit den Pauschalbegnadigungen für die Kapitol-Stürmer. Insgesamt liegt er so hoch wie seit Bill Clinton keiner mehr.",
+              "summary": "US-Präsident Donald Trump hat am Donnerstag 63 Begnadigungen und Strafumwandlungen ausgesprochen, wie ein Vertreter des Weissen Hauses US-Medien bestätigte. Darunter sind Drogendelikte, etwa Chris Young, 2014 zu zwei lebenslangen Strafen verurteilt, sowie neun Personen, die unter der Regierung Biden wegen Verstössen gegen das Luftreinhaltegesetz (Clean Air Act) verfolgt wurden. Zuvor hatte Trump in seiner zweiten Amtszeit rund 220 Begnadigungen erteilt, mehr als in der ganzen ersten (144).",
+              "gegenstimme": "Das Weisse Haus stellt Fälle wie Ferome Jason Brown in den Vordergrund, der nach einer Haftstrafe wegen Crack-Handels seit 2017 ein Programm gegen Bandengewalt in Minneapolis leitet. Der Guardian erinnert daran, dass Trump das Gnadenrecht in beiden Amtszeiten auch nutzte, um Unterstützer, Freunde, Verbündete und Spender zu belohnen – etwa Roger Stone, Steve Bannon oder Charles Kushner.",
+              "sources": [
+                {
+                  "name": "Guardian: Trump grants pardons and commutations to more than 60 people",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations"
+                },
+                {
+                  "name": "Al Jazeera/AP: Trump issues 63 pardons and commutations, White House says",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-03",
       "editions": {
