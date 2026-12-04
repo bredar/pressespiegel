@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:00:00+01:00",
+  "updated": "2026-12-04T12:00:00+01:00",
   "days": [
     {
       "date": "2026-12-04",
@@ -349,6 +349,269 @@
                 {
                   "name": "Al Jazeera/AP: Trump issues 63 pardons and commutations, White House says",
                   "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-04-sarow-atomforschungszentrum-brand-fuenf-tote",
+              "slug": "sarow-atomforschungszentrum-brand-fuenf-tote",
+              "title": "Brand im russischen Atomforschungszentrum Sarow: Fünf Mitarbeiter tot – Behörden melden keine Strahlungsgefahr",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "international",
+              "icon": "☢️",
+              "edition": "midday",
+              "kurz": "Auf dem Gelände des russischen Atomwaffen-Forschungszentrums brach bei Routinearbeiten ein Feuer aus. Unabhängige Angaben zur Sicherheit gibt es nicht.",
+              "summary": "Im russischen Atomforschungszentrum Sarow in der Region Nischni Nowgorod, rund 400 Kilometer östlich von Moskau, sind bei einem Zwischenfall mit anschliessendem Brand am Donnerstagabend fünf Mitarbeiter ums Leben gekommen, weitere wurden verletzt. Laut dem Zentrum VNIIEF, das zum Staatskonzern Rosatom gehört, ereignete sich die «ausserplanmässige Lage» bei Routinearbeiten auf einem Industriegelände ohne nukleare Produktion. Das Feuer sei rasch gelöscht worden, die Strahlung liege im Normbereich.",
+              "gegenstimme": "Alle Angaben zur Sicherheit stammen von Rosatom, dem Zentrum selbst und lokalen Behörden; unabhängige Messungen oder Zugang für Beobachter gibt es nicht. Russland hat Zwischenfälle an Atom- und Rüstungsanlagen in der Vergangenheit teils verzögert und unvollständig kommuniziert, etwa 2019 nach der Explosion beim Raketentest in Njonoksa.",
+              "sources": [
+                {
+                  "name": "tagesschau: Fünf Tote bei Unfall in russischer Atomanlage",
+                  "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"
+                },
+                {
+                  "name": "Al Jazeera/Reuters: Fire at Russian nuclear research centre kills five",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+                },
+                {
+                  "name": "AP: An emergency at Russias main nuclear research center leaves 5 dead",
+                  "url": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-indonesien-papua-unruhen-62-tote-geruecht",
+              "slug": "indonesien-papua-unruhen-62-tote-geruecht",
+              "title": "Indonesien: Mindestens 62 Tote bei Unruhen in Papua – ausgelöst durch ein Gerücht",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🔥",
+              "edition": "midday",
+              "kurz": "Ein Gerücht über 18 getötete Studenten liess Proteste zum Jahrestag der Unabhängigkeitserklärung eskalieren. Über 11'000 Menschen wurden in Sicherheit gebracht.",
+              "summary": "Bei Ausschreitungen in der indonesischen Region Papua sind laut Polizei mindestens 62 Menschen getötet und 69 verletzt worden, darunter auch Soldaten und Polizisten. Die Proteste zum Jahrestag der Unabhängigkeitserklärung Papuas begannen am Dienstag und schlugen in Gewalt um; Randalierer zündeten laut Polizei Gebäude und Fahrzeuge an und griffen Menschen an. Mehr als 11'000 Einwohner wurden evakuiert, rund 1900 zusätzliche Einsatzkräfte entsandt.",
+              "gegenstimme": "Papuanische Unabhängigkeitsaktivisten und Menschenrechtsorganisationen werfen den indonesischen Sicherheitskräften seit Jahren übermässige Gewalt und Repression vor. Jakarta wiederum sieht in den Separatisten eine Bedrohung der territorialen Einheit und verweist auf Angriffe auf Zivilisten. Die Opferzahlen stammen bisher nur von der Polizei, die selbst Konfliktpartei ist.",
+              "sources": [
+                {
+                  "name": "tagesschau: Mindestens 62 Tote bei Ausschreitungen in Papua",
+                  "url": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html"
+                },
+                {
+                  "name": "Al Jazeera: Indonesian police report at least 62 people killed in Papua unrest",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+                },
+                {
+                  "name": "SRF: Unabhängigkeitskonflikt in West-Papua eskaliert",
+                  "url": "https://www.srf.ch/news/international/nach-protesten-unabhaengigkeitskonflikt-in-west-papua-eskaliert-dutzende-tote"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-bundesratswahl-maurer-verteidigt-svp-ticket-kritisiert-koeppel",
+              "slug": "bundesratswahl-maurer-verteidigt-svp-ticket-kritisiert-koeppel",
+              "title": "Bundesratswahl: Ueli Maurer verteidigt SVP-Ticket Aeschi/Graber – «Roger Köppel hat sich völlig verloren»",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "midday",
+              "kurz": "Der alt Bundesrat stellt sich gegen Blocher und Köppel, die das Ticket kritisiert hatten. Schnegg und Amaudruz seien den offiziellen Kandidaten nicht ebenbürtig.",
+              "summary": "Fünf Tage vor der Wahl der Nachfolge von Guy Parmelin am 9. Dezember stellt sich alt Bundesrat Ueli Maurer hinter das offizielle SVP-Zweierticket mit Fraktionschef Thomas Aeschi (ZG) und Nationalrat Michael Graber (VS). Gegenüber «Schweiz Heute» sagte er, der Berner Regierungsrat Pierre Alain Schnegg und die Genfer Nationalrätin Céline Amaudruz seien den beiden nicht ebenbürtig. Weltwoche-Verleger Roger Köppel, der das Ticket scharf kritisiert hatte, habe sich «völlig verloren».",
+              "gegenstimme": "Köppel nennt das Ticket eine «Fake-Auswahl» mit «Horrorcharakter», die Aeschi den Weg in den Bundesrat möglichst einfach machen solle, und spricht sich wie Blocher für Schnegg aus. Blocher hält das Fehlen einer Person aus der Romandie für einen «Schönheitsfehler». Französischsprachige Politiker sehen darin eine Missachtung der Sprachregionen.",
+              "sources": [
+                {
+                  "name": "watson: Ueli Maurer verteidigt Ticket und kritisiert Köppel",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/930844817-svp-bundesratswahl-ueli-maurer-verteidigt-ticket-und-kritisiert-koeppel"
+                },
+                {
+                  "name": "20 Minuten: Maurer widerspricht Blocher und attackiert Köppel",
+                  "url": "https://www.20min.ch/story/bundesratswahl-svp-krach-ueli-maurer-widerspricht-blocher-und-attackiert-koeppel-103672472"
+                },
+                {
+                  "name": "Bote der Urschweiz: Ueli Maurer widerspricht Blocher",
+                  "url": "https://www.bote.ch/nachrichten/schweizundwelt/ueli-maurer-unterstuetzt-svp-ticket-fuer-bundesrat-art-1735692"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-bundesrat-lottomillionaere-besteuerung-wohnsitz-empfiehlt-ablehnung",
+              "slug": "bundesrat-lottomillionaere-besteuerung-wohnsitz-empfiehlt-ablehnung",
+              "title": "Lottomillionäre: Bundesrat legt Gesetz gegen Steuerumzüge vor – und empfiehlt es selbst nicht zur Annahme",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🎰",
+              "edition": "midday",
+              "kurz": "Gewinne über eine Million sollten am Wohnort zum Zeitpunkt des Gewinns besteuert werden. Wegen hohem Aufwand bei nur 24 Fällen pro Jahr verzichtet der Bundesrat auf einen Antrag.",
+              "summary": "Der Bundesrat hat am 4. Dezember die Botschaft zur gesonderten Besteuerung von Geldspielgewinnen über einer Million Franken verabschiedet: Sie sollen am Wohnsitz zum Zeitpunkt des Gewinns besteuert werden, damit sich ein Umzug in einen steuergünstigeren Kanton nicht mehr lohnt. Gleichzeitig verzichtet er darauf, dem Parlament die Zustimmung zu beantragen. Begründung: Im Schnitt gewinnen nur 24 Personen pro Jahr mehr als eine Million, während alle Kantone ihre Gesetze anpassen müssten.",
+              "gegenstimme": "Befürworter der Motion argumentieren, es gehe um Fairness zwischen Gemeinden und Kantonen: Ein Fall wie jener des Euromillions-Gewinners aus Gerlafingen, der 2023 nach 68 Millionen Gewinn ins steuergünstige Feldbrunnen zog, entzieht der bisherigen Wohngemeinde Millionen. Kantone wie der Thurgau lehnten die Sonderbesteuerung dagegen schon in der Vernehmlassung ab.",
+              "sources": [
+                {
+                  "name": "Bund (EFD/ESBK): Besteuerung hoher Geldspielgewinne",
+                  "url": "https://pubt.io/view/D1979AFCDED910A1830DD28DCB05EBD8897E2C69"
+                },
+                {
+                  "name": "Tages-Anzeiger: Bundesrat schlägt Massnahmen gegen Steuerflucht von Lottomillionären vor",
+                  "url": "https://www.tagesanzeiger.ch/lottogewinn-bundesrat-schlaegt-massnahmen-gegen-steuerflucht-vor-266896955250"
+                },
+                {
+                  "name": "NZZ (2025): Solothurner gewinnt 68 Millionen und zieht sofort um",
+                  "url": "https://www.nzz.ch/schweiz/solothurner-gewinnt-68-millionen-und-zieht-sofort-um-das-soll-nicht-mehr-moeglich-sein-ld.1915222"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-svp-luzern-16-namen-jsvp-junge-tat-aufnahmesperre",
+              "slug": "svp-luzern-16-namen-jsvp-junge-tat-aufnahmesperre",
+              "title": "Nach Ausschlüssen wegen «Junger Tat»: SVP Luzern erhält Namen von 16 JSVP-Mitgliedern und prüft Parteiausschlüsse",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🗂️",
+              "edition": "midday",
+              "kurz": "Die Kantonalpartei distanziert sich von jeglichem Extremismus und verhängt Aufnahmesperren für Nichtmitglieder. Über Joel Buchers Kandidatur entscheidet der Wahlkreis Sursee.",
+              "summary": "Die SVP des Kantons Luzern hat die Namen der 16 Mitglieder erhalten, welche die Junge SVP Schweiz wegen mutmasslicher Unterwanderung durch die rechtsextreme Gruppierung «Junge Tat» ausgeschlossen hat. Die Partei will prüfen, wer davon auch einer Ortspartei angehört, und für Nichtmitglieder in allen Ortsparteien eine Aufnahmesperre durchsetzen. Bei bestehenden Mitgliedern drohen bei nachgewiesener Verbindung zur «Jungen Tat» Konsequenzen bis zum Parteiausschluss.",
+              "gegenstimme": "Der abgesetzte JSVP-Kantonalpräsident Joel Bucher und die JSVP Luzern bestreiten eine Unterwanderung, kritisieren fehlende Belege und halten die Ausschlüsse durch die nationale Jungpartei für unzulässig. Die übrigen Luzerner Jungparteien sehen das anders und haben jede Zusammenarbeit mit der JSVP beendet.",
+              "sources": [
+                {
+                  "name": "watson/Keystone-SDA: Luzerner SVP erhält Namen von 16 ausgeschlossenen JSVP-Mitgliedern",
+                  "url": "https://www.watson.ch/schweiz/svp/152165393-luzerner-svp-fordert-namen-von-16-ausgeschlossenen-jsvp-mitgliedern"
+                },
+                {
+                  "name": "Luzerner Zeitung: SVP Luzern fordert Liste mit 16 Namen nach JSVP-Skandal",
+                  "url": "https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/svp-luzern-fordert-liste-mit-16-namen-nach-jsvp-skandal-ld.4279368"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-nvidia-inc-ransom-650-gigabyte-datendiebstahl-behauptet",
+              "slug": "nvidia-inc-ransom-650-gigabyte-datendiebstahl-behauptet",
+              "title": "Erpressergruppe INC Ransom behauptet Datendiebstahl bei Nvidia – angeblich 650 Gigabyte inklusive Design-Daten",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔓",
+              "edition": "midday",
+              "kurz": "Die Gruppe zeigt 25 Screenshots als Beleg. Nvidia hat einen Angriff bisher nicht bestätigt.",
+              "summary": "Die Ransomware-Gruppe INC Ransom behauptet auf ihrer Leak-Seite im Darknet, beim Chipkonzern Nvidia rund 650 Gigabyte vertraulicher Daten aus den Jahren 2019 bis heute erbeutet zu haben. Genannt werden Projektdokumentationen, Design-Kits, Stücklisten, CAD-Dateien, Firmware- und Debugging-Material für BIOS, BMC und CPLD sowie unter Geheimhaltung stehende Software. Als Beleg stellte die Gruppe 25 Screenshots online; Nvidia hat den Vorfall bisher nicht bestätigt.",
+              "gegenstimme": "Sicherheitsfachleute mahnen zur Vorsicht: Screenshots beweisen weder den Umfang noch die Aktualität eines Diebstahls, und Erpressergruppen übertreiben ihre Beute oft, um Druck aufzubauen. Stimmen die Angaben, wäre der Schaden wegen Firmware- und Designdaten aber erheblich, weil solche Unterlagen Angriffe auf Hardware erleichtern können.",
+              "sources": [
+                {
+                  "name": "heise: Nvidia: Ransomware-Gang will Geschäftsgeheimnisse abgezogen haben",
+                  "url": "https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html"
+                },
+                {
+                  "name": "Security-Insider: INC Ransom droht mit Leak: 650 GB Nvidia-Daten?",
+                  "url": "https://www.security-insider.de/inc-ransom-leak-650-gb-nvidia-daten-a-fc1afb2cbde7c3a3245c3767993afb00/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-russland-meldet-militaersatelliten-nicht-mehr-an-uno",
+              "slug": "russland-meldet-militaersatelliten-nicht-mehr-an-uno",
+              "title": "Russland meldet seine Militärsatelliten nicht mehr der Uno – Bruch mit jahrzehntelanger Praxis",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "midday",
+              "kurz": "Ein Satellitenexperte entdeckte die Änderung in Moskaus Uno-Meldungen. Laut ihm verstösst Russland damit gegen das Weltraum-Registrierungsübereinkommen.",
+              "summary": "Russland hat den Vereinten Nationen mitgeteilt, künftig keine Angaben mehr zu Weltraumobjekten zu machen, die dem Staat gehören und vom Verteidigungsbereich genutzt werden. In einer Uno-Meldung von Ende August zu den im Februar gestarteten Satelliten fehlt deshalb ein mutmasslicher Militärsatellit vom 5. Februar; aufgeführt ist nur ein Wettersatellit. Entdeckt hat das der Astrophysiker und Satellitenbeobachter Jonathan McDowell.",
+              "gegenstimme": "Moskau begründet den Schritt im Dokument einzig mit der Geheimhaltung staatlicher Verteidigungsobjekte. Auch andere Raumfahrtnationen machen bei Militärsatelliten oft nur minimale Angaben. Praktisch bleibt die Wirkung begrenzt, weil Militärs und private Beobachter Satellitenbahnen ohnehin mit Radar und Teleskopen verfolgen.",
+              "sources": [
+                {
+                  "name": "heise: Russland meldet Militärsatelliten nicht mehr an UN",
+                  "url": "https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html"
+                },
+                {
+                  "name": "Space.com: Russia tells the UN it will no longer report its military satellites",
+                  "url": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-serbien-sns-vucic-boykott-praesidentenwahl-studentenliste",
+              "slug": "serbien-sns-vucic-boykott-praesidentenwahl-studentenliste",
+              "title": "Serbien: Vucics Partei boykottiert die Präsidentenwahl vom 27. Dezember – Weg frei für die Studentenliste",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "midday",
+              "kurz": "Ex-Präsident Vucic will der «Revolution keine Legitimität» geben und ruft seine Anhänger auf, zu Hause zu bleiben.",
+              "summary": "Die rechtsnationalistische Serbische Fortschrittspartei (SNS) von Ex-Präsident Aleksandar Vucic stellt für die vorgezogene Präsidentenwahl vom 27. Dezember keinen Kandidaten auf; der Parteivorstand fasste den Beschluss am Donnerstag einstimmig. Vucic sagte, er wolle der «Revolution keine Legitimität» verleihen, und rief seine Anhänger auf, am Wahltag zu Hause zu bleiben. Damit hat der Kandidat der Studentenliste, die im Oktober überraschend die absolute Mehrheit im Parlament gewann, kaum noch ernsthafte Konkurrenz.",
+              "gegenstimme": "Die SNS stellt die Wahl als Folge einer illegitimen «Revolution» dar; Parteipräsident Milos Vucevic nennt sie eine «Farce». Beobachter werten den Boykott dagegen als Versuch, Vucic eine zweite absehbare Niederlage zu ersparen und sein angeschlagenes Image zu schützen.",
+              "sources": [
+                {
+                  "name": "tagesschau: Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
+                  "url": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html"
+                },
+                {
+                  "name": "Euronews: SNS boykottiert Präsidentenwahl – Studenten vor dem Sieg",
+                  "url": "https://de.euronews.com/2026/12/04/serbien-sns-boykottiert-prasidentenwahl-studenten-vor-dem-sieg"
+                },
+                {
+                  "name": "Al Jazeera Balkans: SNS neće učestvovati na predsjedničkim izborima",
+                  "url": "https://balkans.aljazeera.net/news/balkan/2026/12/3/vucic-pozvao-sns-da-bojkotuje-predsjednicke-izbore"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-ultranet-stromautobahn-nord-sued-inbetriebnahme",
+              "slug": "ultranet-stromautobahn-nord-sued-inbetriebnahme",
+              "title": "Deutschland: Erste Nord-Süd-«Stromautobahn» Ultranet geht in Betrieb – 340 Kilometer auf bestehenden Masten",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "⚡",
+              "edition": "midday",
+              "kurz": "Die Gleichstromleitung soll Windstrom vom Norden in den Südwesten bringen. Sie ist die erste von vier grossen Gleichstromtrassen.",
+              "summary": "Die Übertragungsnetzbetreiber Amprion und TransnetBW haben die Gleichstromleitung Ultranet zwischen Meerbusch-Osterath (Nordrhein-Westfalen) und Philippsburg (Baden-Württemberg) am Freitag mit dem ersten Gleichstromfluss symbolisch in Betrieb genommen. Die rund 340 Kilometer lange Leitung soll unter anderem Windstrom aus dem Norden in den Südwesten transportieren. Bundesnetzagentur-Präsident Klaus Müller spricht von einem «wichtigen Meilenstein der Energiewende».",
+              "gegenstimme": "Kritiker verweisen darauf, dass der deutsche Netzausbau Jahre hinter dem Plan liegt, die grösseren Trassen wie Suedlink noch nicht fertig sind und die Kosten über die Netzentgelte die Strompreise belasten. Bei Dunkelflaute nützt die Leitung zudem wenig, wenn auch im Norden kaum Wind weht, wie diese Woche, als der Börsenstrompreis in Deutschland auf ein Rekordniveau stieg.",
+              "sources": [
+                {
+                  "name": "tagesschau: Neue Nord-Süd-Leitung «Stromautobahn» geht in Betrieb",
+                  "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html"
+                },
+                {
+                  "name": "Spiegel: Erste Nord-Süd-Stromautobahn geht in Betrieb",
+                  "url": "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1"
+                },
+                {
+                  "name": "Amprion/TransnetBW: Medienmitteilung erster Gleichstromfluss Ultranet",
+                  "url": "https://www.amprion.net/Dokumente/Netzausbau/Projekte/Ultranet/Pressemitteilungen/20261204_gemeinsame-PM_erster-Gleichstrom-Ultranet_final.pdf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-04-wef-future-of-jobs-89-millionen-jobs-ki",
+              "slug": "wef-future-of-jobs-89-millionen-jobs-ki",
+              "title": "WEF-Bericht: Unternehmen erwarten bis 2032 netto 89 Millionen neue Jobs – KI schafft kaum mehr Stellen, als sie vernichtet",
+              "date": "2026-12-04",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "💼",
+              "edition": "midday",
+              "kurz": "217 Millionen neue, 128 Millionen wegfallende Stellen: Das Weltwirtschaftsforum sieht die grösste Hürde bei der Weiterbildung.",
+              "summary": "Laut dem am Donnerstag veröffentlichten «Future of Jobs Report 2027» des Weltwirtschaftsforums (WEF) rechnen grosse Arbeitgeber weltweit bis 2032 mit 217 Millionen neuen und 128 Millionen wegfallenden Stellen, netto 89 Millionen oder 6 Prozent der erfassten Jobs. Generative und agentische KI soll rund 19 Millionen Stellen schaffen und etwa 18 Millionen verdrängen, netto nur rund 400'000. Befragt wurden zwischen Mai und September 2026 Führungskräfte von über 1500 Unternehmen in 55 Volkswirtschaften.",
+              "gegenstimme": "Der Bericht beruht auf Erwartungen von Unternehmensleitungen, nicht auf Messungen; die Unsicherheit ist entsprechend gross. Zudem verdeckt die globale Nettozahl, dass Stellen oft in anderen Ländern, Branchen und mit anderen Qualifikationen entstehen, als sie wegfallen; für Betroffene einzelner Berufe kann die Bilanz deutlich negativer ausfallen.",
+              "sources": [
+                {
+                  "name": "WEF: Future of Jobs Report 2027",
+                  "url": "https://www.weforum.org/stories/jobs-and-the-future-of-work/future-of-jobs-2027-new-jobs-emerging-workers-reach"
+                },
+                {
+                  "name": "Euronews: Unternehmen erwarten bis 2032 netto 89 Millionen Jobs mehr",
+                  "url": "https://de.euronews.com/2026/12/03/wef-bericht-unternehmen-erwarten-bis-2032-weltweit-89-millionen-zusatzliche-jobs"
+                },
+                {
+                  "name": "SRF: WEF: Bis 2032 weltweit 89 Millionen neue Jobs",
+                  "url": "https://www.srf.ch/news/wirtschaft/arbeit-der-zukunft-wef-bis-2032-weltweit-89-millionen-neue-jobs"
                 }
               ]
             }
