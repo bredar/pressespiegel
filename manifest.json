@@ -1,6 +1,359 @@
 {
-  "updated": "2026-12-04T17:02:06+01:00",
+  "updated": "2026-12-05T06:10:01+01:00",
   "days": [
+    {
+      "date": "2026-12-05",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-05-europarat-ministerkomitee-ruegt-schweiz-klimaseniorinnen-urteil",
+              "slug": "europarat-ministerkomitee-ruegt-schweiz-klimaseniorinnen-urteil",
+              "title": "Klimaseniorinnen-Urteil: Europarat verlangt von der Schweiz mehr Klimaschutz und einen Bericht",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🌡️",
+              "edition": "morning",
+              "kurz": "Das Ministerkomitee des Europarats hält das EGMR-Urteil von 2024 für noch nicht umgesetzt und will die Schweiz im Dezember 2027 erneut prüfen.",
+              "summary": "Das Ministerkomitee des Europarats hat an seiner Sitzung vom 1. bis 3. Dezember 2026 festgehalten, dass die Schweiz das Klimaseniorinnen-Urteil des Europäischen Gerichtshofs für Menschenrechte (EGMR) von April 2024 noch nicht ausreichend umgesetzt hat. Es fordert die Behörden auf, über den Stand der Rechtsgrundlagen, allfällige Nachbesserungen und die Überwachung der Klimapolitik zu berichten. Im Dezember 2027 will das Gremium den Fall erneut behandeln.",
+              "gegenstimme": "Bundesrat und Parlament vertraten nach dem Urteil 2024 die Haltung, die Schweiz erfülle dessen Anforderungen mit ihrer Klimagesetzgebung bereits; beide Parlamentskammern hielten in Erklärungen fest, der Gerichtshof habe seinen Spielraum überschritten. Aus dieser Sicht mischt sich Strassburg in demokratisch entschiedene Klimapolitik ein. Greenpeace und die Klimaseniorinnen sehen es umgekehrt: Die Schweiz komme «kaum voran» und kassiere eine «weitere Rüge».",
+              "sources": [
+                {
+                  "name": "Europarat: Entscheid des Ministerkomitees (H46-36), 3.12.2026",
+                  "url": "https://rm.coe.int/09125948802f1824"
+                },
+                {
+                  "name": "SRF: Europarat fordert Schweiz zu mehr Einsatz beim Klimaschutz auf",
+                  "url": "https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf"
+                },
+                {
+                  "name": "Swissinfo/SDA: Europarat verlangt von der Schweiz mehr Einsatz beim Klimaschutz",
+                  "url": "https://www.swissinfo.ch/ger/europarat-verlangt-von-der-schweiz-mehr-einsatz-beim-klimaschutz/92487875"
+                },
+                {
+                  "name": "Greenpeace Schweiz (Partei im Verfahren, Meinung): Medienmitteilung",
+                  "url": "https://www.greenpeace.ch/de/medienmitteilung/138183/klimaseniorinnen-urteil-schweiz-kommt-bei-der-umsetzung-kaum-voran-und-kassiert-weitere-ruege/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-lagarde-einstimmig-zur-wef-praesidentin-gewaehlt-maerz-2027",
+              "slug": "lagarde-einstimmig-zur-wef-praesidentin-gewaehlt-maerz-2027",
+              "title": "Jetzt offiziell: Christine Lagarde wird im März 2027 Präsidentin des WEF",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🏔️",
+              "edition": "morning",
+              "kurz": "Der WEF-Stiftungsrat hat die abtretende EZB-Chefin einstimmig gewählt. Sie übernimmt nach der Davoser Jahrestagung im Januar.",
+              "summary": "Der Stiftungsrat des Weltwirtschaftsforums (WEF) hat am Freitag Christine Lagarde einstimmig zur neuen Präsidentin gewählt. Die 70-jährige Französin, noch bis 7. Februar 2027 Präsidentin der Europäischen Zentralbank, soll ihr Amt in der zweiten Märzhälfte 2027 antreten. Seit Sommer 2025 führen André Hoffmann und Larry Fink das Forum als Co-Vorsitzende.",
+              "gegenstimme": "Kritiker des WEF sehen in der Wahl eine Bestätigung, dass Davos ein Club der globalen Elite bleibt: Eine Zentralbankerin, die die Geldpolitik in der Eurozone prägte, wechselt nahtlos an die Spitze eines privat finanzierten Netzwerks. Zudem bleibt offen, wie das Forum die Vorwürfe und Turbulenzen rund um den Abgang von Gründer Klaus Schwab im Frühling 2025 aufgearbeitet hat. Befürworter verweisen auf Lagardes Erfahrung als Ministerin, IWF-Chefin und langjähriges Stiftungsratsmitglied.",
+              "sources": [
+                {
+                  "name": "SRF: Christine Lagarde wird neue Präsidentin des WEF",
+                  "url": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef"
+                },
+                {
+                  "name": "Spiegel: Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
+                  "url": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768"
+                },
+                {
+                  "name": "Swissinfo/SDA: News aus der Schweiz (Lagarde einstimmig gewählt)",
+                  "url": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-bern-jugendstreik-unbewilligte-demo-pyro-farbbeutel-laupenstrasse",
+              "slug": "bern-jugendstreik-unbewilligte-demo-pyro-farbbeutel-laupenstrasse",
+              "title": "Bern: 200 bis 300 Personen an unbewilligter Jugendstreik-Demo – Pyros und Farbbeutel",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "📢",
+              "edition": "morning",
+              "kurz": "Der «Akt 2 des Jugendstreiks» zog am Freitagabend vom Europaplatz zur Schützenmatte. Die Polizei sperrte den Weg in die Innenstadt.",
+              "summary": "In Bern haben am Freitagabend 200 bis 300 Personen an einer unbewilligten Demonstration aus dem Umfeld der Jugendstreik-Bewegung teilgenommen. Der Umzug führte vom Europaplatz in Ausserholligen bis zur Schützenmatte bei der Reitschule; die Polizei begleitete ihn und versperrte den Durchgang in die Innenstadt. Laut Kantonspolizei wurden Pyros gezündet und an der Laupenstrasse eine Sachbeschädigung mit Farbbeuteln verübt.",
+              "gegenstimme": "Die Organisatoren verstehen den Protest als Aufstand einer Generation gegen «Kriegsrhetorik und Habgier» und ein Bildungssystem, das junge Menschen zu «folgsamen Arbeitsmaschinen» forme. Kritiker halten dagegen, dass eine unbewilligte Demo mit Pyrotechnik und Sachbeschädigung kein legitimer Weg sei und die Stadt Bern solche Umzüge zu oft toleriere; Gewerbe und Verkehr trügen die Kosten. Wer für die Farbbeutel verantwortlich ist, ist nicht bekannt.",
+              "sources": [
+                {
+                  "name": "Swissinfo/SDA: Mehrere hundert Personen an unbewilligter Jugendstreik-Demo in Bern",
+                  "url": "https://www.swissinfo.ch/ger/mehrere-hundert-personen-an-unbewilligter-jugendstreik-demo-in-bern/92489677"
+                },
+                {
+                  "name": "Berner Zeitung/Bund: Zweiter Jugendstreik auf dem Europaplatz in Bern",
+                  "url": "https://www.bernerzeitung.ch/jugendstreik-bern-200-personen-besammeln-sich-am-europaplatz-539532066156"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-biel-raubversuch-stichwaffe-bahnhofstrasse-taeter-angehalten",
+              "slug": "biel-raubversuch-stichwaffe-bahnhofstrasse-taeter-angehalten",
+              "title": "Biel: Mann bedroht Verkäuferin mit Stichwaffe – mutmasslicher Täter gefasst",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚓",
+              "edition": "morning",
+              "kurz": "Raubversuch in einem Geschäft an der Bieler Bahnhofstrasse: Der Mann floh ohne Beute, die Polizei hielt kurz darauf einen Verdächtigen an.",
+              "summary": "Am Donnerstag, 3. Dezember 2026, um etwa 12.50 Uhr hat ein Mann in einem Geschäft an der Bahnhofstrasse in Biel eine Mitarbeiterin mit einer Stichwaffe bedroht. Die Frau konnte sich entziehen und blieb unverletzt, der Täter floh ohne Beute Richtung Murtenstrasse. Kurz darauf hielt die Kantonspolizei Bern einen mutmasslichen Täter an.",
+              "gegenstimme": "Für den Angehaltenen gilt die Unschuldsvermutung; ob er tatsächlich der Täter ist, müssen die Ermittlungen zeigen – deshalb sucht die Polizei weiterhin Zeugen. Angaben zu Alter, Nationalität oder Aufenthaltsstatus des Verdächtigen hat die Polizei in ihrer Mitteilung nicht gemacht. Ob es sich um eine Einzeltat handelt oder ein Zusammenhang mit weiteren Delikten besteht, ist offen.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Biel/Zeugenaufruf: Raubversuch – Mutmasslicher Täter angehalten",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html?newsID=651791c1-121d-4e2f-8819-f82c61abc2ca"
+                },
+                {
+                  "name": "Swissinfo/SDA: Verdächtiger nach Raubversuch in Biel angehalten",
+                  "url": "https://www.swissinfo.ch/ger/verd%c3%a4chtiger-nach-raubversuch-in-biel-angehalten/92489147"
+                },
+                {
+                  "name": "Berner Zeitung: Raubversuch in Biel – Mann bedroht Angestellte mit Stichwaffe",
+                  "url": "https://www.bernerzeitung.ch/biel-raubversuch-an-der-bahnhofstrasse-verdaechtiger-gefasst-868082691161"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-nato-eu-e5-erklaerung-russland-soll-verhandlungstermin-zustimmen",
+              "slug": "nato-eu-e5-erklaerung-russland-soll-verhandlungstermin-zustimmen",
+              "title": "Nato, EU und fünf europäische Staaten fordern Russland zu sofortigen Friedensgesprächen auf",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🕊️",
+              "edition": "morning",
+              "kurz": "Nach einer virtuellen Beratung mit den US-Gesandten Witkoff und Kushner verlangen Europa und die Ukraine einen Verhandlungstermin – mit Europa am Tisch.",
+              "summary": "Deutschland, Frankreich, Grossbritannien, Italien und Polen (E5) haben am Freitagabend zusammen mit der EU, der Nato und der Ukraine eine gemeinsame Erklärung veröffentlicht: Russland solle «unverzüglich einem Termin zustimmen und ernsthaft in Verhandlungen eintreten». Gespräche sollten so schnell wie möglich auf Ebene der Gesandten der Ukraine, Russlands, der USA und Europas beginnen. Zuvor hatten die Sicherheitsberater der E5 mit ukrainischen Unterhändlern und US-Gesandten beraten; bei neuen russischen Angriffen auf Kiew wurden laut ukrainischen Angaben mindestens zwei Menschen getötet.",
+              "gegenstimme": "Russland hat bisher vor allem auf direkte, von den USA vermittelte Kanäle gesetzt; eine Reaktion des Kremls auf die Erklärung lag bis Samstagmorgen nicht vor. Kritiker der europäischen Linie halten Appelle ohne neuen Druck für wirkungslos – Frankreichs Aussenminister begründet die gleichzeitig angekündigten Sanktionen gegen die Schattenflotte damit, Russland verhandle nur unter Druck. Offen bleibt auch, wie weit Washington die Forderung nach einem europäischen Platz am Tisch mitträgt.",
+              "sources": [
+                {
+                  "name": "Rat der EU: Statement by the EU, E5, NATO and Ukraine",
+                  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/"
+                },
+                {
+                  "name": "WELT: «Wir fordern Russland auf, ernsthaft in Verhandlungen einzutreten»",
+                  "url": "https://www.welt.de/politik/ausland/article6b138526d08af517bfabea24/ukraine-krieg-wir-fordern-russland-auf-ernsthaft-in-verhandlungen-einzutreten-schreiben-nato-und-eu.html"
+                },
+                {
+                  "name": "BR24: Europäer und Nato fordern Russland zu Ukraine-Gesprächen auf",
+                  "url": "https://www.br.de/nachrichten/meldung/europaeer-und-nato-fordern-russland-zu-ukraine-gespraechen-auf%2C30082ef09"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-schattenflotte-paris-konferenz-sanktionen-kapitaene-oekosystem",
+              "slug": "schattenflotte-paris-konferenz-sanktionen-kapitaene-oekosystem",
+              "title": "Russlands Schattenflotte: 40 Staaten wollen Sanktionen auf Kapitäne und Dienstleister ausweiten",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🛢️",
+              "edition": "morning",
+              "kurz": "An einer Konferenz in Paris einigten sich europäische Staaten, Kanada, Australien und Neuseeland auf eine härtere Gangart. Moskau schützt Tanker inzwischen mit Kriegsschiffen.",
+              "summary": "Auf Initiative Frankreichs und Grossbritanniens haben sich am Freitag in Paris Vertreter von rund 40 Staaten auf schärfere Massnahmen gegen die russische Schattenflotte verständigt. Die Sanktionen sollen auf Kapitäne, maritime Dienstleister und das «ganze Ökosystem» der Flotte ausgeweitet werden, über die Russland laut Frankreich rund 80 Prozent seiner Ölexporte abwickelt. Die Massnahmen sollen ins 22. EU-Sanktionspaket einfliessen, das bis Ende Jahr beschlossen werden soll.",
+              "gegenstimme": "Russland lehnt den Begriff Schattenflotte ab und wirft der EU vor, unrechtmässig gegen Handelsschiffe vorzugehen; Kontrollen auf hoher See sind auch völkerrechtlich heikel. Zweifel an der Wirkung kommen auch aus dem Westen: Die EU hat 677 Schiffe sanktioniert, abgefangen wurden laut Frankreich aber erst 18. Und laut dem britischen Institut Rusi bringt allein der Rohölexport über die Schattenflotte Russland weiterhin rund 85 Milliarden Dollar pro Jahr.",
+              "sources": [
+                {
+                  "name": "NZZ: Europa will den Druck auf Russlands Schattenflotte erhöhen",
+                  "url": "https://www.nzz.ch/international/europa-will-den-druck-auf-russlands-schattenflotte-erhoehen-ld.10083181"
+                },
+                {
+                  "name": "Tagesschau: Sanktionen gegen russische Schattenflotte sollen ausgeweitet werden",
+                  "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-nvidia-huang-anhoerung-138-mal-erinnere-mich-nicht-trump-verteidigt",
+              "slug": "nvidia-huang-anhoerung-138-mal-erinnere-mich-nicht-trump-verteidigt",
+              "title": "Nvidia-Chef Huang: 260 Mal «weiss nicht» vor dem Kongress – Trump stellt sich hinter ihn",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "kurz": "Das Protokoll einer Anhörung zu Huangs Affäre mit einer mutmasslichen chinesischen Spionin zeigt viele Erinnerungslücken. Die Nvidia-Aktie fiel fast 8 Prozent.",
+              "summary": "Laut dem am Freitag veröffentlichten Protokoll einer fast zwölfstündigen nichtöffentlichen Anhörung im US-Repräsentantenhaus sagte Nvidia-Chef Jensen Huang 138 Mal «Ich erinnere mich nicht» und 122 Mal «Ich weiss es nicht». Die Abgeordneten untersuchen seine Affäre mit Alice Huang, einer mutmasslichen chinesischen Spionin, und ob China so an Nvidias modernste Chips trotz Exportkontrollen gelangte. Präsident Trump verteidigte Huang und sah «sicher nichts Kriminelles».",
+              "gegenstimme": "Trump argumentiert, die USA müssten ihre «brillanten Leute» schützen, und er möge sich nicht ausmalen, was ohne Huang aus Nvidia würde. Die republikanischen Ausschussvorsitzenden Brian Mast und John Moolenaar werfen Huang dagegen «vorsätzliche Blindheit» gegenüber Fragen der nationalen Sicherheit vor; Abgeordnete beider Parteien zeigten sich unzufrieden. Huang selbst räumt ein, dass Rechner mit Nvidia-Chips geschmuggelt würden, führt das aber auf die Komplexität der Lieferketten zurück.",
+              "sources": [
+                {
+                  "name": "BBC: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+                  "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+                },
+                {
+                  "name": "Al Jazeera: Nvidia CEO accused of willful blindness after transcript released",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
+                },
+                {
+                  "name": "BBC: Nvidia shares tumble and US markets slide on ongoing AI concerns",
+                  "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-us-kampfjet-f16-absturz-hormus-pilot-von-drohnenboot-gerettet",
+              "slug": "us-kampfjet-f16-absturz-hormus-pilot-von-drohnenboot-gerettet",
+              "title": "US-Kampfjet F-16 nahe der Strasse von Hormus abgestürzt – Pilot von Drohnenboot gerettet",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "international",
+              "icon": "✈️",
+              "edition": "morning",
+              "kurz": "Der Pilot konnte sich vor der Küste Omans mit dem Schleudersitz retten. Ob der Jet abgeschossen wurde oder technisch versagte, ist offen.",
+              "summary": "Ein F-16-Kampfjet der US-Luftwaffe ist am Freitag nahe der Strasse von Hormus abgestürzt. Das US-Zentralkommando (Centcom) bestätigte, der Pilot sei nach einem Notausstieg vor der Küste Omans gerettet worden und in gutem Zustand; die Ursache werde untersucht. Laut US-Beamten holte ihn ein unbemanntes Boot aus dem Wasser.",
+              "gegenstimme": "Präsident Trump sagte selbst, man wisse noch nicht, ob die Maschine abgeschossen wurde oder ein technisches Problem hatte – eine iranische Beteiligung ist damit weder belegt noch ausgeschlossen. Kritiker des seit über neun Monaten andauernden Iran-Kriegs sehen im Vorfall ein weiteres Zeichen der Risiken für US-Soldaten; Trump verteidigt den Krieg dagegen weiterhin, auch nach den für die Republikaner verlustreichen Zwischenwahlen. Iranische Stellungnahmen lagen bis Samstagmorgen in den gesichteten Quellen nicht vor.",
+              "sources": [
+                {
+                  "name": "Guardian: US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+                },
+                {
+                  "name": "Fox News: US F-16 goes down near Strait of Hormuz; pilot rescued by drone boat",
+                  "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
+                },
+                {
+                  "name": "Spiegel: US-Kampfjet F-16 nahe Strasse von Hormus abgestürzt",
+                  "url": "https://www.spiegel.de/ausland/us-kampfjet-f-16-nahe-strasse-von-hormus-abgestuerzt-pilot-wohlauf-a-6a1b65a5-a148-4bd6-b8ae-50dc2bc7156c"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-fort-hood-attentaeter-hasan-supreme-court-weg-frei-hinrichtung-samstag",
+              "slug": "fort-hood-attentaeter-hasan-supreme-court-weg-frei-hinrichtung-samstag",
+              "title": "Fort-Hood-Attentäter Nidal Hasan: Supreme Court macht Weg für Hinrichtung am Samstag frei",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Der Islamist, der 2009 auf der Militärbasis 13 Menschen erschoss, soll heute um 20 Uhr Schweizer Zeit erschossen werden – die erste Militärhinrichtung seit 65 Jahren.",
+              "summary": "Das Oberste Gericht der USA hat es abgelehnt, die Hinrichtung von Nidal Hasan zu stoppen. Der frühere Militärpsychiater hatte 2009 auf dem Stützpunkt Fort Hood in Texas 13 Menschen getötet und 32 verletzt; er soll am Samstag um 13 Uhr Ortszeit (20 Uhr Schweizer Zeit) am Tatort durch ein Erschiessungskommando hingerichtet werden. Es wäre laut Death Penalty Information Center die erste Militärhinrichtung in den USA seit 65 Jahren.",
+              "gegenstimme": "Die Bürgerrechtsorganisation ACLU, die Hasan vertritt, argumentiert, er habe vor der Hinrichtung Anspruch auf eine Habeas-Überprüfung durch ein ziviles Bundesgericht; am Freitagabend reichte sie in Kansas einen letzten Eilantrag ein. Gegner der Todesstrafe lehnen die Hinrichtung grundsätzlich ab. Von der anderen Seite kam jahrelang Kritik daran, dass die Behörden die Tat als «Gewalt am Arbeitsplatz» statt als kampfbezogenen Angriff einstuften; Abgeordnete wie Joe Lieberman und Peter King setzten sich dafür ein, den Opfern das Purple Heart zuzuerkennen.",
+              "sources": [
+                {
+                  "name": "SRF: Oberstes Gericht weist Stopp von Militärhinrichtung ab",
+                  "url": "https://www.srf.ch/news/international/attentaeter-von-fort-hood-oberstes-gericht-in-den-usa-weist-stopp-von-militaerhinrichtung-ab"
+                },
+                {
+                  "name": "BBC: US Supreme Court will not stop Fort Hood attacker's execution",
+                  "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
+                },
+                {
+                  "name": "Tages-Anzeiger: Supreme Court lehnt Stopp der Hinrichtung von Nidal Hasan ab",
+                  "url": "https://www.tagesanzeiger.ch/supreme-court-lehnt-stopp-der-hinrichtung-von-nidal-hasan-ab-545987032633"
+                },
+                {
+                  "name": "Wikipedia (Hintergrund, Prozessaussagen): 2009 Fort Hood shooting",
+                  "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-john-bolton-sechs-monate-haft-geheime-notizen-privates-mail-konto",
+              "slug": "john-bolton-sechs-monate-haft-geheime-notizen-privates-mail-konto",
+              "title": "John Bolton zu sechs Monaten Haft verurteilt – geheime Notizen über privates Mailkonto verschickt",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "kurz": "Trumps früherer Sicherheitsberater hatte sich schuldig bekannt. Die Anklage wollte fünf Jahre, die Verteidigung eine Bewährungsstrafe.",
+              "summary": "Ein US-Bundesgericht in Maryland hat John Bolton, Nationaler Sicherheitsberater in Donald Trumps erster Amtszeit, am Freitag zu sechs Monaten Haft verurteilt. Der 78-Jährige hatte im Juni gestanden, tagebuchartige Notizen mit streng geheimen Informationen über private Konten an Frau und Tochter geschickt zu haben; eines der Konten wurde später von mutmasslich iranischen Hackern geknackt. Hinzu kommt eine bereits vereinbarte Busse von 2,25 Millionen Dollar.",
+              "gegenstimme": "Boltons Unterstützer – über 135 Personen schrieben dem Gericht, darunter Ex-Vizepräsident Mike Pence – verweisen auf seine lange Dienstzeit und sehen das Verfahren vor dem Hintergrund seiner scharfen Trump-Kritik; Trump hatte ihn öffentlich angegriffen und 2020 vergeblich versucht, sein Enthüllungsbuch zu stoppen. Die Anklage hielt dagegen, Bolton habe selbst Hillary Clinton wegen ihres privaten Mailservers kritisiert. Richter Theodore Chuang sagte, es dürfe nicht zwei Regelwerke geben, eines für Spitzenbeamte und eines für alle anderen.",
+              "sources": [
+                {
+                  "name": "SRF: John Bolton zu sechs Monaten Haft verurteilt",
+                  "url": "https://www.srf.ch/news/international/trumps-ex-sicherheitsberater-john-bolton-zu-sechs-monaten-haft-verurteilt"
+                },
+                {
+                  "name": "BBC: Ex-Trump adviser John Bolton jailed for mishandling classified material",
+                  "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+                },
+                {
+                  "name": "Spiegel: Sechs Monate Haft für Donald Trumps Ex-Berater",
+                  "url": "https://www.spiegel.de/ausland/john-bolton-sechs-monate-haft-fuer-trumps-ex-berater-a-0abf0801-cbd4-47b2-9566-80bc1d7433d1"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-pakistan-reko-diq-barrick-mine-30-geiseln-belutschistan",
+              "slug": "pakistan-reko-diq-barrick-mine-30-geiseln-belutschistan",
+              "title": "Pakistan: Bewaffnete überfallen Barrick-Goldmine in Belutschistan – rund 30 Geiseln, auch Ausländer",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⛏️",
+              "edition": "morning",
+              "kurz": "Angriff auf das Camp des Kupfer-Gold-Projekts Reko Diq: Unter den Geiseln sind laut Australien mindestens zwei Australier. Sicherheitskräfte sind im Einsatz.",
+              "summary": "Bewaffnete haben in der pakistanischen Provinz Belutschistan ein Camp des Kupfer-Gold-Projekts Reko Diq des kanadischen Konzerns Barrick Mining überfallen und mehrere Menschen als Geiseln genommen, darunter Ausländer. Das bestätigten Provinz-Regierungschef Sarfraz Bugti und Barrick am Samstag. Laut dem australischen Aussenministerium sind unter den rund 30 gemeldeten Geiseln mindestens zwei Australier; Sicherheitskräfte versuchen, sie zu befreien.",
+              "gegenstimme": "Separatistische Gruppen in Belutschistan werfen Islamabad und ausländischen Investoren seit Jahren vor, die Bodenschätze der armen Provinz auszubeuten, ohne dass die Bevölkerung profitiert; das ist ihre Begründung für Angriffe auf Rohstoffprojekte. Die pakistanische Regierung bezeichnet diese Gruppen als Terroristen und sieht in Projekten wie Reko Diq eine zentrale künftige Einnahmequelle. Wer hinter dem Angriff steckt, ist bisher nicht offiziell bestätigt.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Armed fighters take foreign hostages at Pakistan's Barrick mine",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+                },
+                {
+                  "name": "Guardian (AFP/Reuters): At least two Australians among miners taken hostage in Pakistan",
+                  "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-china-jikeng-tunnel-fujian-lastwagenbrand-26-tote",
+              "slug": "china-jikeng-tunnel-fujian-lastwagenbrand-26-tote",
+              "title": "China: 26 Tote bei Lastwagenbrand im Jikeng-Tunnel in Fujian",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🔥",
+              "edition": "morning",
+              "kurz": "Ein brennender Sattelschlepper füllte den Autobahntunnel bei Ningde mit Rauch. Die meisten Opfer erstickten.",
+              "summary": "Im Jikeng-Tunnel auf der Autobahn Shenyang–Haikou in der südostchinesischen Provinz Fujian ist am Freitag um 23.50 Uhr Ortszeit ein Sattelschlepper in Brand geraten. Laut Behörden, zitiert von Xinhua, starben 26 Menschen: 22 am Unfallort, vier später im Spital. Die meisten Opfer starben an Rauchvergiftung.",
+              "gegenstimme": "Alle Angaben stammen von chinesischen Behörden und Staatsmedien; eine unabhängige Überprüfung vor Ort ist kaum möglich. Offen ist, ob Brandschutz, Belüftung und Fluchtwege des Tunnels den Vorschriften entsprachen – solche Fragen werden in China selten öffentlich diskutiert. Auch zur Ladung des Lastwagens gibt es keine Angaben.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Fire breaks out in Chinese traffic tunnel, kills 26",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
+                },
+                {
+                  "name": "Straits Times: 26 dead in East China highway tunnel fire",
+                  "url": "https://www.straitstimes.com/asia/east-asia/26-dead-following-vehicle-fire-in-east-china-highway-tunnel"
+                },
+                {
+                  "name": "ABC Australia: Fire in Chinese traffic tunnel kills 26 people",
+                  "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-05-tunesien-mahdia-migrantenboot-gesunken-23-tote-vier-kinder",
+              "slug": "tunesien-mahdia-migrantenboot-gesunken-23-tote-vier-kinder",
+              "title": "Tunesien: Migrantenboot vor Mahdia gesunken – 23 Tote, darunter vier Kinder",
+              "date": "2026-12-05",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌊",
+              "edition": "morning",
+              "kurz": "Die Menschen aus Ländern südlich der Sahara wollten nach Italien. 14 wurden gerettet, die Suche lief bis in die Nacht.",
+              "summary": "Vor der Ostküste Tunesiens ist am Freitag ein Boot mit Migranten gesunken; mindestens 23 Menschen starben, darunter vier Kinder. Alle stammten laut Walid Chatbri, Sprecher der Staatsanwaltschaft in Mahdia, aus Ländern südlich der Sahara und wollten nach Italien. Mindestens 14 Personen wurden gerettet.",
+              "gegenstimme": "Hilfsorganisationen und die UNO-Migrationsorganisation IOM fordern mehr staatliche Seenotrettung und legale Wege nach Europa. Befürworter einer strikteren Migrationspolitik halten dagegen, dass gerade die Aussicht auf Rettung und Aufnahme Schlepper ermutige, Menschen in seeuntaugliche Boote zu setzen, und setzen auf Abkommen mit Tunesien zur Verhinderung von Abfahrten. Wer das Boot organisierte, ist nicht bekannt.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Four children among 23 migrants found dead after boat sinks off Tunisia",
+                  "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia"
+                },
+                {
+                  "name": "DW: Tunisia – at least 23 people dead after migrant boat capsizes",
+                  "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-04",
       "editions": {
