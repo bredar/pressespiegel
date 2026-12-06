@@ -1,6 +1,370 @@
 {
-  "updated": "2026-12-05T17:04:20+01:00",
+  "updated": "2026-12-06T06:10:22+01:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-06-bundesratswahl-widerstand-svp-ticket-parmelin-enttaeuscht-romandie",
+              "slug": "bundesratswahl-widerstand-svp-ticket-parmelin-enttaeuscht-romandie",
+              "title": "Bundesratswahl: Widerstand gegen SVP-Ticket wächst – Parmelin nennt Duo ohne Romand «eine Enttäuschung»",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "morning",
+              "kurz": "Drei Tage vor der Bundesratswahl wird offen über eine wilde Wahl diskutiert. Der abtretende Bundesrat Guy Parmelin bedauert, dass kein Westschweizer auf dem SVP-Ticket steht.",
+              "summary": "Der abtretende SVP-Bundesrat Guy Parmelin bezeichnet das offizielle Ticket seiner Partei mit den Deutschschweizern Thomas Aeschi (ZG) und Michael Graber (VS) in der «SonntagsZeitung» als «Enttäuschung»; er bedauert, dass Céline Amaudruz und Pierre Alain Schnegg nicht berücksichtigt wurden. Laut Recherchen der «SonntagsZeitung» arbeiten mehrere Gruppen im Parlament, darunter auch SVP-Mitglieder, an Plänen für eine Wahl neben dem Ticket. Die Vereinigte Bundesversammlung wählt am Mittwoch, 9. Dezember.",
+              "gegenstimme": "Die SVP-Fraktion hat Aeschi und Graber regulär nominiert; wer neben dem Ticket wählt, bricht aus ihrer Sicht die Konkordanzregel, wonach eine Partei ihre Vertretung selbst bestimmt. Parmelin selbst gibt keine Empfehlung gegen die Kandidaten ab und betont, die Bundesversammlung entscheide über das Ticket. Auf X verteidigen SVP-nahe Stimmen Aeschi als dossierfesten Parlamentarier, während Kritiker vor allem seine früheren Auftritte und das Fehlen einer Frau und eines Romands bemängeln.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Aufstand gegen das SVP-Ticket – Sprengkandidatur im Gespräch",
+                  "url": "https://www.20min.ch/story/bundesratswahl-aufstand-gegen-das-svp-ticket-sprengkandidatur-im-gespraech-103679876"
+                },
+                {
+                  "name": "20 Minuten: Parmelin «ist enttäuscht» über SVP-Ticket ohne Romandie",
+                  "url": "https://www.20min.ch/story/bundesratswahl-parmelin-ist-enttaeuscht-ueber-svp-ticket-ohne-romandie-103679874"
+                },
+                {
+                  "name": "SRF-Ticker: Parmelin zeigt sich enttäuscht über Ticket seiner Partei",
+                  "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-parmelin-zeigt-sich-enttaeuscht-ueber-ticket-seiner-partei"
+                },
+                {
+                  "name": "Der Bund: Aufstand gegen Aeschi und Graber – Das SVP-Ticket wackelt gewaltig",
+                  "url": "https://www.derbund.ch/bundesratswahl-svp-ticket-aeschi-und-graber-wackelt-gewaltig-562385982428"
+                },
+                {
+                  "name": "Der Bund: Guy Parmelin zum Deutschschweizer Kandidatenduo",
+                  "url": "https://www.derbund.ch/guy-parmelin-grosses-interview-zu-ruecktritt-aus-dem-bundesrat-768154095996"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-bundesverwaltungsgericht-stoppt-wegweisung-syrien-sem-rueckfuehrungen-stocken",
+              "slug": "bundesverwaltungsgericht-stoppt-wegweisung-syrien-sem-rueckfuehrungen-stocken",
+              "title": "Rückführungen nach Syrien stocken – Bundesverwaltungsgericht rügt das SEM scharf",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Die Schweiz will abgewiesene Syrer zurückschicken, doch Damaskus nimmt niemanden zwangsweise zurück. Und das Bundesverwaltungsgericht hat eine Wegweisung nach Hama gestoppt.",
+              "summary": "Das Bundesverwaltungsgericht hat mit Urteil vom 15. Oktober 2026 (D-5927/2026) die Beschwerde eines Syrers aus Hama gutgeheissen und den Wegweisungsvollzug zur Neubeurteilung an das Staatssekretariat für Migration (SEM) zurückgewiesen. Die Grundlage des SEM sei als alleinige Basis «offensichtlich untauglich». Laut SEM kehrten zwischen Mai und Oktober nur 66 Syrer freiwillig zurück; Zwangsrückführungen lehnt die syrische Übergangsregierung grundsätzlich ab.",
+              "gegenstimme": "Das SEM schreibt, es habe sich «eingehend» mit der Kritik des Gerichts auseinandergesetzt, und hält daran fest, dass in Teilen Syriens keine allgemeine Gewalt mehr herrsche; es betont, es handle sich um einen Einzelfall. Aus Sicht von Befürwortern einer strikteren Asylpolitik zeigt der Fall, dass Gerichte und Herkunftsstaaten den Vollzug selbst bei jungen, gesunden Männern ohne Schutzanspruch blockieren. Flüchtlingsorganisationen sehen dagegen ihre Warnung bestätigt, dass die Lage in Syrien nach dem Sturz Asads nicht stabil genug für Rückführungen sei.",
+              "sources": [
+                {
+                  "name": "NZZ: Die Schweiz will Syrer ausschaffen – doch ein Gericht pfeift den Bund zurück",
+                  "url": "https://www.nzz.ch/schweiz/die-schweiz-will-syrer-ausschaffen-doch-ein-gericht-pfeift-den-bund-zurueck-ld.10082174"
+                },
+                {
+                  "name": "Bundesverwaltungsgericht: Urteil D-5927/2026 vom 15. Oktober 2026 (OpenCaseLaw)",
+                  "url": "https://mcp.opencaselaw.ch/entscheid/bvger_D-5927_2026"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-bern-just-eat-kuriere-streik-bahnhofplatz-scheinselbststaendigkeit",
+              "slug": "bern-just-eat-kuriere-streik-bahnhofplatz-scheinselbststaendigkeit",
+              "title": "Bern: Just-Eat-Kuriere streiken gegen Umstellung auf Selbstständige – Stadtpräsidentin Kruit unterstützt sie",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚲",
+              "edition": "morning",
+              "kurz": "Auf dem Berner Bahnhofplatz haben Just-Eat-Kuriere am Samstag gestreikt. Sie wehren sich gegen die Kündigung aller Angestellten zugunsten selbstständiger Fahrer.",
+              "summary": "Kurierinnen und Kuriere des Lieferdienstes Just Eat haben am Samstag, 5. Dezember 2026, in Bern gestreikt und auf dem Bahnhofplatz protestiert; auch in Zürich und im Glattal legten über 50 Kuriere die Arbeit nieder. Just Eat hatte Anfang November angekündigt, in der Schweiz 373 Verträge aufzulösen, darunter 193 Anstellungen, und künftig mit Selbstständigen und externen Logistikpartnern zu arbeiten. Die Berner Stadtpräsidentin Marieke Kruit (SP) stellte sich hinter die Streikenden.",
+              "gegenstimme": "Just Eat begründet die Umstellung auf ein «hybrides Logistikmodell» mit Selbstständigen und externen Partnern mit seiner Wettbewerbsfähigkeit. Aus liberaler Sicht ist es Sache des Unternehmens, sein Geschäftsmodell zu wählen; ob es sich um Scheinselbstständigkeit handelt, entscheiden Behörden und Gerichte, nicht Gewerkschaften. Die Gewerkschaften Unia und Syndicom sprechen dagegen von «falschen Selbstständigen» ohne Sozialschutz und arbeitsrechtliche Absicherung.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-ATS: Grève des livreurs de Just Eat samedi à Berne",
+                  "url": "https://www.swissinfo.ch/fre/gr%C3%A8ve-des-livreurs-de-just-eat-samedi-%C3%A0-berne/92491915"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Just-Eat-Kuriere streiken erneut in Zürich und im Glattal",
+                  "url": "https://www.swissinfo.ch/ger/just-eat-kuriere-streiken-erneut-in-z%C3%BCrich-und-im-glattal/92493779"
+                },
+                {
+                  "name": "Der Bund: «Just fired» – Berner Just-Eat-Kuriere streiken",
+                  "url": "https://www.derbund.ch/just-eat-bern-kuriere-streiken-gegen-scheinselbststaendigkeit-198797244948"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-fort-hood-attentaeter-nidal-hasan-hingerichtet-erschiessungskommando",
+              "slug": "fort-hood-attentaeter-nidal-hasan-hingerichtet-erschiessungskommando",
+              "title": "Fort-Hood-Attentäter Nidal Hasan hingerichtet – erste Militärhinrichtung der USA seit 1961",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Ein Erschiessungskommando der US-Armee hat den Attentäter von Fort Hood hingerichtet. Er hatte 2009 auf dem Stützpunkt 13 Menschen getötet.",
+              "summary": "Die US-Armee hat Nidal Hasan (56) am Samstag, 5. Dezember 2026, auf dem Stützpunkt Fort Hood in Texas durch ein Erschiessungskommando hingerichtet; er wurde um 13.17 Uhr Ortszeit (20.17 Uhr Schweizer Zeit) für tot erklärt. Hasan, ein früherer Armeepsychiater, hatte 2009 in Fort Hood 13 Menschen getötet und über 30 verletzt und dabei laut Gericht «Allahu Akbar» gerufen. Es ist die erste Hinrichtung durch das US-Militär seit 1961; der Supreme Court hatte einen letzten Aufschubantrag abgelehnt.",
+              "gegenstimme": "Die Bürgerrechtsorganisation ACLU, die Hasan vertrat, versuchte die Vollstreckung bis zuletzt zu stoppen; Gegner der Todesstrafe kritisieren insbesondere die Form der Erschiessung und Verteidigungsminister Pete Hegseths ursprünglichen Plan einer Live-Übertragung als Inszenierung. Für Präsident Trump und viele Angehörige der Opfer ist die Hinrichtung dagegen nach 17 Jahren ein «Akt der Gerechtigkeit» für einen Terroranschlag gegen Soldaten.",
+              "sources": [
+                {
+                  "name": "SRF: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
+                  "url": "https://www.srf.ch/news/international/attentaeter-von-fort-hood-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen"
+                },
+                {
+                  "name": "BBC: US military executes Fort Hood attacker by firing squad",
+                  "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+                },
+                {
+                  "name": "20 Minuten: Fort-Hood-Attentäter Nidal Hasan verzichtete auf letzte Worte",
+                  "url": "https://www.20min.ch/story/hinrichtung-in-texas-fort-hood-attentaeter-nidal-hasan-verzichtete-auf-letzte-worte-103679867"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-pakistan-reko-diq-geiselnahme-beendet-acht-geiseln-getoetet-australier-suedafrikaner",
+              "slug": "pakistan-reko-diq-geiselnahme-beendet-acht-geiseln-getoetet-australier-suedafrikaner",
+              "title": "Pakistan: Armee beendet Geiselnahme in Reko-Diq-Mine – acht Geiseln getötet, darunter drei Ausländer",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⛏️",
+              "edition": "morning",
+              "kurz": "Die Geiselnahme in der Gold- und Kupfermine Reko Diq in Belutschistan ist vorbei. Die Separatisten töteten acht Geiseln, alle sieben Angreifer kamen ums Leben.",
+              "summary": "Pakistans Armee hat die Geiselnahme auf dem Gelände der von Barrick betriebenen Gold- und Kupfermine Reko Diq in Belutschistan beendet. Laut Regierung töteten die Angreifer vor der Befreiungsaktion acht Geiseln, fünf Pakistaner und drei Ausländer, darunter ein Australier; alle sieben Angreifer und ein Soldat starben, 14 Menschen wurden verletzt. Die separatistische Balochistan Liberation Front (BLF) hat sich zum Angriff bekannt.",
+              "gegenstimme": "Die BLF wirft der Zentralregierung vor, die Bodenschätze Belutschistans auf Kosten der lokalen Bevölkerung auszubeuten, und rechtfertigt Angriffe auf Rohstoffprojekte damit. Pakistan beschuldigt Indien, das Netzwerk hinter dem Anschlag zu unterstützen; Neu-Delhi weist das zurück, Belege legte Islamabad öffentlich nicht vor. Australiens Premier Anthony Albanese verurteilte die Tat als Terroranschlag.",
+              "sources": [
+                {
+                  "name": "BBC: Three foreigners among eight killed in militant attack on Pakistan mine",
+                  "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+                },
+                {
+                  "name": "tagesschau: Pakistanische Armee beendet Geiselnahme",
+                  "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html"
+                },
+                {
+                  "name": "Guardian: Albanese condemns terrorist attack after Australian hostage killed",
+                  "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-hormus-iran-revolutionsgarden-fuenf-tanker-in-flammen-f16-eigenbeschuss",
+              "slug": "hormus-iran-revolutionsgarden-fuenf-tanker-in-flammen-f16-eigenbeschuss",
+              "title": "Strasse von Hormus: Revolutionsgarden melden fünf brennende Tanker – US-Militär prüft Eigenbeschuss beim F-16-Absturz",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🛢️",
+              "edition": "morning",
+              "kurz": "Irans Revolutionsgarden sagen, fünf Tanker auf einer «nicht genehmigten Route» seien explodiert. Beim abgestürzten US-Kampfjet prüft das Pentagon Beschuss aus den eigenen Reihen.",
+              "summary": "Die Marine der iranischen Revolutionsgarden (IRGC) hat am Samstag, 5. Dezember 2026, erklärt, fünf «regelverletzende» Öltanker seien im östlichen Teil der Strasse von Hormus von Explosionen und heftigen Bränden getroffen worden; sie hätten mit abgeschalteten Ortungssystemen eine nicht genehmigte Route genutzt und Öl auf grössere Schiffe umgeladen. Die britische Seesicherheitsbehörde UKMTO meldete zudem vier Angriffe auf Tanker vor Fujairah und Dibba (VAE) am Freitag und Samstag. Zum Absturz einer US-F-16 vor Oman untersucht das US-Militär laut CBS, CNN und anderen US-Medien, ob die Maschine durch eigenen Beschuss getroffen wurde.",
+              "gegenstimme": "Iran stellt die Explosionen als Folge von Regelverstössen der Schiffe dar und warnt Reeder erneut, Besatzung und Ladung seien bei Missachtung «ernsthaft gefährdet»; wer die Tanker traf, sagt die IRGC nicht. Aus Sicht der USA und der Golfstaaten ist das eine faktische Blockade einer internationalen Wasserstrasse; Katars Aussenamtssprecher sagte am Doha-Forum, die Golfstaaten seien «mitten in einem Konflikt», der ihre Existenz bedrohe. Beim F-16 hatte Irans Agentur Mehr zuerst einen iranischen Abschuss gemeldet, die Meldung dann aber als «nicht zutreffend» zurückgezogen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera/AFP: Five oil tankers catch fire in Strait of Hormuz, Iran says",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+                },
+                {
+                  "name": "Times of Israel/AP: Iran claims 5 oil tankers exploded trying to cross Hormuz",
+                  "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/"
+                },
+                {
+                  "name": "BBC: Pilot rescued after US fighter jet downed in Strait of Hormuz",
+                  "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+                },
+                {
+                  "name": "WELT: US-Militär hat offensichtlich eigenen Kampfjet abgeschossen",
+                  "url": "https://www.welt.de/politik/ausland/article6b149d92d08af517bfabff90/iran-krieg-us-militaer-hat-offensichtlich-eigenen-kampfjet-abgeschossen.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-new-york-u-bahn-angriff-jacky-liang-tot-jugendliche-hassverbrechen-protest",
+              "slug": "new-york-u-bahn-angriff-jacky-liang-tot-jugendliche-hassverbrechen-protest",
+              "title": "New York: Chinesischer Koch stirbt nach U-Bahn-Angriff durch drei Jugendliche – Tausende protestieren",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🚇",
+              "edition": "morning",
+              "kurz": "Der 42-jährige Koch Liang Jiecai ist nach einem Angriff dreier Minderjähriger in der New Yorker U-Bahn gestorben. Politiker fordern eine Untersuchung als Hassverbrechen.",
+              "summary": "Der 42-jährige chinesische Einwanderer Liang Jiecai («Jacky»), Koch in einem Brooklyner Restaurant, ist am Freitag an schweren Kopfverletzungen gestorben. Drei Minderjährige im Alter von 12 bis 17 Jahren sollen ihn am 25. November auf dem Heimweg in der U-Bahn angegriffen haben; sie wurden festgenommen. Am Samstag zogen Tausende über die Brooklyn Bridge und forderten Gerechtigkeit, eine Untersuchung als Hassverbrechen und mehr Sicherheit im Nahverkehr.",
+              "gegenstimme": "Befürworter einer härteren Kriminalpolitik sehen in solchen Taten im Nahverkehr einen Beleg für fehlende Konsequenzen; der Cousin des Opfers fragt, wie ein gesetzestreuer Mann sein Ticket bezahlen und auf dem Heimweg sterben könne, «während das System kaum Verantwortung einfordert». Kritiker verweisen darauf, dass die Gewaltkriminalität in New York laut Brennan Center in den letzten Jahren stark zurückgegangen ist und härtere Strafen die Ursachen nicht lösten. Ob ein rassistisches Motiv vorliegt, ist nicht geklärt.",
+              "sources": [
+                {
+                  "name": "Al Jazeera/AP: New Yorkers march to honour Chinese chef killed in subway attack",
+                  "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack"
+                },
+                {
+                  "name": "20 Minuten: Liang wird von drei Jugendlichen getötet – Tausende protestieren",
+                  "url": "https://www.20min.ch/story/new-yorker-u-bahn-liang-42-faellt-hassverbrechen-zum-opfer-tausende-protestieren-103679877"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-cia-chef-ratcliffe-putin-fruehestens-im-fruehling-offen-fuer-verhandlungen",
+              "slug": "cia-chef-ratcliffe-putin-fruehestens-im-fruehling-offen-fuer-verhandlungen",
+              "title": "CIA-Chef Ratcliffe: Putin wohl erst im Frühling offen für Verhandlungen über die Ukraine",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🕵️",
+              "edition": "morning",
+              "kurz": "Der Kreml setzt laut CIA-Direktor John Ratcliffe auf einen Zusammenbruch der Ukraine im Winter. Erst wenn dieser ausbleibe, dürfte Putin über Diplomatie nachdenken.",
+              "summary": "CIA-Direktor John Ratcliffe hat am Samstag, 5. Dezember 2026, am Reagan National Defense Forum in Kalifornien gesagt, Wladimir Putin werde den Krieg gegen die Ukraine in diesem Winter kaum beenden und frühestens im Frühling diplomatische Optionen erwägen. Laut US-Geheimdiensten kann die Ukraine ihre Stellungen über den Winter halten. Es herrsche «praktisch ein strategisches Patt», Russland stehe beim Verhältnis von Aufwand und Ertrag «nicht gut da».",
+              "gegenstimme": "Moskau stellt die Lage an der Front als günstig dar, und Putin hat laut Ratcliffe versprochen, dies sei der Winter, in dem die Ukraine unterliege; die russische Botschaft in Washington äusserte sich zunächst nicht. Ratcliffes Einschätzung steht zudem im Widerspruch zu Präsident Trump, der wiederholt erklärt hatte, Moskau wolle ein Kriegsende. Geheimdienstliche Verlustzahlen sind nicht unabhängig überprüfbar und dienen auch politischer Kommunikation.",
+              "sources": [
+                {
+                  "name": "tagesschau: CIA-Chef – Putin wohl erst im Frühjahr offen für Diplomatie",
+                  "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html"
+                },
+                {
+                  "name": "RFE/RL: CIA Chief Says Putin Unlikely To End Ukraine War This Winter",
+                  "url": "https://www.rferl.org/a/cia-ratcliffe-ukraine-putin-war-negotiations-iran/33914191.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-hubig-fordert-vorbereitung-afd-verbot-vor-siegmund-wahl-sachsen-anhalt",
+              "slug": "hubig-fordert-vorbereitung-afd-verbot-vor-siegmund-wahl-sachsen-anhalt",
+              "title": "Vor Ministerpräsidentenwahl in Sachsen-Anhalt: Justizministerin Hubig fordert Prüfung eines AfD-Verbots",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "morning",
+              "kurz": "Zwei Tage bevor sich AfD-Politiker Ulrich Siegmund in Magdeburg zum Ministerpräsidenten wählen lassen will, verlangt Bundesjustizministerin Stefanie Hubig, ein Verbotsverfahren systematisch zu prüfen.",
+              "summary": "Bundesjustizministerin Stefanie Hubig (SPD) hat im «Kölner Stadt-Anzeiger» gefordert, «endlich systematisch zu prüfen», ob ein AfD-Verbotsverfahren beim Bundesverfassungsgericht beantragt werden muss. Ein rechtsextremer Ministerpräsident wäre «eine politische Zäsur» und eine ernste Herausforderung für den Rechtsstaat. Am Dienstag will sich AfD-Landeschef Ulrich Siegmund im Landtag von Sachsen-Anhalt wählen lassen; die AfD hat 39 von 83 Sitzen, ihm fehlen drei Stimmen aus anderen Fraktionen.",
+              "gegenstimme": "Die AfD hält mit 39 von 83 Sitzen fast die Hälfte des Landtags. Gegner eines Verbotsverfahrens argumentieren, ein Verbot im Umfeld einer demokratischen Wahl würde viele Wähler ausgrenzen und die AfD in ihrer Opferrolle bestärken; zudem sind die Hürden in Karlsruhe hoch, und ein gescheitertes Verfahren würde der Partei nützen. Der Präsident des Zentralrats der Juden, Josef Schuster, unterstützt dagegen die Prüfung und sagt, er habe seine frühere Ablehnung überdacht.",
+              "sources": [
+                {
+                  "name": "WELT: Justizministerin fordert Vorbereitung eines AfD-Verbots",
+                  "url": "https://www.welt.de/politik/deutschland/article6b14bcfc5dd56e60f2c8f046/stefanie-hubig-justizministerin-fordert-vorbereitung-eines-afd-verbots.html"
+                },
+                {
+                  "name": "Deutschlandfunk: Hubig dringt auf Klarheit über AfD-Verbotsverfahren",
+                  "url": "https://www.deutschlandfunk.de/bundesjustizministerin-hubig-spd-dringt-auf-klarheit-ueber-afd-verbotsverfahren-endlich-systematisch-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-israel-bennett-fraktion-wechselt-zu-eisenkots-yashar-regierungsbildung",
+              "slug": "israel-bennett-fraktion-wechselt-zu-eisenkots-yashar-regierungsbildung",
+              "title": "Israel: Sechs Abgeordnete verlassen Bennett und wechseln zu Eisenkot – Yashar gleichauf mit dem Likud",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "kurz": "Naftali Bennetts Fraktion B'Yachad löst sich faktisch auf: Alle sechs Abgeordneten gehen zu Gadi Eisenkots Yashar, der kurz vor einer Regierungsbildung steht.",
+              "summary": "Gadi Eisenkots Zentrumspartei Yashar hat am Samstag, 5. Dezember 2026, angekündigt, alle sechs Abgeordneten der Fraktion B'Yachad von Naftali Bennett aufzunehmen. Yashar kommt damit auf 27 Sitze und zieht mit dem Likud von Benjamin Netanyahu gleich. Eisenkot will laut Jerusalem Post Präsident Isaac Herzog am Sonntag mitteilen, dass er eine Regierung gebildet hat, mit oder ohne die ultraorthodoxe Partei Vereinigtes Torah-Judentum.",
+              "gegenstimme": "Bennett lehnt eine Minderheitsregierung unter Eisenkot ab, die auf die arabisch geführte Joint List angewiesen wäre, und sagt, sie «gefährde» Israel, obwohl auch er Netanyahu als Regierungschef ablösen will. Er bleibt als Einzelabgeordneter in der Knesset. Yashar beruft sich dagegen auf die «Verpflichtung gegenüber der Öffentlichkeit, die den Wandel gewählt hat».",
+              "sources": [
+                {
+                  "name": "Times of Israel: All six members of Bennett's B'Yachad to join Yashar",
+                  "url": "https://www.timesofisrael.com/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/"
+                },
+                {
+                  "name": "Jerusalem Post: Eisenkot's Yashar to absorb B'Yachad's six MKs",
+                  "url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-917213"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-mercedes-benz-einigung-ig-metall-alle-werke-bleiben-37-5-stunden",
+              "slug": "mercedes-benz-einigung-ig-metall-alle-werke-bleiben-37-5-stunden",
+              "title": "Mercedes-Benz behält alle deutschen Werke – Beschäftigte arbeiten 2,5 Stunden pro Woche mehr ohne Lohnausgleich",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🚗",
+              "edition": "morning",
+              "kurz": "Mercedes-Benz und IG Metall haben sich geeinigt: keine Werksschliessungen in Deutschland, sieben Milliarden Euro Investitionen, dafür 37,5 statt 35 Wochenstunden bis 2031.",
+              "summary": "Mercedes-Benz, der Gesamtbetriebsrat und die IG Metall haben am Samstag, 5. Dezember 2026, eine Einigung im Streit über die Arbeitskosten verkündet: Alle deutschen Produktionsstandorte bleiben erhalten, der Konzern investiert sieben Milliarden Euro. Im Gegenzug arbeiten die Beschäftigten pro Woche 2,5 Stunden mehr ohne Lohnausgleich, also 37,5 Stunden; einige tarifliche Leistungen entfallen. Die Vereinbarung gilt bis Ende 2031.",
+              "gegenstimme": "Gesamtbetriebsratschef Ergun Lümali spricht von harten Kompromissen, das «wichtigste Ziel» – keine Werksschliessungen – sei aber erreicht; für die Beschäftigten bedeutet die Mehrarbeit ohne Ausgleich faktisch eine Lohnsenkung pro Stunde. Aus Arbeitgebersicht ist das Paket dagegen nur das Nötigste: Vorstandsmitglied Britta Seeger nennt es «das absolute Minimum», um Investitionen in Deutschland zu ermöglichen.",
+              "sources": [
+                {
+                  "name": "tagesschau: Mercedes-Benz will alle deutschen Werke erhalten",
+                  "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+                },
+                {
+                  "name": "WELT: Mercedes-Benz will alle Werke in Deutschland erhalten",
+                  "url": "https://www.welt.de/wirtschaft/article6b143dde957a99ce123ee153/einigung-mit-arbeitnehmern-mercedes-benz-will-alle-werke-in-deutschland-erhalten.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-anthropic-openai-kryptografie-luecken-post-quanten-umstellung-2027",
+              "slug": "anthropic-openai-kryptografie-luecken-post-quanten-umstellung-2027",
+              "title": "KI findet Schwächen in Verschlüsselung: Anthropic und OpenAI ziehen Umstellung auf Post-Quanten-Kryptografie vor",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "kurz": "In einer gemeinsamen Erklärung bestätigen Anthropic und OpenAI, dass ihre KI-Modelle Schwachstellen in der Kryptografie des Internets gefunden haben. Sie wollen bis Mitte 2027 umstellen.",
+              "summary": "Anthropic und OpenAI haben am Samstag, 5. Dezember 2026, in einer gemeinsamen Erklärung bestätigt, dass sie bei Tests unveröffentlichter KI-Modelle unabhängig voneinander mathematische Schwachstellen in kryptografischen Verfahren gefunden haben, die unter anderem die Internetkommunikation schützen. Die Post-Quanten-Standards des US-Instituts Nist seien nicht betroffen. Beide Firmen wollen ihre eigenen Systeme statt in mehreren Jahren bereits in der ersten Jahreshälfte 2027 umstellen, kritische Systeme früher.",
+              "gegenstimme": "Die Firmen betonen, die Schwächen stellten keine unmittelbare Gefahr für die Öffentlichkeit dar, und halten die Methoden zurück; unabhängige Fachleute können die Befunde damit vorerst nicht prüfen. Die Kryptografin und Turing-Preisträgerin Shafi Goldwasser, auf die sich die Erklärung beruft, warnt, eine Verlangsamung legitimer Forschung halte Gegner nicht von ähnlichen Entdeckungen ab. Kritiker der KI-Branche sehen darin umgekehrt einen Beleg, dass immer mächtigere Modelle neue Sicherheitsrisiken schaffen, die die Firmen selbst kaum kontrollieren.",
+              "sources": [
+                {
+                  "name": "Golem: Anthropic und OpenAI finden Lücken in Verschlüsselung",
+                  "url": "https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html"
+                },
+                {
+                  "name": "Guardian/Reuters: Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-dumfries-house-principles-tech-konzerne-zehn-ki-grundsaetze-koenig-charles",
+              "slug": "dumfries-house-principles-tech-konzerne-zehn-ki-grundsaetze-koenig-charles",
+              "title": "Zehn KI-Grundsätze: Google, Microsoft, Nvidia, OpenAI und Anthropic unterzeichnen bei König Charles «Dumfries House Principles»",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "kurz": "Grosse Tech-Konzerne haben sich im Buckingham-Palast auf zehn freiwillige Leitlinien für die KI-Entwicklung verständigt, darunter menschliche Kontrolle und Umweltschutz.",
+              "summary": "Führende Tech-Konzerne, darunter Google, Microsoft, Nvidia, OpenAI und Anthropic, haben sich auf zehn Leitlinien für die Entwicklung künstlicher Intelligenz geeinigt, die «Dumfries House Principles». Sie wurden am Freitag, 4. Dezember 2026, auf Einladung von König Charles III. im Buckingham-Palast vorgestellt und von der Ditchley Foundation mit Vertretern aus Wirtschaft, Wissenschaft und Politik erarbeitet. Die Grundsätze verlangen unter anderem, dass KI dem Menschen dient und unter menschlicher Kontrolle bleibt.",
+              "gegenstimme": "Der König warnte, der Welt bleibe «wenig Zeit», um die Sicherheit der Menschheit vor KI-Risiken zu gewährleisten. Kritisch ist, dass die Grundsätze freiwillig sind und die Konzerne an ihrer Ausarbeitung selbst beteiligt waren; von Sanktionen bei Verstössen ist in den Berichten keine Rede. heise sieht dagegen den Vorteil, dass ein solcher Konsens dort ansetzt, wo klassische Politik oft an nationalen Interessen scheitert.",
+              "sources": [
+                {
+                  "name": "heise online: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
+                  "url": "https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html"
+                },
+                {
+                  "name": "BBC: Tech giants agree to 10 rules for AI development after meeting with the King",
+                  "url": "https://www.bbc.com/news/articles/cq4gnw481y3mo"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-06-griechenland-cyberangriff-staatliche-it-steuerportal-myaade-offline",
+              "slug": "griechenland-cyberangriff-staatliche-it-steuerportal-myaade-offline",
+              "title": "Griechenland: Nach Cyberangriff auf staatliche IT geht das Steuerportal myAADE stundenlang vom Netz",
+              "date": "2026-12-06",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "kurz": "Griechenland hat sein Steuerportal nach einem Cyberangriff auf die zentrale Digitalinfrastruktur des Staates vorübergehend abgeschaltet. Die Täter sind unbekannt.",
+              "summary": "Griechenland hat das Steuerportal myAADE am Samstag, 5. Dezember 2026, für knapp drei Stunden vom Netz genommen, offiziell für ein «Infrastruktur-Upgrade». Am Vortag hatte das Generalsekretariat für Informationssysteme und digitale Verwaltung, das die Systeme der Ministerien betreibt, einen Cyberangriff auf von ihm betreute Systeme gemeldet. Welche Systeme betroffen sind und wer dahintersteckt, ist offen.",
+              "gegenstimme": "Die Behörden betonen, es gebe derzeit keine Hinweise, dass sensible Personendaten abgeflossen seien. Fachleute wie der Cybersicherheitsprofessor Christos Xenakis geben aber zu bedenken, dass das Steuerportal grosse Mengen sensibler Daten verwaltet und mit weiteren Staatsdiensten verbunden ist; die Angreifer sollen sich schon Tage vor der Entdeckung im System befunden haben. Griechische Medien berichteten über eine mögliche Spur nach Nordkorea, mehrere Medien schreiben jedoch, Beamte hätten diese mangels Belegen verworfen.",
+              "sources": [
+                {
+                  "name": "BBC: Greece tax site temporarily taken offline over cyber-attack",
+                  "url": "https://www.bbc.com/news/articles/c615ex72kw9ko"
+                },
+                {
+                  "name": "Arab News/AFP: Greece takes down tax site after cyberattack",
+                  "url": "https://www.arabnews.com/world/greece-takes-down-tax-site-after-cyberattack-3015357"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-05",
       "editions": {
