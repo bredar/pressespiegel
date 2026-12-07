@@ -1,6 +1,391 @@
 {
-  "updated": "2026-12-06T17:11:11+01:00",
+  "updated": "2026-12-07T06:08:53+01:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-07-bundesratswahl-svp-fraktion-bestimmt-ersatz-fuer-graber-zweierticket",
+              "slug": "bundesratswahl-svp-fraktion-bestimmt-ersatz-fuer-graber-zweierticket",
+              "title": "Bundesratswahl: SVP-Fraktion bestimmt heute Ersatz für Graber – Zweierticket bleibt",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/01/abccd32e-c4c5-41d3-86a6-8be17d99e0b9.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=4304,2421,x596,y0&wmark=nzz",
+              "kurz": "Nach dem Rückzug von Michael Graber trifft sich die SVP-Fraktion heute um 11.15 Uhr und will neben Thomas Aeschi eine Person aus der lateinischen Schweiz nachnominieren.",
+              "summary": "Die SVP-Bundeshausfraktion kommt am Montag um 11.15 Uhr zu einer ausserordentlichen Sitzung zusammen, um nach dem Rückzug des Wallisers Michael Graber einen Ersatz neben Fraktionschef Thomas Aeschi zu bestimmen. Vize-Fraktionschef Franz Grüter kündigte an, die Partei halte am Zweierticket fest; der Name soll am Nachmittag feststehen. Die Wahl der Nachfolge von Guy Parmelin findet am Mittwoch, 9. Dezember, statt.",
+              "gegenstimme": "Die NZZ kommentiert, die SVP habe «zu hoch gepokert»: Kritiker sahen im Ticket von Anfang an einen Versuch, Aeschi im zweiten Anlauf durchzudrücken, statt eine echte Auswahl zu bieten. Aus Sicht der Weltwoche (Meinung) bietet der Rückzug der Partei dagegen die Chance, mit Pierre Alain Schnegg den Wunschkandidaten von Christoph Blocher nachzunominieren.",
+              "sources": [
+                {
+                  "name": "SRF: SVP will an Zweierticket festhalten (Ticker)",
+                  "url": "https://www.srf.ch/news/schweiz/nach-graber-rueckzug-svp-will-an-zweierticket-festhalten-fraktionssitzung-am-montag"
+                },
+                {
+                  "name": "Nau.ch: Am Montagnachmittag wissen wir, wer für Graber nachrückt",
+                  "url": "https://www.nau.ch/politik/bundeshaus/svp-am-montagnachmittag-wissen-wir-wer-fur-graber-nachruckt-67212120"
+                },
+                {
+                  "name": "NZZ: Graber zieht zurück – nun rückt Schnegg in den Fokus",
+                  "url": "https://www.nzz.ch/schweiz/der-svp-nationalrat-michael-graber-zieht-die-bundesratskandidatur-zurueck-nun-rueckt-schnegg-in-den-fokus-ld.10084502"
+                },
+                {
+                  "name": "Swissinfo/SDA: SVP berät am Montag über Ersatzkandidatur",
+                  "url": "https://www.swissinfo.ch/ger/svp-ber%c3%a4t-am-montag-%c3%bcber-ersatzkandidatur/92495885"
+                },
+                {
+                  "name": "Weltwoche (Meinung): Blochers Favorit – taugt Schnegg zum Bundesrat?",
+                  "url": "https://weltwoche.ch/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-nationalrat-beginnt-sechstaegige-debatte-eu-vertragspaket-bilaterale-iii",
+              "slug": "nationalrat-beginnt-sechstaegige-debatte-eu-vertragspaket-bilaterale-iii",
+              "title": "Nationalrat beginnt heute die sechstägige Debatte über das EU-Vertragspaket",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "kurz": "Ab heute berät der Nationalrat die Bilateralen III. Umstritten sind Referendumsfrage, Lohnschutz und Zuwanderung; eine Volksabstimmung dürfte erst 2028 kommen.",
+              "summary": "Der Nationalrat nimmt am Montag die Beratung des EU-Vertragspakets (Bilaterale III) auf; vorgesehen sind sechs Sitzungstage bis zum drittletzten Sessionstag. Die vorberatende Aussenpolitische Kommission (APK-N) hat das Stabilisierungspaket mit 15 zu 9 Stimmen bei einer Enthaltung gutgeheissen, die SVP lehnt es grundsätzlich ab. Abgeschlossen wird das Geschäft frühestens im Frühjahr 2027.",
+              "gegenstimme": "Die SVP warnt vor Souveränitätsverlust durch die dynamische Rechtsübernahme und die Rolle des EU-Gerichtshofs; Minderheiten verlangen schärfere Massnahmen gegen Zuwanderung in die Sozialhilfe. Auf der anderen Seite fürchten Befürworter, dass ein Ständemehr die Hürde an der Urne massiv erhöht. Die Wirtschaftskommission stellt zudem einen Teil des Lohnschutz-Kompromisses in Frage.",
+              "sources": [
+                {
+                  "name": "Swissinfo/SDA: Nationalrat berät über sechs Tage das EU-Vertragspaket",
+                  "url": "https://www.swissinfo.ch/ger/nationalrat-ber%C3%A4t-%C3%BCber-sechs-tage-das-umstrittene-eu-vertragspaket/92497649"
+                },
+                {
+                  "name": "Parlament.ch: Nationalrat berät über sechs Tage das EU-Vertragspaket",
+                  "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261203093037807194158159026_bsd061.aspx"
+                },
+                {
+                  "name": "Watson: Federführende Nationalratskommission gegen Ständemehr",
+                  "url": "https://www.watson.ch/schweiz/eu/109105004-eu-paket-federfuehrende-nationalratskommission-gegen-staendemehr"
+                },
+                {
+                  "name": "Parlament.ch: Sessionsprogramm Nationalrat, Wintersession 2026",
+                  "url": "https://www.parlament.ch/de/ratsbetrieb/sessionen/sessionsprogramme-nr?CouncilId=1&SessionId=2026+IV"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-staenderat-beraet-stromabkommen-eu-urek-knapp-dafuer",
+              "slug": "staenderat-beraet-stromabkommen-eu-urek-knapp-dafuer",
+              "title": "Ständerat berät das Stromabkommen mit der EU – Kommission nur knapp dafür",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚡",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/10/1b8e4221-21f1-430e-87bc-1121f973a85d.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=3798,2136,x0,y57&wmark=nzz",
+              "kurz": "Der Ständerat behandelt heute das umstrittenste Abkommen des EU-Pakets. Die Kommission empfiehlt es mit 6 zu 5 Stimmen und will Volk und Stände entscheiden lassen.",
+              "summary": "Der Ständerat berät am Montag erstmals über das Stromabkommen mit der EU, den letzten noch offenen Teil des Vertragspakets in der kleinen Kammer. Die Energiekommission (Urek-S) beantragt die Genehmigung nach über zwanzig Verhandlungsstunden nur knapp mit 6 zu 5 Stimmen bei einer Enthaltung. Das Abkommen würde die Schweiz in den EU-Strombinnenmarkt einbinden und den Strommarkt für alle Kunden öffnen.",
+              "gegenstimme": "Die Minderheit und die SVP befürchten wegen der dynamischen Rechtsübernahme den Verlust der Hoheit über einheimische Ressourcen wie die Wasserkraft und sehen Brüssel vor der Kontrolle der Schweizer Stromproduktion. Kommissionspräsident Thierry Burkart (FDP) nennt es selbst das «kontroverseste» Abkommen des Pakets.",
+              "sources": [
+                {
+                  "name": "Parlament.ch/SDA: Ständerat berät am Montag über das Stromabkommen",
+                  "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261206093042468194158159026_bsd032.aspx"
+                },
+                {
+                  "name": "NZZ: In Bern beginnt das Ringen um das Stromabkommen",
+                  "url": "https://www.nzz.ch/wirtschaft/eu-stromabkommen-alles-zum-inhalt-des-wichtigen-schweizer-bilateralen-vertrags-ld.10080924"
+                },
+                {
+                  "name": "Swissinfo: News aus der Schweiz",
+                  "url": "https://www.swissinfo.ch/ger/alle-news-in-kuerze/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-moskau-sagt-russland-reise-von-pierre-andre-page-ab-cassis-befuerwortete",
+              "slug": "moskau-sagt-russland-reise-von-pierre-andre-page-ab-cassis-befuerwortete",
+              "title": "Moskau sagt Russland-Reise von SVP-Nationalrat Page ab – Cassis hatte sie befürwortet",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "✈️",
+              "edition": "morning",
+              "image": "https://img.rts.ch/medias/2026/image/c1e941d2-29439152.image?w=1200&h=630",
+              "kurz": "Der damalige Nationalratspräsident Pierre-André Page wollte auf Einladung von Duma-Chef Wolodin nach Moskau. Die Reise wurde kurzfristig von russischer Seite abgesagt.",
+              "summary": "Der Freiburger SVP-Nationalrat Pierre-André Page, bis vergangene Woche Nationalratspräsident, hätte vom 23. bis 29. November auf Einladung von Duma-Präsident Wjatscheslaw Wolodin offiziell nach Russland reisen sollen. Laut einer Recherche von RTS zog Moskau die Einladung in letzter Minute zurück. Die Parlamentsdienste hatten von der Reise abgeraten, Aussenminister Ignazio Cassis befürwortete sie.",
+              "gegenstimme": "Die Linke kritisiert laut RTS, Moskau hätte den Besuch propagandistisch ausschlachten können; die Parlamentsdienste verwiesen auf die Erklärungen beider Kammern von 2022, die den Angriffskrieg verurteilen. Page selbst sieht es als Pflicht, einen Dialog anzunehmen, wenn ihn selbst der Parlamentschef eines Aggressorstaates anbietet; das EDA betont, Dialogkanäle mit Russland seien wichtig.",
+              "sources": [
+                {
+                  "name": "RTS: Moscou annule au dernier moment une visite officielle de Pierre-André Page",
+                  "url": "https://www.rts.ch/info/suisse/2026/article/diplomatie-moscou-annule-la-visite-de-pierre-andre-page-29438955.html"
+                },
+                {
+                  "name": "Swissinfo/SDA: Russland-Reise von Nationalratspräsident Page abgesagt",
+                  "url": "https://www.swissinfo.ch/ger/russland-reise-von-nationalratspr%C3%A4sident-page-abgesagt/92497300"
+                },
+                {
+                  "name": "SRF: Russland-Reise von Ex-Nationalratspräsident Page abgesagt",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-reise-von-ex-nationalratspraesident-page-abgesagt"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-lg-energy-solution-stoppt-weltweite-batterieproduktion-nach-cyberangriff",
+              "slug": "lg-energy-solution-stoppt-weltweite-batterieproduktion-nach-cyberangriff",
+              "title": "LG Energy Solution stoppt nach Cyberangriff die Batterieproduktion weltweit",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔋",
+              "edition": "morning",
+              "image": "https://img5.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207004051320_01_i_P4.jpg",
+              "kurz": "Der südkoreanische Batteriehersteller, Lieferant von Tesla und GM, hat nach einem Angriff auf seine IT alle Werke stillgelegt. Ein Termin für den Neustart fehlt.",
+              "summary": "LG Energy Solution, Südkoreas grösster Batteriehersteller, hat die Produktion in allen Werken weltweit gestoppt, nachdem am frühen Sonntag ein externer Angriff auf sein Netzwerk entdeckt worden war. Das Unternehmen nahm die Systeme vorsorglich vom Netz und meldete den Vorfall den Behörden. Wann die Werke in Südkorea, Polen, Kanada, China und den USA wieder anlaufen, ist offen.",
+              "gegenstimme": "Ob es sich um Ransomware handelt, ist nicht bestätigt: Berichte über eine entsprechende Meldung an die koreanische Internet-Sicherheitsbehörde KISA hat das Unternehmen nicht kommentiert. Die Börse reagierte bisher verhalten, die Aktie gab am Montagmorgen rund 2 Prozent nach.",
+              "sources": [
+                {
+                  "name": "Yonhap: LG Energy Solution suspends production at global plants",
+                  "url": "https://en.yna.co.kr/view/AEN20261207004051320"
+                },
+                {
+                  "name": "AP: LG Energy Solution shuts down global production",
+                  "url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+                },
+                {
+                  "name": "SRF: LG stoppt weltweite Batterieproduktion",
+                  "url": "https://www.srf.ch/news/international/nach-cyberangriff-lg-stoppt-weltweite-batterieproduktion"
+                },
+                {
+                  "name": "WELT: LG stoppt nach Cyberangriff weltweite Batterieproduktion",
+                  "url": "https://www.welt.de/wirtschaft/article6b1619f25dd56e60f2c902bd/suedkorea-lg-stoppt-nach-cyberangriff-weltweite-batterieproduktion.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-sipri-ruestungskonzerne-rekordumsatz-766-milliarden-rostec-platz-drei",
+              "slug": "sipri-ruestungskonzerne-rekordumsatz-766-milliarden-rostec-platz-drei",
+              "title": "SIPRI: Rüstungskonzerne mit Rekordumsatz von 766 Milliarden Dollar – Rostec neu auf Platz drei",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🛡️",
+              "edition": "morning",
+              "image": "https://www.sipri.org/sites/default/files/styles/node/public/2026-12/top_100_2026-2.png?itok=j6DV95c3",
+              "kurz": "Die 100 grössten Rüstungsfirmen setzten 2025 real 7,7 Prozent mehr um. Am stärksten wuchsen Europäer, Anduril und Palantir sind erstmals in der Rangliste.",
+              "summary": "Die Waffen- und Militärdienstleistungsumsätze der 100 grössten Rüstungskonzerne stiegen 2025 real um 7,7 Prozent auf den Rekord von 766 Milliarden US-Dollar, wie das Friedensforschungsinstitut SIPRI am Montag meldet. 85 der 100 Firmen legten zu, so viele wie nie. Der russische Staatskonzern Rostec stieg von Platz sieben auf drei, hinter Lockheed Martin und RTX.",
+              "gegenstimme": "SIPRI und viele Medien rahmen die Zahlen als Aufrüstung. Befürworter höherer Verteidigungsausgaben halten dagegen, Europa hole nach Jahrzehnten des Abbaus nach, was zur Abschreckung Russlands nötig sei; dass Rostec trotz Sanktionen auf Platz drei vorrückt, unterstreiche aus ihrer Sicht den Handlungsbedarf.",
+              "sources": [
+                {
+                  "name": "SIPRI: Global arms industry revenues reach record high (Medienmitteilung)",
+                  "url": "https://www.sipri.org/news/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"
+                },
+                {
+                  "name": "SIPRI Fact Sheet Top 100, 2025 (PDF)",
+                  "url": "https://www.sipri.org/sites/default/files/2026-12/fs_2612_top_100_2025.pdf"
+                },
+                {
+                  "name": "Tagesschau: Die Welt rüstet weiter auf",
+                  "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
+                },
+                {
+                  "name": "WELT: Auf Platz drei liegt jetzt ein russischer Konzern",
+                  "url": "https://www.welt.de/wirtschaft/plus6b1548ae054a9871c77f40f6/sipri-report-auf-platz-drei-der-globalen-ruestungs-rangliste-liegt-jetzt-ein-russischer-konzern.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-f16-hormus-us-militaer-bestaetigt-abschuss-durch-eigenes-flugzeug",
+              "slug": "f16-hormus-us-militaer-bestaetigt-abschuss-durch-eigenes-flugzeug",
+              "title": "F-16 bei Hormus: US-Militär bestätigt Abschuss durch eigenes Flugzeug",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "international",
+              "icon": "✈️",
+              "edition": "morning",
+              "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/5e93aa02-20f8-4786-afb9-47decedcfdf1/thumbnail/1200x630/d0d6926950dccf2995a748b4f98864aa/ap26337589466464.jpg",
+              "kurz": "Das am Freitag abgestürzte US-Kampfflugzeug wurde laut CENTCOM von einem anderen US-Flugzeug getroffen. Das Pentagon spricht neu von «Incorrect Targeting».",
+              "summary": "Das US-Zentralkommando CENTCOM hat am Sonntag bestätigt, dass die am 4. Dezember nahe der Strasse von Hormus abgestürzte F-16 nach einer vorläufigen Untersuchung von einem anderen US-Flugzeug fälschlich ins Visier genommen wurde. Der Pilot konnte sich mit dem Schleudersitz retten, wurde von einem unbemannten Boot geborgen und ist wohlauf. Eine vollständige Untersuchung läuft.",
+              "gegenstimme": "Dass das Pentagon den Begriff «Friendly Fire» gleichzeitig durch «Incorrect Targeting» ersetzt, kann man als präziser oder als sprachliche Entschärfung lesen. Kritiker verweisen darauf, dass es nicht der erste Fall ist: Im März wurden laut US-Militär drei US-Jets über Kuwait irrtümlich abgeschossen, was Fragen zur Koordination in einem dichten Kampfraum aufwirft.",
+              "sources": [
+                {
+                  "name": "CBS News: F-16 downing confirmed as friendly fire, CENTCOM says",
+                  "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+                },
+                {
+                  "name": "Stars and Stripes: US aircraft incorrectly targeted F-16",
+                  "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/f16-pilot-ejection-incorrect-targeting-23682370.html"
+                },
+                {
+                  "name": "Tagesschau: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+                  "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html"
+                },
+                {
+                  "name": "BBC: Fighter jet downed near Hormuz was friendly fire",
+                  "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-huthi-drohne-trifft-faisalijah-turm-riad-kraftwerk-farasan",
+              "slug": "huthi-drohne-trifft-faisalijah-turm-riad-kraftwerk-farasan",
+              "title": "Huthi-Drohne trifft Wahrzeichen in Riad – auch Kraftwerk auf Farasan angegriffen",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🏙️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/4681c1f0-ac16-489c-bd9f-8d23d8ebd03f_w1200_r1.778_fpx58.8_fpy50.jpg",
+              "kurz": "Die vom Iran unterstützte Huthi-Miliz hat den Al-Faisalijah-Turm in Riad mit einer Drohne getroffen. Verletzt wurde laut saudischem Zivilschutz niemand.",
+              "summary": "Eine Drohne der vom Iran unterstützten Huthi-Miliz aus Jemen hat am Sonntag den Al-Faisalijah-Turm im Zentrum von Riad getroffen; Rauch stieg aus dem Wahrzeichen auf, verletzt wurde laut saudischem Zivilschutz niemand. Die Huthis bekannten sich und nannten den Angriff eine Antwort auf saudische Luftangriffe im Jemen. Zudem wurde ein Kraftwerk auf der Insel Farasan im Roten Meer angegriffen.",
+              "gegenstimme": "Die Huthis stellen den Angriff als Vergeltung für Luftangriffe der saudisch geführten Koalition im Jemen dar. Saudi-Arabien und die Koalition sprechen von der «terroristischen Huthi-Miliz». Ein regionaler Vermittler warnte laut AP, der Stillstand im Irankrieg sei nicht haltbar.",
+              "sources": [
+                {
+                  "name": "Spiegel: Huthis attackieren Wolkenkratzer in Riad und Kraftwerk auf Touristeninsel",
+                  "url": "https://www.spiegel.de/ausland/huthis-attackieren-wolkenkratzer-in-riad-und-kraftwerk-auf-touristeninsel-a-677427f4-98a5-464d-bbbb-bcb06ab8290f"
+                },
+                {
+                  "name": "Tagesschau: Huthi-Miliz beschiesst Wolkenkratzer in Riad",
+                  "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+                },
+                {
+                  "name": "AP: Skyscraper in Saudi capital hit by Houthis",
+                  "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da"
+                },
+                {
+                  "name": "CNA: Houthis strike skyscraper in centre of Saudi capital",
+                  "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-israel-eisenkot-will-minderheitsregierung-vertrauensvotum-knesset",
+              "slug": "israel-eisenkot-will-minderheitsregierung-vertrauensvotum-knesset",
+              "title": "Israel: Eisenkot will Netanjahu mit einer Minderheitsregierung ablösen",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/af9e8c86-3686-4e76-8ed5-6143e66d8082/AAABokzU698/AAABnSSvrFg/16x9-big/eisenkot-128.jpg?width=1280",
+              "kurz": "Ex-Armeechef Gadi Eisenkot hat Präsident Herzog gemeldet, er lege der Knesset eine Regierung vor. Seinem Bündnis fehlen aber 14 Sitze zur Mehrheit.",
+              "summary": "Gadi Eisenkot, Chef der Partei Jaschar, hat Staatspräsident Izchak Herzog am Sonntag kurz vor Fristende mitgeteilt, er werde der Knesset die 38. Regierung Israels zur Billigung vorlegen. Eine breite Einheitsregierung kam nach vier Wochen Verhandlungen nicht zustande; geplant ist zunächst eine Notstands- und Minderheitsregierung mit 47 von 120 Sitzen. Das Vertrauensvotum wird in den nächsten Tagen erwartet.",
+              "gegenstimme": "Netanjahus Likud und dessen Partner werfen Eisenkot laut Times of Israel vor, auf die Duldung von «Terrorunterstützern» zu setzen, gemeint sind arabische Abgeordnete. Kritiker bezweifeln zudem, dass ein Bündnis von der rechten Israel Beitenu bis zu den linksliberalen Demokraten stabil regieren kann. Eisenkot selbst spricht von einer «Notbremse».",
+              "sources": [
+                {
+                  "name": "Tagesschau: Eisenkot meldet Regierungsbildung in Israel",
+                  "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+                },
+                {
+                  "name": "Jerusalem Post: Eisenkot announces intent to form minority government",
+                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917326"
+                },
+                {
+                  "name": "Times of Israel: Netanyahu bloc pans partnership with terror backers",
+                  "url": "https://www.timesofisrael.com/eisenkot-allies-welcome-his-announcement-as-netanyahu-allies-pan-partnership-with-terror-backers/"
+                },
+                {
+                  "name": "BBC: Eisenkot says he is ready to form Israeli government",
+                  "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-sachsen-anhalt-cdu-schickt-zieschang-gegen-afd-kandidat-siegmund",
+              "slug": "sachsen-anhalt-cdu-schickt-zieschang-gegen-afd-kandidat-siegmund",
+              "title": "Sachsen-Anhalt: CDU schickt Innenministerin Zieschang gegen AfD-Kandidat Siegmund ins Rennen",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/4c9a1d04-5e05-4d72-9721-e38085a64250/AAABok1J0qg/AAABnSSvrFg/16x9-big/zieschang-140.jpg?width=1280",
+              "kurz": "Vor der Ministerpräsidentenwahl am Dienstag stellt die CDU-Fraktion eine eigene Kandidatin auf. Der AfD fehlen drei Stimmen für die absolute Mehrheit.",
+              "summary": "Die CDU-Fraktion in Sachsen-Anhalt hat sich am Sonntagabend auf die geschäftsführende Innenministerin Tamara Zieschang (56) als Kandidatin für die Ministerpräsidentenwahl am Dienstag verständigt. Sie tritt gegen AfD-Kandidat Ulrich Siegmund, Linken-Fraktionschefin Eva von Angern und SPD-Sozialministerin Petra Grimm-Benne an. Der AfD fehlen drei Stimmen für die Mehrheit in den ersten beiden Wahlgängen; im dritten reicht die einfache Mehrheit.",
+              "gegenstimme": "Die NZZ kritisiert in einem Kommentar den Bus-Protest der Sozialdemokraten gegen die AfD in Magdeburg als «grotesk». Die CDU wirft Siegmund ihrerseits vor, seine Ankündigungen, nur mit absoluter Mehrheit und nur in einem Wahlgang anzutreten, bereits gebrochen zu haben. Die AfD als mit Abstand stärkste Fraktion will erstmals eine Landesregierung führen.",
+              "sources": [
+                {
+                  "name": "Tagesschau: CDU einigt sich auf Tamara Zieschang als Kandidatin",
+                  "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html"
+                },
+                {
+                  "name": "Deutschlandfunk: CDU-Fraktion benennt Zieschang als Kandidatin",
+                  "url": "https://www.deutschlandfunk.de/cdu-fraktion-in-sachsen-anhalt-benennt-geschaeftsfuehrende-innenministerin-zieschang-als-kandidatin-102.html"
+                },
+                {
+                  "name": "WELT: CDU schickt Zieschang in Ministerpräsidenten-Wahl",
+                  "url": "https://www.welt.de/politik/article6b15cd755dd56e60f2c90128/konkurrenz-fuer-siegmund-cdu-schickt-zieschang-in-ministerpraesidenten-wahl.html"
+                },
+                {
+                  "name": "NZZ (Kommentar): Der Protest der Sozialdemokraten gegen die AfD ist grotesk",
+                  "url": "https://www.nzz.ch/der-andere-blick/mit-bussen-nach-sachsen-anhalt-der-protest-der-sozialdemokraten-gegen-die-afd-ist-grotesk-ld.10084628"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-ukraine-armeechef-drapatyj-verluste-um-25-prozent-gesenkt",
+              "slug": "ukraine-armeechef-drapatyj-verluste-um-25-prozent-gesenkt",
+              "title": "Ukraine: Armeechef Drapatyj meldet 25 Prozent weniger Verluste – Kostjantyniwka bleibt Brennpunkt",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "image": "https://assets.kyivindependent.com/content/images/2026/11/drapatyi_20261105-171939.jpg",
+              "kurz": "Der ukrainische Oberbefehlshaber sagt, die Verluste seien seit Juli um ein Viertel gesunken und die Front sei stabil. Unabhängig prüfen lässt sich das nicht.",
+              "summary": "Der ukrainische Oberbefehlshaber Mychajlo Drapatyj hat am Sonntag erklärt, die Armee habe ihre Verluste innert vier Monaten um 25 Prozent gesenkt, obwohl sie an zwei Fronten offensiv kämpfe. Die Lage an der Front sei nicht kritisch und entwickle sich günstig; am schwierigsten bleibe die Stadt Kostjantyniwka im Osten. Absolute Zahlen nannte er nicht.",
+              "gegenstimme": "Die Angabe stammt allein von der Kriegspartei selbst; die Ukraine veröffentlicht keine Verlustzahlen, eine unabhängige Prüfung ist nicht möglich. Laut einer CSIS-Schätzung vom Juli liegen die ukrainischen Verluste (Tote, Verwundete, Vermisste) seit 2022 bei 525'000 bis 625'000.",
+              "sources": [
+                {
+                  "name": "Kyiv Independent: Military losses fell by 25%, Drapatyi says",
+                  "url": "https://kyivindependent.com/ukraines-military-losses-fell-by-25-over-past-4-months-army-chief-drapatyi-says/"
+                },
+                {
+                  "name": "AP: Ukraine army chief says battlefield losses fell 25%",
+                  "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-winter-faa211d3b3af094ab96c7827372bf050"
+                },
+                {
+                  "name": "WELT: Ukraine reduziert Truppenverluste um 25 Prozent",
+                  "url": "https://www.welt.de/politik/ausland/article6b15f75e5dd56e60f2c90264/oberbefehlshaber-ukraine-reduziert-truppenverluste-um-25-prozent-lage-an-der-front-positiv.html"
+                },
+                {
+                  "name": "Ukrainska Pravda: Drapatyi says assault regiment reforms cut losses",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066330/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-07-toulouse-buergermeister-moudenc-verweigert-us-botschafter-kushner-empfang",
+              "slug": "toulouse-buergermeister-moudenc-verweigert-us-botschafter-kushner-empfang",
+              "title": "Toulouse: Bürgermeister verweigert US-Botschafter Kushner den Empfang",
+              "date": "2026-12-07",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇫🇷",
+              "edition": "morning",
+              "image": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/06/1b2a2c958e04873d57b375b6793a907516416b3a5f92fe3dae2618122418ca2a.JPG",
+              "kurz": "Der bürgerliche Bürgermeister Jean-Luc Moudenc empfängt den US-Botschafter Charles Kushner heute nicht. Er wirft ihm eine «brutale Aussenpolitik» und Einmischung vor.",
+              "summary": "Der Bürgermeister von Toulouse, Jean-Luc Moudenc (Mitte-rechts), hat am Sonntag auf X angekündigt, US-Botschafter Charles Kushner bei dessen Besuch in der Stadt am Montag nicht zu empfangen. Kushner, Vater von Trumps Schwiegersohn Jared Kushner, stehe für ein System, in dem sich Familien- und Finanzinteressen mit der Macht vermischten. Zudem kritisierte Moudenc die Eskalation im Iran und deren Folgen für die Preise.",
+              "gegenstimme": "In Leserkommentaren beim Figaro wird Moudenc vorgeworfen, er wolle der gemässigten Linken gefallen und mache sich lächerlich; andere sprechen von dramatischem Mangel an Respekt gegenüber der Wahl der Amerikaner. Für Moudenc ist es dagegen eine Frage von Freiheit und demokratischen Prinzipien. Eine Reaktion der US-Botschaft war in den gesichteten Berichten nicht enthalten.",
+              "sources": [
+                {
+                  "name": "Le Figaro/AFP: Le maire de Toulouse refuse de recevoir l'ambassadeur des États-Unis",
+                  "url": "https://www.lefigaro.fr/actualite-france/le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats-unis-20261206"
+                },
+                {
+                  "name": "Le Parisien: Le non à Trump du maire de Toulouse",
+                  "url": "https://www.leparisien.fr/politique/un-systeme-que-je-refuse-de-cautionner-le-non-a-trump-du-maire-de-toulouse-qui-refuse-de-recevoir-lambassadeur-des-etats-unis-07-12-2026-YGX7DSBHCRABPJAYZS3M57PDZE.php"
+                },
+                {
+                  "name": "WELT: Bürgermeister von Toulouse verweigert US-Botschafter den Empfang",
+                  "url": "https://www.welt.de/politik/ausland/article6b1636285dd56e60f2c90392/frankreich-buergermeister-von-toulouse-verweigert-us-botschafter-den-empfang.html"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-06",
       "editions": {
