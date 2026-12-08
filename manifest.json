@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:00:00+01:00",
+  "updated": "2026-12-08T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-08",
@@ -792,6 +792,309 @@
                 {
                   "name": "Spiegel: Pakistans Militär bombardiert afghanisches Grenzgebiet",
                   "url": "https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-08-sachsen-anhalt-siegmund-erster-afd-ministerpraesident-44-stimmen",
+              "slug": "sachsen-anhalt-siegmund-erster-afd-ministerpraesident-44-stimmen",
+              "title": "Sachsen-Anhalt: Ulrich Siegmund ist erster AfD-Ministerpräsident – 44 Stimmen im zweiten Wahlgang",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "evening",
+              "kurz": "Der AfD-Politiker erhielt in geheimer Wahl mindestens fünf Stimmen aus anderen Fraktionen. Am Nachmittag ernannte er bereits sein Kabinett.",
+              "summary": "Der Landtag von Sachsen-Anhalt hat Ulrich Siegmund (AfD) am Dienstag im zweiten Wahlgang zum Ministerpräsidenten gewählt: Er erhielt 44 Stimmen, nötig waren 42. Die AfD hält 39 der 83 Sitze, Siegmund bekam in der geheimen Wahl also mindestens fünf Stimmen von Abgeordneten anderer Fraktionen. Erstmals stellt die AfD damit den Regierungschef eines deutschen Bundeslandes.",
+              "gegenstimme": "Die AfD sieht den Wählerwillen umgesetzt: Sie war bei der Landtagswahl im September mit Abstand stärkste Kraft. Die NZZ hält in «Der andere Blick» fest, die AfD sei «keine Wiedergängerin der NSDAP», sondern eine Variante des Rechtspopulismus; Deutschland hole nach, was in vielen europäischen Staaten üblich sei, und Holocaust-Bezüge der Mitbewerber seien unangebracht. Kanzler Merz sprach dagegen von einer «tiefen Zäsur», Bundespräsident Steinmeier mahnte Siegmund schriftlich zur Verfassungstreue.",
+              "sources": [
+                {
+                  "name": "SRF: Novum in Deutschland: Siegmund wird erster AfD-Ministerpräsident",
+                  "url": "https://www.srf.ch/news/international/wahl-in-sachsen-anhalt-novum-in-deutschland-siegmund-wird-erster-afd-ministerpraesident"
+                },
+                {
+                  "name": "The Guardian: Far-right politician elected as German state premier for first time since 1945",
+                  "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+                },
+                {
+                  "name": "WELT: Das ist das Kabinett von Ulrich Siegmund",
+                  "url": "https://www.welt.de/politik/deutschland/article6b18051a7d0b967444a5d245/sachsen-anhalt-ex-cdu-landeschef-wird-staatssekretaer-das-ist-das-kabinett-von-ulrich-siegmund.html"
+                },
+                {
+                  "name": "Tagesschau: Steinmeier mahnt Siegmund zur Verfassungstreue",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html"
+                },
+                {
+                  "name": "Tagesschau: Zehn Bundesländer wollen Chancen für AfD-Verbot ausloten",
+                  "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
+                },
+                {
+                  "name": "NZZ (Meinung, Der andere Blick): Mit Ulrich Siegmunds Wahl ist die Brandmauer Geschichte",
+                  "url": "https://www.nzz.ch/der-andere-blick/mit-ulrich-siegmunds-wahl-ist-die-brandmauer-geschichte-ld.10086216"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-bundesratswahl-letzte-hearings-chiesa-aeschi-wahl-mittwoch",
+              "slug": "bundesratswahl-letzte-hearings-chiesa-aeschi-wahl-mittwoch",
+              "title": "Bundesratswahl: Letzte Hearings vorbei – morgen entscheidet die Bundesversammlung zwischen Chiesa und Aeschi",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "evening",
+              "kurz": "Marco Chiesa, Thomas Aeschi und die grüne Sprengkandidatin Delphine Klopfenstein Broggini stellten sich den letzten Fragen der Fraktionen.",
+              "summary": "Die beiden offiziellen SVP-Kandidaten für die Nachfolge von Bundesrat Guy Parmelin, Ständerat Marco Chiesa (TI) und Nationalrat Thomas Aeschi (ZG), haben am Dienstag die letzten Fraktionsanhörungen absolviert, ebenso die grüne Sprengkandidatin Delphine Klopfenstein Broggini. Die Vereinigte Bundesversammlung wählt am Mittwochmorgen. Aeschi werden laut Keystone-SDA nach der Nachnomination von Chiesa weniger Chancen eingeräumt als noch vor einigen Tagen.",
+              "gegenstimme": "Aeschi selbst sieht seine Chancen intakt: «Ich bin ein optimistischer Mensch, jetzt schauen wir, wie es morgen rauskommt.» Die SP dagegen spricht von einem «Krawallticket» der SVP und bemängelt, dass weder eine Frau noch eine Person aus der Romandie zur Wahl stehe. Die Grünen halten mit Klopfenstein Broggini eine eigene Kandidatin dagegen, der Beobachter laut Keystone-SDA kaum Chancen geben.",
+              "sources": [
+                {
+                  "name": "SRF-Ticker: Nach Hearing-Marathon: Die Fraktionen nehmen Stellung",
+                  "url": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-nach-hearing-marathon-die-fraktionen-nehmen-stellung"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: SVP-Kandidaten traben zu letzten Anhörungen vor der Wahl an",
+                  "url": "https://www.swissinfo.ch/ger/svp-kandidaten-traben-zu-letzten-anh%c3%b6rungen-vor-der-wahl-an/92508235"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-staenderat-budget-2027-einstimmig-angenommen-nationalrat-am-zug",
+              "slug": "staenderat-budget-2027-einstimmig-angenommen-nationalrat-am-zug",
+              "title": "Ständerat sagt einstimmig Ja zum Budget 2027 – mehr Geld für Armee und Landwirtschaft, weniger für Asyl",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "💰",
+              "edition": "evening",
+              "kurz": "Nach dem Nein des Nationalrats setzt die kleine Kammer ein Signal. Bleibt der Nationalrat beim Nein, muss der Bundesrat ein Übergangsbudget vorlegen.",
+              "summary": "Der Ständerat hat am Dienstag das Bundesbudget 2027 einstimmig angenommen, nachdem der Nationalrat es vergangene Woche abgelehnt hatte. Er stockte unter anderem die Rüstungsausgaben um rund 101 Millionen Franken und mehrere Posten der Landwirtschaft auf und kürzte im Asylbereich 88 Millionen Franken. Nun ist wieder der Nationalrat am Zug.",
+              "gegenstimme": "Gegen die Armee-Aufstockung argumentierte Baptiste Hurni (SP/NE), das sei «nice to have», selbst das Verteidigungsdepartement verlange das Geld nicht; auch Finanzministerin Karin Keller-Sutter wollte beim Bundesrat bleiben. Benjamin Mühlemann (FDP/GL) hielt dagegen, die Armee habe «erheblichen Nachrüstungsbedarf». Keller-Sutter warnte zudem, die Kürzung beim Ausschaffungsgefängnis am Flughafen Zürich verletze Verpflichtungen gegenüber dem Kanton.",
+              "sources": [
+                {
+                  "name": "SRF: Ständerat sagt Ja zu Budget 2027 – Nationalrat wieder am Zug",
+                  "url": "https://www.srf.ch/news/schweiz/ringen-ums-bundesbudget-2027-staenderat-sagt-ja-zu-budget-2027-nationalrat-wieder-am-zug"
+                },
+                {
+                  "name": "NZZ: Der Ständerat nimmt das Budget 2027 einstimmig an",
+                  "url": "https://www.nzz.ch/wirtschaft/eine-bruecke-zum-nationalrat-bilden-der-staenderat-nimmt-das-budget-2027-einstimmig-an-ld.10086211"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-brian-keller-obergericht-spricht-poeschwies-aufseher-frei",
+              "slug": "brian-keller-obergericht-spricht-poeschwies-aufseher-frei",
+              "title": "Fall Brian Keller: Zürcher Obergericht spricht zwei Pöschwies-Aufseher frei",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Die Schläge beim Einsatz 2019 seien verhältnismässig gewesen, um Kellers Gegenwehr zu brechen. Die Aufseher erhalten eine Entschädigung.",
+              "summary": "Das Zürcher Obergericht hat am Dienstag zwei Aufseher der Justizvollzugsanstalt Pöschwies vom Vorwurf des Amtsmissbrauchs freigesprochen. Ihnen war vorgeworfen worden, den an Händen und Füssen gefesselten Häftling Brian Keller im April 2019 geschlagen zu haben. Das Gericht beurteilte die Schläge als verhältnismässig und notwendig, um Kellers Gegenwehr zu brechen.",
+              "gegenstimme": "Kellers Anwalt sprach von «deutlichen, wuchtigen, schnellen Schlägen» gegen das Gesicht eines Wehrlosen, die zu einer blutenden Nase und einem Bluterguss geführt hätten; die Aufseher hätten Keller einen «Denkzettel» verpassen wollen. Er forderte 12'000 Franken Genugtuung. Laut NZZ hatte Keller in einem ähnlichen Fall früher recht bekommen.",
+              "sources": [
+                {
+                  "name": "SRF: Freisprüche für Aufseher nach Schlägen gegen Brian Keller",
+                  "url": "https://www.srf.ch/news/schweiz/zuercher-obergericht-freisprueche-fuer-aufseher-nach-schlaegen-gegen-brian-keller"
+                },
+                {
+                  "name": "NZZ: Die Schläge waren rechtens",
+                  "url": "https://www.nzz.ch/zuerich/warum-die-schlaege-zweier-poeschwies-aufseher-gegen-brian-keller-rechtens-waren-ld.10086450"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-uster-stadtraetin-caviezel-tritt-nach-polizeiaffaere-zurueck",
+              "slug": "uster-stadtraetin-caviezel-tritt-nach-polizeiaffaere-zurueck",
+              "title": "Polizeiaffäre Uster: Sicherheitsvorsteherin Beatrice Caviezel tritt zurück",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚓",
+              "edition": "evening",
+              "kurz": "Die GLP-Stadträtin übernimmt die «volle politische Verantwortung». Am Mittwoch legt der Stadtrat drei externe Untersuchungsberichte vor.",
+              "summary": "Die Ustermer Stadträtin Beatrice Caviezel (GLP) tritt wegen der Affäre um die Stadtpolizei per Ende Januar 2027 zurück. Das Ausmass der Vorkommnisse sei grösser, als sie es für möglich gehalten habe, schrieb sie am Dienstag in einer persönlichen Erklärung. Es geht um Überschreitungen der Finanzkompetenzen von mehreren hunderttausend Franken.",
+              "gegenstimme": "Caviezel betont, sie wolle mit dem Rücktritt den Weg für einen «Neuanfang» freimachen. Im September hatte sie gegenüber Radio SRF noch Fehler eingeräumt und gesagt, sie sei damals «etwas im Stress» gewesen; die Konsequenz zog sie erst nach den externen Untersuchungen. Stadt- und Gemeinderat gehen zugleich per Strafanzeige gegen Personen vor, die vertrauliche Dokumente zur Affäre an Medien weitergegeben haben sollen.",
+              "sources": [
+                {
+                  "name": "SRF: Ustermer Stadträtin Caviezel tritt zurück",
+                  "url": "https://www.srf.ch/news/schweiz/polizeiaffaere-ustermer-stadtraetin-caviezel-tritt-zurueck"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Ustermer Stadträtin Caviezel tritt nach Polizeiaffäre zurück",
+                  "url": "https://www.swissinfo.ch/ger/ustermer-stadtr%C3%A4tin-caviezel-tritt-nach-polizeiaff%C3%A4re-zur%C3%BCck/92504321"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-trafigura-rekordgewinn-8-3-milliarden-iran-krieg",
+              "slug": "trafigura-rekordgewinn-8-3-milliarden-iran-krieg",
+              "title": "Trafigura verdient im Iran-Krieg 8,3 Milliarden Dollar – dreimal so viel wie im Vorjahr",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🛢️",
+              "edition": "evening",
+              "kurz": "Der aus Genf operierende Rohstoffhändler meldet einen Rekordgewinn. Auch Glencore profitiert von den Verwerfungen am Ölmarkt.",
+              "summary": "Der Rohstoffhändler Trafigura hat im Geschäftsjahr bis Ende September 2026 einen Rekord-Reingewinn von 8,3 Milliarden Dollar erzielt, nach 2,7 Milliarden im Vorjahr. Der Umsatz stieg von 240 auf 331 Milliarden Dollar. Treiber war laut NZZ vor allem der Energiehandel während der Hormuz-Krise im Iran-Krieg.",
+              "gegenstimme": "Trafigura betont, der Gewinn stamme vor allem aus höheren Volumen und Margen, nicht aus höheren Preisen, und spiegle Komplexität, Kosten und Risiken, Rohstoffe in einer Krise am Fliessen zu halten. Die Händler mögen laut NZZ das Wort «Krisengewinnler» nicht, weil es ihre Leistungen ausblende; die NZZ hält aber auch fest, dass dieselbe Krise, die an den Tankstellen für Frust sorgte, die Kassen der Händler füllte.",
+              "sources": [
+                {
+                  "name": "Trafigura (Medienmitteilung): Trafigura publishes 2026 Annual Results",
+                  "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/"
+                },
+                {
+                  "name": "NZZ: Trafigura und Glencore machen aussergewöhnliche Gewinne",
+                  "url": "https://www.nzz.ch/wirtschaft/profiteure-der-oelkrise-die-schweizer-rohstoffhaendler-trafigura-und-glencore-machen-aussergewoehnliche-gewinne-ld.10086179"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-kanton-bern-logiernaechte-rekord-sommer-2026-stadt-bern-minus",
+              "slug": "kanton-bern-logiernaechte-rekord-sommer-2026-stadt-bern-minus",
+              "title": "Kanton Bern: Rekord von vier Millionen Logiernächten im Sommer – die Stadt Bern verliert Gäste",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🏔️",
+              "edition": "evening",
+              "kurz": "Jungfrauregion und Interlaken legen zu, die Stadt Bern verzeichnet ein Minus von 2 Prozent. Gäste aus Amerika haben sich in zehn Jahren verdreifacht.",
+              "summary": "Die Hotels und Kurbetriebe im Kanton Bern verzeichneten von Mai bis Oktober 2026 vier Millionen Logiernächte, 1,4 Prozent mehr als im Vorjahr und so viele wie in keinem anderen Kanton. Das teilte die kantonale Wirtschafts-, Energie- und Umweltdirektion am Dienstag gestützt auf Zahlen des Bundesamts für Statistik mit. Schweizweit stiegen die Logiernächte nur um 0,2 Prozent auf 25,2 Millionen.",
+              "gegenstimme": "Das Wachstum ist ungleich verteilt: Die Stadt Bern verlor 2 Prozent, Unterseen 4,2 Prozent, und die Nachfrage aus Asien ging um 7,7 Prozent zurück. Zudem hängt der Rekord stark von wenigen Märkten ab: In Lauterbrunnen stammen 43 Prozent aller Übernachtungen von Gästen aus Amerika.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Kanton Bern verzeichnete in der Sommersaison Logiernächterekord",
+                  "url": "https://www.swissinfo.ch/ger/kanton-bern-verzeichnete-in-der-sommersaison-logiern%C3%A4chterekord/92506953"
+                },
+                {
+                  "name": "htr.ch: Vier Millionen Logiernächte im Kanton Bern",
+                  "url": "https://www.htr.ch/story/tourismus/vier-millionen-logiernaechte-im-kanton-bern-47311"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-frankreich-macron-acht-neue-epr2-atomreaktoren",
+              "slug": "frankreich-macron-acht-neue-epr2-atomreaktoren",
+              "title": "Frankreich: Macron kündigt acht weitere Atomreaktoren an vier Standorten an",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "international",
+              "icon": "⚛️",
+              "edition": "evening",
+              "image": "https://cdn.prod.www.spiegel.de/images/5e79ed0d-6de1-49f8-a87e-d74e3c596739_w1200_r1.778_fpx35.99_fpy50.jpg",
+              "kurz": "Je zwei EPR2-Reaktoren sollen in Chinon, Nogent-sur-Seine, Creys-Mépieu und Blayais entstehen. Dazu kommt ein erstes Projekt für kleine modulare Reaktoren.",
+              "summary": "Frankreichs Präsident Emmanuel Macron hat am Dienstag angekündigt, zusätzlich zu den bereits geplanten sechs EPR2-Reaktoren acht weitere zu bauen, je zwei in Chinon, Nogent-sur-Seine, Creys-Mépieu und Blayais bei Bordeaux. Zuvor hatte der Nationale Rat für Atompolitik getagt. Zwischen 2038 und 2050 sollen «nahezu jedes Jahr neue Kraftwerke» ans Netz gehen.",
+              "gegenstimme": "Die Kosten sind der wunde Punkt: Die ersten sechs EPR2 wurden 2022 auf 51,7 Milliarden Euro geschätzt, 2023 hob man die Schätzung laut World Nuclear News auf 67,4 Milliarden an, und noch ist für sie nicht einmal die endgültige Investitionsentscheidung gefallen. Befürworter sehen dagegen Energiesouveränität und CO2-armen Strom, den Frankreich auch nach Deutschland exportiert, das aus der Kernenergie ausgestiegen ist.",
+              "sources": [
+                {
+                  "name": "Spiegel: Emmanuel Macron kündigt acht neue Atomreaktoren an",
+                  "url": "https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an-a-5181b634-6cf5-4e2b-96b5-98b68469cc45"
+                },
+                {
+                  "name": "World Nuclear News: France launches second phase of EPR2 programme",
+                  "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-deutschland-insolvenzen-26200-hoechster-stand-seit-2012",
+              "slug": "deutschland-insolvenzen-26200-hoechster-stand-seit-2012",
+              "title": "Deutschland: 26'200 Firmenpleiten – so viele wie seit 2012 nicht mehr",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "📉",
+              "edition": "evening",
+              "kurz": "Creditreform zählt 9 Prozent mehr Insolvenzen als im Vorjahr. Besonders betroffen sind Dienstleister, Handel und Bau.",
+              "summary": "In Deutschland haben 2026 laut der Wirtschaftsauskunftei Creditreform rund 26'200 Unternehmen einen Insolvenzantrag gestellt, gut 9 Prozent mehr als im Vorjahr (24'010). Das ist der höchste Wert seit 14 Jahren. Am stärksten stiegen die Zahlen bei Dienstleistern (+10,3 Prozent), im Handel (+7,9) und im Bau (+7,8).",
+              "gegenstimme": "Die Insolvenzzahl allein ist laut Spiegel nur bedingt ein Gradmesser: Von Januar bis Oktober wurden 525'100 Gewerbe neu gegründet, 7,7 Prozent mehr als im Vorjahr, darunter 103'700 grössere Betriebe gegenüber 72'500 Aufgaben. Creditreform selbst betont neben Kriegen und US-Zöllen «hausgemachte» Ursachen wie Energiepreise, Regulierung und Personalkosten.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Deutlicher Anstieg bei Insolvenzen in Deutschland",
+                  "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html"
+                },
+                {
+                  "name": "Spiegel: Zahl der Insolvenzen steigt auf höchsten Stand seit 2012",
+                  "url": "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-audi-will-12500-stellen-streichen-betriebsrat-kahlschlag",
+              "slug": "audi-will-12500-stellen-streichen-betriebsrat-kahlschlag",
+              "title": "Audi will weitere 12'500 Stellen streichen und Grundlöhne um 20 Prozent kürzen",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🚗",
+              "edition": "evening",
+              "kurz": "Der Betriebsrat spricht von «Operation Kahlschlag». Audi begründet die Pläne mit dem Überleben des Unternehmens.",
+              "summary": "Der VW-Konzern-Autobauer Audi will in Deutschland weitere 12'500 Stellen abbauen, zusätzlich zu den 7'500, deren Abbau 2025 vereinbart wurde. Laut BR24 sollen zudem die Grundgehälter um 20 Prozent sinken und die Ergebnisbeteiligung entfallen. Die Pläne wurden am Montagabend bekannt.",
+              "gegenstimme": "Audi-Finanzchef Jürgen Rittersberger sagte laut Guardian, es gehe um das «wirtschaftliche Überleben und die Zukunft» des Unternehmens; Hintergrund ist der Preiskampf mit chinesischen Herstellern. Betriebsratschef Schlagbauer hält dagegen, wer glaube, Audi mit einer «Operation Kahlschlag» in die Zukunft zu führen, habe das Problem nicht verstanden; IG Metall und Betriebsrat kündigten Widerstand an.",
+              "sources": [
+                {
+                  "name": "BR24: Audi-Betriebsrat nennt neue Pläne «Kahlschlag»",
+                  "url": "https://www.br.de/nachrichten/meldung/audi-betriebsrat-nennt-neue-plaene-kahlschlag%2C30082ffd9"
+                },
+                {
+                  "name": "The Guardian: Audi clashes with unions over plans to cut 12,500 jobs",
+                  "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-us-aussenministerium-hackerangriff-zahlungssystem-shifts",
+              "slug": "us-aussenministerium-hackerangriff-zahlungssystem-shifts",
+              "title": "Hackerangriff auf das US-Aussenministerium: Zahlungssystem für Botschaften seit zwei Wochen offline",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "evening",
+              "image": "https://cdn.prod.www.spiegel.de/images/4cf69062-0d51-4977-a98e-0baa72745112_w1200_r1.778_fpx47.32_fpy45.jpg",
+              "kurz": "Betroffen ist das System SHIFTS, über das Botschaften weltweit Mieten, Gehälter und Rechnungen bezahlen. Die Angreifer sind unbekannt.",
+              "summary": "Das US-Aussenministerium hat einen Cyberangriff auf ein nicht klassifiziertes Zahlungssystem bestätigt. Laut NBC News wurde das System SHIFTS, über das US-Botschaften weltweit Geld für Wohnungen, Transport und Löhne auszahlen, vor zwei Wochen kompromittiert und vom Netz genommen. Wer hinter dem Angriff steckt, ist nicht bekannt.",
+              "gegenstimme": "Das Ministerium betont, es habe den Einbruch rasch erkannt, sensible Informationen geschützt und die Lücke geschlossen; Zahlungen liefen über eine Notlösung weiter. Der Fall reiht sich allerdings laut Spiegel und New York Times in eine Serie von Angriffen auf US-Bundesbehörden ein, zuletzt auf Systeme von FBI und CIA.",
+              "sources": [
+                {
+                  "name": "Spiegel/AFP: Hacker greifen US-Aussenministerium an",
+                  "url": "https://www.spiegel.de/netzwelt/usa-cyberangriff-auf-system-des-us-aussenministeriums-bestaetigt-a-ccbed73b-bd32-478c-ac74-c75c5344634b"
+                },
+                {
+                  "name": "The Record: State Department confirms cyberattack on diplomat payment system",
+                  "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-australien-cyberangriffe-australia-post-woolworths-millionen-kunden",
+              "slug": "australien-cyberangriffe-australia-post-woolworths-millionen-kunden",
+              "title": "Australien: Cyberangriffe auf Australia Post und Woolworths – Daten von Millionen Kunden betroffen",
+              "date": "2026-12-08",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "evening",
+              "kurz": "Bei der Post wurden Daten von 5 Millionen Kunden abgegriffen, Woolworths stoppte den Onlinehandel nach einem weiteren Vorfall.",
+              "summary": "Die staatliche Australia Post hat am Dienstag einen Cyberangriff gemeldet, bei dem Namen, Adressen und Kontaktdaten von rund 5 Millionen Kundinnen und Kunden offengelegt wurden. Am selben Tag schaltete Supermarktriese Woolworths seinen Onlinehandel und sein Treueprogramm in Australien und Neuseeland ab, nachdem er einen weiteren Angriff festgestellt hatte. Bereits letzte Woche war eine Woolworths-Datenbank mit Daten von 14 Millionen Kunden gehackt worden.",
+              "gegenstimme": "Australia Post betont, Bank-, Kreditkarten-, Pass-, Führerausweis- und Steuerdaten seien nicht betroffen und der Betrieb laufe normal; Woolworths verweist auf die geöffneten Filialen. Kritisch ist, dass laut ABC Woolworths-Kundendaten bereits im Darknet angeboten werden und bei der Post auch Lohn- und Pensionskassendaten von Mitarbeitenden betroffen sein könnten.",
+              "sources": [
+                {
+                  "name": "ABC News: Australia Post hack exposes data of 5 million Australians",
+                  "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+                },
+                {
+                  "name": "ABC News: Woolworths shuts down online shopping after further cybersecurity incident",
+                  "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
+                },
+                {
+                  "name": "BBC: Woolworths and Australia Post hit by suspected cyber-attacks",
+                  "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
                 }
               ]
             }
