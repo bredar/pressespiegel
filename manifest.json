@@ -1,6 +1,431 @@
 {
-  "updated": "2026-12-07T17:08:32+01:00",
+  "updated": "2026-12-08T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-08-staenderat-lehnt-stromabkommen-eu-ab-21-zu-19",
+              "slug": "staenderat-lehnt-stromabkommen-eu-ab-21-zu-19",
+              "title": "Ständerat versenkt das Stromabkommen mit der EU – knapp mit 21 zu 19 Stimmen",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚡",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/04/7c87218d-b3df-406c-a9af-67eb4c871f94.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=6000,3375,x0,y625&wmark=nzz",
+              "kurz": "Nach sechseinhalb Stunden Debatte trat die kleine Kammer am Ende nicht auf das Stromabkommen ein. Widerstand kam aus den Bergkantonen und von links.",
+              "summary": "Der Ständerat hat am Montagabend das Stromabkommen mit der EU, einen Teil des Pakets Bilaterale III, abgelehnt: In der Gesamtabstimmung trat er mit 21 zu 19 Stimmen bei 5 Enthaltungen nicht auf den Bundesbeschluss ein. Zuvor war er nach vier Stunden Eintretensdebatte noch mit 23 zu 20 Stimmen auf die Vorlage eingetreten. Das Geschäft geht nun an den Nationalrat.",
+              "gegenstimme": "Befürworter wie Benedikt Würth (Mitte/SG) und Damian Müller (FDP/LU) warnen, ohne Abkommen wachse die Winterstromlücke und die Schweiz müsse teurer in Reservekraftwerke und Speicher investieren; die Gegner liessen laut NZZ offen, wie sie die Importkapazitäten sonst sichern wollen. Die Gegner aus den Bergkantonen sehen dagegen die Hoheit über die Wasserkraft gefährdet, Heidi Z’graggen (Mitte/UR) sprach von einer «Kapitulation». Die SVP lehnt das ganze Vertragspaket grundsätzlich ab.",
+              "sources": [
+                {
+                  "name": "Parlamentsdienste/SDA: Nach stundenlanger Debatte: Ständerat lehnt Stromabkommen ab",
+                  "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261207223211149194158159026_bsd174.aspx"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Ständerat lehnt Stromabkommen mit der EU ab",
+                  "url": "https://www.swissinfo.ch/ger/st%C3%A4nderat-lehnt-stromabkommen-mit-der-eu-ab/92503254"
+                },
+                {
+                  "name": "SRF: Nach Marathondiskussion: Ständerat lehnt Stromabkommen mit EU ab",
+                  "url": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-nach-marathondiskussion-staenderat-lehnt-stromabkommen-mit-eu-ab"
+                },
+                {
+                  "name": "NZZ: Die Bergkantone bringen den Stromdeal mit der EU ins Wanken – aber nicht zu Fall",
+                  "url": "https://www.nzz.ch/schweiz/die-bergkantone-bringen-den-stromdeal-mit-der-eu-ins-wanken-aber-nicht-zu-fall-ld.10085629"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-nationalrat-tritt-auf-bilaterale-iii-ein-120-zu-70",
+              "slug": "nationalrat-tritt-auf-bilaterale-iii-ein-120-zu-70",
+              "title": "Nationalrat tritt mit 120 zu 70 Stimmen auf die Bilateralen III ein – SVP scheitert mit Rückweisung",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/03/274b4950-86e1-4202-8e7b-cadc87de0fd3.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=5716,3215,x0,y298&wmark=nzz",
+              "kurz": "Nach rund sechs Stunden Eintretensdebatte bis in die Nacht berät die grosse Kammer das EU-Vertragspaket nun im Detail. Die SVP spricht vom «Ende der Schweiz, wie wir sie kennen».",
+              "summary": "Der Nationalrat hat am Montag mit 120 zu 70 Stimmen bei 5 Enthaltungen beschlossen, auf den Stabilisierungsteil des neuen Vertragspakets mit der EU (Bilaterale III) einzutreten. Einen Rückweisungsantrag der SVP lehnte er mit ähnlich deutlicher Mehrheit ab. Die Debatte dauerte rund sechs Stunden und stand laut SRF unter dem Motto «die SVP gegen den Rest».",
+              "gegenstimme": "Die SVP lehnt das Paket als einseitige Bindung an die EU ab: Sprecherin Magdalena Martullo-Blocher warnte, die EU werde künftig «alles diktieren», die Zuwanderung werde auf nicht erwerbstätige Personen ausgeweitet, auch Unterstützungsbedürftige dürften kommen. Auch einzelne Nationalräte von Mitte und FDP äusserten laut Tages-Anzeiger Kritik. Die Befürworter halten dagegen, ohne neue Verträge verlören die bestehenden Bilateralen schrittweise an Wirkung.",
+              "sources": [
+                {
+                  "name": "SRF: Nationalrat tritt auf EU-Vertragspaket ein – die Parteistimmen",
+                  "url": "https://www.srf.ch/news/schweiz/bilaterale-iii-nationalrat-will-eu-vertragspaket-im-detail-beraten-die-stimmen"
+                },
+                {
+                  "name": "NZZ: Der Nationalrat tritt auf die neuen EU-Verträge ein – die SVP spricht vom «Ende der Schweiz, wie wir sie kennen»",
+                  "url": "https://www.nzz.ch/schweiz/der-nationalrat-eroeffnet-den-showdown-ueber-die-neuen-eu-vertraege-ld.10085452"
+                },
+                {
+                  "name": "Tages-Anzeiger: Nationalrat schleppt sich durch Monsterdebatte über die EU",
+                  "url": "https://www.tagesanzeiger.ch/bilaterale-iii-svp-verpasst-im-nationalrat-den-auftritt-841413611264"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-staenderat-beraet-budget-2027-nach-nein-im-nationalrat",
+              "slug": "staenderat-beraet-budget-2027-nach-nein-im-nationalrat",
+              "title": "Budget 2027: Heute versucht der Ständerat, das Notbudget abzuwenden",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "💰",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/07/948ed4c6-05f4-437b-895c-831f58093589.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=5131,2886,x0,y532&wmark=nzz",
+              "kurz": "Nach dem Nein des Nationalrats berät die kleine Kammer am Dienstag den Voranschlag. Ein Ja gilt als praktisch sicher, gelöst ist das Problem damit aber nicht.",
+              "summary": "Der Ständerat berät am Dienstag das Bundesbudget 2027, nachdem der Nationalrat den Voranschlag in der ersten Runde mit 113 zu 65 Stimmen abgelehnt hatte, laut SRF erst zum zweiten Mal seit gut 50 Jahren. Verantwortlich war eine Allianz aus SVP, SP und Grünen. Laut NZZ gilt eine Zustimmung im Ständerat als praktisch sicher, weil Mitte und FDP dort die Mehrheit haben.",
+              "gegenstimme": "Die Polparteien sehen in der Ablehnung kein Versagen, sondern Konsequenz: Die SVP wollte bei Asyl, Auslandhilfe und Bundespersonal sparen und mehr für die Armee ausgeben, SP und Grüne mehr Geld für Klimaschutz, Gleichstellung und Wohnungsbau. FDP, Mitte und GLP, die im Nationalrat Ja stimmten, halten dagegen, dass die Polparteien aus gegensätzlichen Motiven gemeinsam ein Notbudget riskieren. Die NZZ betont, dass die Polparteien im Nationalrat aufeinander zugehen müssen, sonst bleibt die Blockade.",
+              "sources": [
+                {
+                  "name": "NZZ: Nach dem Absturz im Nationalrat muss der Ständerat das Budget 2027 retten",
+                  "url": "https://www.nzz.ch/wirtschaft/nach-dem-absturz-im-nationalrat-muss-der-staenderat-das-budget-2027-retten-ld.10085274"
+                },
+                {
+                  "name": "SRF: Nationalrat kippt Bundesbudget 2027 – Ständerat am Zug",
+                  "url": "https://www.srf.ch/news/schweiz/nein-zum-voranschlag-2027-nationalrat-kippt-bundesbudget-2027-staenderat-am-zug"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Nationalrat lehnt Voranschlag 2027 mit klarem Mehr ab",
+                  "url": "https://www.swissinfo.ch/ger/nationalrat-lehnt-voranschlag-2027-mit-klarem-mehr-ab/92484137"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-svp-aargau-fordert-ruecktritt-nationalrat-alois-huber-betreibungen",
+              "slug": "svp-aargau-fordert-ruecktritt-nationalrat-alois-huber-betreibungen",
+              "title": "Betreibungen über 1,4 Millionen Franken: Aargauer SVP fordert Rücktritt von Nationalrat Alois Huber",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "📉",
+              "edition": "morning",
+              "kurz": "Die Kantonalpartei setzte dem Landwirt und Bauernverbands-Vize zwei Fristen. Huber räumt Fehler ein, will aber bis Ende der Amtszeit bleiben.",
+              "summary": "Die SVP Aargau unter Präsident Andreas Glarner verlangt den vorzeitigen Rücktritt ihres Nationalrats Alois Huber (64), wie Blick am Montag publik machte. Gegen den Landwirt und Vizepräsidenten des Schweizer Bauernverbands wurden in den letzten fünf Jahren Forderungen von rund 1,4 Millionen Franken betrieben, fast ausschliesslich von Steuerbehörden und Sozialversicherungen; drei Verfahren über rund 331’000 Franken führten bis zur Pfändung. Huber liess Fristen bis 1. und 4. Dezember verstreichen und sagt: «Ich bin für vier Jahre gewählt und werde meine Amtszeit auch beenden.»",
+              "gegenstimme": "Huber räumt ein, Steuererklärungen nicht eingereicht und zu spät Hilfe geholt zu haben; hohe Zwangsveranlagungen und die Trockenheit (60’000 Franken für Futterzukäufe) hätten die Lage verschärft. Er betont, kein Privater habe einen Franken verloren, und es seien nur noch gut 20’000 Franken offen. Er vermutet, die Partei wolle vor den Wahlen 2027 neue Köpfe positionieren.",
+              "sources": [
+                {
+                  "name": "Blick: SVP-Nationalrat zahlte Steuern nicht – Glarner macht Druck",
+                  "url": "https://www.blick.ch/politik/svp-nationalrat-zahlte-steuern-nicht-glarner-macht-druck/tl3knhb"
+                },
+                {
+                  "name": "20 Minuten: Betreibungen über 1,4 Millionen: SVP-Nationalrat Huber unter Druck",
+                  "url": "https://www.20min.ch/story/offene-betreibungen-svp-nationalrat-alois-huber-wegen-14-millionen-unter-druck-103681074"
+                },
+                {
+                  "name": "Tages-Anzeiger: Aargauer SVP fordert Rücktritt von Nationalrat Alois Huber",
+                  "url": "https://www.tagesanzeiger.ch/alois-huber-aargauer-svp-nationalrat-lehnt-ruecktritt-ab-534923149050"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-glaubenberg-bundesasylzentrum-gewaltsame-auseinandersetzung-30-polizisten",
+              "slug": "glaubenberg-bundesasylzentrum-gewaltsame-auseinandersetzung-30-polizisten",
+              "title": "Bundesasylzentrum Glaubenberg: Zwei Gruppen gehen aufeinander los – 30 Polizisten im Einsatz",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/12/07/a93b14dc-6310-4765-940f-afb73c0bd87f.png?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1105%2C721&s=d73802f133f99340ea69f246f4c51fe8",
+              "kurz": "Im Bundesasylzentrum im Kanton Obwalden kam es am Sonntagabend und erneut am Montag zu Gewalt. Zwei Asylsuchende wurden verletzt, die Gebäude teils beträchtlich beschädigt.",
+              "summary": "Im Bundesasylzentrum (BAZ) Glaubenberg OW sind am späten Sonntagabend zwei Gruppen von Asylsuchenden gewaltsam aneinandergeraten, wie das Staatssekretariat für Migration (SEM) mitteilte. Der Sicherheitsdienst rief gegen 23 Uhr die Polizei; rund 30 Einsatzkräfte der Kantonspolizeien Obwalden und Nidwalden standen bis in die frühen Morgenstunden im Einsatz. Zwei Asylsuchende wurden leicht verletzt, eine Person kam in Polizeigewahrsam, und bei Verlegungen kam es am Montagnachmittag erneut zu Auseinandersetzungen.",
+              "gegenstimme": "Das SEM nennt weder den Auslöser noch die Herkunft der Beteiligten, was Kritiker der Asylpolitik als Intransparenz werten. Andererseits gilt: Solange Hintergründe nicht ermittelt sind, lässt sich der Vorfall nicht verallgemeinern; das SEM spricht von noch zu klärenden Gründen und verlegt einen Teil der Beteiligten, um die Lage zu beruhigen.",
+              "sources": [
+                {
+                  "name": "Nau.ch/Keystone-SDA: Zwei Gruppen prügeln sich im Bundesasylzentrum Glaubenberg",
+                  "url": "https://www.nau.ch/news/schweiz/zwei-gruppen-prugeln-sich-im-bundesasylzentrum-glaubenberg-67212469"
+                },
+                {
+                  "name": "20 Minuten: 30 Polizisten rückten aus: Massenschlägerei in Bundesasylzentrum",
+                  "url": "https://www.20min.ch/story/kanton-obwalden-30-polizisten-rueckten-aus-massenschlaegerei-in-bundesasylzentrum-103681054"
+                },
+                {
+                  "name": "Polizeiticker (Mitteilung SEM/Kapo Obwalden): Auseinandersetzung im Bundesasylzentrum eskaliert",
+                  "url": "https://polizeiticker.ch/artikel/glaubenberg-ow-auseinandersetzung-im-bundesasylzentrum-eskaliert-297185"
+                },
+                {
+                  "name": "Tages-Anzeiger: Grosseinsatz der Polizei wegen Auseinandersetzung im Bundesasylzentrum",
+                  "url": "https://www.tagesanzeiger.ch/glaubenberg-ow-schlaegerei-im-bundesasylzentrum-718641835053"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-berner-regierung-lehnt-reform-fuer-frankophone-ab",
+              "slug": "berner-regierung-lehnt-reform-fuer-frankophone-ab",
+              "title": "Nach dem Moutier-Wechsel: Berner Regierung will keine neue Reform für die Frankophonen",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🏔️",
+              "edition": "morning",
+              "kurz": "Ein GLP-Postulat wollte zwei Proporzsitze für die französischsprachige Minderheit prüfen lassen. Der Regierungsrat lehnt ab: Der Berner Jura brauche jetzt Ruhe.",
+              "summary": "Der Berner Regierungsrat beantragt dem Grossen Rat, ein GLP-Postulat abzulehnen, das einen Bericht über die Regierungsführung ab 2030 und Varianten für eine stärkere Beteiligung der Frankophonen an der Exekutive verlangt. Die Vorstösser rechnen vor, dass die Region Grand-Chasseral nach dem Wechsel von Moutier zum Kanton Jura nur noch 4,4 Prozent der Bevölkerung stellt, ihr verfassungsmässig garantierter Regierungssitz aber oft über die Mehrheit entscheide. Die Regierung hält zwei Proporzsitze für schwer umsetzbar.",
+              "gegenstimme": "Die Postulanten sehen ein Demokratieproblem: Ein Sitz für 4,4 Prozent der Bevölkerung könne bei knappen Mehrheiten die Ausrichtung der ganzen Regierung bestimmen, während die frankophone Minderheit insgesamt, etwa in Biel, nicht abgebildet sei. Aus dem Berner Jura dürfte dagegen Widerstand kommen, weil der garantierte Sitz als zentrale Zusicherung nach dem Jurakonflikt gilt.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Berner Regierung lehnt Reform für Frankophone ab",
+                  "url": "https://www.swissinfo.ch/ger/berner-regierung-lehnt-reform-f%C3%BCr-frankophone-ab/92501405"
+                },
+                {
+                  "name": "Le Quotidien Jurassien: Le Jura bernois trop bien servi au gouvernement bernois?",
+                  "url": "https://www.lqj.ch/articles/le-jura-bernois-trop-bien-servi-au-gouvernement-bernois-la-representation-francophone-est-au-coeur-des-debats-151697"
+                },
+                {
+                  "name": "Berner Zeitung: Nach Moutiers Kantonswechsel: Berner Regierung lehnt Reform für Frankofone ab",
+                  "url": "https://www.bernerzeitung.ch/kanton-bern-regierung-lehnt-reform-fuer-frankophone-ab-399212375813"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-kanton-bern-arbeitslosigkeit-november-2-3-prozent",
+              "slug": "kanton-bern-arbeitslosigkeit-november-2-3-prozent",
+              "title": "Arbeitslosigkeit im Kanton Bern steigt saisonal auf 2,3 Prozent – Schweiz bei 3,1 Prozent",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "📊",
+              "edition": "morning",
+              "kurz": "Im November waren im Kanton Bern 13’061 Personen arbeitslos, 553 mehr als im Oktober. Bereinigt um saisonale Effekte bleibt die Lage stabil.",
+              "summary": "Die Zahl der Arbeitslosen im Kanton Bern ist im November 2026 um 553 auf 13’061 gestiegen, die Quote von 2,2 auf 2,3 Prozent, wie der Kanton mitteilte. Schweizweit stieg die Quote laut Seco von 3,0 auf 3,1 Prozent, nachdem sie von Juli bis Oktober bei 3,0 Prozent gelegen hatte. Am stärksten nahm die Arbeitslosigkeit im Bau- und im Gastgewerbe zu.",
+              "gegenstimme": "Kanton und Seco führen den Anstieg auf saisonale Effekte zurück; bereinigt sei die Arbeitslosigkeit im Kanton Bern stabil. Wer die Zahlen kritischer liest, verweist darauf, dass die Seco-Quote nur bei den RAV registrierte Arbeitslose erfasst; die international vergleichbare Erwerbslosenquote nach ILO-Definition liegt in der Schweiz deutlich höher.",
+              "sources": [
+                {
+                  "name": "Kanton Bern: Saisonaler Anstieg der Arbeitslosigkeit",
+                  "url": "https://www.be.ch/de/start/dienstleistungen/medien/medienmitteilungen.html?newsID=7caa3d12-10da-4f67-b441-829caa2ac417"
+                },
+                {
+                  "name": "Seco: Die Lage auf dem Arbeitsmarkt November 2026",
+                  "url": "https://www.seco.admin.ch/de/newnsb/lq0JQQiEl1l5"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Arbeitslosenquote steigt im November leicht auf 3,1 Prozent",
+                  "url": "https://www.swissinfo.ch/ger/arbeitslosenquote-steigt-im-november-leicht-auf-3,1-prozent/92498627"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-nestle-prueft-cyberangriff-hacker-fordern-80-millionen-munich-re",
+              "slug": "nestle-prueft-cyberangriff-hacker-fordern-80-millionen-munich-re",
+              "title": "Nestlé prüft möglichen Cyberangriff – Hacker fordern 80 Millionen Dollar, auch Munich Re getroffen",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🔓",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/6a8cc718-660f-4879-b39d-e8fdb05d129e/AAABolMUvjQ/AAABnSSvrFg/16x9-big/munich-re-104.jpg?width=1280",
+              "kurz": "Die Gruppe Emperador will 360’000 Nestlé-Dateien erbeutet haben und droht mit Veröffentlichung am 26. Dezember. Munich Re fährt nach einem Angriff ihre Systeme neu hoch.",
+              "summary": "Nestlé untersucht Hinweise auf einen Cybersicherheitsvorfall und hat externe Experten beigezogen, bestätigt aber keinen Datendiebstahl; Auswirkungen auf das Geschäft seien nicht festgestellt worden. Die Hackergruppe Emperador behauptet, rund 360’000 Dateien gestohlen zu haben, darunter Personalakten, Kundendaten, 138’000 Porträtfotos und Angaben zum internen Zahlungssystem NestPay, und fordert 80 Millionen Dollar. Der Rückversicherer Munich Re nahm nach Angriffen auf Konzerngesellschaften weltweit alle vom Internet erreichbaren Systeme vom Netz, auch bei Ergo und MEAG.",
+              "gegenstimme": "Die Angaben zur Beute stammen allein von den Erpressern, die erfahrungsgemäss übertreiben, um Druck aufzubauen; Nestlé dementiert sie weder noch bestätigt es sie. Fachleute raten grundsätzlich davon ab, Lösegeld zu zahlen, weil dies weitere Angriffe finanziert und keine Löschung garantiert.",
+              "sources": [
+                {
+                  "name": "SRF: Nestlé untersucht möglichen Cyberangriff",
+                  "url": "https://www.srf.ch/news/wirtschaft/mutmasslicher-datendiebstahl-nestle-untersucht-moeglichen-cyberangriff"
+                },
+                {
+                  "name": "20 Minuten: Hacker wollen 360’000 Nestlé-Dateien stehlen und fordern 80 Millionen Dollar",
+                  "url": "https://www.20min.ch/story/cyberangriff-360-000-dateien-von-nestle-geklaut-hacker-fordern-80-millionen-103681126"
+                },
+                {
+                  "name": "tagesschau: Erneut Hackerangriffe auf grosse Unternehmen",
+                  "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"
+                },
+                {
+                  "name": "Munich Re (Medienmitteilung via Public): Online-Dienste werden stufenweise wieder in Betrieb genommen",
+                  "url": "https://pubt.io/view/3458EEF08249CB89BF9A5545F8F3A62645C55F88"
+                },
+                {
+                  "name": "WirtschaftsWoche: Munich Re nimmt nach Cyberangriff Systeme vom Netz",
+                  "url": "https://www.wiwo.de/unternehmen/versicherer/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz/100275801.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-grossbritannien-social-media-verbot-unter-16-ab-mai-2027",
+              "slug": "grossbritannien-social-media-verbot-unter-16-ab-mai-2027",
+              "title": "Grossbritannien sperrt soziale Medien für unter 16-Jährige ab Mai 2027 – Alterskontrolle für alle",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "📵",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/7ebaae94-ebfd-45f4-926d-a83c681f3264_w1200_r1.778_fpx58_fpy55.01.jpg",
+              "kurz": "Betroffen sein dürften YouTube, X, Instagram, TikTok und rund 200 weitere Dienste. Bei Verstössen drohen Bussen bis zu 10 Prozent des weltweiten Umsatzes.",
+              "summary": "Die britische Regierung hat am Montagabend angekündigt, dass Jugendliche unter 16 Jahren ab 26. Mai 2027 die meisten sozialen Netzwerke nicht mehr nutzen dürfen; auch Livestreaming wird ihnen untersagt. Erfasst sind Dienste mit Autoplay, personalisierten Inhalten, endlosem Scrollen oder Empfehlungsalgorithmen, erwartet werden unter anderem YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Twitch, Discord und Pinterest. Plattformen, die sich nicht daran halten, drohen Bussen bis 18 Millionen Pfund oder 10 Prozent des weltweiten Umsatzes.",
+              "gegenstimme": "Verbraucher- und Datenschützer kritisieren, dass faktisch alle Nutzer ihr Alter nachweisen müssen, per Ausweis mit Live-Gesichtsabgleich, Bankkonto oder biometrischer Schätzung, ohne dass laut heise detaillierte Datenschutzregeln vorgesehen sind. Zudem bereitet London Einschränkungen von VPN-Diensten vor, bis hin zu einem Verbot. Erfahrungen aus Australien zeigen, dass sich viele Kinder von Sperren nicht abhalten lassen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Grossbritannien verbietet soziale Medien für unter 16-Jährige",
+                  "url": "https://www.spiegel.de/netzwelt/grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-a-ce512cbd-1500-4b98-9a22-3876829ceb9a"
+                },
+                {
+                  "name": "Al Jazeera: UK to enforce under-16 social media ban from May 2027",
+                  "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+                },
+                {
+                  "name": "heise online: Soziale Netze und Livestreaming im Vereinigten Königreich nur mit Altersnachweis",
+                  "url": "https://www.heise.de/news/Soziale-Netze-und-Livestreaming-im-Vereinigten-Koenigreich-nur-mit-Altersnachweis-11552412.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-trump-droht-bei-shutdown-mit-truppenabzug-aus-europa",
+              "slug": "trump-droht-bei-shutdown-mit-truppenabzug-aus-europa",
+              "title": "Trump droht bei einem Shutdown mit Truppenabzug aus Europa und dem Stopp der Ukraine-Hilfe",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1280",
+              "kurz": "In der Nacht auf Samstag läuft die Übergangsfinanzierung aus. Das Pentagon bereitet laut Reuters und WSJ bereits entsprechende Anweisungen vor.",
+              "summary": "US-Präsident Donald Trump hat den Demokraten im Haushaltsstreit gedroht: «Wenn die Demokraten einen Shutdown erzwingen, werden wir gezwungen sein, unsere Truppen aus Asien, Europa (einschliesslich Ukraine und Nato), Afrika und anderen Teilen der Welt abzuziehen», schrieb er auf Truth Social. Auch weitere Auslandhilfe, etwa für die Ukraine, werde gestrichen. In der Nacht auf Samstag läuft die Übergangsfinanzierung des Bundeshaushalts aus.",
+              "gegenstimme": "Die Demokraten sehen in der Drohung Erpressung auf Kosten der Verbündeten; warum Trump ausgerechnet die Militärpräsenz im Ausland mit dem Haushalt verknüpft, blieb laut tagesschau unklar. Aus Sicht der Regierung liegt die Verantwortung für einen Shutdown bei den Demokraten. Al Jazeera hält fest, Trump habe die somalische Diaspora im selben Post fälschlich als «zu 100 Prozent» illegal bezeichnet.",
+              "sources": [
+                {
+                  "name": "SRF: Trump droht bei Shutdown mit Truppenabzug aus Europa",
+                  "url": "https://www.srf.ch/news/international/usa/streit-um-us-haushalt-trump-droht-bei-shutdown-mit-truppenabzug-aus-europa"
+                },
+                {
+                  "name": "tagesschau: Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+                  "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+                },
+                {
+                  "name": "Al Jazeera: Trump threatens Ukraine aid, military shift over budget row with Democrats",
+                  "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+                },
+                {
+                  "name": "WELT: Trump droht mit weltweitem Truppenabzug",
+                  "url": "https://www.welt.de/politik/ausland/article6b171dce5f60270cb382223b/donald-trump-wenn-demokraten-shutdown-erzwingen-us-praesident-droht-mit-weltweitem-truppenabzug.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-bnd-targeting-einheit-zieldaten-russland-ukraine-2027",
+              "slug": "bnd-targeting-einheit-zieldaten-russland-ukraine-2027",
+              "title": "BND soll der Ukraine ab 2027 Zieldaten in Russland liefern – Kreml spricht von «besonderer Bedeutung»",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🛰️",
+              "edition": "morning",
+              "kurz": "Laut WDR hat der deutsche Auslandsnachrichtendienst eine «Targeting»-Einheit aufgebaut. Möglich macht es das neue BND-Gesetz, das am 1. Januar in Kraft tritt.",
+              "summary": "Der Bundesnachrichtendienst (BND) bereitet sich laut WDR-Recherchen darauf vor, der Ukraine ab 2027 Koordinaten militärischer Ziele auch in Russland zu übermitteln; bisher durfte er nur Informationen zu russischen Zielen in der Ukraine weitergeben. Dafür sei eine Einheit für «Targeting» mit mehr als einem Dutzend Stellen eingerichtet worden, eine weitere Einheit solle mit Personal an der Seite ukrainischer Drohnen- und Cybertruppen arbeiten. Grundlage ist das neue BND-Gesetz, das der Bundestag verabschiedet hat und das am 1. Januar 2027 in Kraft tritt.",
+              "gegenstimme": "Die Linke warnt, wer Zielkoordinaten für tödliche Angriffe liefere, könne völkerrechtlich als Kombattant gelten, und Deutschland könnte als Kriegspartei gesehen werden. Kremlsprecher Dmitri Peskow sagte, eine direkte Beteiligung deutscher Behörden an der Zielauswahl in Russland hätte «besondere Bedeutung», ein kremlnaher Politologe sprach von einem «riesigen Schritt hin zu einem offenen Krieg». Befürworter verweisen darauf, dass USA, Grossbritannien und Frankreich die Ukraine seit Jahren so unterstützen.",
+              "sources": [
+                {
+                  "name": "tagesschau/WDR: BND bereitet sich auf Ukraine-Einsatz vor",
+                  "url": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html"
+                },
+                {
+                  "name": "ZDFheute: BND soll Ukraine bald Daten zu Zielen in Russland liefern",
+                  "url": "https://www.zdfheute.de/politik/ausland/bnd-bundesnachrichtendienst-ukraine-krieg-russland-100.html"
+                },
+                {
+                  "name": "DW: Beteiligt sich der BND schon bald stärker am Ukraine-Krieg?",
+                  "url": "https://www.dw.com/de/beteiligt-sich-der-bnd-schon-bald-st%C3%A4rker-am-ukraine-krieg/a-80160055"
+                },
+                {
+                  "name": "Fox News: NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow feel it",
+                  "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it"
+                },
+                {
+                  "name": "Tages-Anzeiger: Bald darf der BND der Ukraine Zieldaten für Angriffe in Russland liefern",
+                  "url": "https://www.tagesanzeiger.ch/bnd-targeting-in-russland-fuer-die-ukraine-ab-2027-geplant-334056056789"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-sachsen-anhalt-ministerpraesidentenwahl-heute-siegmund-zieschang",
+              "slug": "sachsen-anhalt-ministerpraesidentenwahl-heute-siegmund-zieschang",
+              "title": "Sachsen-Anhalt wählt heute: SPD und Grüne stellen sich hinter CDU-Frau Zieschang gegen AfD-Kandidat Siegmund",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "morning",
+              "kurz": "Die SPD zog ihre Kandidatin zurück, die CDU plant eine Expertenregierung. Dem AfD-Kandidaten fehlen für die absolute Mehrheit drei Stimmen.",
+              "summary": "Im Landtag von Sachsen-Anhalt wird am Dienstag ab 9.30 Uhr der Ministerpräsident gewählt; mit Ulrich Siegmund könnte erstmals ein AfD-Politiker eine Landesregierung führen. Am Vorabend zog SPD-Kandidatin Petra Grimm-Benne zurück, SPD und Grüne unterstützen nun die geschäftsführende Innenministerin Tamara Zieschang (CDU). Siegmund fehlen für die absolute Mehrheit im ersten und zweiten Wahlgang drei Stimmen; im dritten Wahlgang genügt die einfache Mehrheit.",
+              "gegenstimme": "Die AfD ist stärkste Fraktion und sieht in den Absprachen der anderen Parteien ein Manöver gegen den Wählerwillen; WELT kommentiert, die «Siegmund-Verhinderungsmanöver» sendeten eine fatale Botschaft. SPD, Grüne und CDU begründen ihr Vorgehen damit, dass der Landesverfassungsschutz die AfD in Sachsen-Anhalt als gesichert rechtsextremistisch einstuft; die AfD klagt dagegen.",
+              "sources": [
+                {
+                  "name": "Deutschlandfunk: Siegmund und Zieschang ohne absolute Mehrheit",
+                  "url": "https://www.deutschlandfunk.de/ministerpraesidentenwahl-in-sachsen-anhalt-afd-politiker-siegmund-und-cdu-ministerin-zieschang-ohne--108.html"
+                },
+                {
+                  "name": "ZDFheute: SPD-Politikerin Grimm-Benne zieht Kandidatur zurück",
+                  "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-petra-grimm-benne-ministerpraesidentin-kandidatur-rueckzug-100.html"
+                },
+                {
+                  "name": "MDR: Drei Stimmen bis zur historischen Zäsur",
+                  "url": "https://www.tagesschau.de/inland/regional/sachsen-anhalt-afd-regierung-analyse-bohmann,ministerpraesident-wahl-114.html"
+                },
+                {
+                  "name": "WELT: CDU-Landeschef Müller für Expertenregierung in Magdeburg",
+                  "url": "https://www.welt.de/regionales/sachsen-anhalt/article6b1751929131fa5726bd08da/cdu-landeschef-mueller-fuer-expertenregierung-in-magdeburg.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-rutte-nato-700000-tote-russische-soldaten",
+              "slug": "rutte-nato-700000-tote-russische-soldaten",
+              "title": "Nato-Chef Rutte: Rund 700’000 russische Soldaten getötet – alle vier Minuten ein Toter",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/f0286f50-f88e-427a-b0a1-7f3d10fe8a7c_w1200_r1.778_fpx51.23_fpy54.98.jpg",
+              "kurz": "Mit Schwerverwundeten beziffert die Nato die russischen Verluste auf 1,5 Millionen. Das Verhältnis zu den ukrainischen Verlusten liege bei acht zu eins.",
+              "summary": "Nato-Generalsekretär Mark Rutte hat am Montag in Brüssel gesagt, Russland habe in seinem Angriffskrieg gegen die Ukraine rund 700’000 Soldaten verloren, alle vier Minuten sterbe einer. Mit den Schwerverwundeten liege die Zahl bei rund 1,5 Millionen, derzeit kämen pro Monat mehr als 50’000 hinzu. Das Verhältnis der russischen zu den ukrainischen Verlusten bezifferte er auf acht zu eins.",
+              "gegenstimme": "Russland veröffentlicht keine Gesamtzahlen zu eigenen Gefallenen und weist westliche Schätzungen regelmässig als Propaganda zurück; unabhängige Zählungen auf Basis von Todesanzeigen erfassen naturgemäss nur einen Teil. Ruttes Verhältnis von acht zu eins ist eine Nato-Schätzung, für die er keine Methodik nannte; auch ukrainische Verluste werden von Kiew nicht vollständig offengelegt.",
+              "sources": [
+                {
+                  "name": "Spiegel: Nato: Mark Rutte spricht von 700’000 toten russischen Soldaten",
+                  "url": "https://www.spiegel.de/ausland/nato-mark-rutte-spricht-von-700-000-toten-russischen-soldaten-a-d15b3b81-a13a-4565-a1d6-1152c6d42893"
+                },
+                {
+                  "name": "WELT: Alle vier Minuten stirbt laut Mark Rutte ein russischer Soldat",
+                  "url": "https://www.welt.de/politik/article6b170474b7d040826c923de0/verluste-im-ukraine-krieg-alle-vier-minuten-stirbt-laut-mark-rutte-ein-russischer-soldat-nato-spricht-von-700-000-toten.html"
+                },
+                {
+                  "name": "Lianhe Zaobao: Rutte: Russian military deaths may reach 700,000",
+                  "url": "https://www.zaobao.com.sg/en/news/world/rutte-russian-military-deaths-may-reach-700000-50000-casualties-month"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-08-libanon-hisbollah-proteste-siebter-tag-115-sicherheitskraefte-verletzt",
+              "slug": "libanon-hisbollah-proteste-siebter-tag-115-sicherheitskraefte-verletzt",
+              "title": "Libanon: Hisbollah-Anhänger blockieren Beirut seit einer Woche – 115 Sicherheitskräfte verletzt",
+              "date": "2026-12-08",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇱🇧",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b160dffacbf-1796607487.jpg?resize=1920%2C1440",
+              "kurz": "Die Proteste richten sich gegen den Versuch der Regierung, die Macht der vom Iran unterstützten Miliz zu beschneiden. Premier Salam will nicht nachgeben.",
+              "summary": "Anhänger der vom Iran unterstützten Hisbollah haben am Montag den siebten Tag in Folge Strassen in Beirut und die Autobahn zum einzigen internationalen Flughafen des Landes mit brennenden Reifen blockiert. Laut Informationsminister Paul Morcos wurden seit Beginn der Proteste über 115 Soldaten und Polizisten verletzt. Auslöser sind Regierungsentscheide, die militärische und sicherheitsdienstliche Aktivitäten der Gruppe verbieten, sowie laut Fox News die Überweisung eines Sprengstoffschmuggel-Falls mit Hisbollah-Mitgliedern an das höchste Sicherheitsgericht.",
+              "gegenstimme": "Die Hisbollah sieht laut Al Jazeera einen Kampf um ihre Existenz und will die Strassen erst verlassen, wenn die Regierung ihre Entscheide zurücknimmt. Sie und ihre Unterstützer werfen der Regierung vor, auf Druck der USA und Israels zu handeln, die eine Entwaffnung der Gruppe verlangen. Analysten der US-Denkfabrik FDD glauben nicht, dass die Hisbollah einen neuen Bürgerkrieg will; sie wolle vielmehr ihre Sonderstellung verteidigen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+                  "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
+                },
+                {
+                  "name": "Fox News: Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+                  "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-07",
       "editions": {
