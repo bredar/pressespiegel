@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:05:00+01:00",
+  "updated": "2026-12-10T12:00:00+01:00",
   "days": [
     {
       "date": "2026-12-10",
@@ -354,6 +354,262 @@
                 {
                   "name": "Blick: SBB Cargo bestellt neue Rangierloks bei Stadler Rail",
                   "url": "https://www.blick.ch/wirtschaft/sbb-cargo-bestellt-55-neue-rangierloks-bei-stadler-rail/95jwy7k"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-10-snb-belaesst-leitzins-bei-null-prozent-inflationsprognose-leicht-hoeher",
+              "slug": "snb-belaesst-leitzins-bei-null-prozent-inflationsprognose-leicht-hoeher",
+              "title": "SNB belässt den Leitzins bei 0 Prozent – erste Anzeichen einer breiteren Inflationsdynamik",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🏦",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/578ae905f1d9909b81b596747c94a45699406f67-92517757.jpg?ver=72614e3a&fit=1200,900",
+              "kurz": "Die Nationalbank hält am Nullzins fest, hebt ihre Inflationsprognose leicht an und bleibt bereit, am Devisenmarkt einzugreifen.",
+              "summary": "Die Schweizerische Nationalbank (SNB) hat am Donnerstag ihren Leitzins unverändert bei 0 Prozent belassen. Sie stellt wegen höherer Energiepreise und «erster Anzeichen einer breiteren Inflationsdynamik» eine leicht höhere Teuerung fest und erwartet für 2026 bis 2028 nun Inflationsraten von 0,7 bis 0,9 Prozent (bisher 0,7 bis 0,8 Prozent). Bei Bedarf will sie am Devisenmarkt aktiv werden.",
+              "gegenstimme": "Der Entscheid fällt einen Tag nach der Zinserhöhung der US-Notenbank; eine Minderheit der Beobachter hatte laut SRF eine Erhöhung auf 0,25 Prozent nicht ausgeschlossen. Wer steigende Energiepreise und Zweitrundeneffekte fürchtet, kann bemängeln, dass die SNB erst reagiert, wenn die Teuerung schon da ist. Die SNB hält dagegen, der mittelfristige Inflationsdruck habe nur leicht zugenommen.",
+              "sources": [
+                {
+                  "name": "SNB: Einleitende Bemerkungen zum Mediengespräch vom 10. Dezember 2026",
+                  "url": "https://www.snb.ch/de/publications/communication/speeches-restricted/ref_20261210_mslanmargpe"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: SNB belässt Leitzins bei null Prozent",
+                  "url": "https://www.swissinfo.ch/ger/snb-bel%c3%a4sst-leitzins-bei-null-prozent/92517770"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-nationalrat-bereinigt-lohnschutz-eu-paket-massnahme-14-knapp-angenommen",
+              "slug": "nationalrat-bereinigt-lohnschutz-eu-paket-massnahme-14-knapp-angenommen",
+              "title": "EU-Paket: Nationalrat sagt Ja zum Lohnschutz-Kompromiss – Kündigungsschutz knapp mit 99 zu 91 Stimmen",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🇨🇭",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/c51ecc1eb73948d6046473c7cdf8c3e2bb5ce5cf-92519119.jpg?ver=78e2e343&fit=1200,900",
+              "kurz": "Mit dem Ja der grossen Kammer ist das Lohnschutzdispositiv der Bilateralen III bereinigt. Die umstrittene «Massnahme 14» kam knapp durch.",
+              "summary": "Der Nationalrat ist am Donnerstag in der Debatte zum EU-Vertragspaket dem Ständerat und dem Bundesrat gefolgt und hat dem von Arbeitgebern und Gewerkschaften ausgehandelten Lohnschutz-Kompromiss zugestimmt; das Lohnschutzdispositiv ist damit bereinigt. Die umstrittene «Massnahme 14», ein besserer Kündigungsschutz für Personalvertretende, fand mit 99 zu 91 Stimmen bei 6 Enthaltungen eine Mehrheit. Bereinigt ist auch das neue Beihilfeüberwachungsgesetz.",
+              "gegenstimme": "Für SVP-Nationalrat Franz Grüter ist die Massnahme 14 ein «Kniefall vor den Gewerkschaften»; die Wirtschaftskommission des Nationalrats hatte sie zuvor mit 14 zu 11 Stimmen als sachfremd abgelehnt, weil sie mit dem EU-Recht nichts zu tun habe. SP-Co-Präsident Cédric Wermuth nennt sie dagegen einen «unverzichtbaren Teil des Kompromisses».",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Nationalrat sagt Ja zum Sozialpartnerkompromiss beim Lohnschutz",
+                  "url": "https://www.swissinfo.ch/ger/nationalrat-sagt-ja-zum-sozialpartnerkompromiss-beim-lohnschutz/92519132"
+                },
+                {
+                  "name": "SRF: Sessionsticker Wintersession",
+                  "url": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-staenderat-will-staatliche-ausfallgarantie-fuer-strauchelnde-banken"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-staenderat-ja-zu-staatlicher-liquiditaetshilfe-plb-fuer-systemrelevante-banken",
+              "slug": "staenderat-ja-zu-staatlicher-liquiditaetshilfe-plb-fuer-systemrelevante-banken",
+              "title": "Ständerat will staatliche Liquiditätshilfe für systemrelevante Banken – und alle sollen dafür zahlen",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🏛️",
+              "edition": "midday",
+              "kurz": "Der «Public Liquidity Backstop» soll ins Gesetz. Der Ständerat sagt mit 39 zu 1 Stimmen Ja und verlangt eine Vorabgebühr von allen systemrelevanten Banken.",
+              "summary": "Der Ständerat hat am Donnerstag mit 39 zu 1 Stimmen bei 4 Enthaltungen die gesetzliche Verankerung des «Public Liquidity Backstop» (PLB) gutgeheissen, einer staatlichen Liquiditätssicherung für systemrelevante Banken in schweren Krisen. Wie vom Bundesrat beantragt sollen alle systemrelevanten Banken im Voraus eine Abgeltungspauschale zahlen. Als Nächstes berät der Nationalrat.",
+              "gegenstimme": "Die Bankiervereinigung lehnt eine Vorab-Abgeltung laut finews entschieden ab. Die Mehrheit der Wirtschaftskommission wollte die Pauschale auf Banken mit substanziellem Auslandgeschäft beschränken, was heute nur die UBS beträfe; eine Minderheit wollte sie ganz streichen. Beide Anträge scheiterten.",
+              "sources": [
+                {
+                  "name": "Parlament.ch (sda): Ja zu staatlicher Liquiditätshilfe für systemrelevante Banken",
+                  "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261210101042012194158159026_bsd040.aspx"
+                },
+                {
+                  "name": "SRF: Ständerat will staatliche Ausfallgarantie für strauchelnde Banken",
+                  "url": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-staenderat-will-staatliche-ausfallgarantie-fuer-strauchelnde-banken"
+                },
+                {
+                  "name": "finews: WAK des Ständerats – die UBS allein soll für den PLB bezahlen",
+                  "url": "https://www.finews.ch/news/banken/73958-wak-staenderat-plb-bereitstellungsgebuehr-bankiervereinigung"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-laederach-hackerangriff-daten-von-36500-kunden-erbeutet",
+              "slug": "laederach-hackerangriff-daten-von-36500-kunden-erbeutet",
+              "title": "Hackerangriff auf Läderach: Daten von rund 36'500 Kundinnen und Kunden erbeutet",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔓",
+              "edition": "midday",
+              "image": "https://c02.purpledshub.com/uploads/sites/88/2026/12/laederach.jpg",
+              "kurz": "Unbekannte drangen in zwei Websites des Glarner Chocolatiers ein. Kreditkartendaten sind laut Firma nicht betroffen, sie warnt aber vor Betrugsmails.",
+              "summary": "Beim Glarner Schokoladenhersteller Läderach haben Unbekannte Daten von rund 32'000 Privat- und 4500 Geschäftskunden erbeutet. Am 2. Dezember stellte das Unternehmen fest, dass sich Unbefugte Zugang zu den Websites «House of Läderach» und «Läderach Professional» verschafft hatten; betroffen sind Namen, Adressen, E-Mail, Telefonnummern, Bestell- und gewisse Transaktionsdaten, nicht aber Kreditkartendaten.",
+              "gegenstimme": "Läderach betont, der Angriff sei deutlich weniger gravierend als jener von 2022, und es gebe keine Hinweise auf Missbrauch. Offen bleibt allerdings, wie die Angreifer eindringen konnten, ob Lösegeld gefordert wurde und wann genau die Kundschaft informiert wurde. Dass ein Unternehmen innert vier Jahren zweimal Opfer wird, wirft Fragen zur Sicherheit seiner Webshops auf.",
+              "sources": [
+                {
+                  "name": "Südostschweiz: Hackerangriff auf Läderach – Daten von über 36'000 Kunden betroffen",
+                  "url": "https://www.suedostschweiz.ch/glarus/laederach-ist-wieder-opfer-einer-cyberattacke-das-steckt-dahinter-2263336"
+                },
+                {
+                  "name": "Blick: Hacker klauen Daten von 36'500 Läderach-Kunden",
+                  "url": "https://www.blick.ch/schweiz/hackerangriff-auf-laederach-36500-kunden-betroffen/l51v9wk"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-stadt-bern-8-millionen-fuer-microsoft-lizenzen-2028-bis-2030",
+              "slug": "stadt-bern-8-millionen-fuer-microsoft-lizenzen-2028-bis-2030",
+              "title": "Stadt Bern beantragt 8,07 Millionen Franken für Microsoft-Lizenzen – und will Abhängigkeit verringern",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "💻",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/f0e819dc172f518a03574882273b853c03c8d403-92517516.jpg?ver=2972f74e&fit=1200,900",
+              "kurz": "Ende 2027 laufen die Microsoft-Verträge der Stadt aus. Der Gemeinderat will verlängern und gleichzeitig Alternativen prüfen.",
+              "summary": "Der Berner Gemeinderat beantragt dem Stadtrat zwei Verpflichtungskredite von zusammen 8,07 Millionen Franken, um den Betrieb der Microsoft-Software von 2028 bis 2030 zu sichern. 7,05 Millionen gehen an digitale Arbeitsplätze und Zugänge, darunter 1,29 Millionen für rund 2000 Mitarbeitende ohne städtisches Gerät; 1,02 Millionen an Server von Verwaltung und Volksschulen.",
+              "gegenstimme": "Die Stadt sagt selbst, sie messe der digitalen Souveränität hohen Stellenwert bei, verlängert aber erneut beim US-Konzern. Wer auf Open Source setzt, verweist auf die Bundeskanzlei, die ab Ende 2027 rund 3000 Bundesangestellte eine Open-Source-Lösung nutzen lassen will. Der Gemeinderat hält entgegen, gewachsene Abhängigkeiten liessen sich nicht kurzfristig abbauen und ein Umstieg brauche viel Personal.",
+              "sources": [
+                {
+                  "name": "Stadt Bern: Stadt Bern erneuert Lizenzen für digitale Arbeitsplätze",
+                  "url": "https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/stadt-bern-erneuert-lizenzen-fuer-digitale-arbeitsplaetze"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Stadt Bern will Microsoft-Infrastruktur für 8 Millionen verlängern",
+                  "url": "https://www.swissinfo.ch/ger/stadt-bern-will-microsoft-infrastruktur-f%c3%bcr-8-millionen-verl%c3%a4ngern/92517529"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-knesset-stimmt-ueber-regierung-eisenkot-ab-netanyahu-vor-abloesung",
+              "slug": "knesset-stimmt-ueber-regierung-eisenkot-ab-netanyahu-vor-abloesung",
+              "title": "Israel: Knesset stimmt heute über Eisenkots Minderheitsregierung ab – Netanyahu droht die Ablösung",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/d7c72d40-c5eb-40df-a121-a415a1ce91bc/AAABol4hIaA/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-104.jpg?width=1280",
+              "kurz": "Ab 16.30 Uhr Schweizer Zeit entscheidet das Parlament. Eine einfache Mehrheit reicht; der Pakt mit den Ultraorthodoxen sorgt für Streit.",
+              "summary": "Das israelische Parlament stimmt am Donnerstag ab 17.30 Uhr Ortszeit (16.30 Uhr Schweizer Zeit) über die Minderheitsregierung von Oppositionsführer Gadi Eisenkot (Partei Jaschar) ab. Nach dem Beitritt der ultraorthodoxen Partei Vereinigtes Thora-Judentum kommt sein Bündnis auf 54 von 120 Sitzen; für die Vertrauensabstimmung genügt eine einfache Mehrheit. Wird die Regierung bestätigt, endet die Amtszeit von Benjamin Netanyahu.",
+              "gegenstimme": "Naftali Bennett will gegen die Regierung stimmen: Eisenkot habe Soldaten und Reservisten «im Stich gelassen», weil der Pakt mit dem Thora-Judentum Milliarden für ultraorthodoxe Einrichtungen und gesetzliche Ausnahmen vom Wehrdienst für Jeschiwa-Studenten vorsehe. Netanyahu rief zu Demonstrationen vor der Knesset auf («Unser Kampf hat erst begonnen»); sein Justizminister nannte die Rücknahme von Teilen der Justizreform undemokratisch.",
+              "sources": [
+                {
+                  "name": "tagesschau.de: Kommt es zum Machtwechsel in Israel?",
+                  "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
+                },
+                {
+                  "name": "Times of Israel: Knesset set to approve Eisenkot's coalition",
+                  "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+                },
+                {
+                  "name": "Times of Israel: Bennett says he will vote against Eisenkot government",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-will-vote-against-eisenkot-government/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-putin-jahrespressekonferenz-mehr-truppen-nach-kaliningrad",
+              "slug": "putin-jahrespressekonferenz-mehr-truppen-nach-kaliningrad",
+              "title": "Putin kündigt mehr Truppen für Kaliningrad an und verweist auf Russlands Atomwaffen",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇷🇺",
+              "edition": "midday",
+              "image": "https://bilder.deutschlandfunk.de/1a/71/2c/7b/1a712c7b-2c2e-4d63-817a-7ef8a304ee24/russland-putin-jahrespressekonferenz-100-1920x1080.jpg",
+              "kurz": "An seiner Jahrespressekonferenz sagt der Kremlchef, niemand solle an eine Annexion der Exklave denken. Die «völlige Befreiung» von Donezk bleibe Ziel.",
+              "summary": "Russland wird nach Angaben von Präsident Wladimir Putin seine Militärpräsenz in der Exklave Kaliningrad zwischen den Nato-Staaten Polen und Litauen verstärken. An seiner jährlichen Pressekonferenz in Moskau sagte er am Donnerstag, damit niemand auch nur daran denke, Kaliningrad zu annektieren; Russlands Atomwaffenarsenal sei um ein Vielfaches stärker als jenes aller Nato-Staaten zusammen. Die vollständige Einnahme des Gebiets Donezk bleibe Kriegsziel.",
+              "gegenstimme": "Pläne westlicher Staaten zur Annexion Kaliningrads sind nicht belegt; Putin stützte sich laut FAZ auf ein «Stenogramm» eines angeblichen Gesprächs zwischen Präsident Macron und Premier Burnham, von dem es keine Tonspur gibt. Das Institute for the Study of War und die Ukraine bestreiten Putins Darstellung, die strategische Initiative liege ganz bei Russland. Beobachter sehen in der Veranstaltung eine Propagandaschau des Kremls.",
+              "sources": [
+                {
+                  "name": "Deutschlandfunk: Putin – Russland wird Militärpräsenz in Kaliningrad verstärken",
+                  "url": "https://www.deutschlandfunk.de/putin-russland-wird-militaerpraesenz-in-kaliningrad-verstaerken-100.html"
+                },
+                {
+                  "name": "FAZ: Putin – Verstärken Militärpräsenz in Kaliningrad (Liveblog)",
+                  "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-putin-verstaerken-militaerpraesenz-in-kaliningrad-faz-110683325.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-eu-einigung-militaerische-mobilitaet-truppentransporte-in-fuenf-tagen",
+              "slug": "eu-einigung-militaerische-mobilitaet-truppentransporte-in-fuenf-tagen",
+              "title": "EU einigt sich auf schnellere Truppentransporte – Bewilligungen innert fünf Tagen",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🪖",
+              "edition": "midday",
+              "image": "https://static.dw.com/image/80018975_6.jpg",
+              "kurz": "Rat und EU-Parlament schaffen erstmals einheitliche Regeln für Militärtransporte. Im Krisenfall erhalten Streitkräfte Vorrang auf Strasse und Schiene.",
+              "summary": "Unterhändler des EU-Parlaments und der irischen Ratspräsidentschaft haben sich am Donnerstag vorläufig auf erstmals gemeinsame Regeln für grenzüberschreitende Militärtransporte geeinigt. Ad-hoc-Bewilligungen müssen innert fünf Kalendertagen erteilt werden; bisher waren je nach Land Anträge bis zu 45 Tage im Voraus nötig. Ein Notfallmechanismus gibt Streitkräften in Krisen Vorrang im Verkehrsnetz.",
+              "gegenstimme": "Die Einigung bleibt in einem entscheidenden Punkt national: Die Mitgliedstaaten behalten das letzte Wort über Militärbewegungen auf ihrem Gebiet. Die digitale Plattform für Bewilligungen und Zoll soll erst spätestens Ende 2029 laufen. Was der Ausbau der zivil-militärisch nutzbaren Infrastruktur kostet und wer ihn bezahlt, lassen die Mitteilungen offen.",
+              "sources": [
+                {
+                  "name": "Europäisches Parlament: Deal to secure military mobility in the EU",
+                  "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/deal-to-secure-military-mobility-in-the-eu"
+                },
+                {
+                  "name": "Deutsche Welle: EU agrees deal to speed up military movements across the bloc",
+                  "url": "https://www.dw.com/en/eu-agrees-deal-to-speed-up-military-movements-across-the-bloc/a-80188258"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-siegmund-erste-ministerpraesidentenkonferenz-kuendigung-rundfunkstaatsvertraege",
+              "slug": "siegmund-erste-ministerpraesidentenkonferenz-kuendigung-rundfunkstaatsvertraege",
+              "title": "AfD-Ministerpräsident Siegmund will Rundfunkstaatsverträge schon nächste Woche kündigen lassen",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "midday",
+              "image": "https://images.welt.de/6b164a5633e2a8e9010e02d4/765ce0e1373b0115d37c0ad6c8eb4226/ci16x9-w1200/dpa-com-261210-936-170844-jpg",
+              "kurz": "Bei seiner ersten Ministerpräsidentenkonferenz kündigt Sachsen-Anhalts Regierungschef den Landtagsbeschluss an. Die AfD braucht dafür Stimmen anderer Parteien.",
+              "summary": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) will in der kommenden Woche im Magdeburger Landtag die Kündigung der Rundfunkstaatsverträge beschliessen lassen. Das sagte er am Donnerstag in Berlin am Rande seiner ersten Ministerpräsidentenkonferenz mit Bundeskanzler Merz. Die AfD stellt 39 der 83 Abgeordneten und ist auf Stimmen aus anderen Fraktionen angewiesen.",
+              "gegenstimme": "In weiten Teilen des politischen Berlins herrscht laut WELT Entsetzen über den ersten AfD-Regierungschef; die übrigen Länderchefs berieten zunächst ohne ihn, ein gemeinsames Mittagessen wurde gestrichen. Siegmund selbst beklagt, sein Land sei bei Vorgesprächen aussen vor geblieben, und fordert Zusammenarbeit auf Augenhöhe. Die AfD argumentiert, ARD, ZDF und Deutschlandradio seien zu gross und zu teuer, und will den Rundfunkbeitrag abschaffen.",
+              "sources": [
+                {
+                  "name": "WELT: Liveticker AfD in Sachsen-Anhalt",
+                  "url": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-siegmund-will-kuendigung-der-medienstaatsvertraege-vorantreiben-liveticker.html"
+                },
+                {
+                  "name": "dpa-AFX via investing.com: Siegmund – Nächste Woche Beschluss über Medienstaatsverträge",
+                  "url": "https://de.investing.com/news/economy-news/siegmund-nachste-woche-beschluss-uber-medienstaatsvertrage-3806347"
+                },
+                {
+                  "name": "Apollo News (Inspirationsquelle, Interview): Siegmund – «Regierungshandeln hat begonnen»",
+                  "url": "https://apollo-news.net/siegmund-landtag-soll-kuendigung-der-medienstaatsvertraege-naechste-woche-beschliessen/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-trump-usa-koennen-truppen-aus-iran-krieg-nicht-heimholen",
+              "slug": "trump-usa-koennen-truppen-aus-iran-krieg-nicht-heimholen",
+              "title": "Trump: USA können Truppen aus dem Iran-Krieg nicht heimholen – Demokraten wollen Kriegsfinanzierung stoppen",
+              "date": "2026-12-10",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇺🇸",
+              "edition": "midday",
+              "image": "https://image.cnbcfm.com/api/v1/image/108567911-1796865484327-gettyimages-2298640583-AFP_D2P37BW.jpeg?v=1796865498&w=1920&h=1080",
+              "kurz": "Der US-Präsident weist Forderungen nach einem Rückzug zurück: Iran dürfe nie eine Atombombe haben. Teheran spricht von gescheiterten US-Zielen.",
+              "summary": "US-Präsident Donald Trump hat in der Nacht auf Donnerstag Forderungen der Demokraten nach einem Truppenabzug und einem Ende des Kriegs mit Iran zurückgewiesen. «Wir sind dabei, den Krieg mit Iran zu gewinnen», schrieb er auf Truth Social; man könne die Truppen nicht heimholen, weil Iran nie eine Atomwaffe haben dürfe. Die demokratischen Senatoren Tim Kaine, Tammy Duckworth und Jeff Merkley wollen über das anstehende Budgetgesetz die Mittel für den Krieg sperren.",
+              "gegenstimme": "Irans Aussenminister Abbas Araghchi sagte laut CNBC, Washington habe Iran weder besiegen noch zur Kapitulation oder zu einem Regimewechsel zwingen können und nicht einmal die eigenen Stützpunkte geschützt. Die Demokraten argumentieren, der Kongress habe den Krieg nie genehmigt. Trump verweist dagegen auf die Lage in Iran, das nach seinen Worten «am Ende» sei, mit 301 Prozent Inflation.",
+              "sources": [
+                {
+                  "name": "CNBC: U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+                  "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
+                },
+                {
+                  "name": "Israel National News: Trump rejects Democrats' calls to end Iran war",
+                  "url": "https://www.israelnationalnews.com/news/438291"
                 }
               ]
             }
