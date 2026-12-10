@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-09T17:09:04+01:00",
+  "updated": "2026-12-10T06:05:00+01:00",
   "days": [
+    {
+      "date": "2026-12-10",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-10-bundesrat-departementsverteilung-chiesa-will-offenbar-nicht-ins-ejpd",
+              "slug": "bundesrat-departementsverteilung-chiesa-will-offenbar-nicht-ins-ejpd",
+              "title": "Departementsverteilung: Chiesa will laut Medienberichten nicht ins Justizdepartement – Jans werden Wechselgelüste nachgesagt",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "Der Bundesrat verteilt voraussichtlich am Donnerstag oder Freitag die Departemente neu. Laut Blick-Quellen aus der FDP zeigt Chiesa wenig Interesse am Asyldossier.",
+              "summary": "Nach der Wahl von Marco Chiesa (SVP) verteilt der Bundesrat voraussichtlich am Donnerstag oder spätestens am Freitag die Departemente neu; frei wird das Wirtschaftsdepartement (WBF) des abtretenden Guy Parmelin. Justizminister Beat Jans (SP) und laut 20 Minuten auch Verteidigungsminister Martin Pfister (Mitte) werden Wechselgelüste ins WBF nachgesagt. Laut Blick, gestützt auf mehrere Quellen aus der FDP-Fraktion, soll Chiesa beim FDP-Hearing auf die Frage nach einer härteren Asylpolitik ausgewichen sein und stattdessen über das Wirtschaftsdepartement gesprochen haben.",
+              "gegenstimme": "FDP-Ständerat Andrea Caroni fordert, dass die SVP nach fast 20 Jahren wieder Verantwortung für die Asylpolitik übernimmt; SP-Nationalrätin Jacqueline Badran sagt: «Chiesa und die SVP sollen mal beweisen, was sie drauf haben im EJPD, statt immer nur zu kritisieren und rumzujammern.» Umgekehrt wollen SVP und FDP laut 20 Minuten, dass das Wirtschaftsdepartement in bürgerlicher Hand bleibt, was gegen einen Wechsel von Jans spricht. Chiesa selbst sagt öffentlich, er übernehme jedes Departement.",
+              "sources": [
+                {
+                  "name": "Blick: Chiesa will von der Asylpolitik nichts wissen",
+                  "url": "https://www.blick.ch/politik/bundesrat/chiesa-will-von-der-asylpolitik-nichts-wissen/trpys5p"
+                },
+                {
+                  "name": "Watson: Ausgerechnet die Asylpolitik: Chiesa will offenbar nicht ins EJPD",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/256714843-ausgerechnet-die-asylpolitik-chiesa-will-offenbar-nicht-ins-ejpd"
+                },
+                {
+                  "name": "20 Minuten: Rochade könnte Chiesa das Justizdepartement bringen",
+                  "url": "https://www.20min.ch/story/beat-jans-rochade-koennte-marco-chiesa-das-justizdepartement-bringen-103682182"
+                },
+                {
+                  "name": "SRF: Welches Departement bekommt Marco Chiesa?",
+                  "url": "https://www.srf.ch/news/schweiz/departementsverteilung-welches-departement-bekommt-marco-chiesa-eine-auslegeordnung"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-abacus-ki-gestuetzter-cyberangriff-edi-dienste-ausgefallen",
+              "slug": "abacus-ki-gestuetzter-cyberangriff-edi-dienste-ausgefallen",
+              "title": "KI-gestützter Cyberangriff auf Abacus: Elektronischer Rechnungsaustausch für Kunden unterbrochen",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "kurz": "Der St. Galler Softwarehersteller Abacus meldet einen laufenden «AI-unterstützten» Angriff. Interne Server sind vom Netz, die EDI-Dienste fallen aus, die ERP-Software läuft.",
+              "summary": "Die Abacus Research AG aus Wittenbach SG ist nach eigenen Angaben Ziel eines laufenden, «AI-unterstützten» Cyberangriffs, wie die Geschäftsleitung am Mittwochabend mitteilte. Mehrere interne Server wurden vom Netz getrennt; für Kunden fallen derzeit die E-Business- und EDI-Dienste aus, über die Rechnungen, Lieferscheine und Bestellungen automatisch ausgetauscht werden. Die ERP-Software selbst sei nicht betroffen.",
+              "gegenstimme": "Die Darstellung stammt bisher ausschliesslich vom Unternehmen selbst; unabhängige Angaben von Ermittlern oder vom Bundesamt für Cybersicherheit liegen nicht vor. Was «AI-unterstützt» technisch bedeutet und worin sich der Angriff von herkömmlichen Attacken unterscheidet, legt Abacus nicht dar. Für die Kunden ist die wichtigste Frage offen: ob Daten aus dem Belegaustausch abgeflossen sind.",
+              "sources": [
+                {
+                  "name": "Watson (SDA): Softwareanbieter Abacus von Cyberangriff betroffen",
+                  "url": "https://www.watson.ch/schweiz/digital/444510092-cyberangriff-auf-softwareanbieter-abacus"
+                },
+                {
+                  "name": "20 Minuten: KI-Attacke trifft Schweizer Softwarefirma",
+                  "url": "https://www.20min.ch/story/abacus-research-ag-server-vom-netz-ki-cyberattacke-auf-schweizer-softwarefirma-103682405"
+                },
+                {
+                  "name": "Blick: KI-Cyberangriff auf Abacus Research",
+                  "url": "https://www.blick.ch/wirtschaft/ki-cyberangriff-auf-abacus-research-rechnungs-dienst-blockiert/41qf9hv"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-fed-erhoeht-leitzins-auf-4-bis-4-25-prozent-snb-entscheidet-heute",
+              "slug": "fed-erhoeht-leitzins-auf-4-bis-4-25-prozent-snb-entscheidet-heute",
+              "title": "US-Notenbank erhöht den Leitzins auf 4,00 bis 4,25 Prozent – gegen Trumps Willen; heute entscheidet die SNB",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "📈",
+              "edition": "morning",
+              "kurz": "Die Fed unter Kevin Warsh hebt den Leitzins zum zweiten Mal in diesem Jahr an, einstimmig. Trump wirft ihr «Inflations-Paranoia» vor.",
+              "summary": "Die US-Notenbank Federal Reserve unter Kevin Warsh hat am Mittwochabend (Schweizer Zeit) den Leitzins um 0,25 Prozentpunkte auf eine Spanne von 4,00 bis 4,25 Prozent angehoben, die zweite Erhöhung in diesem Jahr. Alle zwölf stimmberechtigten Mitglieder stimmten dafür. Präsident Donald Trump kritisierte den Entscheid umgehend auf Truth Social; die Fed leide unter «Inflations-Paranoia» und solle die Zinsen senken.",
+              "gegenstimme": "Trump argumentiert, höhere Zinsen gefährdeten die Wirtschaft; auch die zuletzt enttäuschend schwachen Arbeitsmarktdaten wären laut SRF ein Argument gegen eine Erhöhung gewesen. Zudem treiben laut Blick Energiepreise und Importzölle die Teuerung, also Faktoren, auf die Zinsschritte nur begrenzt wirken. Die Fed hält dagegen, die Inflation liege seit fast sechs Jahren über dem Ziel und müsse zurück auf zwei Prozent.",
+              "sources": [
+                {
+                  "name": "SRF: US-Notenbank hebt Leitzins um 0.25 Prozentpunkte an",
+                  "url": "https://www.srf.ch/news/international/leitzins-in-den-usa-us-notenbank-hebt-leitzins-um-0-25-prozentpunkte-an"
+                },
+                {
+                  "name": "Blick: Fed erhöht Leitzins – Kevin Warsh trotzt Trump",
+                  "url": "https://www.blick.ch/wirtschaft/us-notenbank-fed-erhoeht-leitzins-kevin-warsh-trotzt-trump/zxz1htb"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-eu-einigung-rechtsrahmen-digitaler-euro-start-2029",
+              "slug": "eu-einigung-rechtsrahmen-digitaler-euro-start-2029",
+              "title": "EU einigt sich auf Rechtsrahmen für den digitalen Euro – Start für 2029 angepeilt",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "💶",
+              "edition": "morning",
+              "kurz": "Unterhändler von Mitgliedstaaten und EU-Parlament haben sich vorläufig auf die Regeln geeinigt. Händler sollen den digitalen Euro akzeptieren müssen, das Guthaben wird begrenzt.",
+              "summary": "Unterhändler der EU-Staaten und des Europaparlaments haben sich in Brüssel vorläufig auf einen Rechtsrahmen für den digitalen Euro geeinigt, wie die irische Ratspräsidentschaft mitteilte. Er soll als gesetzliches Zahlungsmittel Münzen und Scheine ergänzen, Händler sollen ihn grundsätzlich akzeptieren müssen, und wie viel Geld jemand darin halten darf, wird begrenzt. Die EZB peilt die Einführung für 2029 an, ein Pilotversuch ist für 2027 geplant.",
+              "gegenstimme": "Die Berichte lassen offen, wie hoch das Haltelimit ist und wie weit die versprochene Anonymität reicht; bezahlt werden kann nur «teils anonym». Gerade beim Datenschutz und bei der Frage, ob ein staatliches Digitalgeld Bargeld langfristig verdrängt, setzt die Kritik am Projekt an. Befürworter betonen, dass Bargeld laut Rechtsrahmen weiterhin breit akzeptiert werden soll und Europa sich von US-Zahlungsfirmen unabhängiger macht.",
+              "sources": [
+                {
+                  "name": "SRF: EU ebnet Weg für den digitalen Euro",
+                  "url": "https://www.srf.ch/news/wirtschaft/einigung-auf-rechtsrahmen-eu-ebnet-weg-fuer-den-digitalen-euro"
+                },
+                {
+                  "name": "Watson (dpa): EU macht Weg frei für digitalen Euro",
+                  "url": "https://www.watson.ch/wirtschaft/eu/547743641-eu-macht-weg-frei-fuer-digitalen-euro"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-nvidia-quartalsbericht-strafen-taiwan-huang-ein-dollar",
+              "slug": "nvidia-quartalsbericht-strafen-taiwan-huang-ein-dollar",
+              "title": "Nvidia warnt vor «erheblichen» Strafen wegen Taiwan-Lieferungen – Huang arbeitet für einen Dollar Grundgehalt",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "kurz": "Im verspäteten Quartalsbericht räumt Nvidia mögliche Verstösse gegen US-Exportregeln ein. Der zurückgekehrte Chef Jensen Huang verzichtet bis 2028 auf Boni.",
+              "summary": "Nvidia hat seinen verspäteten Quartalsbericht kurz vor Ablauf der Nachfrist der US-Börsenaufsicht SEC eingereicht. Darin schreibt der Konzern, Lieferungen an einen ungenannten Kunden in Taiwan könnten US-Exportvorschriften verletzt haben; «erhebliche» Strafen seien möglich. Zugleich wurde bekannt, dass Jensen Huang nach seiner Rückkehr an die Spitze nur noch ein Grundgehalt von einem Dollar erhält und bis zum Geschäftsjahr 2028 auf Barprämien und neue Aktienzuteilungen verzichtet.",
+              "gegenstimme": "Der Ein-Dollar-Lohn ist weitgehend symbolisch: Huangs Vermögen wird von Bloomberg auf rund 111 Milliarden Dollar geschätzt, vor allem in Nvidia-Aktien. Nvidia stellt die Kürzung als Empfehlung des Verwaltungsrats dar; offen bleibt, welche Rolle der Druck aus dem Weissen Haus bei Huangs Rückkehr spielte. Die Vermutung, die Managerin habe Verbindungen zum chinesischen Geheimdienst, ist bisher nicht bewiesen.",
+              "sources": [
+                {
+                  "name": "SRF: Nvidia drohen wegen Lieferungen nach Taiwan hohe Strafen",
+                  "url": "https://www.srf.ch/news/wirtschaft/verspaeteter-quartalsbericht-nvidia-drohen-wegen-lieferungen-nach-taiwan-hohe-strafen"
+                },
+                {
+                  "name": "Watson (SDA): Huang zu Grundgehalt von einem Dollar bereit",
+                  "url": "https://www.watson.ch/wirtschaft/international/281648432-nvidia-chef-huang-zu-jaehrlichem-grundgehalt-von-einem-dollar-bereit"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-fbi-direktor-patel-unangekuendigt-in-moskau",
+              "slug": "fbi-direktor-patel-unangekuendigt-in-moskau",
+              "title": "FBI-Direktor Kash Patel reiste unangekündigt nach Moskau – erster Besuch eines FBI-Chefs seit 2013",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕵️",
+              "edition": "morning",
+              "kurz": "Justizminister Todd Blanche bestätigt Gespräche über Cybersicherheit und Terrorbekämpfung. Laut Axios traf Patel den FSB-Chef Bortnikow.",
+              "summary": "FBI-Direktor Kash Patel ist am Sonntag unangekündigt nach Moskau gereist und am Dienstag wieder abgereist; zuletzt hatte 2013 ein amtierender FBI-Chef, Robert Mueller, Russland besucht. US-Justizminister Todd Blanche bestätigte am Mittwoch die Reise und nannte Gespräche über Cybersicherheit und Terrorbekämpfung. Laut Axios, gestützt auf anonyme Quellen, traf Patel den Direktor des russischen Geheimdienstes FSB, Alexander Bortnikow.",
+              "gegenstimme": "Blanche verteidigt die Reise: «Es wäre töricht, nicht auf allen Ebenen mit unseren Amtskollegen zu sprechen.» Auch Aussenminister Rubio nannte Kontakte zwischen Strafverfolgern «nicht ungewöhnlich». Die demokratischen Abgeordneten Jamie Raskin und Jim Himes hatten Patel schon im Oktober vor der Reise gewarnt; Russland betreibe eine langjährige Kampagne gegen die amerikanische Demokratie, und das FBI selbst stuft russische Dienste als erhebliche Spionagebedrohung ein.",
+              "sources": [
+                {
+                  "name": "Guardian: Kash Patel makes unannounced Moscow trip",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+                },
+                {
+                  "name": "Fox News: FBI Director Kash Patel made unannounced visit to Russia",
+                  "url": "https://www.foxnews.com/politics/fbi-director-kash-patel-made-unannounced-visit-russia-sources"
+                },
+                {
+                  "name": "WELT: FBI-Direktor offenbar nach Moskau gereist",
+                  "url": "https://www.welt.de/politik/ausland/article6b19db641a299695ab2403ce/usa-und-russland-erstmals-seit-13-jahren-fbi-direktor-offenbar-nach-moskau-gereist.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-kolumbien-drohne-explodiert-nahe-praesidentenhelikopter-frau-tot",
+              "slug": "kolumbien-drohne-explodiert-nahe-praesidentenhelikopter-frau-tot",
+              "title": "Kolumbien: Drohne soll Helikopter von Präsident De la Espriella gegolten haben – eine Frau getötet",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🚁",
+              "edition": "morning",
+              "kurz": "In Pasto explodierte eine Drohne nahe dem Helikopterlandeplatz des Präsidenten. Er spricht von Terror und verdächtigt FARC-Dissidenten.",
+              "summary": "Kolumbiens Präsident Abelardo de la Espriella erklärte am Mittwoch, in Pasto (Departement Nariño) habe eine Drohne seinen Helikopter und sein Sicherheitsdetail auf einem Landeplatz treffen sollen. Die Drohne habe ihr Ziel verfehlt und sei in der Nähe abgestürzt; eine Frau wurde getötet, eine weitere Person schwer verletzt. Der Präsident sprach von einem «Terroranschlag».",
+              "gegenstimme": "Dass die Drohne dem Präsidenten galt, beruht bisher allein auf seiner eigenen Darstellung; unabhängige Ermittlungsergebnisse liegen nicht vor. Kritiker verweisen auf seinen harten Kurs: Experten und Menschenrechtsorganisationen kritisieren die von ihm wieder aufgenommenen Luftangriffe, die laut Guardian oft zwangsrekrutierte Kinder töten. Die US-Regierung stellt sich dagegen klar hinter ihn.",
+              "sources": [
+                {
+                  "name": "Guardian: Colombia president says his helicopter targeted in drone attack",
+                  "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+                },
+                {
+                  "name": "Al Jazeera: Drone attack targeting his helicopter killed one",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-rubio-nennt-selenskyj-undankbar-trump-will-keinen-sieg-der-ukraine",
+              "slug": "rubio-nennt-selenskyj-undankbar-trump-will-keinen-sieg-der-ukraine",
+              "title": "Selenskyj: «Natürlich wollen sie keinen Sieg der Ukraine» – Rubio nennt ihn undankbar",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "kurz": "Der ukrainische Präsident wirft der Trump-Regierung vor, keinen ukrainischen Sieg zu wollen. US-Aussenminister Rubio fordert «Dankbarkeit».",
+              "summary": "Wolodymyr Selenskyj hat in einem am Dienstag veröffentlichten Interview mit Politico auf die Frage, ob die Trump-Regierung einen Sieg der Ukraine wolle, geantwortet: «Nein, natürlich wollen sie das nicht.» US-Aussenminister Marco Rubio nannte die Aussage am Mittwoch undankbar und empfahl Selenskyj, gegenüber den USA «einzig Wertschätzung und Dankbarkeit» auszudrücken. Zugleich warnte Rubio davor, ein schnelles Kriegsende anzunehmen.",
+              "gegenstimme": "Rubio betont, die USA leisteten weiterhin wertvolle Unterstützung, über deren Details er teils nicht öffentlich sprechen könne. Aus ukrainischer Sicht steht dem die Bilanz gegenüber: Laut UNO wurden 2026 bis November 3305 Zivilisten getötet, rund 40 Prozent mehr als im Vorjahr und so viele wie seit 2022 nicht mehr. Widersprüchlich wirkt auch Washingtons Kommunikation: Die Sondergesandten Witkoff und Kushner verbreiten Optimismus, Rubio warnt die Verbündeten vor zu grossen Hoffnungen.",
+              "sources": [
+                {
+                  "name": "BBC: Rubio calls Zelensky ungrateful",
+                  "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+                },
+                {
+                  "name": "Watson: Selenskyj: Trump will nicht, dass die Ukraine den Krieg gewinnt",
+                  "url": "https://www.watson.ch/international/usa/660880117-selenskyj-trump-will-nicht-dass-die-ukraine-den-krieg-gewinnt"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-us-repraesentantenhaus-uebergangsbudget-shutdown-freitag",
+              "slug": "us-repraesentantenhaus-uebergangsbudget-shutdown-freitag",
+              "title": "USA: Repräsentantenhaus beschliesst Übergangsbudget – ob der Senat vor dem Shutdown am Freitag mitzieht, ist offen",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "kurz": "Mit 344 zu 74 Stimmen verlängert das Haus die Finanzierung bis 19. März. Der Senat setzt auf ein grosses Gesamtpaket und kam damit vorerst nicht weiter.",
+              "summary": "Das US-Repräsentantenhaus hat am Mittwoch mit 344 zu 74 Stimmen ein Übergangsbudget verabschiedet, das die Finanzierung der Bundesbehörden bis zum 19. März sichert; ohne Einigung läuft sie am Freitag aus. Ob der Senat zustimmt, ist unklar. Dort scheiterte am Mittwoch ein grosses Jahresend-Paket, weil vier Republikaner mit den Demokraten stimmten.",
+              "gegenstimme": "Senats-Mehrheitsführer John Thune hält das schrittweise Vorgehen von Speaker Mike Johnson für zu langsam: «Wir haben keine Zeit mehr.» Er will die Finanzierung mit dem Verteidigungsgesetz NDAA, der Farm Bill und der Verlängerung des Überwachungsgesetzes FISA bündeln. Kritiker des Iran-Kriegs bemängeln, dass das Übergangsbudget keine Begrenzung der Mittel für den Krieg enthält, wie sie mehrere Abgeordnete gefordert hatten.",
+              "sources": [
+                {
+                  "name": "Guardian: US House approves stopgap funding measure",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
+                },
+                {
+                  "name": "Al Jazeera: US House passes stopgap funding bill",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-schwesig-kandidiert-fuer-spd-vorsitz-doppelspitze",
+              "slug": "schwesig-kandidiert-fuer-spd-vorsitz-doppelspitze",
+              "title": "Deutschland: Manuela Schwesig kandidiert für den SPD-Vorsitz",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "morning",
+              "kurz": "Die Ministerpräsidentin von Mecklenburg-Vorpommern will Teil der neuen Doppelspitze werden und in Schwerin im Amt bleiben. Ihr Partner ist offen.",
+              "summary": "Manuela Schwesig, seit 2017 Ministerpräsidentin von Mecklenburg-Vorpommern, hat am Mittwochabend auf Instagram ihre Kandidatur für den SPD-Co-Vorsitz bekannt gegeben. Die SPD wählt nach dem Rücktritt von Bärbel Bas im Oktober auf einem Parteitag Mitte Januar in Bremen ihre gesamte Spitze neu; bisher hatte nur Ex-Arbeitsminister Hubertus Heil kandidiert. Schwesig will Ministerpräsidentin bleiben, mit wem sie antritt, liess sie offen.",
+              "gegenstimme": "Schwesig würde Parteivorsitz und Regierungsamt verbinden; genau diese Doppelrolle wird bei Parteichef Lars Klingbeil, der zugleich Finanzminister ist, innerhalb der SPD kritisiert, weil er die Parteilinie so nicht durchsetzungsstark vertreten könne. Klingbeil begrüsst Schwesigs Kandidatur, ob er selbst nochmals antritt, ist offen. Viele in der Partei hatten laut WELT voll auf Schwesig gesetzt; mit Heil gibt es aber bereits einen Gegenkandidaten aus dem Bundeslager.",
+              "sources": [
+                {
+                  "name": "WELT: Manuela Schwesig kandidiert für den SPD-Parteivorsitz",
+                  "url": "https://www.welt.de/politik/deutschland/article6b19a2651a299695ab2400e4/bekanntgabe-via-instagram-manuela-schwesig-kandidiert-fuer-den-spd-parteivorsitz.html"
+                },
+                {
+                  "name": "Blick: Schwesig steigt ins Rennen um den SPD-Vorsitz ein",
+                  "url": "https://www.blick.ch/ausland/manuela-schwesig-52-steigt-ins-rennen-um-den-spd-vorsitz-ein/rvcstq4"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-bundestag-beschliesst-widerspruchsloesung-organspende",
+              "slug": "bundestag-beschliesst-widerspruchsloesung-organspende",
+              "title": "Deutschland führt die Widerspruchslösung bei der Organspende ein – 355 zu 211 Stimmen im Bundestag",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🫀",
+              "edition": "morning",
+              "kurz": "Künftig gelten alle Erwachsenen als Organspender, ausser sie widersprechen. Die Regel soll voraussichtlich ab 2030 gelten.",
+              "summary": "Der Bundestag hat am Mittwoch nach jahrelangem Ringen die Widerspruchsregelung bei der Organspende beschlossen: 355 Abgeordnete stimmten dafür, 211 dagegen, 14 enthielten sich. Künftig gelten alle Erwachsenen nach dem Tod als Spender, sofern sie zu Lebzeiten nicht widersprochen haben; bisher war eine ausdrückliche Zustimmung nötig. Greifen soll die Regel voraussichtlich ab 2030.",
+              "gegenstimme": "CDU-Abgeordneter Michael Brand, Sprecher der Gegengruppe, sagte: «Schweigen ist nie Zustimmung.» Im Internet sei aktive Zustimmung selbstverständlich, das könne bei Organen nicht anders sein; zudem sei nicht alles versucht worden, etwa dauerhafte Aufklärungskampagnen in sozialen Medien. Die Gegengruppe hatte nur mehr Aufklärung verlangt; über ihren Antrag wurde nach der Annahme der Widerspruchsregelung nicht mehr abgestimmt.",
+              "sources": [
+                {
+                  "name": "WELT: Bundestag beschliesst Widerspruchsregelung für Organspenden",
+                  "url": "https://www.welt.de/politik/deutschland/article6b19a6a797dbfc886198d847/grundlegende-aenderung-bundestag-beschliesst-widerspruchsregelung-fuer-organspenden.html"
+                },
+                {
+                  "name": "SPIEGEL: Bundestag stimmt für Widerspruchsregel bei Organspende",
+                  "url": "https://www.spiegel.de/wissenschaft/mensch/organspende-parlament-fuehrt-automatische-spenderrolle-fuer-erwachsene-ein-a-cee42c53-4da8-402b-bc31-3db67f55c712"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-bag-grippewelle-hat-begonnen-corona-ueber-vorjahreshoechstwert",
+              "slug": "bag-grippewelle-hat-begonnen-corona-ueber-vorjahreshoechstwert",
+              "title": "BAG erklärt die Grippewelle für begonnen – Coronafälle liegen seit drei Wochen über dem Höchstwert der Vorsaison",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🤒",
+              "edition": "morning",
+              "kurz": "344 laborbestätigte Grippefälle in einer Woche, gut 50 Prozent mehr als in der Vorwoche. Bei Covid-19 wurden mehr als doppelt so viele Fälle gemeldet.",
+              "summary": "Das Bundesamt für Gesundheit (BAG) hat am Mittwoch die Grippewelle offiziell für begonnen erklärt. In der vergangenen Woche wurden 344 laborbestätigte Grippefälle gemeldet, rund 51 Prozent mehr als in der Vorwoche mit 228. Gleichzeitig stiegen die Coronafälle auf 854 (Vorwoche 691); die wöchentliche Melderate liegt seit drei Wochen über dem Höchstwert der vergangenen Saison.",
+              "gegenstimme": "Das BAG selbst relativiert: Die Grippe entwickle sich vergleichbar mit der letzten Saison, die Positivitätsrate liege im für die Jahreszeit erwarteten Bereich. Laborbestätigte Fälle bilden zudem nur einen Teil der Infektionen ab und hängen davon ab, wie viel getestet wird; Vergleiche zwischen Saisons sind deshalb nur bedingt aussagekräftig.",
+              "sources": [
+                {
+                  "name": "BAG: Infectious Diseases Dashboard",
+                  "url": "https://www.idd.bag.admin.ch/"
+                },
+                {
+                  "name": "SRF: Grippewelle hat die Schweiz erreicht",
+                  "url": "https://www.srf.ch/news/schweiz/anstieg-influenza-aktivitaet-grippewelle-hat-die-schweiz-erreicht-coronafaelle-steigen-weiter"
+                },
+                {
+                  "name": "Swissinfo (Keystone-SDA): Grippewelle erfasst die Schweiz",
+                  "url": "https://www.swissinfo.ch/ger/grippewelle-erfasst-die-schweiz-und-coronazahlen-steigen-weiter/92512769"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-axpo-reingewinn-minus-42-prozent-hitzesommer-co2-plus-30-prozent",
+              "slug": "axpo-reingewinn-minus-42-prozent-hitzesommer-co2-plus-30-prozent",
+              "title": "Axpo: Reingewinn sinkt nach Hitzesommer um 42 Prozent – CO₂-Ausstoss steigt um gut 30 Prozent",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "⚡",
+              "edition": "morning",
+              "kurz": "Wenig Wasser und eine gedrosselte Beznau drücken den Gewinn des grössten Schweizer Energiekonzerns auf 506 Millionen Franken.",
+              "summary": "Der Energiekonzern Axpo hat im Geschäftsjahr 2025/26 (bis Ende September) deutlich weniger verdient: Das Betriebsergebnis halbierte sich auf 595 Millionen Franken, der Reingewinn sank um 42 Prozent auf 506 Millionen. Die Wasserkraftproduktion lag wegen der Trockenheit 16 Prozent unter dem Vorjahr, das Kernkraftwerk Beznau musste wegen zu warmer Aare zeitweise gedrosselt werden. Die Gesamtleistung stieg dagegen um 10 Prozent auf 8,1 Milliarden Franken.",
+              "gegenstimme": "Axpo selbst spricht von einem «guten Ergebnis» dank Diversifikation nach Geschäftsfeldern und Märkten; bereinigt um Sondereffekte sank das Betriebsergebnis nur um 20 Prozent auf 1007 Millionen. Konzernchef Christoph Brand verweist auf ein «Trilemma» aus Versorgungssicherheit, Nachhaltigkeit und Bezahlbarkeit. SRF hält dagegen, das Netto-Null-Ziel bis 2050 wirke angesichts steigender Emissionen «zunehmend illusorisch».",
+              "sources": [
+                {
+                  "name": "SRF: Axpo verdient weniger und stösst mehr CO₂ aus",
+                  "url": "https://www.srf.ch/news/wirtschaft/bilanz-des-energiekonzerns-axpo-verdient-weniger-und-stoesst-mehr-co2-aus"
+                },
+                {
+                  "name": "Swissinfo (Keystone-SDA): Axpo verdient deutlich weniger",
+                  "url": "https://www.swissinfo.ch/ger/axpo-verdient-wegen-sonderfaktoren-und-hitzesommer-deutlich-weniger/92510332"
+                },
+                {
+                  "name": "Axpo: Medienmitteilung zum Jahresergebnis",
+                  "url": "https://www.axpo.com/de/de/newsroom/medienmitteilungen/2026/axpo-s-business-and-geographic-diversity-continues-to-deliver-so.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-sbb-cargo-bestellt-bis-zu-55-hybride-rangierloks-bei-stadler",
+              "slug": "sbb-cargo-bestellt-bis-zu-55-hybride-rangierloks-bei-stadler",
+              "title": "SBB Cargo bestellt bei Stadler bis zu 55 hybride Rangierloks – gebaut werden sie in Spanien",
+              "date": "2026-12-10",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🚂",
+              "edition": "morning",
+              "kurz": "35 Loks fest, 20 als Option: Die Fahrzeuge mit Stromabnehmer und Batterie ersetzen ab 2030 Diesellokomotiven.",
+              "summary": "SBB Cargo Schweiz und Stadler haben am Mittwoch einen Rahmenvertrag über bis zu 55 hybride Rangierlokomotiven mit Stromabnehmer und Batterie unterzeichnet; 35 werden fest bestellt, für 20 bestehen Optionen. Die Serienfahrzeuge sollen zwischen 2030 und 2032 geliefert werden und Diesellokomotiven ersetzen. Laut den Unternehmen sinken die direkten Treibhausgasemissionen im Rangierbetrieb dadurch um mehr als 65 Prozent oder über 6000 Tonnen CO₂ pro Jahr.",
+              "gegenstimme": "Der Auftrag ist ein Erfolg für Stadler im Heimmarkt, die Wertschöpfung in der Fertigung fällt aber nicht in der Schweiz an: Gebaut werden die Loks laut Blick im Werk Valencia. Die Angaben zur CO₂-Einsparung stammen von Besteller und Hersteller und sind nicht unabhängig geprüft.",
+              "sources": [
+                {
+                  "name": "SBB News: SBB Cargo bestellt bis zu 55 Rangierloks",
+                  "url": "https://news.sbb.ch/de/01a20d05-662d-7ad2-b425-1fb42d1d6093/gueterverkehr-sbb-cargo-schweiz-bestellt-bei-stadler-bis-zu-55-klimafreundliche-rangierloks"
+                },
+                {
+                  "name": "Stadler: Medienmitteilung",
+                  "url": "https://www.stadlerrail.com/de/medien/medienmitteilungen/stadler-to-build-up-to-55-shunting-locomotives-for-sbb-cargo"
+                },
+                {
+                  "name": "Blick: SBB Cargo bestellt neue Rangierloks bei Stadler Rail",
+                  "url": "https://www.blick.ch/wirtschaft/sbb-cargo-bestellt-55-neue-rangierloks-bei-stadler-rail/95jwy7k"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-09",
       "editions": {
