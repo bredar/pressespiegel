@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:00:00+01:00",
+  "updated": "2026-12-10T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-10",
@@ -610,6 +610,371 @@
                 {
                   "name": "Israel National News: Trump rejects Democrats' calls to end Iran war",
                   "url": "https://www.israelnationalnews.com/news/438291"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-10-dittli-staatsanwalt-beantragt-drittes-strafverfahren-weinbau-spenden",
+              "slug": "dittli-staatsanwalt-beantragt-drittes-strafverfahren-weinbau-spenden",
+              "title": "Waadt: Generalstaatsanwalt will drittes Strafverfahren gegen Staatsrätin Valérie Dittli",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Es geht um rund 35'000 Franken von Weinbau-Unternehmern auf einem Unterstützungskonto – der Grosse Rat muss die Strafverfolgung erst bewilligen.",
+              "summary": "Der Waadtländer Generalstaatsanwalt Eric Kaltenrieder hat am 9. Dezember beim Büro des Grossen Rates beantragt, gegen Staatsrätin Valérie Dittli ein Strafverfahren eröffnen zu dürfen. Geprüft werden sollen Vorteilsannahme sowie Veruntreuung oder ungetreue Geschäftsbesorgung im Zusammenhang mit einem Unterkonto «Unterstützung für Valérie Dittli», auf das laut NZZ rund 35'000 Franken von Weinbau-Unternehmen flossen. Es wäre das dritte Strafverfahren gegen die frühere Mitte-Politikerin.",
+              "gegenstimme": "Für Dittli gilt die Unschuldsvermutung, und die Staatsanwaltschaft betont selbst, dass keine Straftat nachgewiesen ist. Dittli hat laut NZZ bestritten, das Konto beim Austritt aus der Mitte leeren zu wollen. Ihre Unterstützer, etwa Winzer Philippe Gex, stehen weiter hinter ihr; sie tritt im Februar für die neue Liberale Bewegung zur Wiederwahl an, weshalb der Zeitpunkt des Verfahrens politisch heikel ist.",
+              "sources": [
+                {
+                  "name": "Kanton Waadt: Medienmitteilung der Staatsanwaltschaft (frz.)",
+                  "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/compte-du-centre-vaud-le-procureur-general-demande-lautorisation-douvrir-une-instruction-penale"
+                },
+                {
+                  "name": "NZZ: Staatsanwaltschaft will wegen möglicher Bestechung ermitteln",
+                  "url": "https://www.nzz.ch/schweiz/valerie-dittli-staatsanwaltschaft-will-wegen-moeglicher-bestechung-ermitteln-ld.10088872"
+                },
+                {
+                  "name": "20 Minuten: Dittli droht dritte Strafuntersuchung",
+                  "url": "https://www.20min.ch/story/waadtlaender-staatsraetin-dittli-droht-dritte-strafuntersuchung-im-fokus-steht-ein-konto-103682962"
+                },
+                {
+                  "name": "Le Temps: Dritte Strafuntersuchung gegen Valérie Dittli",
+                  "url": "https://www.letemps.ch/de/schweiz/waadt/dritte-strafuntersuchung-der-staatsanwaltschaft-gegen-die-waadtlander-staatsratin-valerie-dittli"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-rhaetische-bahn-cyberangriff-buchungsplattform-22000-kunden-gewarnt",
+              "slug": "rhaetische-bahn-cyberangriff-buchungsplattform-22000-kunden-gewarnt",
+              "title": "Cyberangriff auf Buchungsplattform der Rhätischen Bahn – 22'000 Kunden gewarnt",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚆",
+              "edition": "evening",
+              "kurz": "Unbefugte griffen auf die RhB-Buchungsplattform zu, auch Glacier- und Bernina-Express-Kunden sind betroffen; der Webshop bleibt vorerst offline.",
+              "summary": "Unbefugte haben sich Zugriff auf die Online-Buchungsplattform der Rhätischen Bahn (RhB) verschafft, über die auch Glacier Express, Bernina Express und Landwasserwelt verkauft werden. Die RhB hat die Plattform vom Netz genommen und vorsorglich rund 22'000 Kundinnen und Kunden mit künftigen Reservationen informiert. Namen, Geburtsdaten, Adressen, E-Mail, Telefonnummern und Bestellangaben könnten eingesehen worden sein, Kreditkartendaten und Passwörter laut RhB nicht.",
+              "gegenstimme": "Die RhB betont, die Plattform werde von einem externen Partner betrieben und andere Systeme seien nicht betroffen. Kritisch lässt sich fragen, warum Schweizer Unternehmen ihre Kundendaten so oft bei Drittanbietern verlieren: Am selben Tag wurden auch Angriffe auf Läderach und den Softwareanbieter Abacus bekannt. Ob die Daten missbraucht oder veröffentlicht wurden, ist laut RhB nicht bekannt.",
+              "sources": [
+                {
+                  "name": "Blick: Cyberangriff auf Rhätische Bahn",
+                  "url": "https://www.blick.ch/wirtschaft/cyberangriff-auf-rhaetische-bahn-webshop-gehackt-kundendaten/033680v"
+                },
+                {
+                  "name": "20 Minuten: Cyberangriff auf die RhB – Daten von Reisenden betroffen",
+                  "url": "https://www.20min.ch/story/rhaetische-bahn-cyberangriff-auf-die-rhb-daten-von-reisenden-betroffen-103682980"
+                },
+                {
+                  "name": "Nau.ch: Cyber-Attacke auf Rhätische Bahn",
+                  "url": "https://www.nau.ch/news/schweiz/cyber-attacke-auf-rhatische-bahn-67214106"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-bern-kapo-klaert-fuenf-raubdelikte-34-jaehriger-im-strafvollzug",
+              "slug": "bern-kapo-klaert-fuenf-raubdelikte-34-jaehriger-im-strafvollzug",
+              "title": "Stadt Bern: Kantonspolizei ordnet fünf Raubüberfälle einem 34-Jährigen zu",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🚔",
+              "edition": "evening",
+              "kurz": "Schützenmatte, Aarbergergasse, Neuengass-Passage: Die Raubserie von Oktober 2025 bis Februar 2026 soll auf einen einzigen Täter zurückgehen.",
+              "summary": "Die Kantonspolizei Bern hat ihre Ermittlungen zu fünf Raubdelikten in der Stadt Bern zwischen Oktober 2025 und Februar 2026 abgeschlossen und alle einem 34-jährigen Mann zugeordnet. Er war am 3. Februar 2026 nach einem Überfall auf eine Bijouterie in der Neuengass-Passage dank einer eingreifenden Drittperson festgenommen worden. Der Mann sitzt seit Mitte April im vorzeitigen Strafvollzug und muss sich wegen mehrfachen Raubes vor Gericht verantworten.",
+              "gegenstimme": "Für den Beschuldigten gilt bis zu einem Urteil die Unschuldsvermutung; seine Sicht ist nicht bekannt. Offen bleibt, warum ein Täter über vier Monate mehrfach rund um Schützenmatte und Aarbergergasse zuschlagen konnte, bevor eine Drittperson half, ihn zu stoppen; die Polizei äussert sich in der Mitteilung nicht zur Sicherheitslage im Quartier.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Medienmitteilungen (10.12.2026, wiedergegeben auf Nau.ch)",
+                  "url": "https://www.nau.ch/ort/bern/bern-funf-raubdelikte-geklart-mann-34-im-strafvollzug-67214083"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Polizei klärt fünf Raubüberfälle in Bern auf",
+                  "url": "https://www.swissinfo.ch/ger/polizei-kl%c3%a4rt-f%c3%bcnf-raub%c3%bcberf%c3%a4lle-in-bern-auf/92521897"
+                },
+                {
+                  "name": "Berner Zeitung: Raubserie in Bern aufgeklärt",
+                  "url": "https://www.bernerzeitung.ch/bern-kantonspolizei-klaert-fuenf-raubueberfaelle-auf-115783863407"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-eu-budgetgipfel-verschoben-januar-sanchez-kann-nicht-verhandeln",
+              "slug": "eu-budgetgipfel-verschoben-januar-sanchez-kann-nicht-verhandeln",
+              "title": "EU verschiebt Budgetgipfel auf Januar – Spaniens Übergangsregierung kann nicht verhandeln",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🇪🇺",
+              "edition": "evening",
+              "kurz": "Ratspräsident Costa streicht die Verhandlungen über den EU-Haushalt 2028–2034 vom Dezembergipfel, nachdem Pedro Sánchez abgesagt hat.",
+              "summary": "EU-Ratspräsident António Costa hat die Verhandlungen über den mehrjährigen EU-Haushalt 2028–2034 vom Gipfel am 17. und 18. Dezember auf ein Treffen in der zweiten Januarhälfte 2027 verschoben. Auslöser ist ein Brief des geschäftsführenden spanischen Regierungschefs Pedro Sánchez, der schreibt, das spanische Recht verbiete einer Übergangsregierung, sich auf einen solchen Deal festzulegen. Vom Dezembergipfel bleibt nur ein Abendessen mit Indiens Premier Narendra Modi am 16. Dezember sowie Entscheide etwa zu EZB-Personalien.",
+              "gegenstimme": "Sparsame Mitgliedstaaten sehen in der Verschiebung auch Vorteile: Ein Diplomat sagte Politico, Krise sei erst, wenn es bis Juli keine Einigung gebe, und die Ukraine sei bis zum Sommer finanziert. Kritiker in Brüssel werfen Sánchez dagegen vor, den Gipfel nach seiner Wahlniederlage zu blockieren, statt eine gemeinsame Position mit Wahlsieger Feijóo abzustimmen.",
+              "sources": [
+                {
+                  "name": "Europäischer Rat: Erklärung des Sprechers zum Gipfel vom 17./18. Dezember",
+                  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
+                },
+                {
+                  "name": "Politico Europe: EU budget summit postponed",
+                  "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/"
+                },
+                {
+                  "name": "AP: EU delays budget talks until January",
+                  "url": "https://apnews.com/article/european-union-budget-talks-spain-10cc183073b4dff182dce3fb116ba872"
+                },
+                {
+                  "name": "EUobserver: Crunch EU budget talks delayed to January",
+                  "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-grossbritannien-stoppt-besuchsvisa-fuer-eritreer-rueckfuehrungen",
+              "slug": "grossbritannien-stoppt-besuchsvisa-fuer-eritreer-rueckfuehrungen",
+              "title": "Grossbritannien stoppt alle Besuchsvisa für Eritreer – Streit um Rückführungen",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🛂",
+              "edition": "evening",
+              "kurz": "Erstmals setzt London Besuchsvisa für ein ganzes Land aus, weil Eritrea die Rücknahme eigener Staatsangehöriger verweigert.",
+              "summary": "Das britische Innenministerium unter Shabana Mahmood hat am Donnerstag mit sofortiger Wirkung die Vergabe von Besuchsvisa an eritreische Staatsangehörige ausgesetzt. Begründung: Eritrea weigere sich, eigene Staatsangehörige zurückzunehmen, die als Straftäter verurteilt wurden oder sich illegal in Grossbritannien aufhalten. Es ist laut BBC das erste Mal, dass London eine solche pauschale Visa-Sanktion gegen ein ganzes Land verhängt.",
+              "gegenstimme": "Die Sperre trifft alle Eritreer, also auch Familien- und Geschäftsbesuche von Menschen, die mit den Abschiebungen nichts zu tun haben; Eritrea gilt zudem als repressiver Staat mit Zwangsdienst, weshalb Rückführungen dorthin umstritten sind. Die Regierung hält dagegen, Herkunftsstaaten müssten ihre Bürger zurücknehmen, sonst lasse sich das Asylsystem nicht durchsetzen; eine ausführliche Stellungnahme Eritreas liegt nicht vor.",
+              "sources": [
+                {
+                  "name": "GOV.UK: UK suspends Eritrean visit visas",
+                  "url": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action"
+                },
+                {
+                  "name": "BBC: Eritrean nationals blocked from visiting UK",
+                  "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+                },
+                {
+                  "name": "The Guardian: Home Office bans all Eritreans from visiting UK",
+                  "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+                },
+                {
+                  "name": "The Independent: All Eritreans banned from entering UK",
+                  "url": "https://www.independent.co.uk/news/uk/politics/uk-eritrea-visa-ban-b3100260.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-libanon-hisbollah-anhaenger-blockieren-beirut-kabinettssitzung-verschoben",
+              "slug": "libanon-hisbollah-anhaenger-blockieren-beirut-kabinettssitzung-verschoben",
+              "title": "Libanon: Hisbollah-Anhänger blockieren Beirut – Regierung muss Kabinettssitzung absagen",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇱🇧",
+              "edition": "evening",
+              "kurz": "Seit zehn Tagen protestieren Hisbollah-Anhänger gegen ein Verfahren wegen Sprengstoffschmuggels; nun konnte das Kabinett nicht tagen.",
+              "summary": "Anhänger der Hisbollah haben am Donnerstag Strassen rund um den Regierungssitz in Beirut blockiert, sodass mehrere Minister nicht zur Kabinettssitzung um 15 Uhr gelangten. Premier Nawaf Salam verschob die Sitzung auf nächste Woche und verurteilte Strassenblockaden und Feuerwerkswürfe. Die Proteste dauern seit zehn Tagen an und richten sich gegen die Strafverfolgung mutmasslicher Hisbollah-Mitglieder, die Sprengstoff transportiert haben sollen.",
+              "gegenstimme": "Hisbollah-nahe Kreise sehen im Verfahren einen politisch motivierten Schritt zur Entwaffnung der Miliz unter internationalem Druck. Die Regierung Salam und westliche wie israelische Stimmen sehen umgekehrt einen Versuch der Terrororganisation, mit Druck der Strasse den Rechtsstaat und das staatliche Gewaltmonopol auszuhebeln.",
+              "sources": [
+                {
+                  "name": "Times of Israel: Hezbollah supporters riot for 10th straight day",
+                  "url": "https://www.timesofisrael.com/hezbollah-supporters-riot-for-10th-straight-day-forcing-cabinet-to-push-off-session/"
+                },
+                {
+                  "name": "Arab News: Hezbollah protesters force Lebanon cabinet to postpone session",
+                  "url": "https://www.arabnews.com/middle-east/hezbollah-protesters-force-lebanon-cabinet-to-postpone-session-3015945"
+                },
+                {
+                  "name": "Jerusalem Post/Reuters: Hezbollah protests escalate over explosives case",
+                  "url": "https://www.jpost.com/middle-east/article-917755"
+                },
+                {
+                  "name": "Annahar: Salam postpones Cabinet session",
+                  "url": "https://en.annahar.com/en/region/lebanon/374248/salam-postpones-cabinet-session-to-next-week-as-road-closures-prevent-ministers-from-attending"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-suedkorea-parlament-beschliesst-amtsenthebung-oberster-richter",
+              "slug": "suedkorea-parlament-beschliesst-amtsenthebung-oberster-richter",
+              "title": "Südkorea: Parlament leitet erstmals Amtsenthebung gegen den Obersten Richter ein",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇰🇷",
+              "edition": "evening",
+              "kurz": "Mit 169 Stimmen hat die Nationalversammlung den Präsidenten des Obersten Gerichts suspendiert – ein Novum in der Verfassungsgeschichte.",
+              "summary": "Die südkoreanische Nationalversammlung hat am Donnerstag ein Amtsenthebungsverfahren gegen den Präsidenten des Obersten Gerichts, Jo Hee-de, beschlossen. Der Antrag erhielt 169 Ja- gegen 4 Nein-Stimmen bei 3 Enthaltungen und 4 ungültigen Stimmen. Jo ist damit sofort suspendiert; das Verfassungsgericht muss innert 180 Tagen entscheiden.",
+              "gegenstimme": "Die Opposition und Teile der Justiz sehen in dem von der regierenden Demokratischen Partei durchgedrückten Verfahren einen Angriff auf die Unabhängigkeit der Gerichte; die JoongAng Daily schreibt von «durchgepeitscht». Die Regierungsmehrheit begründet den Schritt mit dem Vorwurf, Jo habe seine Amtspflichten verletzt und politisch Partei ergriffen.",
+              "sources": [
+                {
+                  "name": "Yonhap: Nat'l Assembly votes to impeach chief justice",
+                  "url": "https://en.yna.co.kr/view/AEN20261210005054315"
+                },
+                {
+                  "name": "Korea Herald: Assembly votes to impeach chief justice for first time",
+                  "url": "https://www.koreaherald.com/article/10966022"
+                },
+                {
+                  "name": "Korea JoongAng Daily: Chief Justice Jo Hee-de impeached",
+                  "url": "https://www.koreajoongangdaily.com/korea/supreme-court-chief-justice-jo-heede-impeached-in-historic-first/13017697"
+                },
+                {
+                  "name": "Al Jazeera: South Korea parliament votes to impeach Supreme Court chief justice",
+                  "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-us-inflation-november-3-7-prozent-benzin-billiger",
+              "slug": "us-inflation-november-3-7-prozent-benzin-billiger",
+              "title": "US-Inflation sinkt im November leicht auf 3,7 Prozent – Kernteuerung bei 2,9 Prozent",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "💵",
+              "edition": "evening",
+              "kurz": "Billigeres Benzin drückt die Preise im Monatsvergleich, doch Lebensmittel und Mieten steigen weiter – einen Tag nach der Zinserhöhung der Fed.",
+              "summary": "Die US-Konsumentenpreise lagen im November 3,7 Prozent über dem Vorjahr, wie das Arbeitsministerium am Donnerstag mitteilte. Gegenüber Oktober sanken die Preise um 0,1 Prozent, vor allem weil Benzin um 8,6 Prozent billiger wurde. Die Kerninflation ohne Energie und Lebensmittel stieg auf Jahressicht um 2,9 Prozent; alle Werte entsprachen den Erwartungen.",
+              "gegenstimme": "Die Regierung Trump kann auf sinkende Energiepreise und einen Monatsrückgang verweisen. Kritiker halten dagegen, dass die Teuerung weiter klar über dem Fed-Ziel von 2 Prozent liegt, die Kernrate auf Jahreshoch ist und die Reallöhne laut Investopedia 0,7 Prozent tiefer sind als vor einem Jahr; Energie ist laut Al Jazeera noch immer deutlich teurer als vor dem Iran-Krieg.",
+              "sources": [
+                {
+                  "name": "AP: Inflation remained high last month even as gas prices fell",
+                  "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb"
+                },
+                {
+                  "name": "CNBC: U.S. consumer prices dip in November, but annual rate still 3.7%",
+                  "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+                },
+                {
+                  "name": "Al Jazeera: US inflation eases to 3.7 percent in November",
+                  "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high"
+                },
+                {
+                  "name": "Investopedia: Inflation eased in November as gas prices fell",
+                  "url": "https://www.investopedia.com/november-2026-cpi-inflation-report-federal-reserve-12363285"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-trump-will-handelswaffenstillstand-mit-china-verlaengern",
+              "slug": "trump-will-handelswaffenstillstand-mit-china-verlaengern",
+              "title": "Trump kündigt Verlängerung des Handelswaffenstillstands mit China an",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🤝",
+              "edition": "evening",
+              "kurz": "Die am 10. Januar auslaufende Zollpause soll verlängert werden – kurz vor Trumps Treffen mit Xi Jinping am G20-Gipfel in Miami.",
+              "summary": "US-Präsident Donald Trump hat am Donnerstag angekündigt, den am 10. Januar auslaufenden Handelswaffenstillstand mit China zu verlängern. «Wir werden ihn verlängern, und wir werden es besser machen», sagte er laut AP vor Journalisten im Weissen Haus und verwies auf zusätzliche chinesische Käufe, etwa von Sojabohnen. Trump trifft Xi Jinping nächste Woche am G20-Gipfel in Miami.",
+              "gegenstimme": "China-Falken in Washington kritisieren laut South China Morning Post, dass die Verlängerung trotz ungelöster Streitpunkte bei Chip-Exportkontrollen komme; Handelsbeauftragter Jamieson Greer hatte im November eine Verlängerung noch an Zusagen bei seltenen Erden geknüpft. Aus Sicht der Wirtschaft und der Landwirtschaft bringt der Schritt dagegen Planungssicherheit.",
+              "sources": [
+                {
+                  "name": "AP: Trump says US and China will extend a trade truce",
+                  "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"
+                },
+                {
+                  "name": "Reuters (via Investing.com): Trump says US will extend trade truce with China",
+                  "url": "https://www.investing.com/news/world-news/trump-says-us-will-extend-trade-truce-with-china-5079752"
+                },
+                {
+                  "name": "South China Morning Post: Trump says US will extend China trade truce",
+                  "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+                },
+                {
+                  "name": "NZZ: USA wollen Waffenstillstand im Handelskonflikt mit China verlängern",
+                  "url": "https://www.nzz.ch/wirtschaft/usa-wollen-waffenstillstand-im-handelskonflikt-mit-china-verlaengern-ld.10088934"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-braun",
+              "slug": "wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-braun",
+              "title": "Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Chef Markus Braun",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Nach vier Jahren und 300 Verhandlungstagen hält die Münchner Staatsanwaltschaft die Betrugsvorwürfe gegen Braun für erwiesen.",
+              "summary": "Im Wirecard-Prozess vor dem Landgericht München I hat die Staatsanwaltschaft am Donnerstag 13 Jahre Haft für den früheren Vorstandschef Markus Braun gefordert. Staatsanwältin Sophie Neumann sah die Vorwürfe am 300. Verhandlungstag nach rund vier Jahren Prozessdauer als erwiesen an und attestierte den Angeklagten «hohe kriminelle Energie». Die Strafanträge für die beiden Mitangeklagten sollen folgen.",
+              "gegenstimme": "Braun bestreitet die Vorwürfe und sieht sich als Opfer einer Bande um den flüchtigen Ex-Vorstand Jan Marsalek, die Gelder abgezweigt habe. Seine Verteidigung argumentiert, die angeblich erfundenen Treuhandmilliarden habe es teilweise gegeben; das Plädoyer der Verteidigung steht noch aus.",
+              "sources": [
+                {
+                  "name": "Handelsblatt: Wirecard-Prozess – Anklage fordert 13 Jahre für Braun",
+                  "url": "https://www.handelsblatt.com/politik/deutschland/mammutverfahren-wirecard-prozess-anklage-fordert-13-jahre-fuer-braun/100276823.html"
+                },
+                {
+                  "name": "FAZ: Staatsanwaltschaft fordert 13 Jahre Haft für Markus Braun",
+                  "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wirecard-prozess-staatsanwaltschaft-fordert-13-jahre-haft-fuer-ex-wirecard-chef-markus-braun-201761394.html"
+                },
+                {
+                  "name": "Spiegel: Anklage fordert 13 Jahre Haft für Markus Braun",
+                  "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-markus-braun-a-b7dfcbe4-6401-4352-a13c-55a56c3d0e43"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-time-person-of-the-year-2026-dario-amodei-anthropic",
+              "slug": "time-person-of-the-year-2026-dario-amodei-anthropic",
+              "title": "«Time» kürt Anthropic-Chef Dario Amodei zur Person des Jahres 2026",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "kurz": "Das US-Magazin ehrt den Mitgründer des KI-Unternehmens, das im November mit 1,5 Billionen Dollar Bewertung an die Börse ging.",
+              "summary": "Das US-Magazin «Time» hat Dario Amodei, Mitgründer und Chef des KI-Unternehmens Anthropic, zur «Person of the Year 2026» ernannt. Chefredaktor Sam Jacobs nennt ihn den «Autor dieses schwindelerregenden Moments» und einen «Propheten des KI-Zeitalters». Anthropic war laut «Time» am 19. November mit einer Bewertung von 1,5 Billionen Dollar an die Nasdaq gegangen.",
+              "gegenstimme": "Kritiker sehen in der Wahl eine weitere Überhöhung der KI-Branche, deren Kosten und Strombedarf enorm sind; am selben Tag wurde bekannt, dass der Bau eines für Anthropic geplanten Rechenzentrums in West Virginia wegen Finanzierungsproblemen pausiert. Amodei selbst warnt seit Jahren öffentlich vor den Risiken leistungsfähiger KI, was ihm von Branchenkollegen auch den Vorwurf der Panikmache eingebracht hat.",
+              "sources": [
+                {
+                  "name": "TIME: Dario Amodei Is TIME's 2026 Person of the Year",
+                  "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+                },
+                {
+                  "name": "PR Newswire: TIME Names the 2026 Person of the Year",
+                  "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+                },
+                {
+                  "name": "AFP: Time names Anthropic CEO Dario Amodei as Person of the Year",
+                  "url": "https://www.afp.com/en/time-names-anthropic-ceo-dario-amodei-person-year"
+                },
+                {
+                  "name": "ABC News (Australien): Dario Amodei named Time's Person of the Year",
+                  "url": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-10-nscale-pausiert-bau-anthropic-rechenzentrum-west-virginia",
+              "slug": "nscale-pausiert-bau-anthropic-rechenzentrum-west-virginia",
+              "title": "Finanzierung fehlt: Nscale pausiert Bau des Anthropic-Rechenzentrums in West Virginia",
+              "date": "2026-12-10",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🏗️",
+              "edition": "evening",
+              "kurz": "Der von Nvidia unterstützte Betreiber stoppt vorübergehend die Arbeiten am «Monarch Compute Campus» und hofft auf Geld im ersten Quartal 2027.",
+              "summary": "Der britische KI-Rechenzentrumsbetreiber Nscale unterbricht den Bau seines «Monarch Compute Campus» in West Virginia, dessen erster Mieter Anthropic werden soll. Nscale spricht von einem «geordneten Herunterfahren» der Arbeiten, um die Projektfinanzierung zu klären, und rechnet laut Golem mit deren Abschluss im ersten Quartal 2027. Das Projekt ist laut TechCrunch auf bis zu 8 Gigawatt ausgelegt.",
+              "gegenstimme": "Nscale stellt den Stopp als vorgezogene Weihnachtspause dar und betont, die Finanzierung sei nur verzögert. Skeptiker sehen darin ein Warnsignal für eine KI-Infrastruktur-Blase, in der Rechenzentren schneller angekündigt als finanziert werden; TechCrunch verbindet den Stopp mit einer Sparrunde beim Geldgeber Nvidia.",
+              "sources": [
+                {
+                  "name": "heise: Anthropic-Rechenzentrum – Nscale fehlen Gelder für Weiterbau",
+                  "url": "https://www.heise.de/news/KI-Rechenzentrum-Nscale-stoppt-Bauarbeiten-fuer-Anthropic-11546147.html"
+                },
+                {
+                  "name": "Golem: Nscale muss Rechenzentrumsbau für Anthropic pausieren",
+                  "url": "https://www.golem.de/news/finanzierungsprobleme-nscale-muss-rechenzentrumsbau-fuer-anthropic-pausieren-2612-216220.html"
+                },
+                {
+                  "name": "TechCrunch: Nscale's Anthropic data center on hold",
+                  "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+                },
+                {
+                  "name": "Reuters (via Investing.com): Nscale halts work on Anthropic data center",
+                  "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
                 }
               ]
             }
