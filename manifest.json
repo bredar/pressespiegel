@@ -1,6 +1,329 @@
 {
-  "updated": "2026-12-10T17:00:00+01:00",
+  "updated": "2026-12-11T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-11-bundesrat-departementsverteilung-chiesa-wirtschaftsdepartement-jans-bleibt-ejpd",
+              "slug": "bundesrat-departementsverteilung-chiesa-wirtschaftsdepartement-jans-bleibt-ejpd",
+              "title": "Departementsverteilung: Chiesa übernimmt das Wirtschaftsdepartement – Jans bleibt im Justizdepartement",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "Nach fast vier Stunden Sitzung entscheidet der Bundesrat: Alle bisherigen Mitglieder behalten ihre Departemente. Die SP kritisiert ein «rechtes Machtkartell».",
+              "summary": "Der Bundesrat hat am Donnerstagabend die Departemente für die Zeit ab 1. Januar 2027 verteilt: Der neu gewählte Marco Chiesa (SVP) übernimmt das Departement für Wirtschaft, Bildung und Forschung (WBF) von Guy Parmelin, alle sechs bisherigen Mitglieder behalten ihre Departemente. Justizminister Beat Jans (SP) bleibt damit für das Asyldossier zuständig. Der Bundesrat schrieb, er habe «eine vertiefte Diskussion geführt und verschiedene Optionen geprüft» und sich «für Stabilität entschieden».",
+              "gegenstimme": "SP-Nationalrätin Jacqueline Badran spricht von einem «absolut inakzeptablen Verhalten der rechten Viererbande» und sagt, so gehe Konkordanz nicht; Jans hätte im WBF die Kompetenz für Wohnbau, Landwirtschaft und Freihandel mitgebracht. FDP-Ständerat Andrea Caroni findet, die SVP hätte nach 20 Jahren wieder Verantwortung fürs Asyldossier übernehmen sollen. Umgekehrt zeigt sich die FDP «erleichtert», dass der Schweiz ein Wirtschaftsminister «mit einer wirtschaftsfeindlichen SP im Rücken» erspart bleibe, und SVP-Vizefraktionschef Franz Grüter sagt, es sei wichtig, dass das WBF in bürgerlicher Hand bleibe.",
+              "sources": [
+                {
+                  "name": "Bundesrat: Bundesrat hat Departementsverteilung vorgenommen (Medienmitteilung)",
+                  "url": "https://www.vbs.admin.ch/de/newnsb/qqeYrnTfgO5w"
+                },
+                {
+                  "name": "Watson (SDA): SVP-Bundesrat Marco Chiesa erbt Parmelins Wirtschaftsdepartement",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/204226191-marco-chiesa-uebernimmt-wirtschaftsdepartement"
+                },
+                {
+                  "name": "Watson: Kritik nach Departementsverteilung – «Inakzeptables Verhalten der rechten Viererbande»",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/404292707-departementsverteilung-jacqueline-badran-uebt-scharfe-kritik"
+                },
+                {
+                  "name": "20 Minuten: Jans bleibt Asylminister – SP-Badran tobt über «rechtes Machtkartell»",
+                  "url": "https://www.20min.ch/story/jans-bleibt-asylminister-sp-badran-tobt-ueber-rechtes-machtkartell-svp-und-bauern-jubeln-103683079"
+                },
+                {
+                  "name": "Nau.ch: Bürgerliche erleichtert, dass Chiesa das WBF erbt",
+                  "url": "https://www.nau.ch/politik/bundeshaus/burgerliche-erleichtert-dass-chiesa-das-wbf-erbt-67214195"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-budget-2027-finanzkommission-nationalrat-kompromiss-empfiehlt-annahme",
+              "slug": "budget-2027-finanzkommission-nationalrat-kompromiss-empfiehlt-annahme",
+              "title": "Budget 2027: Finanzkommission des Nationalrats empfiehlt mit 14 zu 7 Stimmen die Annahme – Kompromiss mit Zugeständnissen an die Linke",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "💰",
+              "edition": "morning",
+              "kurz": "Nach dem Nein in der ersten Lesung beantragt die Kommission, dem Ständerat mit vier kleinen Anpassungen zu folgen. Am Montag entscheidet der Nationalrat.",
+              "summary": "Die Finanzkommission des Nationalrats beantragt der grossen Kammer mit 14 zu 7 Stimmen bei 4 Enthaltungen, das Bundesbudget 2027 in der zweiten Lesung anzunehmen. Sie folgt dabei mit Anpassungen dem Ständerat und schlägt zusätzlich 6,36 Millionen Franken vor, unter anderem für Gleichstellung, Gewaltschutz, das Programm Digisanté und den Weinbau. Stimmt der Nationalrat am Montag zu, bleibt dem Bund ein Übergangsbudget erspart.",
+              "gegenstimme": "Die SVP blieb mit ihrem Sparantrag erfolglos: Ein Minderheitsantrag verlangt, auf der Ausgabenseite insgesamt 345,6 Millionen Franken zu streichen, etwa bei Entwicklungszusammenarbeit, Asyl und Bundespersonal. Ein anderer Minderheitsantrag will auf die zusätzlichen rund 101 Millionen Franken für Rüstungsgüter verzichten und stattdessen 97 Millionen für Wohnen, das Gebäudeprogramm und Klimaanpassung einsetzen. In der ersten Lesung hatten SVP, SP und Grüne das Budget gemeinsam abgelehnt.",
+              "sources": [
+                {
+                  "name": "Parlament.ch (SDA): Kompromiss-Antrag kann das Budget 2027 auf die Beine bringen",
+                  "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261210194127489194158159026_bsd139.aspx"
+                },
+                {
+                  "name": "Watson (SDA): Bundesbudget – Nationalratskommission schlägt Kompromiss vor",
+                  "url": "https://www.watson.ch/schweiz/gesellschaft-politik/448521045-bundesbudget-nationalratskommission-schlaegt-kompromiss-vor"
+                },
+                {
+                  "name": "Le Temps: Nach anfänglicher Ablehnung stellt sich die Finanzkommission des Nationalrats hinter das Budget 2027",
+                  "url": "https://www.letemps.ch/de/schweiz/nach-anfanglicher-ablehnung-stellt-sich-die-finanzkommission-des-nationalrats-hinter-das-budget-2027"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-trump-ohne-uns-wuerde-die-schweiz-nicht-ueberleben-zinsen",
+              "slug": "trump-ohne-uns-wuerde-die-schweiz-nicht-ueberleben-zinsen",
+              "title": "Trump über die Schweiz: «Ohne uns würde die Schweiz nicht überleben» – Ärger über die Zinspolitik der Fed",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "kurz": "Nach der Zinserhöhung der US-Notenbank verweist der US-Präsident auf die tiefen Schweizer Zinsen – und nennt dabei einen veralteten Leitzins.",
+              "summary": "US-Präsident Donald Trump hat am Donnerstag vor dem Weissen Haus gesagt, die Schweiz würde ohne die USA nicht überleben, und «wir machen die Schweiz erst möglich». Anlass war sein Ärger über die erneute Zinserhöhung der US-Notenbank, während die Schweizerische Nationalbank ihren Leitzins am Donnerstag bei 0 Prozent beliess. Dabei nannte Trump einen angeblichen Schweizer Leitzins von 0,5 Prozent.",
+              "gegenstimme": "Trump argumentiert, die USA sollten die tiefsten Zinsen der Welt haben, und wirft Fed-Chef Kevin Warsh fehlenden Mut vor. Ökonomen halten dagegen, tiefere Zinsen könnten die Inflation zusätzlich anheizen; die Fed begründet ihre Erhöhung mit der weiterhin hohen Teuerung. Aus Schweizer Sicht ist auch Trumps Darstellung des Handels irreführend: Laut US-Handelsstatistik importierten die USA von Januar bis Oktober Schweizer Güter für 42,5 Milliarden Dollar, exportierten aber Güter für fast 57 Milliarden Dollar in die Schweiz.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Trump behauptet – Die Schweiz würde ohne die USA nicht überleben",
+                  "url": "https://www.20min.ch/story/aerger-ueber-us-geldpolitik-trump-behauptet-ohne-uns-gaebe-es-die-schweiz-nicht-103683057"
+                },
+                {
+                  "name": "Watson: Trump spricht wegen Leitzins über die Schweiz",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/214929841-trump-spricht-wegen-leitzins-ueber-die-schweiz"
+                },
+                {
+                  "name": "Bote der Urschweiz: Trump kritisiert die Schweiz wegen der tiefen Zinsen",
+                  "url": "https://www.bote.ch/nachrichten/schweizundwelt/trump-kritisiert-die-schweiz-wegen-der-tiefen-zinsen-art-1736552"
+                },
+                {
+                  "name": "blue News: Trump vents his frustration – «Without us, Switzerland wouldn't survive»",
+                  "url": "https://www.bluewin.ch/en/news/international/trump-vents-his-frustration-without-us-switzerland-wouldn-t-survive-li.3706752"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-crans-montana-haftbefehl-jacques-moretti-fall-freilassung",
+              "slug": "crans-montana-haftbefehl-jacques-moretti-fall-freilassung",
+              "title": "Crans-Montana: Walliser Staatsanwaltschaft erlässt Haftbefehl gegen Jacques Moretti für den Fall seiner Freilassung",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Der Barbesitzer sitzt wegen häuslicher Gewalt in Haft. Laut ANSA hält die Staatsanwaltschaft die Fluchtgefahr für gestiegen.",
+              "summary": "Die Walliser Staatsanwaltschaft hat gegen Jacques Moretti, Besitzer der Bar «Le Constellation» in Crans-Montana, einen Haftbefehl für den Fall erlassen, dass er auf freien Fuss gesetzt wird. Generalstaatsanwältin Beatrice Pilloud bestätigte am Donnerstagabend gegenüber Keystone-SDA, der Haftbefehl sei bereits vor einiger Zeit erlassen worden. Moretti sitzt seit August wegen häuslicher Gewalt gegen seine Frau in Haft und wird im Zusammenhang mit der Brandkatastrophe unter anderem der fahrlässigen Tötung beschuldigt.",
+              "gegenstimme": "Für Moretti gilt die Unschuldsvermutung. Laut ANSA begrüssen mehrere Anwälte von Opferfamilien die Massnahme; einer nennt sie einen «bedeutsamen» Schritt. Die Sicht von Morettis Verteidigung ist in den Berichten nicht wiedergegeben. Offen bleibt, weshalb der Haftbefehl erst jetzt bekannt wurde.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Haftbefehl gegen Jacques Moretti für den Fall seiner Freilassung",
+                  "url": "https://www.swissinfo.ch/ger/haftbefehl-gegen-jacques-moretti-f%C3%BCr-den-fall-seiner-freilassung/92524234"
+                },
+                {
+                  "name": "ANSA: L'inchiesta su Crans, nuovo mandato di arresto per Jacques Moretti",
+                  "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/linchiesta-su-crans-nuovo-mandato-di-arresto-per-jacques-moretti_62396f9d-4016-464e-9792-f5d84646f7fb.html"
+                },
+                {
+                  "name": "Le Temps: Walliser Staatsanwaltschaft erlässt Haftbefehl gegen Jacques Moretti",
+                  "url": "https://www.letemps.ch/de/schweiz/walliser-staatsanwaltschaft-erlasst-haftbefehl-gegen-jacques-moretti"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-israel-eisenkot-als-ministerpraesident-vereidigt-netanyahu-abloesung",
+              "slug": "israel-eisenkot-als-ministerpraesident-vereidigt-netanyahu-abloesung",
+              "title": "Israel: Gadi Eisenkot als Ministerpräsident vereidigt – Knesset bestätigt seine Minderheitsregierung mit 58 zu 50 Stimmen",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "kurz": "Netanyahus Amtszeit endet nach fast vier Jahren. Eisenkot ist auf die Unterstützung der arabischen Partei Ra'am angewiesen, Netanyahu kündigt den Sturz der Regierung an.",
+              "summary": "Die Knesset hat am Donnerstagabend die Minderheitsregierung von Gadi Eisenkot mit 58 zu 50 Stimmen bestätigt; Eisenkot wurde als 15. Ministerpräsident Israels vereidigt und löste Benjamin Netanyahu ab. Die Regierung verfügt über 54 der 120 Sitze und erhielt bei der Abstimmung die Stimmen der arabisch geführten Partei Ra'am. In ihrer ersten Sitzung setzte sie ein achtköpfiges Sicherheitskabinett ein.",
+              "gegenstimme": "Netanyahu, nun Oppositionsführer, kündigte an, täglich gegen «diese böse und gefährliche linke Regierung» zu kämpfen, um sie zu stürzen – «hoffentlich viel schneller, als ihr denkt». Auch drei Abgeordnete aus Eisenkots eigenem Lager stimmten dagegen, darunter Naftali Bennett, wegen der Zugeständnisse an die Ultraorthodoxen beim Wehrdienst und der Abhängigkeit von arabischen Parteien. Die Hamas verlangte, die neue Regierung müsse Waffenruhe, Rückzug und Hilfslieferungen in Gaza vollständig einhalten.",
+              "sources": [
+                {
+                  "name": "Times of Israel: Gadi Eisenkot sworn in as Israel's 15th prime minister, ousting Netanyahu",
+                  "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+                },
+                {
+                  "name": "20 Minuten: Gadi Eisenkot wird neuer Regierungschef von Israel – Netanyahu abgelöst",
+                  "url": "https://www.20min.ch/story/israel-israels-parlament-waehlt-eisenkot-zum-regierungschef-103683128"
+                },
+                {
+                  "name": "Al Jazeera: World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+                },
+                {
+                  "name": "NZZ-Briefing: Eisenkot löst Netanyahu als Ministerpräsident Israels ab",
+                  "url": "https://www.nzz.ch/briefing/briefing-am-freitagmorgen-ld.10089572"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-usa-senat-stimmt-freitag-ueber-uebergangsbudget-ab-shutdown-unwahrscheinlicher",
+              "slug": "usa-senat-stimmt-freitag-ueber-uebergangsbudget-ab-shutdown-unwahrscheinlicher",
+              "title": "USA: Senat will am Freitag über das Übergangsbudget des Repräsentantenhauses abstimmen – ein Shutdown wird unwahrscheinlicher",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "kurz": "Mehrheitsführer Thune gibt sein grosses Jahresendpaket auf. Die Finanzierung läuft in der Nacht auf Samstag aus.",
+              "summary": "Der republikanische Mehrheitsführer im US-Senat, John Thune, hat am Donnerstag angekündigt, dass der Senat am Freitag über das vom Repräsentantenhaus beschlossene Übergangsbudget abstimmen wird, das die Finanzierung bis 19. März sichert. Damit gibt er sein Vorhaben auf, die Finanzierung mit weiteren Vorlagen wie dem Verteidigungsgesetz und dem Landwirtschaftsgesetz zu bündeln. Ohne Einigung läuft die Finanzierung in der Nacht auf Samstag aus.",
+              "gegenstimme": "Thune hätte lieber ein grosses Paket verabschiedet, das auch zusätzliche Mittel für das Pentagon im Iran-Krieg enthalten hätte; er sagte, die Demokraten seien «im Moment nicht sehr motiviert», einen Deal zu machen. Die Demokraten, die im Januar beide Kammern übernehmen, wollen die Ausgaben für den Iran-Krieg begrenzen. Trump sagte, die Vorlage des Hauses sei «sehr einfach» und müsse vielleicht verwendet werden.",
+              "sources": [
+                {
+                  "name": "CBS News: Thune says Senate will vote on House-passed bill to fund government and avoid shutdown",
+                  "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+                },
+                {
+                  "name": "Al Jazeera: Will the US government shut down? Here's what to know",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+                },
+                {
+                  "name": "Kurier: «Shutdown» in den USA könnte abgewendet werden",
+                  "url": "https://kurier.at/politik/ausland/usa-irankrieg-trump-demokraten-republikaner/403212032"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-us-repraesentantenhaus-vierte-resolution-ende-iran-krieg-213-208",
+              "slug": "us-repraesentantenhaus-vierte-resolution-ende-iran-krieg-213-208",
+              "title": "USA: Repräsentantenhaus stimmt zum vierten Mal für eine Resolution zur Beendigung des Iran-Kriegs – 213 zu 208 Stimmen",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🕊️",
+              "edition": "morning",
+              "kurz": "Alle Demokraten und vier Republikaner stimmten für den Vorstoss von Thomas Massie. Das Weisse Haus hält solche Resolutionen für rechtlich wirkungslos.",
+              "summary": "Das US-Repräsentantenhaus hat am Donnerstag mit 213 zu 208 Stimmen eine Resolution angenommen, die Präsident Trump anweist, die Kampfhandlungen gegen Iran zu beenden, sofern der Kongress keinen Krieg erklärt oder genehmigt hat. Für den Vorstoss des Republikaners Thomas Massie stimmten alle Demokraten und vier Republikaner. Es ist die vierte solche Resolution, die das Haus annimmt.",
+              "gegenstimme": "Das Weisse Haus erklärte vor der Abstimmung, die Resolution habe keine Gesetzeskraft; würde sie umgesetzt, gefährde sie die Streitkräfte und untergrabe Trumps Autorität als Oberbefehlshaber. Die Regierung hält das Kriegsbefugnisgesetz von 1973 für verfassungswidrig. Der Republikaner Warren Davidson forderte den Präsidenten auf, die Mission zu definieren und eine Genehmigung einzuholen oder den Einsatz geordnet zu beenden.",
+              "sources": [
+                {
+                  "name": "The Guardian: US House passes fourth war powers resolution in effort to end Iran war",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution"
+                },
+                {
+                  "name": "CBS News: Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+                  "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+                },
+                {
+                  "name": "Spiegel: US-Repräsentantenhaus beschliesst Resolution gegen Irankrieg",
+                  "url": "https://www.spiegel.de/ausland/us-repraesentantenhaus-beschliesst-resolution-gegen-irankrieg-a-98cf7646-8548-47d8-8719-a017381775b1"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-von-der-leyen-keine-dritte-amtszeit-eu-kommission-2029",
+              "slug": "von-der-leyen-keine-dritte-amtszeit-eu-kommission-2029",
+              "title": "EU: Ursula von der Leyen will 2029 keine dritte Amtszeit als Kommissionspräsidentin",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "kurz": "Nach zehn Jahren im Amt sei es Zeit für etwas anderes, sagte sie in Brüssel. Die Nachfolge ist offen.",
+              "summary": "EU-Kommissionspräsidentin Ursula von der Leyen hat am Donnerstagabend in Brüssel gesagt, sie werde keine dritte Amtszeit anstreben. Nach zehn Jahren im Amt sei es Zeit, sich etwas anderem zuzuwenden, sagte die 68-Jährige bei einer Veranstaltung des Portals Politico; sie wolle mehr Zeit mit ihrer Familie verbringen. Ihre zweite Amtszeit endet regulär am 31. Oktober 2029.",
+              "gegenstimme": "EU-Parlamentspräsidentin Roberta Metsola würdigte von der Leyens Arbeit, liess aber offen, ob sie selbst nachfolgen möchte; ihr wird Interesse nachgesagt. Metsola sagte, man müsse würdigen, was von der Leyen in den vergangenen siebeneinhalb Jahren geleistet habe.",
+              "sources": [
+                {
+                  "name": "Politico: Von der Leyen rules out third term, says it's time to move on",
+                  "url": "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28/"
+                },
+                {
+                  "name": "tagesschau.de: Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
+                  "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
+                },
+                {
+                  "name": "SRF: Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
+                  "url": "https://www.srf.ch/news/international/keine-dritte-amtszeit-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-nvidia-huang-neue-sicherungen-chips-china-anhoerung-geheimdienstausschuss",
+              "slug": "nvidia-huang-neue-sicherungen-chips-china-anhoerung-geheimdienstausschuss",
+              "title": "Nvidia will KI-Systeme an regionale Cloud-Anbieter nur noch vermieten statt verkaufen – Huang entschuldigt sich vor dem Kongress",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🖥️",
+              "edition": "morning",
+              "kurz": "Der Konzern will Eigentümer der gelieferten Systeme bleiben, um Umleitungen nach China zu verhindern. Abgeordnete beider Parteien bleiben skeptisch.",
+              "summary": "Nvidia-Chef Jensen Huang hat bei einer nicht öffentlichen Anhörung des Geheimdienstausschusses des US-Repräsentantenhauses angekündigt, regionalen Cloud-Anbietern künftig komplette Systeme zu liefern und deren Eigentümer zu bleiben, um die Umleitung von Chips nach China zu verhindern. Er bezeichnete seine Affäre mit der früheren Megaspeed-Managerin Alice Huang und seinen Umgang mit privaten Geräten als Fehler: «Es tut mir leid.» Abgeordnete beider Parteien zeigten sich nach der Anhörung nicht beruhigt.",
+              "gegenstimme": "Der ranghöchste Demokrat im Ausschuss, Jim Himes, nannte die Affäre ein «massives Spionageabwehr-Versagen» und sagte, man wisse noch immer nicht genau, wer Alice Huang sei. Der Demokrat Ami Bera fragte, ob man einem Unternehmen mit so laschen Verfahren trauen könne; der Republikaner Dan Crenshaw sagte, Huangs Naivität habe viele Mitglieder überrascht. Nvidia betont, es halte die Exportkontrollgesetze ein und arbeite mit dem Justizministerium zusammen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Nvidia's Huang announces new safeguards to prevent chip transfers to China",
+                  "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+                },
+                {
+                  "name": "The Verge: Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+                  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+                },
+                {
+                  "name": "The Register: Nvidia won't sell GPUs to 'regional cloud providers'",
+                  "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-australien-cyberangriffe-regierung-ki-kriminelle-banden-attorney-general-departement",
+              "slug": "australien-cyberangriffe-regierung-ki-kriminelle-banden-attorney-general-departement",
+              "title": "Australien: Cyberangriffe erreichen ein Regierungsdepartement – Premier Albanese nennt KI einen «wesentlichen Faktor»",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛡️",
+              "edition": "morning",
+              "kurz": "Das Justizdepartement wurde gehackt, Woolworths ist seit vier Tagen offline. Die Regierung spricht von kriminellen Banden mit neuen KI-Werkzeugen.",
+              "summary": "In Australien haben die Cyberangriffe der vergangenen Tage auch das Departement des Generalstaatsanwalts erreicht; dort wurden persönliche Daten aus einem Register mit rund 2500 Fachleuten für familienrechtliche Streitbeilegung abgegriffen. Premier Anthony Albanese sagte am Freitag in Sydney, die rasche Entwicklung von KI sei nicht die Ursache jedes Vorfalls, aber ein «wesentlicher Faktor». Die Website des Supermarktkonzerns Woolworths ist seit vier Tagen offline.",
+              "gegenstimme": "Innenminister Tony Burke betonte, es gehe nicht um KI, die selbstständig handle, sondern um «KI in den Händen dieser kriminellen Banden». Die Chefin des Geheimdienstes Australian Signals Directorate, Abigail Bradshaw, sprach von «buchstäblich Hunderten» beteiligten kriminellen Cyberakteuren. Finanzminister Jim Chalmers sagte, man müsse damit rechnen, dass solche Angriffe noch automatisierter, aggressiver und häufiger würden.",
+              "sources": [
+                {
+                  "name": "BBC: PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+                  "url": "https://www.bbc.com/news/articles/cmx27xwnvyq1o"
+                },
+                {
+                  "name": "Guardian: Australian government says 'AI in the hands of criminal gangs' behind hack attacks on supermarkets and services",
+                  "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+                },
+                {
+                  "name": "Premierminister von Australien: Press conference – Sydney (11.12.2026)",
+                  "url": "https://www.pm.gov.au/media/press-conference-sydney-41"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-rushdie-angreifer-hadi-matar-zehn-jahre-zusatzstrafe-hisbollah",
+              "slug": "rushdie-angreifer-hadi-matar-zehn-jahre-zusatzstrafe-hisbollah",
+              "title": "USA: Rushdie-Attentäter Hadi Matar erhält zehn Jahre zusätzliche Haft wegen Unterstützung der Hisbollah",
+              "date": "2026-12-11",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Ein Bundesgericht verurteilte den libanesisch-amerikanischen Attentäter wegen Terrorismusdelikten. Er verbüsst bereits 25 Jahre nach dem Recht des Gliedstaats.",
+              "summary": "Hadi Matar, der 2022 den Schriftsteller Salman Rushdie bei einer Lesung im US-Bundesstaat New York mit einem Messer angriff, ist am Donnerstag von einem Bundesgericht zu zusätzlich 10 Jahren Haft verurteilt worden. Eine Jury hatte ihn im Juli unter anderem der Unterstützung der vom Iran gestützten Hisbollah schuldig gesprochen. Matar verbüsst bereits eine 25-jährige Strafe nach dem Recht des Gliedstaats New York.",
+              "gegenstimme": "Matars Verteidiger argumentierte, sein Mandant habe aus persönlicher religiöser Überzeugung und aus Wut über Rushdies Roman «Die satanischen Verse» gehandelt, ohne Steuerung durch die Hisbollah. Die iranische Regierung bestreitet jede Beteiligung am Angriff. Die Anklage hatte laut Gerichtsunterlagen, die der Guardian einsah, rund 21,8 Jahre zusätzlich zur bestehenden Strafe gefordert; laut WELT blieb das Gericht deutlich hinter der Forderung nach einer zusätzlichen lebenslangen Haftstrafe zurück.",
+              "sources": [
+                {
+                  "name": "Al Jazeera (Reuters): Salman Rushdie attacker gets 10 more years for aiding Hezbollah",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah"
+                },
+                {
+                  "name": "The Guardian (AP): Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing"
+                },
+                {
+                  "name": "WELT: Zehn weitere Jahre – Haftstrafe für Rushdie-Attentäter erhöht",
+                  "url": "https://www.welt.de/vermischtes/article6b1b2b78ab5ac9bfce4cd3b2/anschlag-auf-schriftsteller-zehn-weitere-jahre-haftstrafe-fuer-rushdie-attentaeter-erhoeht.html"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-10",
       "editions": {
