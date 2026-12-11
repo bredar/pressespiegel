@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:00:00+01:00",
+  "updated": "2026-12-11T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-11",
@@ -649,6 +649,332 @@
                 {
                   "name": "NZZ/dpa: CDU-Bundesvorstand will Mike Mohring aus der Partei ausschliessen",
                   "url": "https://www.nzz.ch/international/cdu-bundesvorstand-will-mike-mohring-aus-der-partei-ausschliessen-ld.10089689"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-11-bedag-cyberangriff-ki-systeme-berner-kantonsverwaltung",
+              "slug": "bedag-cyberangriff-ki-systeme-berner-kantonsverwaltung",
+              "title": "Cyberangriff auf die Bedag: IT-Dienstleisterin des Kantons Bern nimmt Fachanwendungen der Verwaltung vom Netz",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🖥️",
+              "edition": "evening",
+              "kurz": "Die kantonseigene Bedag meldet einen KI-unterstützten Cybervorfall. Systeme für Jagd und Fischerei, Hydrometrie und den Justizvollzug wurden vorsorglich abgeschaltet.",
+              "summary": "Die Bedag Informatik AG, die vollständig dem Kanton Bern gehört, ist von einem KI-unterstützten Cybervorfall betroffen, wie das Unternehmen am Freitagmittag mitteilte. Betroffen sind Systeme der Berner Kantonsverwaltung; einzelne Fachanwendungen wurden vorsorglich vom Netz getrennt. Lösegeldforderungen gingen keine ein, und gesicherte Hinweise auf einen Zugriff auf personenbezogene Daten gibt es laut Bedag bisher nicht.",
+              "gegenstimme": "Ob nicht doch Daten abgeflossen sind, wisse man derzeit nicht, sagte die Bedag auf Anfrage von Keystone-SDA. Offen ist auch, wer hinter dem Angriff steht und über welche Schwachstelle die Angreifer eindrangen. Der Vorfall trifft einen kantonalen IT-Dienstleister, dessen Rechenzentren unter anderem Daten der Steuerverwaltung speichern; ob die bisherigen Schutzmassnahmen des Kantons gegen KI-gestützte Angriffe ausreichen, ist damit eine offene Frage.",
+              "sources": [
+                {
+                  "name": "Bedag Informatik AG: Cybervorfall bei der Bedag (Mitteilung)",
+                  "url": "https://www.bedag.ch/de/aktuelles/meldungen/2026/cybervorfall-bei-der-bedag.php"
+                },
+                {
+                  "name": "Der Bund: Cyberangriff mit KI – Hacker brechen in Systeme der Berner Kantonsverwaltung ein",
+                  "url": "https://www.derbund.ch/bedag-bern-ai-unterstuetzter-cyberangriff-auf-kantonssysteme-551964858384"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Berner Bedag Informatik Opfer eines Cyberangriffs",
+                  "url": "https://www.swissinfo.ch/ger/berner-bedag-informatik-opfer-eines-cyberangriffs/92527789"
+                },
+                {
+                  "name": "Tages-Anzeiger: Cybersicherheits-Ticker – Cyberangriff auf Berner IT-Dienstleister Bedag",
+                  "url": "https://www.tagesanzeiger.ch/hackerangriffe-treffen-zahlreiche-schweizer-unternehmen-974523856363"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-bundesrat-lifesciences-bericht-60-empfehlungen-medikamentenpreise",
+              "slug": "bundesrat-lifesciences-bericht-60-empfehlungen-medikamentenpreise",
+              "title": "Pharmastandort: Bundesrat nimmt Bericht mit 60 Empfehlungen zur Kenntnis – neue Preismodelle für Medikamente im Gespräch",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "💊",
+              "edition": "evening",
+              "kurz": "Eine Arbeitsgruppe unter Leitung des Berner Regierungsrats Pierre Alain Schnegg schlägt vor, wie die Schweiz auf den Preisdruck aus den USA reagieren kann, ohne die Prämien stark zu belasten.",
+              "summary": "Der Bundesrat hat am Freitag den Bericht der Arbeitsgruppe «Lifesciences-Standort» mit 60 Empfehlungen in zehn Bereichen zur Kenntnis genommen. Die Arbeitsgruppe unter Leitung des Berner Gesundheitsdirektors Pierre Alain Schnegg schlägt unter anderem ein degressives Preismodell für neue Medikamente, tiefere Preise für patentabgelaufene Mittel und einen Innovationsfonds vor. Die zuständigen Departemente sollen dem Bundesrat bis Ende Juni 2027 Vorschläge zum weiteren Vorgehen unterbreiten.",
+              "gegenstimme": "Der Bundesrat legt sich noch nicht fest, welche Massnahmen er umsetzen will. Laut NZZ gehen beim Thema Arzneimittelpreise die Meinungen zwischen dem Bundesamt für Gesundheit und der Pharmaindustrie am weitesten auseinander; dauerhaft tiefere Preise für patentabgelaufene Medikamente dürften bei der Industrie auf Widerstand stossen und könnten die Versorgung gefährden. Gesundheitsministerin Elisabeth Baume-Schneider warnte wegen der Unsicherheiten in der US-Politik vor «vorauseilenden Entscheidungen».",
+              "sources": [
+                {
+                  "name": "BAG: Lifesciences – Standort Schweiz stärken",
+                  "url": "https://www.bag.admin.ch/de/lifesciences-standort-schweiz-staerken"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Experten legen 60 Vorschläge für starke Lifescience-Industrie vor",
+                  "url": "https://www.swissinfo.ch/ger/experten-legen-60-vorschl%C3%A4ge-f%C3%BCr-starke-lifescience-industrie-vor/92527642"
+                },
+                {
+                  "name": "20 Minuten: Medikamentenpreise – Bundesrat plant 60 Massnahmen nach Druck von Trump",
+                  "url": "https://www.20min.ch/story/nach-druck-von-trump-baume-schneider-und-schnegg-wollen-regeln-fuer-medikamentenpreise-103683255"
+                },
+                {
+                  "name": "NZZ: So will der Bundesrat den Pharmastandort Schweiz retten",
+                  "url": "https://www.nzz.ch/wirtschaft/was-setzt-der-bundesrat-trumps-forderungen-entgegen-um-den-pharmastandort-schweiz-zu-retten-ld.10088372"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-swiss-piloten-ohne-gesamtarbeitsvertrag-vertragsloser-zustand-streik",
+              "slug": "swiss-piloten-ohne-gesamtarbeitsvertrag-vertragsloser-zustand-streik",
+              "title": "Swiss und ihre Pilotinnen und Piloten starten ohne Gesamtarbeitsvertrag ins neue Jahr",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "✈️",
+              "edition": "evening",
+              "kurz": "Nach sechs Monaten Verhandlungen gibt es keine Einigung. Ab Januar fällt die Friedenspflicht weg; die Pilotengewerkschaft Aeropers schliesst Arbeitskampfmassnahmen nicht aus.",
+              "summary": "Die Pilotinnen und Piloten der Swiss werden ohne geltenden Gesamtarbeitsvertrag ins neue Jahr starten, weil sich die Fluggesellschaft und die Pilotengewerkschaft Aeropers nach sechs Monaten Verhandlungen nicht einigen konnten. Swiss-Chef Jens Fehlinger bestätigte das Scheitern am Freitag im «Tagesgespräch» von Radio SRF. Ab Januar entfällt die Friedenspflicht; Aeropers sagt, Arbeitskampfmassnahmen seien nicht ausgeschlossen, aber das letzte Mittel.",
+              "gegenstimme": "Swiss hält das Angebot der Gewerkschaft vom Dezember für langfristig nicht finanzierbar; die Airline müsste demnach schrumpfen. Aeropers sieht das Problem dagegen bei der fehlenden Investitionsbereitschaft der Geschäftsleitung und verweist auf viele Pilotinnen und Piloten, die wegen Überlastung in Teilzeit gewechselt seien. Auch über die nächsten Verhandlungstermine sind sich die Seiten uneinig: Swiss spricht von Treffen im Januar, Aeropers sagt, Swiss habe weitere Termine bisher nicht angenommen.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Swiss-Piloten starten ohne Gesamtarbeitsvertrag ins neue Jahr",
+                  "url": "https://www.swissinfo.ch/ger/swiss-piloten-starten-ohne-gesamtarbeitsvertrag-ins-neue-jahr/92528276"
+                },
+                {
+                  "name": "SRF: Keine Einigung bei GAV – Swiss und Piloten starten vertragslos ins neue Jahr",
+                  "url": "https://www.srf.ch/news/wirtschaft/keine-einigung-bei-gav-swiss-und-piloten-starten-vertragslos-ins-neue-jahr"
+                },
+                {
+                  "name": "aeroTELEGRAPH: Führung lehnt Gewerkschaftsangebot ab – Swiss-Piloten schliessen Streik nicht mehr aus",
+                  "url": "https://www.aerotelegraph.com/airlines/swiss-steht-ab-januar-ohne-pilotentarifvertrag-da-streikgefahr-steigt/wtd0qzj"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-lex-ubs-eigenmittelregeln-nationalrat-fruehjahrssession-verschoben",
+              "slug": "lex-ubs-eigenmittelregeln-nationalrat-fruehjahrssession-verschoben",
+              "title": "«Lex UBS»: Nationalrat verschiebt die Debatte über die Eigenmittelregeln auf die Frühjahrssession",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🏦",
+              "edition": "evening",
+              "kurz": "Weil Budget und EU-Paket mehr Zeit brauchen, berät die grosse Kammer die umstrittenen Kapitalvorschriften für die UBS erst im März.",
+              "summary": "Der Nationalrat wird die neuen Eigenmittelregeln für systemrelevante Banken, die sogenannte «Lex UBS», nicht wie geplant nächste Woche beraten, sondern erst in der Frühjahrssession im März. Grund sind die länger dauernden Debatten zum Bundesbudget 2027 und zum EU-Vertragspaket. Die Parlamentsdienste bestätigten die Verschiebung am Freitag.",
+              "gegenstimme": "Die Verschiebung verlängert laut Reuters die rechtliche Unsicherheit für die UBS, die die vom Ständerat im September beschlossene Erhöhung der Eigenmittelunterlegung für ausländische Tochtergesellschaften von 45 auf 90 Prozent als übertrieben und schädlich für ihre Wettbewerbsfähigkeit betrachtet. Befürworter strengerer Regeln verweisen auf den Zusammenbruch der Credit Suisse 2023. Ob die Verzögerung den Inhalt der Vorlage verändert, ist offen.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Strittige Eigenmittelregeln für UBS erst im Frühling im Nationalrat",
+                  "url": "https://www.swissinfo.ch/ger/strittige-eigenmittelregeln-f%C3%BCr-ubs-erst-im-fr%C3%BChling-im-nationalrat/92527685"
+                },
+                {
+                  "name": "Reuters via Yahoo Finance: Swiss parliament postpones UBS capital rules debate until next year",
+                  "url": "https://uk.finance.yahoo.com/news/swiss-parliament-postpones-ubs-capital-121512113.html"
+                },
+                {
+                  "name": "finews: «Lex-UBS» kommt erst im März in den Nationalrat",
+                  "url": "https://www.finews.ch/news/banken/74980-ubs-eigenkapitalregel-nationalrat"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-wallis-brandschutz-expertenbericht-staerkere-kantonale-aufsicht",
+              "slug": "wallis-brandschutz-expertenbericht-staerkere-kantonale-aufsicht",
+              "title": "Nach Crans-Montana: Experten empfehlen dem Kanton Wallis eine stärkere Aufsicht über den Brandschutz",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🔥",
+              "edition": "evening",
+              "kurz": "Ein Gutachten im Auftrag des Kantons sieht die bisherige Praxis als rechtmässig an, empfiehlt aber, dass der Kanton künftig prüft, ob die Gemeinden ihre Kontrollen durchführen.",
+              "summary": "Zwei externe Rechtsexperten empfehlen dem Kanton Wallis, seine Aufsicht im Brandschutz zu verstärken. Das geht aus einem Bericht hervor, den der Kanton am Freitag veröffentlichte. Die Experten halten die bisherige Praxis zwar für mit dem geltenden Recht vereinbar, regen aber regelmässige Berichte an, mit denen der Kanton prüfen kann, ob die Gemeinden ihre Gebäudeinspektionen durchgeführt haben.",
+              "gegenstimme": "Die Experten sehen keine Grundlage, den Mitarbeitenden der Kantonsverwaltung rückwirkend eine rechtswidrige Praxis vorzuwerfen. Staatsrat Stéphane Ganzer betonte jedoch, das bedeute nicht, dass man nichts ändern solle; er wolle mehr Kontrolle darüber, was in den Gemeinden geschehe. Ob die neuen Regeln reichen, um Mängel wie vor der Brandkatastrophe von Crans-Montana zu verhindern, wird sich erst mit der Gesetzesrevision zeigen.",
+              "sources": [
+                {
+                  "name": "Kanton Wallis: Loi sur la protection contre l'incendie et les éléments naturels – Deux experts préconisent un renforcement de la surveillance du canton (Medienmitteilung)",
+                  "url": "https://www.vs.ch/web/communication/w/loi-sur-la-protection-contre-l-incendie-et-les-%C3%A9l%C3%A9ments-naturels"
+                },
+                {
+                  "name": "Nau.ch/Keystone-SDA: Der Kanton Wallis soll die Überwachung beim Brandschutz verstärken",
+                  "url": "https://www.nau.ch/news/schweiz/der-kanton-wallis-soll-die-uberwachung-beim-brandschutz-verstarken-67214507"
+                },
+                {
+                  "name": "CdT/ATS: Dopo Crans-Montana il Vallese deve rafforzare la sorveglianza sugli incendi",
+                  "url": "https://www.cdt.ch/news/svizzera/dopo-crans-montana-il-vallese-deve-rafforzare-la-sorveglianza-sugli-incendi-446953"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-update-passdaten-bundesrat-cassis-visa-antrag-datenleck-einreisesysteme",
+              "slug": "update-passdaten-bundesrat-cassis-visa-antrag-datenleck-einreisesysteme",
+              "title": "Update: Auch ein Visa-Antrag von Bundesrat Ignazio Cassis war durch das Datenleck in Einreisesystemen einsehbar",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🛂",
+              "edition": "evening",
+              "kurz": "Unter den veröffentlichten Unterlagen aus den Einreisesystemen mehrerer Länder ist auch der Visa-Antrag des Schweizer Aussenministers. Das Aussendepartement hat sich noch nicht geäussert.",
+              "summary": "Vom Datenleck in den Einreise- und Visasystemen von sechs Ländern ist auch Bundesrat und Aussenminister Ignazio Cassis betroffen: Der US-Sicherheitsforscher Eaton Zveare veröffentlichte einen Visa-Antrag von Cassis, der im März im Rahmen einer Afrikareise in Nigeria war. Mutmasslich erkennbar sind darauf Passnummer, E-Mail-Adresse, Telefonnummer und das Ablaufdatum des Passes. Eine Anfrage beim Aussendepartement war bis zur Publikation der Berichte noch offen.",
+              "gegenstimme": "Zveare gilt als ethischer Hacker und hat die brisantesten Daten geschwärzt; laut ihm sind die Lücken inzwischen geschlossen. Nigeria bestätigte einen Sicherheitsvorfall im Jahr 2025, Sri Lanka erklärte seine Passdatenbank für sicher. Ob weitere Bundesratsmitglieder oder Schweizer Politiker betroffen sind, ist unklar; der Nachrichtendienst des Bundes äussert sich nicht zu Einzelfällen. Der deutsche Verfassungsschutz geht davon aus, dass die Daten für ausländische Nachrichtendienste von Interesse sind.",
+              "sources": [
+                {
+                  "name": "Tages-Anzeiger: Riesige Menge sensibler Daten von Staatschefs und Prominenten zugänglich – Ignazio Cassis betroffen",
+                  "url": "https://www.tagesanzeiger.ch/ignazio-cassis-passdaten-durch-sicherheitsluecke-einsehbar-547392274216"
+                },
+                {
+                  "name": "20 Minuten: Weltweites Datenleck – Visa-Leck: Sensible Daten von Bundesrat Cassis landen im Netz",
+                  "url": "https://www.20min.ch/story/weltweites-datenleck-visa-leck-sensible-daten-von-bundesrat-cassis-landen-im-netz-103683362"
+                },
+                {
+                  "name": "Blick: Pässe von Harry, Meghan und Cassis offen im Netz",
+                  "url": "https://www.blick.ch/ausland/datenleck-passdaten-von-harry-und-meghan-offenbar-einsehbar/015chb2"
+                },
+                {
+                  "name": "Nau.ch/Keystone-SDA: Sensible Daten von Bundesrat Cassis landen im Netz",
+                  "url": "https://www.nau.ch/news/schweiz/sensible-daten-von-bundesrat-cassis-landen-im-netz-67214544"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-zkb-erpressung-bezirksgericht-uster-verurteilt-zwei-maenner-einer-freigesprochen",
+              "slug": "zkb-erpressung-bezirksgericht-uster-verurteilt-zwei-maenner-einer-freigesprochen",
+              "title": "ZKB-Erpressung: Bezirksgericht Uster verurteilt zwei Männer, ein dritter wird freigesprochen",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Der frühere ZKB-Angestellte, der die Bank mit gestohlenen Kundendaten erpressen wollte, erhält 30 Monate Freiheitsstrafe, davon sechs unbedingt.",
+              "summary": "Das Bezirksgericht Uster hat im Fall der versuchten Erpressung der Zürcher Kantonalbank den Hauptbeschuldigten und einen Mitbeschuldigten verurteilt und einen dritten Mann freigesprochen. Der 24-jährige Hauptbeschuldigte, ein ehemaliger ZKB-Angestellter, erhielt im abgekürzten Verfahren eine teilbedingte Freiheitsstrafe von 30 Monaten, wovon er sechs Monate absitzen muss. Die drei Männer hatten der Bank 2024 gedroht, gestohlene Kundendaten zu veröffentlichen, falls sie kein Lösegeld von rund drei Millionen Franken in Bitcoin bezahle.",
+              "gegenstimme": "Die beiden Mitbeschuldigten hatten eine Tatbeteiligung bestritten und sich als vom Haupttäter «verarscht» bezeichnet. Das Gericht folgte ihnen teilweise: Laut dem Vorsitzenden waren die Belastungen durch den Haupttäter «völlig widersprüchlich» und reichten für eine Verurteilung nicht aus. Die Staatsanwaltschaft hatte die Mitbeschuldigten dagegen für unglaubwürdig gehalten. Die Urteile gegen die Mitbeschuldigten sind noch nicht rechtskräftig.",
+              "sources": [
+                {
+                  "name": "Nau.ch/Keystone-SDA: Bezirksgericht Uster verurteilt zwei Männer im ZKB-Erpressungsfall",
+                  "url": "https://www.nau.ch/news/schweiz/bezirksgericht-uster-verurteilt-zwei-manner-im-zkb-erpressungsfall-67214549"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Bezirksgericht Uster verurteilt zwei Männer im ZKB-Erpressungsfall",
+                  "url": "https://www.swissinfo.ch/ger/bezirksgericht-uster-verurteilt-zwei-m%C3%A4nner-im-zkb-erpressungsfall/92529178"
+                },
+                {
+                  "name": "NZZ: Ex-Lehrling erpresst Zürcher Kantonalbank mit Kundendaten – 3 Millionen gefordert",
+                  "url": "https://www.nzz.ch/zuerich/ex-lehrling-erpresst-zuercher-kantonalbank-mit-kundendaten-3-millionen-gefordert-ld.10089730"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-koeln-weihnachtsmarkt-38-jaehriger-iraker-gewahrsam-anschlagsverdacht-is",
+              "slug": "koeln-weihnachtsmarkt-38-jaehriger-iraker-gewahrsam-anschlagsverdacht-is",
+              "title": "Köln: 38-jähriger Iraker wegen möglicher Anschlagspläne auf einen Weihnachtsmarkt in Gewahrsam",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚨",
+              "edition": "evening",
+              "kurz": "Laut einem Hinweis aus Sicherheitskreisen sollte ein Anschlag mit einem Fahrzeug verübt werden. Die Polizei schliesst aber auch eine gezielte Falschbeschuldigung nicht aus.",
+              "summary": "Die Polizei Köln hat am Donnerstag aufgrund eines Hinweises aus Sicherheitskreisen einen 38 Jahre alten, in Köln lebenden Iraker auf richterliche Anordnung in Gewahrsam genommen; bekannt gab sie dies am Freitagnachmittag. Dem Hinweis zufolge soll der Mann an der Planung eines Anschlags mit einem Fahrzeug auf einen Kölner Weihnachtsmarkt beteiligt sein, als Koordinator fungieren und Bezüge zum Islamischen Staat haben. Die Polizei hält es aber nicht für ausgeschlossen, dass der Mann Opfer einer gezielten Denunziation wurde.",
+              "gegenstimme": "Ob es die Anschlagsplanungen überhaupt gibt, ist offen; die Ermittler werten die bei der Wohnungsdurchsuchung sichergestellten Datenträger noch aus. Die Schutzmassnahmen für die Kölner Weihnachtsmärkte wurden wegen des Hinweises nicht verschärft. Die Polizei betont zugleich, dass die abstrakte Gefährdungslage für Weihnachtsmärkte in Deutschland unabhängig vom Ergebnis hoch bleibe.",
+              "sources": [
+                {
+                  "name": "Polizei Köln via Presseportal: Gefahrenhinweis für Kölner Weihnachtsmarkt – Polizei nimmt 38-Jährigen in Langzeitgewahrsam",
+                  "url": "https://www.presseportal.de/blaulicht/pm/12415/6408778"
+                },
+                {
+                  "name": "Kölner Stadt-Anzeiger: Wohnung in Longerich durchsucht – Anschlag auf Kölner Weihnachtsmarkt geplant?",
+                  "url": "https://www.ksta.de/koeln/weihnachtsmarkt-koeln-festnahme-nach-moeglichem-anschlagsplan-1438308"
+                },
+                {
+                  "name": "Rheinische Post: Köln – 38-Jähriger soll Anschlag auf Weihnachtsmarkt geplant haben",
+                  "url": "https://rp-online.de/nrw/staedte/koeln/koeln-38-jaehriger-soll-anschlag-auf-weihnachtsmarkt-geplant-haben_aid-159898289"
+                },
+                {
+                  "name": "t-online: Anschlag auf Kölner Weihnachtsmarkt geplant? Polizei nimmt Mann fest",
+                  "url": "https://koeln.t-online.de/region/koeln/id_101573254/koelner-weihnachtsmarkt-polizei-nimmt-mann-wegen-anschlagsverdacht-fest.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-saporischschja-russische-angriffe-zwei-busse-mindestens-25-tote",
+              "slug": "saporischschja-russische-angriffe-zwei-busse-mindestens-25-tote",
+              "title": "Ukraine: Russische Angriffe auf zwei Busse in Saporischschja töten mindestens 25 Menschen",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚌",
+              "edition": "evening",
+              "kurz": "Zuerst wurde ein Minibus getroffen, am Nachmittag ein städtischer Bus auf einer Brücke über den Dnipro. Selenskyj spricht von einem gezielten Angriff.",
+              "summary": "Bei russischen Angriffen auf den öffentlichen Nahverkehr in der südukrainischen Stadt Saporischschja sind am Freitag nach ukrainischen Behördenangaben mindestens 25 Menschen getötet worden. Am Nachmittag traf ein Angriff einen städtischen Bus, dabei starben mindestens 20 Menschen; am Morgen waren bei einem Angriff auf einen Minibus fünf Menschen ums Leben gekommen. Präsident Wolodymyr Selenskyj bezeichnete den Angriff auf den Bus als gezielt.",
+              "gegenstimme": "Die Opferzahlen stammen von ukrainischen Behörden und sind noch nicht unabhängig überprüft; die Angaben zu den Verletzten schwanken je nach Quelle zwischen 11 und 16. Eine russische Stellungnahme zu den Angriffen lag in den gesichteten Berichten nicht vor. Russland hatte die Südbrücke in Kiew zuvor als militärisch genutzte Route bezeichnet, zu den Bussen in Saporischschja äusserte es sich in den Berichten nicht.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Ukraine – 25 Tote bei Angriffen auf Busse im Nahverkehr",
+                  "url": "https://www.swissinfo.ch/ger/ukraine%3a-25-tote-bei-angriffen-auf-busse-im-nahverkehr/92528989"
+                },
+                {
+                  "name": "BBC: Car bomb kills three senior Ukrainian military figures in centre of Kyiv (mit Abschnitt zu Saporischschja)",
+                  "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+                },
+                {
+                  "name": "Kyiv Independent: Russian strikes on Zaporizhzhia buses kill at least 25",
+                  "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+                },
+                {
+                  "name": "Euronews: 25 killed in Russian strikes on buses in Zaporizhzhia",
+                  "url": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-update-kiew-autoexplosion-brigadegeneral-sirtschenko-offiziere-sbu-russland",
+              "slug": "update-kiew-autoexplosion-brigadegeneral-sirtschenko-offiziere-sbu-russland",
+              "title": "Update: Unter den Toten der Autoexplosion in Kiew sind ein Brigadegeneral und zwei Offiziere – der SBU sieht Russland dahinter",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "evening",
+              "kurz": "Medien nennen die Namen von drei getöteten Militärs. Der ukrainische Inlandsgeheimdienst wertet den Anschlag als Teil der russischen Destabilisierungspolitik.",
+              "summary": "Unter den vier Toten der Autoexplosion im Zentrum von Kiew sind nach Medienberichten unter Berufung auf Sicherheitskreise Brigadegeneral Serhij Sirtschenko, Oberstleutnant Bohdan Kalynjuk und Major Viktor Romanjuk; das vierte Opfer soll ein früherer Angehöriger der Nationalgarde sein. Der ukrainische Inlandsgeheimdienst SBU bezeichnet den Anschlag als Teil der russischen Politik zur Destabilisierung der Ukraine. Die Behörden hatten am Vormittag noch keine Angaben zu den Opfern gemacht.",
+              "gegenstimme": "Die Namen der Opfer stammen von Medien unter Berufung auf nicht genannte Quellen; die Behörden selbst haben sie in den gesichteten Berichten nicht offiziell bestätigt. Russland hat sich in den Berichten nicht zu den Vorwürfen geäussert. Am Vormittag hatte Bürgermeister Vitali Klitschko gesagt, der Vorfall stehe nicht im Zusammenhang mit einem russischen Angriff auf die Stadt.",
+              "sources": [
+                {
+                  "name": "BBC: Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+                  "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+                },
+                {
+                  "name": "CNN: Ukraine blames Russia after general is among four killed in car explosion",
+                  "url": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl"
+                },
+                {
+                  "name": "WELT: General und zwei weitere hochrangige Militärs bei Autoexplosion in Kiew getötet",
+                  "url": "https://www.welt.de/politik/ausland/article6b1bd25dcb5b5040a94f5beb/ukraine-krieg-general-und-zwei-weitere-hochrangige-militaers-bei-autoexplosion-in-kiew-getoetet.html"
+                },
+                {
+                  "name": "ORF: Kiew – Drei hochrangige Militärs durch Autobombe getötet",
+                  "url": "https://orf.at/stories/3450753/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-huthi-fordern-evakuierung-hafen-dschidda-finanzdistrikt-riad",
+              "slug": "huthi-fordern-evakuierung-hafen-dschidda-finanzdistrikt-riad",
+              "title": "Jemen: Huthi fordern die Räumung des Hafens von Dschidda und des Finanzdistrikts von Riad",
+              "date": "2026-12-11",
+              "time": "17:00",
+              "category": "international",
+              "icon": "⚠️",
+              "edition": "evening",
+              "kurz": "Die vom Iran unterstützten Huthi drohen Saudi-Arabien mit weiteren Angriffen als Vergeltung für saudische Luftangriffe im Jemen.",
+              "summary": "Die jemenitischen Huthi haben am Freitag zur sofortigen Räumung des saudischen Hafens von Dschidda und der Türme im Finanzdistrikt King Abdullah in Riad aufgerufen und militärische Operationen angekündigt. Ihr Militärsprecher Jahja Sari bezeichnete den Hafen von Dschidda als «legitimes Ziel» als Reaktion auf saudische Angriffe auf den Hafen von Hodeida. Kurz darauf meldete die von Saudi-Arabien geführte Koalition den Abschuss einer Huthi-Drohne Richtung Westen des Königreichs.",
+              "gegenstimme": "Die Drohungen stammen von den Huthi selbst; ob und wann Angriffe folgen, ist offen. Beide Seiten werfen sich gegenseitig Angriffe auf zivile Ziele vor. Das jemenitische Menschenrechtsministerium wirft den Huthi vor, zwischen August und 10. Dezember 782 Zivilisten getötet zu haben; die Huthi ihrerseits melden zivile Opfer durch Angriffe der Koalition, die etwa die Universität von Sanaa getroffen haben sollen, was die Koalition bestreitet.",
+              "sources": [
+                {
+                  "name": "Reuters via The Hindu: Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
+                  "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/article71805290.ece"
+                },
+                {
+                  "name": "Anadolu: Yemen's Houthis issue evacuation warnings for Jeddah port, Riyadh financial district",
+                  "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-issue-evacuation-warnings-for-jeddah-port-riyadh-financial-district/4155994"
+                },
+                {
+                  "name": "Al Jazeera: Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten"
                 }
               ]
             }
