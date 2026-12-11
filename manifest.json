@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:00:00+01:00",
+  "updated": "2026-12-11T12:00:00+01:00",
   "days": [
     {
       "date": "2026-12-11",
@@ -317,6 +317,338 @@
                 {
                   "name": "WELT: Zehn weitere Jahre – Haftstrafe für Rushdie-Attentäter erhöht",
                   "url": "https://www.welt.de/vermischtes/article6b1b2b78ab5ac9bfce4cd3b2/anschlag-auf-schriftsteller-zehn-weitere-jahre-haftstrafe-fuer-rushdie-attentaeter-erhoeht.html"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-11-mobiliar-hackerangriff-daten-ueber-10000-versicherte-kundendienste-gesperrt",
+              "slug": "mobiliar-hackerangriff-daten-ueber-10000-versicherte-kundendienste-gesperrt",
+              "title": "Hackerangriff auf die Mobiliar: Angreifer verschaffen sich Zugang zu Daten von mehr als 10’000 Versicherten",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🔓",
+              "edition": "midday",
+              "image": "https://cdn.unitycms.io/images/46CY1n1Vq-EAdQpZJ-bIQP.jpg?op=ocroped&val=1200,600,1000,667,167,0&sum=B8yp_0xUPPo",
+              "kurz": "Die Berner Versicherung sperrt nach einem Cyberangriff ihr Kundenportal und die App «Meine Mobiliar». Ob und welche Daten abgeflossen sind, ist noch offen.",
+              "summary": "Die Mobiliar ist von einem Cyberangriff betroffen: Angreifer haben sich nach aktuellem Kenntnisstand widerrechtlich Zugang zu Daten von mehr als 10’000 Versicherten verschafft, wie die Berner Versicherung am Freitag mitteilte. Anfang Woche hatte sie ungewöhnliche Zugriffe auf eine Systemschnittstelle zur Identifikation ihrer Kundinnen und Kunden festgestellt. Bis die Sicherheitslücke vollständig geschlossen ist, bleiben das Kundenportal und die App «Meine Mobiliar» gesperrt; telefonisch und per E-Mail ist die Versicherung weiter erreichbar.",
+              "gegenstimme": "Offen ist, ob und welche Daten tatsächlich abgeflossen sind; die Mobiliar untersucht das Ausmass noch. Wer die Angreifer sind und ob ein Zusammenhang mit der aktuellen Angriffswelle auf Schweizer Firmen besteht, geht aus den Mitteilungen nicht hervor. Die Mobiliar bietet selbst Cyberversicherungen an, was die Frage aufwirft, wie gut auch Versicherer ihre eigenen Schnittstellen schützen.",
+              "sources": [
+                {
+                  "name": "Mobiliar: Mobiliar schränkt nach Cyberangriff digitale Kundendienste ein (Medienmitteilung)",
+                  "url": "https://www.mobiliar.ch/ueber-uns/medien/medienmitteilung/mobiliar-schraenkt-nach-cyberangriff-digitale-kundendienste-ein"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Mobiliar schränkt nach Cyberangriff digitale Kundendienste ein",
+                  "url": "https://www.swissinfo.ch/ger/mobiliar-schr%C3%A4nkt-nach-cyberangriff-digitale-kundendienste-ein/92526245"
+                },
+                {
+                  "name": "Berner Zeitung: Mobiliar – Hacker greifen Daten von 10’000 Versicherten ab",
+                  "url": "https://www.bernerzeitung.ch/mobiliar-hacker-greifen-daten-von-10000-versicherten-ab-781994286963"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-inselspital-cardioband-untersuchung-pretre-keine-eingriffsbedingten-todesfaelle",
+              "slug": "inselspital-cardioband-untersuchung-pretre-keine-eingriffsbedingten-todesfaelle",
+              "title": "Inselspital: Externe Untersuchung bescheinigt sorgfältigen Einsatz des Herzklappenimplantats Cardioband – keine eingriffsbedingten Todesfälle",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🫀",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/7c3036efe7e06d180b486a4eb55958e5c7cd4729-92525291.jpg?ver=96ce1a9f&fit=1200,900",
+              "kurz": "Der Herzchirurg René Prêtre prüfte alle 36 Cardioband-Behandlungen am Berner Inselspital und fand keinen unbegründeten Eingriff.",
+              "summary": "Eine externe Untersuchung hat dem Berner Inselspital ein sorgfältiges Vorgehen beim Einsatz des Herzklappenimplantats Cardioband bescheinigt. Der Lausanner Herzchirurg René Prêtre prüfte alle 36 Behandlungen zwischen 2018 und 2025 und fand keinen Fall, in dem die Anwendung medizinisch strittig oder unbegründet war; eingriffsbedingte Todesfälle gab es keine. Anlass für die Überprüfung waren die Vorwürfe um den früheren Zürcher Herzchirurgie-Chef Francesco Maisano und das von ihm mitentwickelte Implantat.",
+              "gegenstimme": "Medinside hält fest, der Bericht sei «sehr entlastend», der medizinische Erfolg habe aber Grenzen gehabt: Bei 27 von 36 Patienten war die Klappenundichtigkeit beim Austritt geringer, eine deutliche subjektive Verbesserung nach sechs Monaten meldeten nur 5 von 29. Prêtre selbst nennt die Ergebnisse «akzeptabel – wenn auch nicht perfekt». Zudem setzte das Inselspital das Cardioband laut Medinside bei mehreren Patienten noch nach Ablauf der CE-Zertifizierung im Mai 2024 im Rahmen einer Ausnahmebewilligung ein, zuletzt im Oktober 2025.",
+              "sources": [
+                {
+                  "name": "Insel Gruppe: Cardioband – Unabhängiger Bericht bestätigt sorgfältiges Vorgehen am Inselspital",
+                  "url": "https://inselgruppe.ch/de/aktuell/details/news/cardioband-unabhaengiger-bericht-bestaetigt-sorgfaeltiges-vorgehen-am-inselspital"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Bericht entlastet Berner Inselspital bei Cardioband-Einsatz",
+                  "url": "https://www.swissinfo.ch/ger/bericht-entlastet-berner-inselspital-bei-cardioband-einsatz/92525304"
+                },
+                {
+                  "name": "Medinside: Cardioband in Bern – Keine Todesfälle, aber auch wenig Erfolg",
+                  "url": "https://www.medinside.ch/de/cardioband-in-bern-keine-todesfaelle,-aber-auch-wenig-erfolg-20261211"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-aegerten-bruegg-nidau-steine-auf-fahrende-autos-jugendliche-angehalten",
+              "slug": "aegerten-bruegg-nidau-steine-auf-fahrende-autos-jugendliche-angehalten",
+              "title": "Region Biel: Jugendliche werfen Steine auf fahrende Autos – Kantonspolizei Bern hält mehrere Personen an",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🪨",
+              "edition": "midday",
+              "image": "https://image.20min.ch/2026/12/10/509485e7-27fe-43ba-98d5-bb23ef2002be.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1100%2C718&s=acfda150743e30665a0528a7a037e99d",
+              "kurz": "Bei Aegerten, Brügg und Nidau wurden am 6. und 8. Dezember Steine auf Autos geworfen. Verletzt wurde niemand, mehrere Fahrzeuge wurden beschädigt.",
+              "summary": "In der Region Brügg, Aegerten und Nidau bei Biel haben Jugendliche am 6. und 8. Dezember Steine auf fahrende Autos geworfen. Die Kantonspolizei Bern bestätigt Meldungen aus der Region, mehrere Anzeigen wegen Sachbeschädigung sind eingegangen, und im Zusammenhang mit den Vorfällen wurden mehrere Personen angehalten. Verletzt wurde niemand; die Polizei schätzt den Sachschaden auf einen drei- bis tiefen vierstelligen Frankenbetrag.",
+              "gegenstimme": "Ein betroffener Autofahrer sagt gegenüber Nau.ch, es handle sich um «eine schwere Straftat», bei der in Kauf genommen werde, dass ein Unfall passiere, «im schlimmsten Fall sogar mit Todesopfern». Eine Autofahrerin, deren Frontscheibe durch einen rund zehn Zentimeter grossen Stein zerbrach, schreibt, sie sei «mit einem riesigen Schock davongekommen». Für die angehaltenen Jugendlichen gilt die Unschuldsvermutung.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Steine auf Autos bei Biel – Polizei ermittelt und hält mehrere Personen an",
+                  "url": "https://www.20min.ch/story/aegerten-be-jugendliche-werfen-steine-auf-autos-hat-ziemlich-geknallt-103682217"
+                },
+                {
+                  "name": "Nau.ch: Bei Biel BE – Jugendliche werfen Steine auf Autos, Polizei ermittelt",
+                  "url": "https://www.nau.ch/news/schweiz/bei-biel-be-jugendliche-werfen-steine-auf-autos-polizei-ermittelt-67212565"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-parmelin-kritisiert-svp-spitze-umgang-celine-amaudruz-unterirdisch",
+              "slug": "parmelin-kritisiert-svp-spitze-umgang-celine-amaudruz-unterirdisch",
+              "title": "«Unterirdisch»: Alt-Bundespräsident Parmelin kritisiert den Umgang der SVP-Spitze mit Céline Amaudruz",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "midday",
+              "image": "https://image.20min.ch/2026/12/11/a9b3f7a3-a2b2-49a9-bd09-47d0d6ae28bd.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C5000%2C3333&s=bd1db539a461c10729c2342744cc5637",
+              "kurz": "Zwei Tage nach der Bundesratswahl nennt der abtretende Guy Parmelin das Verhalten seiner Partei gegenüber der Genfer Nationalrätin «unterirdisch».",
+              "summary": "Der abtretende Bundespräsident Guy Parmelin hat den Umgang der SVP-Spitze mit Nationalrätin Céline Amaudruz als «unterirdisch» bezeichnet. Das sagte er am Donnerstagabend an der Eröffnung der Cartoonausstellung «Gezeichnet:26» in Bern im Gespräch mit dem Moderator Sandro Brotz, wie «Schweiz heute» berichtet. Amaudruz war als Erste ins Rennen um Parmelins Nachfolge gestiegen, schaffte es aber nicht auf das offizielle SVP-Ticket; gewählt wurde am Mittwoch Marco Chiesa.",
+              "gegenstimme": "Christoph Blocher hielt Amaudruz nicht für bundesratstauglich: «Ich glaube, man hätte ihr mit einer Bundesratswahl einen schlechten Dienst erwiesen.» Gleichzeitig warf er der Parteileitung vor, ihr nie reinen Wein eingeschenkt zu haben, «aus vordergründig falschem Anstand». Amaudruz selbst verzichtete auf Kritik an der Partei und bedankte sich auf Facebook für über 18’000 Mails und Nachrichten.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Parmelin – Umgang der SVP-Spitze mit Amaudruz war «unterirdisch»",
+                  "url": "https://www.20min.ch/story/bundesratswahlen-parmelin-umgang-der-svp-spitze-mit-amaudruz-war-unterirdisch-103683337"
+                },
+                {
+                  "name": "Bote der Urschweiz: «Unterirdisch» – Parmelin kritisiert Umgang der SVP-Spitze mit Céline Amaudruz scharf",
+                  "url": "https://www.bote.ch/nachrichten/schweizundwelt/parmelin-kritisiert-svp-spitze-wegen-umgang-mit-celine-amaudruz-art-1736707"
+                },
+                {
+                  "name": "Watson: «Unterirdisch» – Parmelin kritisiert SVP wegen Umgang mit Céline Amaudruz",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/491178228-guy-parmelin-kritisiert-svp-wegen-umgang-mit-celine-amaudruz"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-zali-tessiner-staatsanwaltschaft-will-drei-verfahren-einstellen",
+              "slug": "zali-tessiner-staatsanwaltschaft-will-drei-verfahren-einstellen",
+              "title": "Tessin: Staatsanwaltschaft will alle drei Strafverfahren gegen den früheren Staatsrat Claudio Zali einstellen",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://naxos-cdn01.gruppocdt.ch/cdt/stories/2026/12/11/960x640/c3ef3bbc-18fd-4995-9218-0ac2897ed31c.jpeg",
+              "kurz": "Die Tessiner Staatsanwaltschaft stellt drei Einstellungsverfügungen in Aussicht, unter anderem wegen mutmasslicher Sexualdelikte. Die Entscheide sind noch nicht definitiv.",
+              "summary": "Die Tessiner Staatsanwaltschaft will die drei Strafverfahren gegen den früheren Staatsrat Claudio Zali (Lega) einstellen. Sie hat die Parteien über das bevorstehende Ende der Untersuchungen informiert und drei Einstellungsverfügungen in Aussicht gestellt, wie RSI und das «Corriere del Ticino» am Freitag berichteten. Betroffen sind Vorwürfe wegen Amtsmissbrauchs und versuchter Nötigung, mutmasslicher Sexualdelikte ab 2020 sowie einer mutmasslichen Nötigung im Jahr 2021; die Parteien haben zehn Tage Zeit für Beweisanträge.",
+              "gegenstimme": "Die Entscheide sind noch nicht definitiv; die Parteien können innert zehn Tagen Beweisanträge stellen. Die Staatsanwaltschaft begründet die geplanten Einstellungen nicht näher und teilte mit, vorerst keine weiteren Informationen zu geben. Für Zali gilt die Unschuldsvermutung; er hatte die Vorwürfe stets zurückgewiesen und das Verfahren wegen mutmasslicher Sexualdelikte als «infondato» (unbegründet) bezeichnet.",
+              "sources": [
+                {
+                  "name": "RSI: Caso Zali, il Ministero pubblico prospetta l’archiviazione",
+                  "url": "https://www.rsi.ch/info/ticino-grigioni-e-insubria/I-procedimenti-penali-a-carico-di-Claudio-Zali-verso-la-chiusura--4308541.html"
+                },
+                {
+                  "name": "Corriere del Ticino: Caso Zali, la Procura verso l’abbandono dei procedimenti",
+                  "url": "https://www.cdt.ch/news/ticino/caso-zali-la-procura-verso-labbandono-dei-procedimenti-446923"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Tessiner Justiz will Verfahren gegen Claudio Zali einstellen",
+                  "url": "https://www.swissinfo.ch/ger/tessiner-justiz-will-verfahren-gegen-claudio-zali-einstellen/92525652"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-crans-montana-ersatzmassnahmen-jessica-moretti-bis-8-januar-verlaengert",
+              "slug": "crans-montana-ersatzmassnahmen-jessica-moretti-bis-8-januar-verlaengert",
+              "title": "Crans-Montana: Gericht verlängert die Ersatzmassnahmen gegen Jessica Moretti bis 8. Januar",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🔥",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/1d71c0676fb9fd3f4ffcf4a454cc8434f1c79770-92526101.jpg?ver=f5a06508&fit=1200,900",
+              "kurz": "Die Geschäftsführerin der Bar «Le Constellation» bleibt unter Ausreiseverbot und muss sich weiter täglich bei der Polizei melden.",
+              "summary": "Das Zwangsmassnahmengericht des Kantons Wallis hat die Ersatzmassnahmen gegen Jessica Moretti, Geschäftsführerin der Bar «Le Constellation» in Crans-Montana, erneut verlängert. Sie gelten nun bis zum 8. Januar. Die französische Staatsbürgerin untersteht einem Ausreiseverbot, muss sich täglich bei einem Polizeiposten melden und hat eine Kaution von 200’000 Franken hinterlegt.",
+              "gegenstimme": "Für Jessica Moretti gilt die Unschuldsvermutung. Die Ersatzmassnahmen ersparen ihr eine Inhaftierung in dieser Phase des Verfahrens; ihre Sicht auf die Verlängerung ist nicht bekannt. Neu ist zudem, dass die für ihren Ehemann Jacques im Januar hinterlegte Kaution von 200’000 Franken an die zahlende Person zurückgezahlt wurde, weil er in Haft sitzt.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Crans-Montana – Massnahmen für Jessica Moretti verlängert",
+                  "url": "https://www.swissinfo.ch/ger/crans-montana%3a-massnahmen-f%c3%bcr-jessica-moretti-verl%c3%a4ngert/92526114"
+                },
+                {
+                  "name": "RTS: Crans-Montana – Jessica Moretti peut continuer à vivre à son domicile",
+                  "url": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-jessica-moretti-peut-continuer-a-vivre-a-son-domicile-29445148.html"
+                },
+                {
+                  "name": "Le Temps: Drame de Crans-Montana – mesures prolongées pour Jessica Moretti",
+                  "url": "https://www.letemps.ch/suisse/valais/drame-de-crans-montana-mesures-prolongees-pour-jessica-moretti"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-bundesrat-oeffnet-markt-fuer-medizinprodukte-aus-den-usa-vernehmlassung",
+              "slug": "bundesrat-oeffnet-markt-fuer-medizinprodukte-aus-den-usa-vernehmlassung",
+              "title": "Bundesrat will den Schweizer Markt für Medizinprodukte aus den USA öffnen",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🩺",
+              "edition": "midday",
+              "kurz": "Brillen, Katheter, Implantate oder Herzschrittmacher vom US-Markt sollen künftig auch in der Schweiz verkauft werden dürfen. Die Verordnung geht in die Vernehmlassung.",
+              "summary": "Der Bundesrat will den Schweizer Markt für Medizinprodukte öffnen, die in den USA auf dem Markt sind, um die Versorgungssicherheit zu stärken. Bisher akzeptiert die Schweiz nur Produkte, die Schweizer oder EU-Recht entsprechen. An seiner Sitzung vom Freitag hat er eine entsprechende Verordnung zum Heilmittelgesetz bis 25. März 2027 in die Vernehmlassung geschickt.",
+              "gegenstimme": "Der Bundesrat selbst betont, die Versorgung mit Medizinprodukten sei in der Schweiz «grundsätzlich gewährleistet»; es gehe um eine Erweiterung der Bezugsquellen. Damit stellt sich die Frage, wie gross der zusätzliche Nutzen ist. Stellungnahmen von Ärzteverbänden, Swissmedic oder Patientenschutzorganisationen zur Vorlage lagen am Mittag nicht vor.",
+              "sources": [
+                {
+                  "name": "Bundesrat: Bundesrat will die Versorgung mit Medizinprodukten ausweiten (Medienmitteilung)",
+                  "url": "https://www.edi.admin.ch/de/newnsb/rwObbViRUJZu"
+                },
+                {
+                  "name": "cash.ch/AWP: Schweiz öffnet Markt für US-Medizinprodukte",
+                  "url": "https://www.cash.ch/news/top-news/schweiz-offnet-markt-fur-us-medizinprodukte-992283"
+                },
+                {
+                  "name": "swissinfo/Keystone-ATS: Dispositifs médicaux américains sur le marché suisse",
+                  "url": "https://www.swissinfo.ch/fre/dispositifs-m%C3%A9dicaux-am%C3%A9ricains-sur-le-march%C3%A9-suisse/92526142"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-frankreich-lecornu-uebersteht-zwei-misstrauensantraege-neues-49-3",
+              "slug": "frankreich-lecornu-uebersteht-zwei-misstrauensantraege-neues-49-3",
+              "title": "Frankreich: Regierung Lecornu übersteht zwei Misstrauensanträge – danach folgt ein weiteres 49.3",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇫🇷",
+              "edition": "midday",
+              "image": "https://letemps-17455.kxcdn.com/photos/44bb0147-9c09-4dc7-89e0-033cb7fd90ca/large",
+              "kurz": "Die Anträge der Linken erhielten 125 und 172 Stimmen, nötig wären 288 gewesen. Das Rassemblement national stimmte nicht für den Sturz der Regierung.",
+              "summary": "Die französische Nationalversammlung hat am Freitag zwei Misstrauensanträge gegen die Regierung von Premierminister Sébastien Lecornu abgelehnt. Der Antrag von La France insoumise, Grünen und Kommunisten erhielt 125 Stimmen, jener der Sozialisten 172; nötig wären 288 gewesen. Die Anträge richteten sich gegen den Einsatz des Verfassungsartikels 49.3 am Dienstag beim Budget der Sozialversicherung für 2027; anschliessend setzte Lecornu erneut ein 49.3 ein.",
+              "gegenstimme": "Die LFI-Fraktionschefin Mathilde Panot sagte, bei jedem Rückgriff auf das 49.3 verdanke die Regierung ihr Überleben der «Komplizenschaft des Rassemblement national». Der RN-Abgeordnete Jean-Philippe Tanguy hält dagegen den Druck aufrecht: «Die Zensur liegt auf dem Tisch», sagte er mit Blick auf die geplante Senkung des Steuerfreibetrags für Rentner. Das RN hatte die Anträge nicht unterstützt, nachdem es die Koppelung aller Renten an die Inflation erreicht hatte.",
+              "sources": [
+                {
+                  "name": "Le Temps: Le gouvernement Lecornu survit à la censure grâce à la bienveillance (temporaire?) du Rassemblement national",
+                  "url": "https://www.letemps.ch/monde/france/le-gouvernement-lecornu-survit-a-la-censure-grace-a-la-bienveillance-temporaire-du-rassemblement-national"
+                },
+                {
+                  "name": "RTL: Sébastien Lecornu en sursis ? Les premières deux motions de censure de la gauche rejetées par l’Assemblée, un nouveau 49.3 déclenché",
+                  "url": "https://www.rtl.fr/actu/politique/sebastien-lecornu-sauve-les-deux-motions-de-censure-de-la-gauche-rejetees-par-l-assemblee-nationale-7900706247"
+                },
+                {
+                  "name": "franceinfo: Budget de la Sécurité sociale – la première motion de censure portée par LFI est rejetée",
+                  "url": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-kiew-autoexplosion-zentrum-vier-tote-ermittlungen-terroranschlag",
+              "slug": "kiew-autoexplosion-zentrum-vier-tote-ermittlungen-terroranschlag",
+              "title": "Ukraine: Autoexplosion im Zentrum von Kiew tötet vier Menschen – Behörden ermitteln wegen Terroranschlags",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "midday",
+              "image": "https://assets.kyivindependent.com/content/images/2026/12/Zhenia-2_20261211-110056.jpg",
+              "kurz": "Die Explosion an der Welyka Schytomyrska-Strasse ereignete sich am Freitagvormittag. Bürgermeister Klitschko schliesst einen Zusammenhang mit russischen Luftangriffen aus.",
+              "summary": "Bei der Explosion eines Autos im Zentrum von Kiew sind am Freitagvormittag vier Menschen getötet und eine Frau verletzt worden. Die Detonation ereignete sich an der Welyka Schytomyrska-Strasse im Bezirk Schewtschenkiwskyj, zwei Autos gerieten in Brand. Die Generalstaatsanwaltschaft ermittelt wegen eines Terroranschlags; Bürgermeister Vitali Klitschko sagte, der Vorfall stehe nicht im Zusammenhang mit einem russischen Angriff auf die Stadt.",
+              "gegenstimme": "Wer hinter der Explosion steht und wer die Opfer sind, ist nicht bekannt. In sozialen Netzwerken kursierten Berichte, unter den Toten sei der Brigadekommandeur Witali Demedjuk; das ukrainische Militär dementierte dies ausdrücklich. Auch die Berliner Zeitung schrieb am Vormittag noch, eine offizielle Einstufung als Anschlag habe zunächst nicht vorgelegen, während der Kyiv Independent später die Ermittlungen wegen Terroranschlags meldete.",
+              "sources": [
+                {
+                  "name": "Kyiv Independent: 4 killed in suspected terror attack after car explosion rocks central Kyiv",
+                  "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+                },
+                {
+                  "name": "NBC News: Four dead after ‘car explosion’ and fire in central Kyiv, police say",
+                  "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+                },
+                {
+                  "name": "Berliner Zeitung: Explosion in Kiew – Vier Tote, ukrainisches Militär dementiert Tod von Kommandeur",
+                  "url": "https://www.berliner-zeitung.de/article/ukraine-kiew-auto-explosion-tote-ermittlungen-10691155"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-passdaten-harry-meghan-blair-johnson-macron-sicherheitsforscher-einreisesysteme",
+              "slug": "passdaten-harry-meghan-blair-johnson-macron-sicherheitsforscher-einreisesysteme",
+              "title": "Passdaten von Prinz Harry, Meghan, Blair, Johnson und Macron offenbar online veröffentlicht – Grossbritannien ermittelt",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🛂",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
+              "kurz": "Ein US-Sicherheitsforscher sagt, er habe über Lücken in den Einreisesystemen von sechs Ländern auf Daten von Millionen Menschen zugreifen können.",
+              "summary": "Der US-Sicherheitsforscher Eaton Zveare hat Bilder veröffentlicht, die offenbar geschwärzte Pässe prominenter Personen zeigen, darunter Prinz Harry und Meghan sowie die früheren britischen Premierminister Tony Blair und Boris Johnson. Er sagt, er habe Schwachstellen in den Einreisesystemen von Nigeria, Äthiopien, Ghana, Sambia, Fidschi und Sri Lanka ausgenutzt und so auf Daten von Millionen Menschen zugreifen können. Die britische Regierung prüft nach eigenen Angaben «dringend» eine mögliche Verletzung von Daten britischer Staatsangehöriger.",
+              "gegenstimme": "Zveare betont, die Lücken seien inzwischen geschlossen und es sei kein massenhafter Datenabfluss bekannt; er habe die betroffenen Regierungen vor der Veröffentlichung informiert. Nigerias Einwanderungsbehörde bestätigt einen Vorfall aus dem Jahr 2025 während Systemupgrades und sagt, sie habe die Sicherheit verstärkt. Sri Lankas Einwanderungsbehörde erklärt, ihre Passdatenbank sei weiterhin sicher. Die BBC hat die veröffentlichten Dokumente nicht unabhängig überprüft.",
+              "sources": [
+                {
+                  "name": "BBC: Harry, Meghan and ex-PMs’ passports appear to have been exposed in breach",
+                  "url": "https://www.bbc.com/news/articles/c3n0lvylpgevo"
+                },
+                {
+                  "name": "CNN: Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+                  "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
+                },
+                {
+                  "name": "The Guardian: UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+                  "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-meta-sperrt-externe-ki-assistenten-auf-whatsapp-instinct-europa-ausnahme",
+              "slug": "meta-sperrt-externe-ki-assistenten-auf-whatsapp-instinct-europa-ausnahme",
+              "title": "Meta sperrt konkurrierende KI-Assistenten auf WhatsApp – in Europa bleiben sie vorerst erlaubt",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "💬",
+              "edition": "midday",
+              "image": "https://cdn.unitycms.io/images/EYFVpLZxKp29p6eiJ25Epu.jpg?op=ocroped&val=1200,600,1000,750,125,0&sum=31NuD4iRWFA",
+              "kurz": "Ab 14. Dezember schränkt Meta allgemeine KI-Assistenten wie Instinct auf WhatsApp ein. In Europa, Brasilien und der Türkei bleiben sie verfügbar.",
+              "summary": "Meta will ab dem 14. Dezember einschränken, wie persönliche KI-Assistenten WhatsApp nutzen können. Das kündigte der Gründer des Konkurrenzdienstes Instinct an; ein Meta-Sprecher bestätigte, allgemeine KI-Assistenten dürften die WhatsApp Business API nicht nutzen. In Europa, Brasilien und der Türkei bleibt Instinct auf WhatsApp verfügbar.",
+              "gegenstimme": "Instinct-Gründer Noah Shinn verweist darauf, dass Nutzer den Dienst über andere Kanäle weiterverwenden können. Meta begründet das Verbot mit seinen Regeln für die Business-Schnittstelle; im Streit mit der britischen Wettbewerbsbehörde hatte das Unternehmen erklärt, diese Behörde gehe fälschlich davon aus, die Schnittstelle sei ein zentraler Vertriebskanal für solche Chatbots.",
+              "sources": [
+                {
+                  "name": "Engadget: Meta Is Banning A Muse Rival From WhatsApp In The US And Most Other Countries, Founder Says",
+                  "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+                },
+                {
+                  "name": "Der Bund: WhatsApp – Meta verbannt beliebte Alternativen zu KI-Assistenten",
+                  "url": "https://www.derbund.ch/whatsapp-meta-verbannt-beliebte-alternativen-zu-ki-assistenten-589776408224"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-11-cdu-bundesvorstand-beschliesst-parteiausschluss-mike-mohring-parteigericht",
+              "slug": "cdu-bundesvorstand-beschliesst-parteiausschluss-mike-mohring-parteigericht",
+              "title": "Deutschland: CDU-Bundesvorstand beschliesst einstimmig den Parteiausschluss von Mike Mohring – nun entscheidet ein Parteigericht",
+              "date": "2026-12-11",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/757e1f73-fcba-4cdf-acb2-dd7573923062/AAABolZSeUo/AAABnSSvrFg/16x9-big/mike-mohring-208.jpg?width=1280",
+              "kurz": "Der frühere Thüringer CDU-Chef ist Staatssekretär in der AfD-geführten Regierung in Sachsen-Anhalt und lehnt einen freiwilligen Austritt ab.",
+              "summary": "Der CDU-Bundesvorstand hat sich am Freitag einstimmig für den Parteiausschluss des früheren Thüringer CDU-Landesvorsitzenden Mike Mohring ausgesprochen. Mohring ist seit dieser Woche Staatssekretär in der AfD-geführten Landesregierung von Sachsen-Anhalt. Mit dem Beschluss rief der Vorstand das zuständige Parteigericht in Thüringen an; Mohring hatte eine Aufforderung zum Parteiaustritt abgelehnt.",
+              "gegenstimme": "Mohring bestreitet, für einen politischen Gegner der CDU zu arbeiten: «Ich bin im Dienst beim Land Sachsen-Anhalt, beim Staat», sagte er. Er glaube nicht, dass sein Dienst als Staatssekretär einen Parteiausschluss rechtlich begründen könne, und wolle die CDU nicht freiwillig verlassen, weil er sich ihr weiter verbunden fühle. Entscheidet das Parteigericht für den Ausschluss, kann er Berufung einlegen.",
+              "sources": [
+                {
+                  "name": "Tagesschau: CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html"
+                },
+                {
+                  "name": "Spiegel: Mike Mohring – CDU-Vorstand stimmt für Parteiausschluss",
+                  "url": "https://www.spiegel.de/politik/mike-mohring-cdu-vorstand-stimmt-fuer-parteiausschluss-a-992d9dab-2eb8-4c19-a9f0-2b98fdfe9790"
+                },
+                {
+                  "name": "NZZ/dpa: CDU-Bundesvorstand will Mike Mohring aus der Partei ausschliessen",
+                  "url": "https://www.nzz.ch/international/cdu-bundesvorstand-will-mike-mohring-aus-der-partei-ausschliessen-ld.10089689"
                 }
               ]
             }
