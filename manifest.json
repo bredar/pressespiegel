@@ -1,6 +1,356 @@
 {
-  "updated": "2026-12-11T17:00:00+01:00",
+  "updated": "2026-12-12T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-12-nationalrat-eu-vertraege-svp-245-zwischenfragen-nachtschichten",
+              "slug": "nationalrat-eu-vertraege-svp-245-zwischenfragen-nachtschichten",
+              "title": "EU-Verträge: SVP stellt im Nationalrat 245 von 262 Zwischenfragen – Ratsbüro plant zwei Nachtschichten ein",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "kurz": "Die Debatte über das EU-Vertragspaket hinkt dem Zeitplan weit hinterher. Das Ratsbüro streicht die Fragestunde und setzt in der letzten Sessionswoche zwei Nachtsitzungen an.",
+              "summary": "Seit Beginn der Beratungen über das EU-Vertragspaket wurden im Nationalrat 262 Zwischenfragen gestellt, 245 davon von der SVP, wie eine Auswertung von SRF zeigt. Nach drei Debattentagen hat der Rat erst über das Eintreten, die staatlichen Beihilfen und den Lohnschutz entschieden. Das Büro des Nationalrats hat deshalb für die dritte Sessionswoche zwei Nachtschichten eingeplant und andere Geschäfte verschoben.",
+              "gegenstimme": "Die SVP weist den Vorwurf der Verzögerung zurück: Magdalena Martullo-Blocher sagt, sie habe beim Eintreten nur vier Minuten Redezeit für das ganze Paket gehabt, Zwischenfragen seien deshalb nötig. Die Partei hatte schon vor der Session kritisiert, die anderen Fraktionen wollten die Verträge nur oberflächlich behandeln. SP-Co-Präsident Cédric Wermuth spricht dagegen von «politischem Klamauk», Mitte-Fraktionschefin Yvonne Bürgin von einer «Farce».",
+              "sources": [
+                {
+                  "name": "SRF: Zwischenfragen lähmen EU-Debatte, nun gibt es zwei Nachtschichten",
+                  "url": "https://www.srf.ch/news/schweiz/eu-debatte-zwischenfragen-laehmen-eu-debatte-nun-gibt-es-zwei-nachtschichten"
+                },
+                {
+                  "name": "NZZ: Der Nationalrat plant um und fokussiert sich bis Ende Session auf die EU-Verträge, das Budget und die Armee",
+                  "url": "https://www.nzz.ch/schweiz/debatte-zur-lex-ubs-verschoben-der-nationalrat-plant-um-und-fokussiert-sich-bis-ende-session-auf-die-eu-vertraege-das-budget-und-die-armee-ld.10090074"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-energiebranche-gruendet-energy-cyber-security-center-bacs-aarau",
+              "slug": "energiebranche-gruendet-energy-cyber-security-center-bacs-aarau",
+              "title": "Gegen Cyberangriffe: Rund 30 Schweizer Energieversorger gründen mit dem Bund ein eigenes Sicherheitszentrum",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "⚡",
+              "edition": "morning",
+              "kurz": "Das «Energy Cyber Security Center» soll Bedrohungen früher erkennen und vor allem kleinen Versorgern helfen. Gegründet wurde es am Freitag in Aarau.",
+              "summary": "Rund 30 Energieversorgungsunternehmen haben am Freitag in Aarau den Verein «Energy Cyber Security Center» (E-CSC) gegründet. Er ist als öffentlich-private Partnerschaft mit dem Bundesamt für Cybersicherheit (BACS) aufgebaut und soll den vertraulichen Austausch über Bedrohungen und die Zusammenarbeit bei Cybervorfällen ermöglichen. Präsident ist Philipp Ditzel von den St. Galler Stadtwerken.",
+              "gegenstimme": "Ein Verein für Informationsaustausch ersetzt keine Investitionen in die eigene Sicherheit: Die Mitgliedschaft ist freiwillig, verbindliche Mindeststandards oder Meldepflichten über die bestehenden Vorgaben hinaus schafft das Zentrum nicht. Wie viele der zahlreichen Schweizer Energie- und Wasserversorger beitreten, ist offen. Zudem trifft die Gründung auf eine Häufung erfolgreicher Angriffe, was die Frage aufwirft, ob die Branche nicht zu spät reagiert.",
+              "sources": [
+                {
+                  "name": "BACS: Schweizer Energieunternehmen gründen ein Energy Cyber Security Center",
+                  "url": "https://www.bacs.admin.ch/de/newnsb/E66TOLtw-BMI"
+                },
+                {
+                  "name": "SRF: Schweizer Energiebranche gründet Cybersicherheitszentrum",
+                  "url": "https://www.srf.ch/news/schweiz/gegen-cyberangriffe-schweizer-energiebranche-gruendet-cybersicherheitszentrum"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-zuerich-unbewilligte-wohndemo-traenengas-stauffacher-linksextreme",
+              "slug": "zuerich-unbewilligte-wohndemo-traenengas-stauffacher-linksextreme",
+              "title": "Zürich: Polizei setzt an unbewilligter Wohn-Demo Tränengas und Wasserwerfer ein – Sprayereien und Sachschäden",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/a6a847102e2c44be2bf1566b6429946c7fb27182-92530361.jpg?ver=abe9ae50&fit=1200,900",
+              "kurz": "Rund 300 Personen, mutmasslich Linksextreme und Schwarzer Block, zogen am Freitagabend durch die Kreise 3 und 4. Der öffentliche Verkehr war stark behindert.",
+              "summary": "An einer unbewilligten Demonstration gegen Wohnungsnot sind am Freitagabend in Zürich mehrere Hundert Menschen vom Idaplatz Richtung Stauffacher und Helvetiaplatz gezogen. Entlang der Route kam es zu Sprayereien und Sachbeschädigungen; am Stauffacher setzte die Stadtpolizei Tränengas und einen Wasserwerfer ein. Ein Keystone-SDA-Reporter schätzte die Teilnehmerzahl auf rund 300, mutmasslich Linksextreme und Mitglieder des Schwarzen Blocks.",
+              "gegenstimme": "Die Organisatoren sehen die Demo als Protest gegen Leerkündigungen, Aufwertung und Immobilienspekulation; sie richteten sich gegen eine «kapitalistische Profitlogik» und forderten «Die Häuser denen, die drin leben!». Leerkündigungen und steigende Mieten sind in Zürich ein breit diskutiertes politisches Thema. Kritiker halten dem entgegen, dass Sachbeschädigung und Verkehrsblockaden kein legitimes Mittel seien und eine unbewilligte Kundgebung bewusst in Kauf genommen worden sei.",
+              "sources": [
+                {
+                  "name": "Swissinfo (Keystone-SDA): Hunderte an unbewilligter Demonstration gegen Wohnungsnot in Zürich",
+                  "url": "https://www.swissinfo.ch/ger/hunderte-an-unbewilligter-demonstration-gegen-wohnungsnot-in-z%C3%BCrich/92530374"
+                },
+                {
+                  "name": "Tages-Anzeiger: Unbewilligte Wohndemo – Polizei setzt am Stauffacher Wasserwerfer und Tränengas ein",
+                  "url": "https://www.tagesanzeiger.ch/demo-in-zuerich-sihlbruecke-gesperrt-vbz-mit-ausfaellen-292633628669"
+                },
+                {
+                  "name": "Nau.ch (Keystone-SDA): Polizei setzt in Zürich Tränengas gegen unbewilligte Wohn-Demo ein",
+                  "url": "https://feed.nau.ch/thema/schweiz-zuerich-hunderte-an-unbewilligter-demonstration-gegen-wohnungsnot-in"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-emmental-landiswil-signau-oberdiessbach-wasserknappheit-trotz-regen",
+              "slug": "emmental-landiswil-signau-oberdiessbach-wasserknappheit-trotz-regen",
+              "title": "Emmental: Landiswil, Signau und Oberdiessbach rufen trotz Novemberregen weiter zum Wassersparen auf",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "💧",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/40e246707881516b615ffdd92ed8bf1bb5aa8898-92526331.jpg?ver=d5304b14&fit=1200,900",
+              "kurz": "Die Wasserversorgung Arni-Landiswil-Lauperswil nennt die Lage «kritisch». Haushalte und Betriebe sollen den Verbrauch auf das Notwendigste beschränken.",
+              "summary": "Die Gemeinde Landiswil hat die Bevölkerung am Freitag erneut aufgerufen, äusserst sparsam mit Trinkwasser umzugehen; die Niederschläge im November hätten die Knappheit bei der Wasserversorgung Arni-Landiswil-Lauperswil nicht genügend entschärft. Auch Signau und Oberdiessbach rufen zum Wassersparen auf. Laut dem Gemeindeverband bleibt die Lage kritisch, die Reserven seien ungenügend.",
+              "gegenstimme": "Die Gemeinden nennen keine Zahlen zu Reserven, Verbrauch oder einem möglichen Zeitpunkt für Einschränkungen; die genauen Ursachen in Landiswil waren laut 20 Minuten zunächst unklar. Offen bleibt auch, ob kleinere Versorgungen ausreichend vernetzt sind, um in solchen Phasen Wasser aus Nachbarnetzen zu beziehen – eine Frage, die sich nach dem trockenen Sommer in mehreren Kantonen stellt.",
+              "sources": [
+                {
+                  "name": "Swissinfo (Keystone-SDA): Landiswil leidet weiter unter Wasserknappheit",
+                  "url": "https://www.swissinfo.ch/ger/landiswil-leidet-weiter-unter-wasserknappheit/92526344"
+                },
+                {
+                  "name": "20 Minuten: «Lage kritisch» – Trotz Regen müssen Berner Trinkwasser sparen",
+                  "url": "https://www.20min.ch/story/wasserreserven-knapp-lage-kritisch-trotz-regen-muessen-berner-trinkwasser-sparen-103683411"
+                },
+                {
+                  "name": "Neo1: Mehrere Gemeinden leiden weiter unter Wasserknappheit",
+                  "url": "https://www.neo1.ch/artikel/mehrere-gemeinden-leiden-weiter-unter-wasserknappheit"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-fahrplanwechsel-bern-linie-10-doppelgelenktrolleybusse-neue-linie-15",
+              "slug": "fahrplanwechsel-bern-linie-10-doppelgelenktrolleybusse-neue-linie-15",
+              "title": "Fahrplanwechsel am Sonntag: Bernmobil teilt die Linie 10 – neue Linie 15 nach Ostermundigen und Doppelgelenk-Trolleybusse nach Köniz",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚎",
+              "edition": "morning",
+              "kurz": "Ab 13. Dezember fahren zwischen Bern, Köniz und Schliern 13 neue Doppelgelenk-Trolleybusse. Auch BLS, RBS, Postauto und Moonliner passen ihr Angebot an.",
+              "summary": "Mit dem Fahrplanwechsel vom Sonntag, 13. Dezember, trennt Bernmobil die Buslinie 10 am Bahnhof Bern: Nach Köniz und Schliern fährt weiterhin die Linie 10, neu mit Doppelgelenk-Trolleybussen, nach Ostermundigen Rüti die neue Linie 15 mit den bisherigen Gelenkbussen. Wegen der grösseren Fahrzeuge wird der Takt zwischen Bern und Köniz Schloss in den Hauptverkehrszeiten auf 3,75 Minuten ausgedehnt. Die Abfahrtskanten am Bahnhof werden getauscht.",
+              "gegenstimme": "Die grösseren Busse bedeuten in den Stosszeiten weniger Kurse, was längere Wartezeiten zur Folge hat; ob die Kapazität in der Praxis reicht, muss sich zeigen. Für Ostermundigen bleibt die Linie 15 ausdrücklich eine Übergangslösung bis zum Bau des Trams Bern–Ostermundigen. Zudem streicht die Nachtlinie M18 mehrere Haltestellen, und die Linie 10 fährt in den Frühlingsferien neu nach Ferienfahrplan.",
+              "sources": [
+                {
+                  "name": "Bernmobil: 13.12.26 – Änderungen zum Fahrplanwechsel",
+                  "url": "https://www.bernmobil.ch/de/131226-aenderungen-zum-fahrplanwechsel"
+                },
+                {
+                  "name": "Plattform J: Mehr Züge und Elektrobusse – Das sind die Änderungen mit dem Fahrplanwechsel im Kanton Bern",
+                  "url": "https://www.plattformj.ch/artikel/249195/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-milwaukee-anschlag-islamisches-zentrum-schuetze-hakenkreuz-weste",
+              "slug": "milwaukee-anschlag-islamisches-zentrum-schuetze-hakenkreuz-weste",
+              "title": "USA: 19-Jähriger mit Hakenkreuz auf der Schutzweste greift Moschee in Milwaukee an – ein Toter, Täter von bewaffnetem Mann gestoppt",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕌",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+              "kurz": "Die Polizei spricht von einem «gezielten Angriff auf die muslimische Gemeinschaft». Der Täter streamte die Tat live und starb nach Schüssen eines bewaffneten Mannes.",
+              "summary": "Ein 19-jähriger Mann hat am Freitag um etwa 13.15 Uhr Ortszeit vor dem Islamic Dawah Center in Milwaukee (Wisconsin) das Feuer eröffnet, einen Menschen getötet und einen weiteren verletzt. Ein bewaffneter Mann schoss den Angreifer nieder, er starb im Spital. Polizeichef Jeffrey Norman nannte die Tat einen «gezielten Angriff auf die muslimische Gemeinschaft»; am Tatort wurden mehrere Gewehre und eine Schutzweste mit Hakenkreuz sichergestellt.",
+              "gegenstimme": "Die muslimische Organisation CAIR nennt den Anschlag «tragisch vorhersehbar» und fordert mehr Schutz für islamische Einrichtungen. Fox News und Polizeichef Norman betonen, dass ein bewaffneter Zeuge ein grösseres Blutbad verhindert habe – ein Punkt, der in der US-Waffendebatte von beiden Seiten unterschiedlich gedeutet wird. Offen ist, ob der Täter den Behörden vorher aufgefallen war und ob Plattformen wie Telegram und Kick den Livestream hätten verhindern können.",
+              "sources": [
+                {
+                  "name": "BBC: One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+                  "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+                },
+                {
+                  "name": "Al Jazeera: Milwaukee mosque shooting – What to know about gunman",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
+                },
+                {
+                  "name": "WELT: Terroranschlag auf islamisches Zentrum in Milwaukee – Schütze trug Hakenkreuz-Weste",
+                  "url": "https://www.welt.de/vermischtes/article6b1c7b21c7eb3296e00eb3df/usa-terroranschlag-auf-islamisches-zentrum-in-milwaukee-schuetze-trug-hakenkreuz-weste.html"
+                },
+                {
+                  "name": "Fox News: Shooting at Milwaukee Islamic center leaves 2 dead in 'targeted attack'",
+                  "url": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-ukraine-russland-waffenruhen-feiertage-gefangenenaustausch-3404",
+              "slug": "ukraine-russland-waffenruhen-feiertage-gefangenenaustausch-3404",
+              "title": "Ukraine-Krieg: Putin und Selenski unterstützen von Trump vermittelte Waffenruhen über Neujahr und orthodoxe Weihnachten",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕊️",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+              "kurz": "Geplant sind Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar. Zudem sollen 3404 Gefangene ausgetauscht werden.",
+              "summary": "Nach getrennten Telefonaten mit US-Präsident Donald Trump haben Russland und die Ukraine am Freitag ihre Unterstützung für Waffenruhen über die Feiertage signalisiert. Laut Trump stimmte Wladimir Putin Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zu; über den 24. bis 26. Dezember wird noch verhandelt. Zudem sollen 3404 Gefangene ausgetauscht werden, je 1702 pro Seite.",
+              "gegenstimme": "Frühere Feiertagsfeuerpausen hielten nie lange, beide Seiten warfen sich jeweils Verstösse vor. Der Kreml stellt die Waffenruhe als Putins eigenen Vorschlag dar, während die russischen Angriffe am selben Tag mindestens 20 Menschen in einem Bus in Saporischschja töteten. Selenski bestätigte keine fixe Vereinbarung, sondern nur Unterstützung; Details sollen erst die Unterhändler klären.",
+              "sources": [
+                {
+                  "name": "BBC: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+                  "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+                },
+                {
+                  "name": "Al Jazeera: Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+                },
+                {
+                  "name": "Spiegel: Selenskyj lädt Trump nach Waffenruhe-Verkündung in die Ukraine ein",
+                  "url": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-usa-senat-uebergangsbudget-82-14-shutdown-abgewendet-19-maerz",
+              "slug": "usa-senat-uebergangsbudget-82-14-shutdown-abgewendet-19-maerz",
+              "title": "USA: Senat verabschiedet Übergangsbudget mit 82 zu 14 Stimmen – Shutdown vor Weihnachten abgewendet",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+              "kurz": "Die Vorlage finanziert die meisten Bundesbehörden bis 19. März. Trump muss sie noch unterzeichnen, hat dies aber angekündigt.",
+              "summary": "Der US-Senat hat am Freitagabend Ortszeit wenige Stunden vor Fristablauf mit 82 zu 14 Stimmen das bereits vom Repräsentantenhaus verabschiedete Übergangsbudget angenommen. Es finanziert die meisten Bundesbehörden bis 19. März; Veteranenprogramme, militärische Bauvorhaben und das Parlament sind bis Ende des Haushaltsjahres am 30. September gedeckt. Präsident Donald Trump hat angekündigt, das Gesetz zu unterzeichnen.",
+              "gegenstimme": "Die Demokraten scheiterten mit dem Versuch, Pentagon-Gelder für Angriffe auf Iran zu sperren; Senator Adam Schiff zeigte sich «zutiefst enttäuscht», dass erneut nur der Weiterbetrieb gesichert werde. Senats-Republikaner kritisieren laut Fox News das Repräsentantenhaus, weil dessen schmale Vorlage ihr grösseres Paket mit Farm Bill, Flugsicherung und Überwachungsgesetz Fisa verhindert und den Demokraten Verhandlungsmacht verschafft habe. Mehrheitsführer John Thune sagte: «Ich bin enttäuscht, dass wir heute nicht mehr tun.»",
+              "sources": [
+                {
+                  "name": "BBC: Senate passes funding bill to avert US government shutdown",
+                  "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+                },
+                {
+                  "name": "WELT: Kurz vor Ende der Frist – US-Parlament wendet Shutdown ab",
+                  "url": "https://www.welt.de/politik/ausland/article6b1cb8948324fcf23b7412b1/haushalt-beschlossen-kurz-vor-ende-der-frist-us-parlament-wendet-shutdown-ab.html"
+                },
+                {
+                  "name": "Fox News: Senate blasts through infighting with an assist from Trump to halt shutdown",
+                  "url": "https://www.foxnews.com/politics/senate-blasts-through-infighting-assist-from-trump-halt-shutdown"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-klingbeil-kandidiert-nicht-mehr-fuer-spd-vorsitz-parteitag-bremen",
+              "slug": "klingbeil-kandidiert-nicht-mehr-fuer-spd-vorsitz-parteitag-bremen",
+              "title": "Deutschland: Lars Klingbeil kandidiert im Januar nicht mehr für den SPD-Vorsitz – Vizekanzler und Finanzminister will er bleiben",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🔴",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/c6e13094-5432-406b-9649-3788c92e75a5/AAABomXjQ3k/AAABnSSvrFg/16x9-big/klingbeil-494.jpg?width=1280",
+              "kurz": "Nach dem Rückzug von Bärbel Bas gibt auch der zweite SPD-Chef auf. Manuela Schwesig gilt als Favoritin für die neue Doppelspitze.",
+              "summary": "SPD-Chef Lars Klingbeil hat am Freitag in einem Instagram-Video angekündigt, auf dem Parteitag Mitte Januar in Bremen nicht erneut für den Parteivorsitz zu kandidieren. Vizekanzler und Bundesfinanzminister will er bleiben. Nach dem Rücktritt von Co-Chefin Bärbel Bas wird damit die gesamte Parteispitze neu besetzt.",
+              "gegenstimme": "Klingbeil steht seit Längerem wegen seiner Doppelrolle als Finanzminister und Parteichef in der Kritik; bei seiner Wiederwahl im Juni 2025 erhielt er ohne Gegenkandidaten nur 64,9 Prozent, so wenig wie noch nie ein SPD-Chef ohne Gegenkandidaten. Dass der Neuanfang umkämpft ist, zeigen die Jusos: Sie sprachen Kandidat Hubertus Heil öffentlich die Glaubwürdigkeit als Erneuerer ab.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Klingbeil kandidiert nicht wieder als SPD-Chef",
+                  "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+                },
+                {
+                  "name": "Spiegel: Lars Klingbeil kandidiert nicht erneut für SPD-Vorsitz",
+                  "url": "https://www.spiegel.de/politik/deutschland/spd-lars-klingbeil-tritt-nicht-erneut-als-parteichef-an-a-9ebcf7cb-232f-47fb-9a71-07e5f0ae7f20"
+                },
+                {
+                  "name": "ZDFheute: Klingbeil kandidiert nicht wieder als SPD-Chef",
+                  "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-sachsen-anhalt-afd-regierung-erste-pressekonferenz-verfassungsschutzakten",
+              "slug": "sachsen-anhalt-afd-regierung-erste-pressekonferenz-verfassungsschutzakten",
+              "title": "Sachsen-Anhalt: AfD-Innenminister fordert alle Verfassungsschutzakten über die eigene Partei an – Siegmund nennt erste Bilanz",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "An der ersten Pressekonferenz der AfD-Landesregierung kündigte Ulrich Siegmund eine Arbeitspflicht für Asylbewerber und einen Corona-Ausschuss an. Das Landesmotto wird zu «Deutsch denken».",
+              "summary": "Drei Tage nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten hat sich die AfD-geführte Landesregierung von Sachsen-Anhalt am Freitagabend erstmals der Presse gestellt. Innenminister Matthias Büttner hat beim Verfassungsschutz sämtliche Akten zum Beobachtungsverfahren gegen die AfD angefordert und erwartet sie bis nächsten Donnerstag. Siegmund sagte, die Regierung habe bereits 20 Prozent ihres 100-Tage-Programms umgesetzt.",
+              "gegenstimme": "Kritiker sehen einen Interessenkonflikt, wenn ein AfD-Minister die Akten über die Beobachtung seiner eigenen Partei sichtet; der Verfassungsschutz stuft den Landesverband seit November 2023 als gesichert rechtsextremistisch ein, unter anderem wegen zahlreicher als rassistisch gewerteter Aussagen. Für Samstag sind in rund 40 Städten Proteste gegen die Regierung angekündigt. Die AfD argumentiert dagegen, sie wolle belastende und entlastende Unterlagen prüfen und als gewählte Regierung ihr Programm umsetzen.",
+              "sources": [
+                {
+                  "name": "MDR: AfD-Regierung macht Ausnahmen bei Ausgaben und fordert Verfassungsschutzakten",
+                  "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"
+                },
+                {
+                  "name": "WELT: AfD in Sachsen-Anhalt – Innenminister fordert Verfassungsschutz-Unterlagen an (Liveticker)",
+                  "url": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-innenminister-fordert-verfassungsschutz-unterlagen-an-liveticker.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-trump-stoppt-atomabkommen-saudi-arabien-abraham-abkommen-bedingung",
+              "slug": "trump-stoppt-atomabkommen-saudi-arabien-abraham-abkommen-bedingung",
+              "title": "Trump stoppt Atomabkommen mit Saudi-Arabien kurz vor Inkrafttreten – Bedingung ist eine Annäherung an Israel",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "international",
+              "icon": "☢️",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b1cab048324fcf23b741242/9aaba2449dd48e635a1573801a0ad728/ci16x9-w1200/apdpa-32b6e4002d9ba100-jpg",
+              "kurz": "Riad soll den Abraham-Abkommen beitreten, bevor es Zugang zu ziviler US-Atomtechnologie erhält. Der Deal hätte ab Montag gelten sollen.",
+              "summary": "US-Präsident Donald Trump macht das Inkrafttreten des zivilen Atomabkommens mit Saudi-Arabien vom Beitritt Riads zu den Abraham-Abkommen abhängig, wie ein US-Regierungsvertreter dem «Wall Street Journal» bestätigte. Der letzte nötige Schritt, der Austausch diplomatischer Noten, wird ausgesetzt. Laut US-Medien hätte das Abkommen ab Montag gelten sollen.",
+              "gegenstimme": "Die Bedingung steht laut Jerusalem Post nicht im öffentlich zugänglichen Vertragstext. Kritiker des Abkommens befürchten seit Juli, es könne Riad langfristig den Weg zur Urananreicherung öffnen und einen atomaren Wettlauf im Nahen Osten auslösen. Ob Riad die Forderung erfüllen kann oder will, ist offen; schon im Juli galt sie als unrealistisch.",
+              "sources": [
+                {
+                  "name": "WELT: Trump stoppt Atom-Deal mit Saudi-Arabien – und macht Annäherung an Israel zur Bedingung",
+                  "url": "https://www.welt.de/politik/ausland/article6b1cab048324fcf23b741242/abraham-abkommen-trump-stoppt-atom-deal-mit-saudi-arabien-und-macht-annaeherung-an-israel-zur-bedingung.html"
+                },
+                {
+                  "name": "Jerusalem Post: Donald Trump conditions Saudi nuclear deal with Israel normalization",
+                  "url": "https://www.jpost.com/international/article-917898"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-ryanair-jet2-datenleck-apexx-575000-kunden-wizz-air",
+              "slug": "ryanair-jet2-datenleck-apexx-575000-kunden-wizz-air",
+              "title": "Datenleck bei Zahlungsdienstleister Apexx: Daten von über 575'000 Kunden von Ryanair und Jet2 gestohlen – auch Wizz Air meldet Zugriffe",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "✈️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/a6da9b71-8c17-4817-9d36-9f5a9fca72fb_w1200_r1.778_fpx60.13_fpy49.98.jpg",
+              "kurz": "Erbeutet wurden Namen, Kontaktdaten und Buchungsnummern. Bei Jet2 wurde laut Financial Times bei 23 Kunden auch auf Zahlungsdaten zugegriffen.",
+              "summary": "Bei einem Angriff auf den Londoner Zahlungsdienstleister Apexx haben Unbekannte persönliche Daten von rund 500'000 Ryanair-Kunden erbeutet, darunter Namen, Kontaktdaten und Buchungsnummern, wie Ryanair am Freitag bestätigte. Laut Financial Times sind zudem rund 75'000 Kunden von Jet2 betroffen. Unabhängig davon meldete Wizz Air unbefugte Zugriffe auf E-Mail-Adressen von Kundenkonten.",
+              "gegenstimme": "Ryanair betont, betroffen seien die Systeme von Apexx, nicht die eigene IT, und Zahlungsdaten seien nicht abgeflossen – bei Jet2 trifft Letzteres laut Financial Times für 23 Kunden nicht zu. Kritiker verweisen darauf, dass Fluggesellschaften wiederholt über Drittanbieter angegriffen wurden und die Verantwortung für die Lieferkette nicht abschieben können. Apexx selbst hat sich bisher nicht geäussert.",
+              "sources": [
+                {
+                  "name": "Spiegel: Hacker erbeuten Daten von fast 600.000 Billigflieger-Kunden",
+                  "url": "https://www.spiegel.de/wirtschaft/ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-fast-600-000-billigflieger-kunden-a-f6e0015f-d9e2-4199-8c88-af9ca4ca86e3"
+                },
+                {
+                  "name": "Al Jazeera: Ryanair confirms data breach affecting 500,000 customers",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+                },
+                {
+                  "name": "WELT: Ryanair, Wizz Air, Jet2 – Hacker erbeuten Daten von 575.000 Billigflieger-Kunden",
+                  "url": "https://www.welt.de/vermischtes/article6b1caf56c7eb3296e00eb4e5/cyberattacke-ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-575-000-billigflieger-kunden.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-maryland-notstand-ki-cyberangriffe-arbeitslosenversicherung",
+              "slug": "maryland-notstand-ki-cyberangriffe-arbeitslosenversicherung",
+              "title": "USA: Maryland ruft wegen KI-gestützter Cyberangriffe auf die Arbeitslosenversicherung den Notstand aus",
+              "date": "2026-12-12",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛡️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/e043b589-b166-405a-a3f3-909bf017c3a3_w1200_r1.778_fpx36_fpy40.jpg",
+              "kurz": "Es ist der erste US-Bundesstaat, der wegen Cyberangriffen den Notstand verhängt. Betroffen sind Systeme mehrerer Bundesstaaten.",
+              "summary": "Marylands Gouverneur Wes Moore hat wegen eines nach seinen Worten koordinierten und von künstlicher Intelligenz gestützten Cyberangriffs den Notstand ausgerufen. Der Bundesstaat nahm die Website seiner Arbeitslosenversicherung vorübergehend vom Netz; betroffen sind die Systeme mehrerer Bundesstaaten. Maryland ist der erste US-Bundesstaat, der wegen Cyberangriffen den Notstand verhängt.",
+              "gegenstimme": "Dass die Angriffe KI-gestützt waren, ist bisher eine Aussage des Gouverneurs; technische Belege wurden nicht veröffentlicht. US-Arbeitsminister Keith Sonderling mahnte die Bundesstaaten indirekt, die vom Bund bereitgestellten Sicherheitsressourcen «in vollem Umfang» zu nutzen – ein Hinweis darauf, dass Washington auch Versäumnisse auf Ebene der Bundesstaaten sieht. Wer hinter den Angriffen steckt, ist offen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Bundesstaat Maryland verhängt Notstand nach Cyberangriffen",
+                  "url": "https://www.spiegel.de/ausland/usa-bundesstaat-maryland-verhaengt-notstand-nach-cyberangriffen-a-cac917a4-09c6-4d8a-899d-a855fd05c048"
+                },
+                {
+                  "name": "Watson (SDA/DPA): KI-Angriffe auf US-Versicherungsportal – Maryland ruft Notstand aus",
+                  "url": "https://www.watson.ch/wirtschaft/digital/212262969-ki-angriffe-auf-us-versicherungsportal-maryland-ruft-notstand-aus"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-11",
       "editions": {
