@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:13:30+01:00",
+  "updated": "2026-12-12T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-12",
@@ -640,6 +640,305 @@
                 {
                   "name": "20 minutes (AFP): Israël doit agir contre les colons sous peine de crise économique",
                   "url": "https://www.20min.ch/fr/story/proche-orient-israel-doit-agir-contre-les-colons-sous-peine-de-crise-economique-103683860"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-12-belgien-regierung-de-wever-ruecktritt-haushaltsstreit-sparpaket",
+              "slug": "belgien-regierung-de-wever-ruecktritt-haushaltsstreit-sparpaket",
+              "title": "Belgien: Regierung von Bart De Wever tritt nach gescheitertem Haushalt zurück",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🇧🇪",
+              "edition": "evening",
+              "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/12/GettyImages-2308299313-scaled.jpg",
+              "kurz": "Die Fünf-Parteien-Koalition konnte sich nicht auf ein Sparpaket von rund zehn Milliarden Euro einigen. Die Regierung bleibt geschäftsführend im Amt.",
+              "summary": "König Philippe hat am Samstag das Rücktrittsangebot von Premierminister Bart De Wever (N-VA) angenommen und die Regierung beauftragt, die laufenden Geschäfte weiterzuführen. Zuvor waren die Verhandlungen der fünf Koalitionsparteien über den Haushalt 2027 bis in die Nacht ohne Einigung geblieben. Umstritten war vor allem ein Sparpaket, mit dem bis 2029 rund zehn Milliarden Euro eingespart werden sollten.",
+              "gegenstimme": "Die flämischen Sozialdemokraten (Vooruit) lehnten Kürzungen bei Gesundheit und Sozialleistungen ab und verlangten stattdessen höhere Steuern für Vermögende; N-VA und Liberale wollten vor allem bei den Ausgaben sparen. SRF-Korrespondent Andreas Reich sieht darin ein europäisches Dilemma: Das Geld fehlt, gleichzeitig sollen die Verteidigungsausgaben steigen. Der Rücktritt löst dieses Problem nicht, auch jede neue Regierung stünde vor denselben Zahlen.",
+              "sources": [
+                {
+                  "name": "SRF: Belgiens Regierung tritt nach Haushaltsstreit zurück",
+                  "url": "https://www.srf.ch/news/international/regierungskrise-belgiens-regierung-tritt-nach-haushaltsstreit-zurueck"
+                },
+                {
+                  "name": "Politico: Belgian PM De Wever resigns as budget stalemate fractures coalition",
+                  "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/"
+                },
+                {
+                  "name": "WELT: Belgiens Premier und die Regierung treten zurück",
+                  "url": "https://www.welt.de/politik/ausland/article6b1d295d8324fcf23b741846/streit-mit-koalitionspartnern-haushalt-gescheitert-belgiens-premier-und-die-regierung-treten-zurueck.html"
+                },
+                {
+                  "name": "Al Jazeera: Belgian government collapses as king accepts prime minister’s resignation",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-serbien-baric-explosion-elf-tote-1600-verletzte-vucic-verdacht",
+              "slug": "serbien-baric-explosion-elf-tote-1600-verletzte-vucic-verdacht",
+              "title": "Explosion in Serbien: Elf Tote und über 1600 Verletzte – Vučić spricht von «verdächtigen» Umständen",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "evening",
+              "kurz": "Die Behörden haben die Opferzahlen nach der Explosionsserie in der Sprengstofffabrik Prva Iskra stark nach oben korrigiert. Die Ursache ist weiter offen.",
+              "summary": "Bei den Explosionen im teilstaatlichen Rüstungswerk Prva Iskra in Baric bei Belgrad sind laut serbischer Regierung mindestens elf Menschen getötet und mehr als 1600 verletzt worden. 122 Verletzte mussten laut Innenministerium ins Spital, unter allen Verletzten sind 41 Kinder; laut chinesischer Botschaft auch 14 chinesische Staatsbürger. Am Mittag war noch von mehreren Toten und rund 700 Verletzten die Rede.",
+              "gegenstimme": "Aleksandar Vučić, Chef der Parlamentsfraktion «Serbien gewinnt», nennt vieles «sehr verdächtig»: Die Bunker hätten nur mit lasergelenkten Bomben oder Marschflugkörpern auf einen Schlag zerstört werden können. Belege legte er nicht vor. Firmenchef Stanoje Biocanin sagt, die Explosion sei im Gebäude erfolgt, in dem Sprengstoff in einem automatisierten, eigentlich «absolut sicheren» Verfahren getrocknet werde. Ein Unfall ist damit so wenig ausgeschlossen wie Sabotage.",
+              "sources": [
+                {
+                  "name": "tagesschau: Tote und mehr als 1600 Verletzte bei Explosionen in Serbien",
+                  "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+                },
+                {
+                  "name": "The Guardian: Huge blast at Serbian explosives factory kills at least 11 people",
+                  "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+                },
+                {
+                  "name": "NZZ: Explosionen in Sprengstofffabrik bei Belgrad",
+                  "url": "https://www.nzz.ch/international/explosion-in-fabrik-bei-belgrad-hunderte-personen-verletzt-ld.10090586"
+                },
+                {
+                  "name": "Reuters (via Devdiscourse): Russia offers Serbia assistance after deadly blasts",
+                  "url": "https://www.devdiscourse.com/article/international/4020415-russia-offers-serbia-assistance-after-deadly-blasts-near-belgrade"
+                },
+                {
+                  "name": "SRNA (via Srpska National): Vučić – suspicious circumstances in Barič blast",
+                  "url": "https://srpskanational.com/region/vucic-suspicious-circumstances-in-baric-blast-those-responsible-must-be-found/15084"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-sbb-cargo-streicht-51-bedienpunkte-einzelwagenverkehr-berner-firmen",
+              "slug": "sbb-cargo-streicht-51-bedienpunkte-einzelwagenverkehr-berner-firmen",
+              "title": "SBB Cargo streicht 51 Güter-Bedienpunkte – Berner Firmen rechnen mit bis zu fünfmal höheren Kosten",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🚃",
+              "edition": "evening",
+              "kurz": "Ab dem Fahrplanwechsel am Sonntag bedient SBB Cargo im Einzelwagenverkehr rund ein Fünftel weniger Güterbahnhöfe. Betroffene Firmen weichen teils auf Lastwagen aus.",
+              "summary": "Mit dem Fahrplanwechsel am 13. Dezember stellt SBB Cargo im Einzelwagenladungsverkehr die Bedienung von 51 der 273 Bedienpunkte ein. Das neue Produktionsmodell soll das defizitäre Angebot mit gebündelten Verkehren und tieferen Kosten eigenwirtschaftlich machen. Die Engel Stahl AG in Münchenbuchsee, deren Bedienpunkt Zollikofen wegfällt, rechnet mit vier- bis fünfmal höheren Kosten.",
+              "gegenstimme": "SBB Cargo erwartet, dass rund 98 Prozent der Transportmenge auf der Schiene bleiben; Vertriebsleiter Firat Günes räumt aber ein, dass einzelne Transporte auf die Strasse wandern könnten. Economiesuisse, Swissmem und Avenergy Suisse hatten im September einen Aufschub von mindestens sechs Monaten verlangt, weil über hundert Firmen betroffen seien. Der Verband der verladenden Wirtschaft spricht von «teils wirklich substanziellen Preiserhöhungen».",
+              "sources": [
+                {
+                  "name": "SRF: Ein Fünftel weniger – SBB Cargo reduziert das Güternetz",
+                  "url": "https://www.srf.ch/news/schweiz/abbau-im-gueterverkehr-ein-fuenftel-weniger-sbb-cargo-reduziert-das-gueternetz"
+                },
+                {
+                  "name": "Swisstrans: SBB Cargo implements reform in rail freight transport",
+                  "url": "https://swisstrans.info/en/2026/12/03/sbb-cargo-implements-reform-in-rail-freight-transport/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-moscheen-schweiz-drohmails-fids-tomahawk-fedpol",
+              "slug": "moscheen-schweiz-drohmails-fids-tomahawk-fedpol",
+              "title": "Droh-Mails an Moscheen in der Schweiz: Absender berufen sich auf Anschläge in den USA",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🕌",
+              "edition": "evening",
+              "image": "https://image.20min.ch/2026/12/12/7849728f-4272-41bc-b1b3-a56b574f3b33.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=268%2C0%2C3636%2C2045&s=0d61b1e02f3b467264550eb93f106bf6",
+              "kurz": "Der Dachverband FIDS zählte am Freitag elf gleichlautende Mails, die mit Selbstmordanschlägen drohen. Fedpol ist informiert, die Absender sind unbekannt.",
+              "summary": "Mehrere Moscheen und muslimische Organisationen in der Schweiz haben am Freitag gleichlautende Droh-E-Mails erhalten; die Föderation Islamischer Dachorganisationen Schweiz (FIDS) registrierte innert 15 Minuten elf Nachrichten. Darin werden Selbstmordattentäter und Schüsse auf Überlebende angekündigt. Unterzeichnet sind sie von einer angeblichen russischen «Terrorgruppe Tomahawk des jüngsten Gerichts», die sich auf einen Brandanschlag auf eine Moschee in den USA beruft.",
+              "gegenstimme": "Ob hinter den Mails eine reale Gruppe steht und ob es eine Verbindung zu den Taten in den USA gibt, ist laut FIDS-Präsident Önder Günes selbst nicht bestätigt. Fedpol äussert sich nicht zum konkreten Fall und verweist darauf, dass der Schutz religiöser Einrichtungen Sache der Kantone ist. Eine konkrete Gefährdungslage haben die Behörden nicht kommuniziert.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Moscheen in der Schweiz erhalten Droh-Mails mit Bezug auf US-Anschläge",
+                  "url": "https://www.20min.ch/story/schweiz-anschlagsdrohungen-gegen-moscheen-muslimischer-verband-besorgt-103683994"
+                },
+                {
+                  "name": "TRT Français (Anadolu): Des menaces par e-mail visent des mosquées en Suisse",
+                  "url": "https://www.trtfrancais.com/article/71afc2d8c614"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-berlin-chanukka-leuchter-wilmersdorf-beschaedigt-staatsschutz",
+              "slug": "berlin-chanukka-leuchter-wilmersdorf-beschaedigt-staatsschutz",
+              "title": "Berlin: Erneut Chanukka-Leuchter beschädigt – Staatsschutz ermittelt",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🕎",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b1d5ba81430456d72de9246/b127da783f3b5d52d44c3d0fa9f5cc08/ci16x9-w1200/dpa-com-261212-935-1803709-jpg",
+              "kurz": "Unbekannte haben in Wilmersdorf Arme und Leuchten eines öffentlichen Chanukka-Leuchters abgerissen. Es ist laut WELT der dritte Vorfall dieser Art in Berlin in dieser Woche.",
+              "summary": "Ein Autofahrer hat am Samstag gegen 4 Uhr einen beschädigten Chanukka-Leuchter auf der Fahrbahn der Konstanzer Strasse beim Olivaer Platz in Berlin-Wilmersdorf entdeckt und ihn auf die Mittelinsel zurückgestellt. Laut Polizei hatten Unbekannte mehrere Arme und Leuchten gelöst. Die Ermittlungen führt der polizeiliche Staatsschutz des Landeskriminalamts, zuständig für politisch motivierte Taten.",
+              "gegenstimme": "Die Polizei nennt weder Täter noch Motiv, und ihre Mitteilung verwendet das Wort «antisemitisch» nicht. Ob es sich um gezielten Judenhass oder um Vandalismus handelt, ist damit offiziell offen. Dass der Staatsschutz ermittelt und in derselben Woche bereits am Frankfurter Tor zweimal ein Leuchter umgeworfen wurde, spricht allerdings gegen einen Zufall.",
+              "sources": [
+                {
+                  "name": "Polizei Berlin: Chanukka-Leuchter beschädigt (Meldung Nr. 1685)",
+                  "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1750847.php"
+                },
+                {
+                  "name": "WELT: Chanukka-Leuchter in Berlin-Wilmersdorf attackiert",
+                  "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b1d5ba81430456d72de9246/staatsschutz-ermittelt-chanukka-leuchter-in-berlin-wilmersdorf-attackiert.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-spd-praesidium-nominiert-schwesig-doppelspitze-vorschlagsrecht",
+              "slug": "spd-praesidium-nominiert-schwesig-doppelspitze-vorschlagsrecht",
+              "title": "SPD nominiert Manuela Schwesig einstimmig für die Parteispitze – sie darf ihren Co-Chef vorschlagen",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🌹",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/4a6a575e-5a2e-4100-b5c1-773f1d54f594/AAABompflLY/AAABnSSvrFg/16x9-big/schwesig-430.jpg?width=1280",
+              "kurz": "Nach dem Rückzug von Lars Klingbeil soll die Ministerpräsidentin von Mecklenburg-Vorpommern die SPD führen. Wer mit ihr die Doppelspitze bildet, ist offen.",
+              "summary": "Präsidium und Parteivorstand der SPD haben am Samstag die Ministerpräsidentin von Mecklenburg-Vorpommern, Manuela Schwesig, einstimmig als Teil einer künftigen Doppelspitze nominiert. Das Vorschlagsrecht für den Co-Vorsitz liegt bei ihr; zusammen mit dem amtierenden Chef Lars Klingbeil soll sie die Teamaufstellung für den Parteitag im Januar in Bremen klären. Klingbeil hatte am Freitag angekündigt, nicht mehr anzutreten.",
+              "gegenstimme": "Eine komplette Lösung brachte die ausserplanmässige Sitzung laut tagesschau nicht. Der frühere Arbeitsminister Hubertus Heil hat seine Kandidatur öffentlich erklärt, scheint in den Gremien aber nicht mehrheitsfähig. Mehrere mögliche Kandidaten haben abgesagt, darunter Bremens Bürgermeister Andreas Bovenschulte und die saarländische Ministerpräsidentin Anke Rehlinger; Verteidigungsminister Boris Pistorius soll erneut abgewinkt haben.",
+              "sources": [
+                {
+                  "name": "Spiegel: SPD nominiert Schwesig als Parteichefin",
+                  "url": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3"
+                },
+                {
+                  "name": "tagesschau: Schwesig darf ihren Co-Chef selbst vorschlagen",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-ezb-studie-kapitalanforderungen-wettbewerbsfaehigkeit-ubs-debatte",
+              "slug": "ezb-studie-kapitalanforderungen-wettbewerbsfaehigkeit-ubs-debatte",
+              "title": "EZB-Studie: Höhere Kapitalanforderungen schwächen Banken nicht messbar – Rückenwind im UBS-Streit",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🏦",
+              "edition": "evening",
+              "image": "https://www.bote.ch/storage/image/6/8/8/9/2329886_default_1H7crC_hbM9WH.jpg",
+              "kurz": "Zwei EZB-Ökonomen finden keinen Zusammenhang zwischen Kapitalvorgaben und Gewinneffizienz von Banken. Die Studie kommt mitten in die Schweizer Debatte über strengere Regeln für die UBS.",
+              "summary": "Die EZB-Ökonomen Markus Behn und Alessio Reghezza finden zwischen regulatorischen Kapitalanforderungen und der Gewinneffizienz von Banken keinen statistisch signifikanten Zusammenhang. Sie werteten Quartalsdaten von 2019 bis 2024 von 35 börsenkotierten Banken aus zehn Euroländern aus. In der Schweiz fällt die Studie in den Streit über strengere Eigenkapitalvorgaben für die UBS, über die der Nationalrat in der Frühlingssession entscheidet.",
+              "gegenstimme": "Die UBS müsste nach eigenen Angaben ihr Kernkapital im Stammhaus um weitere 16 Milliarden Dollar aufstocken; Konzernchef Sergio Ermotti nennt den Vorschlag «besorgniserregend» und warnt vor höheren Kreditkosten. Economiesuisse betont, die Schweiz brauche eine international wettbewerbsfähige Grossbank. Zudem gibt die Studie ausdrücklich nicht die Position der EZB wieder, untersucht nur Banken im Euroraum und misst nur eine Dimension von Wettbewerbsfähigkeit.",
+              "sources": [
+                {
+                  "name": "EZB Occasional Paper Nr. 376: Capital requirements – a pillar or a burden for bank competitiveness?",
+                  "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op376.en.pdf"
+                },
+                {
+                  "name": "Watson (CH Media): UBS-Streit – Neue Studie stellt das Hauptargument der Banken infrage",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/110286053-ubs-streit-neue-studie-stellt-das-hauptargument-der-banken-infrage"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-spital-wetzikon-gzo-nachlassvertrag-verhandlung-meilen-konkursgefahr",
+              "slug": "spital-wetzikon-gzo-nachlassvertrag-verhandlung-meilen-konkursgefahr",
+              "title": "Spital Wetzikon vor entscheidender Woche: Grossgläubiger blockieren Nachlassvertrag, Konkurs droht",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏥",
+              "edition": "evening",
+              "image": "https://www.watson.ch/imgdb/784e/Z1200,675,3542,2074,659,658/7031160139563934",
+              "kurz": "Am Mittwoch verhandelt das Gericht über den Nachlassvertrag des GZO Spitals, am 18. Dezember endet die Nachlassstundung. Rund 900 Arbeitsplätze stehen auf dem Spiel.",
+              "summary": "Für das GZO Spital Wetzikon mit rund 900 Arbeitsplätzen beginnt die entscheidende Phase: Am Mittwoch, 16. Dezember, verhandelt das Bezirksgericht Hinwil aus Platzgründen in Meilen über die Bestätigung des Nachlassvertrags, am 18. Dezember endet die Nachlassstundung. Eine Mehrheit der Gläubiger hat zugestimmt, doch das nötige Quorum von zwei Dritteln der Forderungen, insgesamt über 200 Millionen Franken, ist nicht erreicht.",
+              "gegenstimme": "Die Spitalleitung hat die zögernden Grossgläubiger öffentlich genannt, darunter Postfinance, die Pensionskasse des Bundes Publica, Helsana, Visana, Helvetia Baloise und die Deutsche Bank; diese haben ihre Gründe bisher nicht öffentlich dargelegt. Ein Konkurs bedeutet zudem nicht zwingend das Ende des Betriebs: Die Aevis-Victoria-Gruppe bietet 70 Millionen Franken, um das Spital nach einem Konkurs ohne Unterbruch weiterzuführen.",
+              "sources": [
+                {
+                  "name": "Watson (CH Media): Dem GZO Spital Wetzikon droht baldiger Konkurs",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/745738937-dem-gzo-spital-wetzikon-droht-baldiger-konkurs-900-jobs-auf-dem-spiel"
+                },
+                {
+                  "name": "NZZ: Beim Spital Wetzikon stehen die Zeichen auf Konkurs",
+                  "url": "https://www.nzz.ch/zuerich/beim-spital-wetzikon-stehen-die-zeichen-auf-konkurs-nun-haengt-alles-von-ein-paar-gross-glaeubigern-ab-ld.10086234"
+                },
+                {
+                  "name": "Zürcher Oberland Medien: GZO-Verhandlung findet am kommenden Mittwoch in Meilen statt",
+                  "url": "https://www.zo-online.ch/justiz/2026-12-10/gzo-verhandlung-findet-am-kommenden-mittwoch-in-meilen-statt"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-brasilien-digitalsteuer-fuenf-prozent-big-tech-parlament-lula",
+              "slug": "brasilien-digitalsteuer-fuenf-prozent-big-tech-parlament-lula",
+              "title": "Brasilien beschliesst Digitalsteuer: Big-Tech-Konzerne sollen ab April fünf Prozent ihres Umsatzes abgeben",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/4/9/9/shutterstock_1843818607-c633fd14f62376b8.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Das Parlament hat die Abgabe auf Onlinewerbung, Plattformen und Datenverwertung abschliessend gebilligt. Betroffen sein dürften unter anderem Meta, Google und Amazon.",
+              "summary": "Das brasilianische Abgeordnetenhaus hat ein Gesetz abschliessend gebilligt, wonach grosse Internetkonzerne ab April monatlich fünf Prozent ihres in Brasilien mit digitalen Diensten erzielten Umsatzes abführen müssen. Betroffen sind Firmen mit mindestens 750 Millionen Euro weltweitem Umsatz und mindestens 100 Millionen Real (rund 16 Millionen Euro) Digitalumsatz in Brasilien. Das Gesetz ist Teil eines Pakets zur Haushaltskonsolidierung und liegt nun Präsident Luiz Inácio Lula da Silva zur Unterzeichnung vor.",
+              "gegenstimme": "Die Regierung von US-Präsident Donald Trump lehnt Digitalsteuern entschieden ab und drohte im Sommer Ländern, die solche Steuern einführen, mit Zöllen von 100 Prozent auf sämtliche Waren. Im brasilianischen Abgeordnetenhaus stimmten bei der ersten Abstimmung am 9. Dezember 122 Abgeordnete dagegen. Auch in Deutschland ist eine ähnliche Plattformabgabe selbst innerhalb der Regierungskoalition umstritten.",
+              "sources": [
+                {
+                  "name": "heise online (dpa): Brasilien führt Digitalsteuer für Big-Tech-Konzerne ein",
+                  "url": "https://www.heise.de/news/Brasilien-fuehrt-Digitalsteuer-fuer-Big-Tech-Konzerne-ein-11558492.html"
+                },
+                {
+                  "name": "Valor International: Brazil’s Lower House backs 5% tax on Big Tech revenue",
+                  "url": "https://valorinternational.globo.com/politics/news/2026/12/10/brazils-lower-house-backs-5percent-tax-on-big-tech-revenue.ghtml"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-usa-berufungsgericht-pentagon-darf-senator-mark-kelly-nicht-bestrafen",
+              "slug": "usa-berufungsgericht-pentagon-darf-senator-mark-kelly-nicht-bestrafen",
+              "title": "USA: Berufungsgericht stoppt Pentagon – Senator Mark Kelly darf nicht für Video an Soldaten bestraft werden",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/c29eff80-095d-436d-a8d7-d6d6e422ca74/thumbnail/1200x630g2/68f558bdee4a71e39bb2e61bef5fe2de/gettyimages-2305760424.jpg",
+              "kurz": "Das Verteidigungsministerium wollte Rang und Pension des demokratischen Senators kürzen. Das Gericht sieht darin einen Verstoss gegen die Meinungsfreiheit.",
+              "summary": "Ein Bundesberufungsgericht in Washington hat am Freitag mit 2 zu 1 Stimmen entschieden, dass das Pentagon den demokratischen Senator Mark Kelly, einen pensionierten Navy-Kapitän, voraussichtlich nicht wegen eines Videos herabstufen darf. Kelly hatte darin mit fünf anderen demokratischen Abgeordneten Soldaten aufgerufen, illegale Befehle zu verweigern. Das Ministerium wollte seinen Dienstgrad und damit seine Ruhestandsbezüge senken.",
+              "gegenstimme": "Richterin Karen Henderson stimmte gegen den Entscheid. Verteidigungsminister Pete Hegseth kündigte auf X den Gang vor den Supreme Court an und wirft Kelly vor, die Befehlskette untergraben und sich eines Offiziers unwürdig verhalten zu haben. Präsident Trump hatte die Aussagen der Abgeordneten als «aufrührerisches Verhalten» bezeichnet. Das Gericht bestätigte zudem nur eine vorläufige Verfügung, das Hauptverfahren läuft noch.",
+              "sources": [
+                {
+                  "name": "CBS News: Appeals court sides with Sen. Mark Kelly in legal battle with Pentagon",
+                  "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/"
+                },
+                {
+                  "name": "Spiegel: Pentagon darf demokratischen Senator Mark Kelly nicht wegen Videos bestrafen",
+                  "url": "https://www.spiegel.de/ausland/mark-kelly-us-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-12-deutschland-tausende-demonstrieren-gegen-afd-nach-siegmund-wahl",
+              "slug": "deutschland-tausende-demonstrieren-gegen-afd-nach-siegmund-wahl",
+              "title": "Nach Siegmund-Wahl: Tausende demonstrieren in Deutschland gegen die AfD und für ein Verbotsverfahren",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "📢",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/dbff20be-3718-4540-83f3-293733c20f1a/AAABomr7l-k/AAABnSSvrFg/16x9-big/rbb-teilnehmer-protestieren-bei-einer-demonstration-gegen-die-wahl-des-afd-ministerpraesidenten-in-sachsen-anhalt-vor-dem-brandenburger-tor-quelle-dpac-koall-100.jpg?width=1280",
+              "kurz": "Allein in Berlin zählte die Polizei rund 8000 Menschen am Brandenburger Tor. Die Kampagnenorganisation Campact hatte Kundgebungen in 40 Städten angekündigt.",
+              "summary": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten Deutschlands in Sachsen-Anhalt sind am Samstag in zahlreichen Städten Tausende gegen die Partei auf die Strasse gegangen. Die Polizei schätzte die Teilnehmenden in Berlin auf rund 8000, in Düsseldorf auf rund 4000 und in Stuttgart auf rund 2500. Zentrale Forderung ist, zügig ein Verbotsverfahren gegen die AfD einzuleiten.",
+              "gegenstimme": "Siegmund wurde am Dienstag regulär vom Landtag gewählt. In Magdeburg begrüssen laut einer Al-Jazeera-Reportage manche Einwohner den Machtwechsel; ein 78-jähriger Rentner sagt, er kenne viele Leute aus der Partei, «und das sind überhaupt keine Faschisten». Ein Parteiverbot kann nur das Bundesverfassungsgericht aussprechen, auf Antrag von Bundestag, Bundesrat oder Bundesregierung; Demonstrationen haben darauf keinen direkten Einfluss.",
+              "sources": [
+                {
+                  "name": "SZ (dpa): Tausende demonstrieren gegen AfD",
+                  "url": "https://www.sueddeutsche.de/politik/kundgebungen-tausende-demonstrieren-gegen-afd-dpa.urn-newsml-dpa-com-20090101-261212-930-138353"
+                },
+                {
+                  "name": "tagesschau (rbb): Protest gegen AfD – Tausende Teilnehmer in Berlin und Brandenburg",
+                  "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-protest-gegen-afd-tausende-teilnehmer-in-berlin-und-brandenburg-100.html"
+                },
+                {
+                  "name": "WELT: Tausende Menschen gehen für die Prüfung eines AfD-Verbots auf die Strasse (Liveticker)",
+                  "url": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/nach-siegmund-wahl-tausende-menschen-gehen-fuer-die-pruefung-eines-afd-verbots-auf-die-strasse-liveticker.html"
+                },
+                {
+                  "name": "Al Jazeera: ‘They’re not fascists’ – Some welcome AfD win in Germany, amid disdain",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain"
                 }
               ]
             }
