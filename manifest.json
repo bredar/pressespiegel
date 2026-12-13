@@ -1,6 +1,314 @@
 {
-  "updated": "2026-12-12T17:00:00+01:00",
+  "updated": "2026-12-13T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-13-chiesa-stiftung-pro-infantia-kitas-ticiconsult-wahlkampfspende",
+              "slug": "chiesa-stiftung-pro-infantia-kitas-ticiconsult-wahlkampfspende",
+              "title": "Neuer Wirtschaftsminister Chiesa: Kita-Stiftung in Geldnot, Aufträge an die eigene Treuhandfirma und eine anonyme Grossspende",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://www.watson.ch/imgdb/f6e7/Z1200,675,2334,664,286,286/8271540563423553",
+              "kurz": "Recherchen der «SonntagsZeitung» werfen Fragen zur unternehmerischen Vergangenheit von Bundesrat Marco Chiesa auf. Er bestätigt Geldprobleme seiner Kita-Stiftung, weist Vorwürfe aber zurück.",
+              "summary": "Die von Marco Chiesa mitgegründete Tessiner Stiftung Pro Infantia, die sechs Kinderkrippen betreibt, geriet laut «SonntagsZeitung» ab 2023 trotz öffentlicher Gelder in finanzielle Schwierigkeiten; Löhne wurden wiederholt verspätet bezahlt. Verwaltung und Buchhaltung erledigte Ticiconsult, die Treuhandfirma von Chiesa und dem heutigen Tessiner Regierungsrat Piero Marchesi. Zudem flossen 2023 106'500 Franken für Chiesas Ständeratswahlkampf von einer Stiftung, deren ursprüngliche Geldgeber unbekannt sind.",
+              "gegenstimme": "Chiesa sagt, die finanziellen Probleme seien «umgehend angegangen und gelöst» worden, alle sechs Krippen seien weiterhin in Betrieb und die Stiftung werde regelmässig extern revidiert und von Behörden geprüft. Die Honorare von Ticiconsult seien «gleich hoch wie für andere private Kunden aus diesem Sektor», bei der Wahlkampfspende habe er seine gesetzlichen Offenlegungspflichten erfüllt. Die Weiterleitung von Spenden über eine Stiftung ist legal; ein Gesetzesverstoss wird ihm in diesem Punkt nicht vorgeworfen.",
+              "sources": [
+                {
+                  "name": "Watson: Chiesas Stiftung vergab Aufträge an seine eigene Firma",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/226378988-chiesas-stiftung-vergab-auftraege-an-seine-eigene-firma"
+                },
+                {
+                  "name": "Blick (2023): SVP-Chiesa soll mit Treuhandbüro gegen Gesetz verstossen haben",
+                  "url": "https://www.blick.ch/politik/mit-treuhandbuero-svp-chef-svp-chiesa-soll-gegen-gesetz-verstossen-haben/pb6zkl7"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-dettling-jans-fehlbesetzung-wirtschaftsdepartement-asyl",
+              "slug": "dettling-jans-fehlbesetzung-wirtschaftsdepartement-asyl",
+              "title": "SVP-Präsident Dettling: Jans wäre im Wirtschaftsdepartement «eine totale Fehlbesetzung» gewesen",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/11/73795c09-b683-418e-8f81-f7f74b945de5.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=6000,3375,x0,y0&wmark=nzz",
+              "kurz": "Nach der Departementsverteilung verteidigt SVP-Präsident Marcel Dettling, dass seine Partei das Wirtschafts- statt das Justizdepartement führt. Von Jans verlangt er eine härtere Asylpraxis.",
+              "summary": "SVP-Präsident Marcel Dettling zeigt sich in der «NZZ am Sonntag» erleichtert, dass mit Marco Chiesa weiterhin ein SVP-Bundesrat das Wirtschaftsdepartement führt. SP-Bundesrat Beat Jans wäre dort bei Freihandel, Landwirtschaft und KMU-Entlastung «eine totale Fehlbesetzung» gewesen. Im Justizdepartement müsse Jans nun «liefern, die Asylpraxis verschärfen und den Vollzug durchsetzen».",
+              "gegenstimme": "Die NZZ hält Dettling im Interview vor, die SVP überlasse ausgerechnet das Dossier, das ihr angeblich am wichtigsten sei, einem Bundesrat, den sie regelmässig als unfähig bezeichne; Chiesa hatte in den Hearings klargemacht, dass er nicht ins Justizdepartement wolle. Polit-Analyst Balsiger sagte 20 Minuten, ein SP-Asylminister Jans im Wahljahr sei «für die SVP Gold wert». Dettling entgegnet, die SVP habe ihre Kandidaten so ausgewählt, dass sie das Justizdepartement hätten übernehmen können.",
+              "sources": [
+                {
+                  "name": "NZZ am Sonntag: Interview mit SVP-Präsident Marcel Dettling",
+                  "url": "https://www.nzz.ch/schweiz/svp-praesident-marcel-dettling-zur-verteilung-der-departemente-jans-waere-eine-totale-fehlbesetzung-ld.10089836"
+                },
+                {
+                  "name": "Swissinfo (Keystone-SDA): SVP-Präsident erfreut über Wirtschaftsdepartement in SVP-Hand",
+                  "url": "https://www.swissinfo.ch/ger/svp-pr%C3%A4sident-erfreut-%C3%BCber-wirtschaftsdepartement-in-svp-hand/92533153"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-alice-weidel-freiheitstrychler-unteriberg-auftritt",
+              "slug": "alice-weidel-freiheitstrychler-unteriberg-auftritt",
+              "title": "AfD-Chefin Alice Weidel dankt den Freiheitstrychlern in Unteriberg SZ für ihren «Mut» in der Corona-Zeit",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🔔",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/11/2d064e98-3c73-475b-b048-d737337fcfbf.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=4591,2582,x0,y122&wmark=nzz",
+              "kurz": "Die in Einsiedeln wohnhafte AfD-Chefin machte an der Weihnachtsfeier der Freiheitstrychler eine Ausnahme von ihrem Grundsatz, in der Schweiz keine Reden zu halten.",
+              "summary": "AfD-Chefin Alice Weidel ist am 6. Dezember an der Weihnachtsfeier der Freiheitstrychler in Unteriberg SZ aufgetreten und hat ihnen für den «Mut» gedankt, den sie in der Corona-Zeit aufgebracht hätten. Eingeladen hatte sie der deutsche Immunologe und frühere Kritiker der Corona-Massnahmen Stefan Hockertz. Bekannt wurde der Auftritt durch ein Youtube-Video, über das die «NZZ am Sonntag» berichtet.",
+              "gegenstimme": "Weidel betonte vor Ort selbst, sie halte in der Schweiz normalerweise keine Reden; sie kam mit ihrem Vater an einen Brauchtumsanlass in der Nähe ihres Wohnorts. Die NZZ wertet den Auftritt dagegen als «unverhohlene Charme-Offensive» und als Zeichen einer neuen Nähe zwischen der AfD-Spitze und der Schweizer Szene der Massnahmenkritiker. Was Weidel politisch mit dem Besuch bezweckt, hat sie nicht erklärt.",
+              "sources": [
+                {
+                  "name": "NZZ: Die AfD-Chefin Alice Weidel besucht die Schweizer Freiheitstrychler",
+                  "url": "https://www.nzz.ch/schweiz/ich-wollte-euch-danke-sagen-fuer-euren-mut-die-afd-chefin-alice-weidel-besucht-die-schweizer-freiheitstrychler-ld.10087335"
+                },
+                {
+                  "name": "20 Minuten: Alice Weidel zu Gast bei den Freiheitstrychlern",
+                  "url": "https://www.20min.ch/story/unteriberg-sz-freiheitstrychler-samichlaus-afd-chefin-alice-weidel-gast-103684316"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-bern-bahnhofplatz-angriff-flasche-zwei-angehaltene-zeugenaufruf",
+              "slug": "bern-bahnhofplatz-angriff-flasche-zwei-angehaltene-zeugenaufruf",
+              "title": "Bern: Mann am Bahnhofplatz mit Schlägen, Tritten und einer Flasche angegriffen – zwei mutmassliche Beteiligte angehalten",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚓",
+              "edition": "morning",
+              "kurz": "Die Kantonspolizei Bern sucht Zeugen zu einer Schlägerei vom Donnerstagnachmittag beim Bahnhofplatz. Das Opfer musste mit der Ambulanz ins Spital.",
+              "summary": "Am Donnerstag, 10. Dezember, gegen 14.40 Uhr gerieten beim Bahnhofplatz in Bern mehrere Personen zuerst verbal und dann tätlich aneinander. Ein Mann wurde laut Kantonspolizei zu Boden gebracht, mit Schlägen und Tritten traktiert und mit einer Flasche angegriffen; er kam mit der Ambulanz ins Spital. Zwei mutmassliche Beteiligte wurden ermittelt und angehalten.",
+              "gegenstimme": "Die Polizei nennt weder Alter, Nationalität noch Aufenthaltsstatus von Opfer und Angehaltenen, auch nicht die Schwere der Verletzungen oder ein Motiv. Ob es ein Streit unter Bekannten oder ein Angriff auf einen Unbeteiligten war, ist offen. Für die beiden Angehaltenen gilt die Unschuldsvermutung; ihre Rolle wird noch abgeklärt.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Bern/Zeugenaufruf – Mann nach tätlicher Auseinandersetzung verletzt",
+                  "url": "https://www.police.be.ch/de/start.html?newsID=b8766a68-2139-4990-8fa5-17b30b9fc4ef"
+                },
+                {
+                  "name": "Nau.ch: Bern – Mann bei Schlägerei am Bahnhofplatz verletzt",
+                  "url": "https://www.nau.ch/ort/bern/bern-mann-bei-schlagerei-am-bahnhofplatz-verletzt-67214720"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-trump-selenski-telefonat-moskau-g20-miami-putin-video",
+              "slug": "trump-selenski-telefonat-moskau-g20-miami-putin-video",
+              "title": "Trump drängt Selenski in angespanntem Telefonat zu einer Reise nach Moskau – Putin nur per Video am G20-Gipfel in Miami",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/cbf15159-64ef-47a2-adda-ab678b4c1188_w1200_r1.778_fpx38_fpy52.99.jpg",
+              "kurz": "Laut «Financial Times» erhob Trump im Gespräch mit Selenski die Stimme. Am G20-Gipfel fehlen Putin und die Ukraine; Russland schickt Aussenminister Lawrow.",
+              "summary": "US-Präsident Donald Trump hat den ukrainischen Präsidenten Wolodimir Selenski laut «Financial Times» in einem 50-minütigen, angespannten Telefonat aufgefordert, nach Moskau zu reisen und direkt mit Wladimir Putin eine Einigung zu suchen. Trump bezweifelte demnach, dass Selenski den Krieg wirklich beenden wolle. Am G20-Gipfel in Miami nimmt Putin laut Trump nur «per Zoom» teil, Russland wird von Aussenminister Sergei Lawrow vertreten; die Ukraine ist nicht eingeladen.",
+              "gegenstimme": "Trump selbst nannte das Gespräch positiv; er habe Selenski aufgefordert, das Abkommen zu unterschreiben, weil im Krieg jeden Monat 25'000 Menschen getötet würden. Selenski bezeichnet Putin als Aggressor und Lügner und sagte zuletzt, er glaube, die USA wollten keinen ukrainischen Sieg; zur Nichteinladung sagte er Sky News, damit stehe die Ukraine nicht im Mittelpunkt der weltweiten Agenda. Die Schilderung des Tonfalls beruht auf ukrainischen und europäischen Quellen der FT, nicht auf einem Protokoll.",
+              "sources": [
+                {
+                  "name": "The Guardian: Trump raises voice at Zelenskyy and urges trip to Moscow, FT reports",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+                },
+                {
+                  "name": "ORF: Trump drängt auf Selenskyj-Reise nach Moskau",
+                  "url": "https://orf.at/stories/3450874/"
+                },
+                {
+                  "name": "Spiegel: Putin nimmt laut Trump virtuell an G20-Gipfel teil",
+                  "url": "https://www.spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b"
+                },
+                {
+                  "name": "WELT: Putin nimmt per Zoom an G20-Gipfel teil – Lawrow reist nach Miami",
+                  "url": "https://www.welt.de/politik/ausland/article6b1dff91d86eb1fbaaa1854f/treffen-in-florida-putin-nimmt-per-zoom-an-g20-gipfel-teil-aussenminister-lawrow-reist-nach-miami.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-vance-rede-ende-des-globalismus-ki-revolution-g20",
+              "slug": "vance-rede-ende-des-globalismus-ki-revolution-g20",
+              "title": "JD Vance ruft vor Konzernchefs das «Ende des Globalismus» aus und warnt vor einer «Revolution» durch KI",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/f273febb-16f4-441d-a10e-7cb605416b0a_w1200_r1.778_fpx72_fpy50.jpg",
+              "kurz": "Der US-Vizepräsident fordert, Produktion in die USA zurückzuholen und Beschäftigte an den KI-Gewinnen zu beteiligen. Ein bedingungsloses Grundeinkommen lehnt er ab.",
+              "summary": "US-Vizepräsident JD Vance hat am Samstag vor dem «G20 Business Roundtable» in Trumps Golfclub in Florida erklärt: «Die Ära des Globalismus ist vorbei.» Er forderte die Konzernchefs auf, Produktion in die USA zurückzuholen und Beschäftigte finanziell an den Produktivitätsgewinnen durch künstliche Intelligenz zu beteiligen. Andernfalls drohe «eine Revolution».",
+              "gegenstimme": "Ein Sprecher betont, Vance wolle nicht umverteilen, sondern den Kapitalismus verteidigen und den Sozialismus abwehren; im Fokus stünden gute Jobs und existenzsichernde Löhne. Ein bedingungsloses Grundeinkommen, wie es im Silicon Valley gefordert wird, lehnt er ab. Für seine Kritik am H-1B-Visasystem für hochqualifizierte ausländische Fachkräfte, die er «ausländische Vertragsknechte» nennt, verweist Vance auf Skepsis auch bei Demokraten; WELT sieht in der Rede vor allem eine Positionierung für eine Präsidentschaftskandidatur 2028.",
+              "sources": [
+                {
+                  "name": "Spiegel: Vance ruft «Ende des Globalismus» aus – und warnt vor einer Revolution",
+                  "url": "https://www.spiegel.de/ausland/us-vizepraesident-vance-ruft-in-rede-ende-des-globalismus-aus-und-warnt-vor-einer-revolution-a-a904b05b-6d95-41b7-84a3-1064e79f4fce"
+                },
+                {
+                  "name": "WELT: «Die Ära des Globalismus ist vorbei» – Vance will Produktion in die USA zurückholen",
+                  "url": "https://www.welt.de/politik/article6b1dc326c406446a2f0049d6/vor-dem-g-20-gipfel-die-aera-des-globalismus-ist-vorbei-vance-will-produktion-in-die-usa-zurueckholen.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-tel-aviv-proteste-eisenkot-netanjahu-autobahn-tod-den-arabern",
+              "slug": "tel-aviv-proteste-eisenkot-netanjahu-autobahn-tod-den-arabern",
+              "title": "Israel: Kundgebungen für und gegen Eisenkot – Netanjahu-Anhänger blockieren Autobahn, Rufe «Tod den Arabern»",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/e03e66aa-31ef-4770-a4e6-0022409c2ac0_w1200_r1.778_fpx33.34_fpy50.jpg",
+              "kurz": "Die Polizei setzte in Tel Aviv Wasserwerfer und Blendgranaten ein, auch Ex-Minister Ben-Gvir wurde getroffen. Netanjahu schreibt: «Wir haben gerade erst angefangen.»",
+              "summary": "Tausende Menschen haben am Samstagabend in Tel Aviv für und gegen die neue Regierung von Ministerpräsident Gadi Eisenkot demonstriert. Rechte Netanjahu-Anhänger blockierten die Stadtautobahn, warfen laut Polizei Steine und Feuerwerkskörper und legten Feuer; die Polizei setzte Wasserwerfer und Blendgranaten ein, mindestens vier Polizisten wurden verletzt. Laut AFP und ynet skandierten Demonstranten «Tod den Arabern».",
+              "gegenstimme": "Netanjahu schrieb auf X, nun beginne der Kampf, «den Staat Israel dem jüdischen Volk und seinen treuen Partnern zurückzugeben»; Ben-Gvir sagte, es gebe «keinen wirksamen Protest, ohne die öffentliche Ordnung zu stören». Der neue Polizeiminister Jair Golan verteidigt das Demonstrationsrecht, nennt Parolen wie «Tod den Arabern» und Drohungen gegen Amtsträger aber eine rote Linie. Bei der grösseren Gegenkundgebung am Platz der Geiseln feierten Teilnehmende laut AP und AFP das Ende der Regierung Netanjahu.",
+              "sources": [
+                {
+                  "name": "Spiegel: Israelische Polizei setzt Wasserwerfer gegen Demonstranten ein",
+                  "url": "https://www.spiegel.de/ausland/tel-aviv-israels-polizei-setzt-wasserwerfer-gegen-demonstranten-ein-a-3fe2a18c-0fae-4bff-871c-5d4ce8b1cd26"
+                },
+                {
+                  "name": "Al Jazeera (AFP/AP): Israelis hold rival rallies for and against Eisenkot’s new government",
+                  "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-ukaea-cyberangriff-britische-atomenergiebehoerde-microsoft",
+              "slug": "ukaea-cyberangriff-britische-atomenergiebehoerde-microsoft",
+              "title": "Cyberangriff auf die britische Atomenergiebehörde UKAEA: Microsoft-Dienste abgeschaltet, Anlagen laut Behörde sicher",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/1f035c83-70d4-45c5-8094-3acc23db1412_w1200_r1.778_fpx54.56_fpy50.jpg",
+              "kurz": "Die britische Fusionsforschungsbehörde hat seit Mittwoch Teile ihres Betriebs eingeschränkt. Ursache und Täter sind unbekannt.",
+              "summary": "Die britische Atomenergiebehörde UKAEA hat einen Cyberangriff bestätigt, der am Mittwoch begann. Sie schaltete vorsorglich Teile ihrer Microsoft-Dienste ab; Mitarbeitende hatten laut Medienberichten weiterhin keinen Zugriff auf E-Mail und Teams. Laut UKAEA sind alle Betriebsstätten sicher und der Vorfall ist eingedämmt.",
+              "gegenstimme": "Die Behörde betont laut Guardian, es gebe «keine Hinweise auf eine Beteiligung eines feindlichen Staates oder eines kriminellen Netzwerks»; Fusionsanlagen gelten zudem als inhärent sicher, weil keine Kettenreaktion möglich ist. Allerdings hat die UKAEA weder die Ursache noch einen möglichen Datenabfluss offengelegt. Ohne diese Angaben lässt sich nicht beurteilen, ob Forschungsdaten betroffen sind.",
+              "sources": [
+                {
+                  "name": "The Guardian: UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+                  "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+                },
+                {
+                  "name": "Spiegel: Britische Atomenergiebehörde meldet Hackerangriff",
+                  "url": "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37"
+                },
+                {
+                  "name": "Watson (SDA): Cyberangriff auf Rhätische Bahn – Personendaten betroffen",
+                  "url": "https://www.watson.ch/schweiz/digital/977151312-cyberangriff-auf-rhaetische-bahn-personendaten-betroffen"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-spd-burkhard-jung-co-vorsitz-schwesig-oberbuergermeister",
+              "slug": "spd-burkhard-jung-co-vorsitz-schwesig-oberbuergermeister",
+              "title": "SPD-Spitze: Oberbürgermeister werben für Leipzigs OB Burkhard Jung als Co-Chef neben Manuela Schwesig",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "morning",
+              "image": "https://bilder.deutschlandfunk.de/50/ac/27/e6/50ac27e6-7672-49c4-bb68-6cbc37638e38/burkhard-jung-pflegeversicherung-100-1920x1080.jpg",
+              "kurz": "Nach Schwesigs Nominierung ist offen, mit wem sie die SPD führen soll. Kommunalpolitiker bringen den Präsidenten des Deutschen Städtetags ins Spiel.",
+              "summary": "Mehrere SPD-Oberbürgermeisterinnen und -Oberbürgermeister, darunter jene von Gelsenkirchen, Wuppertal, Darmstadt, Krefeld und Köln, werben für Leipzigs Oberbürgermeister Burkhard Jung als Co-Vorsitzenden der SPD. Präsidium und Vorstand hatten am Freitag Manuela Schwesig einstimmig für die neue Doppelspitze nominiert; sie darf ihren Co-Chef vorschlagen. Entschieden wird an einem Parteitag Mitte Januar.",
+              "gegenstimme": "Bisher einziger weiterer Bewerber ist Ex-Arbeitsminister Hubertus Heil, gegen den es laut Berichten vor allem im Landesverband Nordrhein-Westfalen Vorbehalte gibt. Ob Jung überhaupt antreten will, hat er nicht öffentlich erklärt. Die Unterstützung für ihn kommt bisher aus den Rathäusern; Stellungnahmen aus Parteispitze oder Bundestagsfraktion zu seiner Person sind nicht bekannt.",
+              "sources": [
+                {
+                  "name": "Spiegel: SPD-Politiker werben für Burkhard Jung als Co-Parteichef",
+                  "url": "https://www.spiegel.de/politik/spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50"
+                },
+                {
+                  "name": "Deutschlandfunk: Leipzigs OB Jung als neuer SPD-Ko-Vorsitzender vorgeschlagen",
+                  "url": "https://www.deutschlandfunk.de/leipzigs-ob-jung-als-neuer-spd-ko-vorsitzender-vorgeschlagen-104.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-rom-demonstration-teuerung-aufruestung-meloni-ausschreitungen",
+              "slug": "rom-demonstration-teuerung-aufruestung-meloni-ausschreitungen",
+              "title": "Rom: Ausschreitungen am Rand einer Grossdemo gegen Teuerung, Aufrüstung und Regierung Meloni – acht Polizisten verletzt",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇮🇹",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T161540Z_2070699948_RC2E6PA86BRF_RTRMADP_3_ITALY-PROTEST-1797107092.jpg?resize=1920%2C1440",
+              "kurz": "Vermummte warfen beim Kolosseum Flaschen und Pflastersteine, die Polizei setzte Wasserwerfer ein. Die Organisatoren werfen der Polizei Übergriffe vor.",
+              "summary": "In Rom haben am Samstag nach Angaben der Basisgewerkschaft USB rund 100'000 Menschen gegen steigende Lebenshaltungskosten, höhere Militärausgaben und die Regierung von Giorgia Meloni demonstriert. Beim Kolosseum löste sich laut ORF eine Gruppe von mehreren Hundert Vermummten vom Zug und warf Flaschen, Pflastersteine und andere Gegenstände auf die Polizei, die Wasserwerfer einsetzte. Acht Polizisten wurden verletzt, zwei Personen festgenommen und 22 identifiziert.",
+              "gegenstimme": "Die Organisatoren werfen der Polizei vor, den friedlichen Zug ohne Anlass angegriffen zu haben, sprechen von einem «schwerwiegenden Präzedenzfall» und fordern den Rücktritt des Innenministers. Dem steht die übereinstimmende Darstellung gegenüber, dass die Zusammenstösse begannen, nachdem sich vermummte Gruppen vom Zug gelöst hatten; ein Polizeikommandant wurde durch einen Sprengkörper am Bein verletzt. Die Teilnehmerzahl stammt von den Organisatoren.",
+              "sources": [
+                {
+                  "name": "ORF: Festnahmen bei Krawallen in Rom",
+                  "url": "https://orf.at/stories/3450880/"
+                },
+                {
+                  "name": "Al Jazeera (Reuters): Italian police fire water cannon as clashes erupt at Rome protest",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-lex-netflix-deutschland-investitionspflicht-streaming-kompromiss",
+              "slug": "lex-netflix-deutschland-investitionspflicht-streaming-kompromiss",
+              "title": "Deutschland: Koalition einigt sich auf abgeschwächte «Lex Netflix» – Streamingdienste sollen 8 Prozent ihres Umsatzes investieren",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🎬",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/4/5/shutterstock_1089858731-0d1f6a106cd2880a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Union und SPD haben die Investitionspflicht für Netflix, Prime Video und Disney+ zugunsten der Plattformen gelockert. Der Bundestag soll nächste Woche entscheiden.",
+              "summary": "CDU/CSU und SPD haben sich auf die finale Fassung des Mediendienste-Investitionsverpflichtungs-Gesetzes geeinigt. Streamingdienste sollen 8 Prozent ihres jährlichen Nettoumsatzes in Deutschland in europäische Film- und Serienproduktionen investieren; die deutschsprachige Unterquote sinkt von 80 auf 70 Prozent, und Verwertungsrechte können gegen Vergütung bei den Plattformen bleiben. Der Bundestag soll das Gesetz kommende Woche beschliessen.",
+              "gegenstimme": "Die Abschwächung geht auf verfassungsrechtliche Bedenken zurück, unter anderem auf ein Gutachten von Ex-Verfassungsrichter Udo Di Fabio, der schwere Zweifel an der Rechtmässigkeit der Eingriffe geäussert hatte. Branchenverbände hatten dagegen auf ein rasches Inkrafttreten gedrängt, weil die deutsche Produktionsbranche angeschlagen ist. Ob die Lockerungen beim Rechterückfall unabhängige Produzenten schwächen, wird sich erst in der Praxis zeigen.",
+              "sources": [
+                {
+                  "name": "heise online: Lex Netflix – Koalition einigt sich auf mildere Streaming-Investitionspflicht",
+                  "url": "https://www.heise.de/news/Lex-Netflix-Koalition-einigt-sich-auf-mildere-Streaming-Investitionspflicht-11558579.html"
+                },
+                {
+                  "name": "DWDL: Union und SPD finden Kompromiss bei Investitionsverpflichtung",
+                  "url": "https://www.dwdl.de/nachrichten/108936/union_und_spd_finden_kompromiss_bei_investitionsverpflichtung/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-louisiana-stichwahlen-republikaner-repraesentantenhaus-midterms",
+              "slug": "louisiana-stichwahlen-republikaner-repraesentantenhaus-midterms",
+              "title": "USA: Republikaner gewinnen die letzten beiden Stichwahlen der Midterms in Louisiana",
+              "date": "2026-12-13",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "kurz": "Gabe Firment und Blake Miguez setzten sich gegen ihre demokratischen Herausforderinnen durch. Die Demokraten halten im Repräsentantenhaus damit 260 Sitze.",
+              "summary": "Die Republikaner Gabe Firment und Blake Miguez haben am Samstag die Stichwahlen im 5. und 6. Kongressbezirk von Louisiana gewonnen, die letzten offenen Rennen der Midterms. Sie schlugen die Demokratinnen Patricia Moore und Chauna Banks. Laut Guardian kommen die Demokraten im Repräsentantenhaus damit auf 260 Sitze, die Republikaner auf 175.",
+              "gegenstimme": "Ein Sieg der Republikaner war erwartet: Beide Bezirke wurden nach einem Urteil des Supreme Court, das Abschnitt 2 des Voting Rights Act aushöhlte, neu gezogen, und Trump hätte sie 2024 mit mindestens 30 Prozentpunkten Vorsprung gewonnen. Miguez' Bezirk ersetzt jenen des Demokraten Cleo Fields. Gegen Miguez stehen Vorwürfe aus einem Polizeibericht von 2007 im Raum, er habe seine damalige Freundin sexuell angegriffen; er bestreitet sie.",
+              "sources": [
+                {
+                  "name": "AP: Republicans win 2 Louisiana runoffs, the last US House contests of the midterms",
+                  "url": "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830"
+                },
+                {
+                  "name": "The Guardian: Republicans stave off Democratic challenges in two Louisiana runoffs",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-12",
       "editions": {
