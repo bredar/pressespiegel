@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:00:00+01:00",
+  "updated": "2026-12-13T12:00:00+01:00",
   "days": [
     {
       "date": "2026-12-13",
@@ -302,6 +302,330 @@
                 {
                   "name": "The Guardian: Republicans stave off Democratic challenges in two Louisiana runoffs",
                   "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-13-gazprom-south-stream-serbia-ag-baar-gastrans-pipeline",
+              "slug": "gazprom-south-stream-serbia-ag-baar-gastrans-pipeline",
+              "title": "Gazprom kontrolliert über eine Firma in Baar ZG die letzte Pipeline-Route für russisches Gas in die EU",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🔥",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/11/40489f9b-0505-4a84-9766-9e44fa2d338a.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=3157,1776,x9,y308&wmark=nzz",
+              "kurz": "Die South Stream Serbia AG mit Sitz in Baar besitzt die serbische Betreiberin der Balkan-Stream-Pipeline. Sanktionen greifen laut Seco nicht.",
+              "summary": "Der russische Staatskonzern Gazprom hält laut «NZZ am Sonntag» 51 Prozent der South Stream Serbia AG in Baar ZG, 49 Prozent gehören der serbischen Srbijagas. Die Baarer Firma ist alleinige Eigentümerin von Gastrans, die den gut 400 Kilometer langen serbischen Abschnitt der Turkstream-Fortsetzung betreibt und 2025 einen Reingewinn von 43 Millionen Franken erzielte. Laut Seco unterliegt der Gazprom-Mutterkonzern in der Schweiz weder einer Vermögenssperre noch einem Bereitstellungsverbot.",
+              "gegenstimme": "Das Geschäft ist nach heutigem Recht legal: Direktor Urs Hausheer sagt, er handle «in voller Übereinstimmung mit dem schweizerischen Recht und den jeweils geltenden Sanktionsbestimmungen», moralische Bewertungen teile er nicht öffentlich. Serbien ist kein EU-Mitglied und deckt seinen Gasbedarf über diese Leitung; der Transit durch die EU nach Serbien bleibt auch nach dem EU-Pipelinegasverbot ab Herbst 2027 erlaubt. Der FDP-Europaabgeordnete Moritz Körner fordert dagegen, die Schweiz dürfe ihre Neutralität nicht als Rechtfertigung für ein «wirtschaftliches Hinterland» russischer Staatskonzerne nutzen.",
+              "sources": [
+                {
+                  "name": "NZZ am Sonntag: Totgesagte leben länger – Russische Gasgeschäfte laufen über die Schweiz",
+                  "url": "https://www.nzz.ch/schweiz/totgesagte-leben-laenger-russische-gasgeschaefte-ueber-die-schweiz-enthuellt-ld.10088524"
+                },
+                {
+                  "name": "Moneyhouse (Handelsregisterdaten): South Stream Serbia AG, Baar",
+                  "url": "https://www.moneyhouse.ch/en/company/south-stream-serbia-ag-12514300581"
+                },
+                {
+                  "name": "Serbia Energy (2020): Gastrans certified as independent gas transmission operator",
+                  "url": "https://serbia-energy.eu/serbia-gastrans-certified-as-independent-gas-transmission-operator/"
+                },
+                {
+                  "name": "Watson (Keystone-SDA): Gazprom kontrolliert Gaspipeline über Schweizer Firma – die Sonntagspresse",
+                  "url": "https://www.watson.ch/international/news/882030537-gazprom-kontrolliert-gaspipeline-ueber-schweizer-firma-die-sonntagsnews"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-studie-caduff-lesekompetenz-lernende-viertel-schlechter-nach-lehre",
+              "slug": "studie-caduff-lesekompetenz-lernende-viertel-schlechter-nach-lehre",
+              "title": "Studie: Ein Viertel der Lernenden liest am Ende der Lehre schlechter als zu Beginn",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "📚",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/11/ab634ea1-e4d1-4674-b092-c867294bbaf4.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5472,3078,x0,y25&wmark=nzz",
+              "kurz": "Eine Längsschnittstudie an einem Luzerner Berufsbildungszentrum zeigt grosse Unterschiede bei der Leseentwicklung. Der Autor kritisiert die Reform des allgemeinbildenden Unterrichts.",
+              "summary": "Der emeritierte PHZH-Professor Claudio Caduff hat Lernende des Berufsbildungszentrums Bau und Gewerbe in Luzern zu Beginn und am Ende ihrer Lehre mit einem standardisierten Lesetest geprüft. Im Durchschnitt verbesserten sich die Resultate leicht, doch ein Viertel las am Ende schlechter, ein weiteres Siebtel stagnierte. Mehr als ein Fünftel der Lehrabgänger verfehlte am Schluss die Mindestanforderungen im Lesen.",
+              "gegenstimme": "Die Studie umfasst nur einen Schulstandort und eine begrenzte Auswahl an Berufen; Caduff selbst nennt sie eine explorative «Klumpenstudie». Der Arbeitgeberverband teilt zwar die Einschätzung, dass Handlungsbedarf besteht, sieht die Ursache aber vor allem in der Volksschule: Die Berufsschule könne deren Defizite nicht systematisch kompensieren. Das SBFI verweist darauf, dass die jüngste Reform des Rahmenlehrplans den Lernbereich Sprache und Kommunikation gestärkt habe.",
+              "sources": [
+                {
+                  "name": "Transfer (SGAB): Claudio Caduff – Lesekompetenz muss in der beruflichen Grundbildung in den Fokus rücken",
+                  "url": "https://transfer.vet/lesekompetenz-muss-in-der-beruflichen-grundbildung-in-den-fokus-ruecken/"
+                },
+                {
+                  "name": "NZZ am Sonntag: Jugendliche werden während der Lehre schlechter im Lesen",
+                  "url": "https://www.nzz.ch/schweiz/buecher-nein-danke-jugendliche-werden-waehrend-der-lehre-schlechter-im-lesen-ld.10089742"
+                },
+                {
+                  "name": "20 Minuten: Jeder Vierte kann nach der Lehre schlechter lesen als vorher",
+                  "url": "https://www.20min.ch/story/schweiz-jeder-vierte-lehrling-kann-nach-der-ausbildung-schlechter-lesen-103684333"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-samnaun-lawine-markierte-piste-64-ein-toter-zeugenaufruf",
+              "slug": "samnaun-lawine-markierte-piste-64-ein-toter-zeugenaufruf",
+              "title": "Samnaun GR: Lawine überrollt geöffnete Skipiste – ein Toter, ein Verletzter",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🏔️",
+              "edition": "midday",
+              "kurz": "Am Samstagmittag hat eine Lawine im Skigebiet Samnaun/Ischgl zwei Schneesportler auf einer markierten Piste ganz verschüttet. Die Kantonspolizei sucht Zeugen.",
+              "summary": "Gegen 11.15 Uhr am Samstag löste sich am Planer Salaas im Skigebiet Samnaun/Ischgl eine Lawine und verschüttete zwei Personen auf der markierten Piste 64 vollständig. Ein Mann wurde von einem Lawinenhund der Pistenrettung gefunden und mittelschwer verletzt nach Feldkirch (A) geflogen, die zweite Person konnte nur noch tot geborgen werden. Laut SRF handelt es sich beim Toten um einen 28-jährigen Deutschen.",
+              "gegenstimme": "Die Polizei hält fest, dass die Piste offiziell geöffnet war und am Unfallort selbst keine Lawinengefahr bestanden habe; oberhalb sei am Morgen auf gleicher Höhe wie die spätere Anrissstelle eine Handsprengung durchgeführt worden, die keine Lawine auslöste. Ob die Schneemassen von selbst abgingen oder von Personen im ungesicherten Gelände ausgelöst wurden, ist offen. Ein Verschulden der Bergbahnen ist damit weder belegt noch ausgeschlossen.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Graubünden: Samnaun – Zwei Personen von Lawine verschüttet, eine Person verstorben, Zeugen gesucht",
+                  "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/kapo/aktuelles/medien/2026/Seiten/202612131.aspx"
+                },
+                {
+                  "name": "SRF: Zwei Personen von Lawine verschüttet – 28-Jähriger verstorben",
+                  "url": "https://www.srf.ch/news/schweiz/auf-skipiste-von-samnaun-gr-zwei-personen-von-lawine-verschuettet-28-jaehriger-verstorben"
+                },
+                {
+                  "name": "Swissinfo (Keystone-SDA): Lawine auf Skipiste in Samnaun GR fordert ein Todesopfer",
+                  "url": "https://www.swissinfo.ch/ger/lawine-auf-skipiste-in-samnaun-gr-fordert-ein-todesopfer/92533900"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-zurich-greco-post-quanten-kryptografie-taskforce-anthropic-openai-ubs",
+              "slug": "zurich-greco-post-quanten-kryptografie-taskforce-anthropic-openai-ubs",
+              "title": "Zurich-Chef Greco: Taskforce für Post-Quanten-Verschlüsselung mit Anthropic und OpenAI – Kritik an UBS-Debatte",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/03/ed74ce99-7b5f-42b0-9d13-e719e7577a05.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=6000,3375,x0,y313&wmark=nzz",
+              "kurz": "Der Versicherer rüstet seine Verschlüsselung gegen künftige Quantencomputer auf und verlangt das auch von Geschäftspartnern. Cyberabwehr sei Sache der Sicherheitspolitik.",
+              "summary": "Zurich-Konzernchef Mario Greco sagt im Interview mit der «NZZ am Sonntag», der Versicherer habe eine Taskforce zur Umstellung auf Post-Quanten-Kryptografie eingesetzt und arbeite dabei unter anderem mit Anthropic, OpenAI, Open-Source-Anbietern und Start-ups zusammen. Auch alle Geschäftspartner müssten die Technik einführen, sonst könnten Angreifer über Zulieferer eindringen. Gegen die Zurich würden täglich Tausende Cyberangriffe gestartet.",
+              "gegenstimme": "Greco spricht als Chef eines Konzerns, der Cyberversicherungen verkauft und von staatlich mitgetragener Risikoabsicherung profitieren würde; seine Forderung nach öffentlich-privaten Partnerschaften liegt auch im eigenen Interesse. Konkrete Zahlen zu erfolgreichen Angriffen nannte er nicht. Zur UBS vertritt er die Linie der Bank; Befürworter strengerer Kapitalvorschriften argumentieren, gerade eine einzige verbliebene Grossbank erhöhe das Risiko für den Staat.",
+              "sources": [
+                {
+                  "name": "NZZ am Sonntag: Interview mit Zurich-Chef Mario Greco",
+                  "url": "https://www.nzz.ch/wirtschaft/kriege-werden-heute-zuerst-ueber-cyberangriffe-gefuehrt-und-erst-spaeter-mit-soldaten-und-panzern-sagt-der-zurich-chef-mario-greco-ld.10081148"
+                },
+                {
+                  "name": "Watson (Keystone-SDA): Zurich rüstet sich gegen Cyberangriffe mit Quantencomputern – die Sonntagspresse",
+                  "url": "https://www.watson.ch/international/news/882030537-gazprom-kontrolliert-gaspipeline-ueber-schweizer-firma-die-sonntagsnews"
+                },
+                {
+                  "name": "NZZ: Debatte zur «Lex UBS» verschoben",
+                  "url": "https://www.nzz.ch/schweiz/debatte-zur-lex-ubs-verschoben-der-nationalrat-plant-um-und-fokussiert-sich-bis-ende-session-auf-die-eu-vertraege-das-budget-und-die-armee-ld.10090074"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-update-serbien-baric-13-tote-staatstrauer-sicherheitsrat",
+              "slug": "update-serbien-baric-13-tote-staatstrauer-sicherheitsrat",
+              "title": "Update Serbien: 13 Tote und rund 1800 Verletzte nach Explosionen bei Belgrad – drei Tage Staatstrauer",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🕯️",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/12/3b66a6cc-906b-4ab1-97fe-ec387b9c1d10.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=3126,1758,x0,y163&wmark=nzz",
+              "kurz": "Die Zahl der Todesopfer in der Sprengstofffabrik Prva Iskra ist auf 13 gestiegen. Rund 340 Menschen haben ihr Zuhause verloren, die Ursache ist weiter offen.",
+              "summary": "Nach der Explosionsserie in der Sprengstofffabrik Prva Iskra in Baric bei Obrenovac ist die Zahl der Toten laut offiziellen Angaben auf mindestens 13 gestiegen, rund 1800 Menschen wurden verletzt. Serbien hält von Sonntag bis Dienstag eine dreitägige Staatstrauer ab. Laut Regierung haben rund 340 Menschen ihr Zuhause verloren; Staatspräsident Aleksandar Cupic hat eine Sondersitzung des Nationalen Sicherheitsrats angekündigt.",
+              "gegenstimme": "Verteidigungsminister Bratislav Gasic schliesst Sabotage nicht aus, nannte aber keine konkreten Anhaltspunkte. Der Direktor des Militärgeheimdiensts VBA sagte vor einem Parlamentsausschuss, man könne noch nicht sagen, ob Sabotage, menschliches Versagen oder ein Unfall vorliege. Cupic bat ausdrücklich, von Spekulationen abzusehen. Die Fabrik hatte bereits 1996 und 2006 tödliche Explosionen.",
+              "sources": [
+                {
+                  "name": "NZZ: Explosionen in Sprengstofffabrik bei Belgrad – mindestens dreizehn Tote und 1800 Verletzte",
+                  "url": "https://www.nzz.ch/international/explosion-in-fabrik-bei-belgrad-hunderte-personen-verletzt-ld.10090586"
+                },
+                {
+                  "name": "SRF: Serbien trauert drei Tage – Sondersitzung anberaumt",
+                  "url": "https://www.srf.ch/news/international/explosion-in-munitionsfabrik-serbien-trauert-drei-tage-sondersitzung-anberaumt"
+                },
+                {
+                  "name": "BBC: What we know about the deadly Serbia factory blast",
+                  "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-berlin-kantstrasse-charlottenburg-schuesse-26-jaehriger-tot-mordkommission",
+              "slug": "berlin-kantstrasse-charlottenburg-schuesse-26-jaehriger-tot-mordkommission",
+              "title": "Berlin: 26-Jähriger vor Café in der Kantstrasse erschossen, zweiter Mann schwer verletzt",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🚔",
+              "edition": "midday",
+              "image": "https://cdn.prod.www.spiegel.de/images/b7823a2a-6cd2-4547-a154-e4a812ba7526_w1200_r1.778_fpx36_fpy61.jpg",
+              "kurz": "In der Nacht auf Sonntag fielen in Berlin-Charlottenburg nahe dem Savignyplatz mehrere Schüsse. Eine Mordkommission ermittelt, der Schütze ist unbekannt.",
+              "summary": "Gegen 3.45 Uhr wurden vor einem Café in der Kantstrasse in Berlin-Charlottenburg mehrere Schüsse abgegeben. Die Polizei fand auf dem Gehweg einen toten 26-jährigen Mann; ein 31-Jähriger wurde mit Schussverletzungen ins Spital gebracht und operiert, er ist laut Polizei nicht in Lebensgefahr. Die 3. Mordkommission des LKA ermittelt im Auftrag der Staatsanwaltschaft.",
+              "gegenstimme": "Die Hintergründe sind laut Polizeisprecher Florian Nath völlig offen («Die Motive der Tat liegen noch im Dunkeln»), eine Gefahr für die Öffentlichkeit sieht die Polizei nicht. Ob ein Zusammenhang mit organisierter Kriminalität oder Erpressungen besteht, ist reine Vermutung. Zu Identität, Herkunft oder Staatsangehörigkeit von Opfern und Täter haben die Behörden bisher nichts mitgeteilt.",
+              "sources": [
+                {
+                  "name": "Polizei Berlin: Tötungsdelikt in Charlottenburg – Mordkommission ermittelt",
+                  "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1750912.php"
+                },
+                {
+                  "name": "rbb24: Mann auf der Kantstrasse erschossen",
+                  "url": "https://www.rbb24.de/panorama/beitrag/2026/12/schuesse-berlin-charlottenburg-kantstrasse.html"
+                },
+                {
+                  "name": "Spiegel: Mann auf offener Strasse nahe Savignyplatz erschossen",
+                  "url": "https://www.spiegel.de/panorama/justiz/berlin-charlottenburg-mann-auf-offener-strasse-nahe-savignyplatz-erschossen-a-3e404729-c210-45a0-bdcd-b40bc279b054"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-insa-sonntagstrend-afd-29-union-19-schwarz-rot-34-prozent",
+              "slug": "insa-sonntagstrend-afd-29-union-19-schwarz-rot-34-prozent",
+              "title": "Umfrage: AfD erstmals zehn Punkte vor der Union – Schwarz-Rot nur noch bei 34 Prozent",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "📊",
+              "edition": "midday",
+              "image": "https://images.welt.de/6b1e5270f3313e1952cca166/30fccefa6d06ac5254a01ce9c6a03def/ci16x9-w1200/dpa-com-261208-911-012603-jpg",
+              "kurz": "Nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt legt die Partei im INSA-Sonntagstrend auf 29 Prozent zu. Die FDP fällt auf 3 Prozent.",
+              "summary": "Im INSA-Sonntagstrend für «Bild am Sonntag» steigt die AfD um einen Punkt auf 29 Prozent, CDU/CSU fallen auf 19 Prozent. Die SPD bleibt bei 15, die Grünen sinken auf 14, die Linke hält 10 Prozent; FDP und BSW kommen je auf 3 Prozent. Die Regierungskoalition aus Union und SPD hätte mit 34 Prozent keine Mehrheit mehr.",
+              "gegenstimme": "INSA misst die AfD am oberen Ende: Forsa sieht den Abstand bei fünf Punkten (26 zu 21), Allensbach bei vier (26 zu 22), die Forschungsgruppe Wahlen bei acht. Umfragen sind Momentaufnahmen; ob die Wahl von Ulrich Siegmund in Magdeburg den Ausschlag gab, lässt sich aus einer einzelnen Erhebung nicht ablesen. Rechnerisch hätten Union, SPD und Grüne mit 48 Prozent weiterhin eine Mehrheit, ein Bündnis mit der AfD schliesst die Union aus.",
+              "sources": [
+                {
+                  "name": "WELT: Sonntagstrend – AfD mit zweistelligem Vorsprung vor Union",
+                  "url": "https://www.welt.de/politik/deutschland/article6b1e5270f3313e1952cca166/sonntagstrend-afd-mit-zweistelligem-vorsprung-vor-union-schwarz-rot-nur-noch-bei-34-prozent.html"
+                },
+                {
+                  "name": "Tagesspiegel: AfD baut ihren Vorsprung in bundesweiter Umfrage aus",
+                  "url": "https://www.tagesspiegel.de/politik/zweistellig-vor-der-union-afd-baut-ihren-vorsprung-in-bundesweiter-umfrage-aus-16401517.html"
+                },
+                {
+                  "name": "Wahlrecht.de: Sonntagsfrage – Übersicht aller Institute",
+                  "url": "https://www.wahlrecht.de/umfragen/"
+                },
+                {
+                  "name": "Bild: Neuer Sonntagstrend – AfD 10 Punkte vor der Union (Bezahlschranke)",
+                  "url": "https://www.bild.de/politik/inland/neuer-sonntagstrend-afd-10-punkte-vor-der-union-6b1c129768370b80b09821e4"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-verfassungsschutz-bw-studie-islamisten-geschaeftsmodell-pilgerreisen-hawala",
+              "slug": "verfassungsschutz-bw-studie-islamisten-geschaeftsmodell-pilgerreisen-hawala",
+              "title": "Verfassungsschutz Baden-Württemberg: Wie Salafisten und legalistische Islamisten mit Pilgerreisen, Kursen und Bartöl Geld verdienen",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🕵️",
+              "edition": "midday",
+              "image": "https://images.welt.de/6b1e65f2f3313e1952cca34a/98e7cad62055fb8be4bf0732cd3b57b0-master/ci16x9-w1200/535751405-jpg",
+              "kurz": "Eine Studie des Landesamts zeigt die Einnahmequellen der islamistischen Szene. Ein erheblicher Teil des Geldes fliesst laut Behörde am Bankensystem vorbei.",
+              "summary": "Das Landesamt für Verfassungsschutz Baden-Württemberg hat untersucht, wie sich Salafisten und sogenannte legalistische Islamisten wie Muslimbruderschaft und Milli Görüs finanzieren. Genannt werden der Verkauf von Alltagsprodukten wie Zahnputzhölzern und Bartöl, Online-Kurse für etwa 60 Euro im Monat sowie Pilgerreisen für 1000 bis 5000 Euro. Ein erheblicher Teil der Gelder fliesse über das informelle Hawala-System oder Reiseprediger aus den Golfstaaten.",
+              "gegenstimme": "Der Verkauf religiöser Produkte, Sprachkurse und Pilgerreisen ist an sich legal und wird von vielen nicht-extremistischen Anbietern betrieben; die Studie bezieht sich ausdrücklich nur auf Akteure, die der Verfassungsschutz der islamistischen Szene zuordnet, und klammert Terrorfinanzierung aus. Die betroffenen Anbieter und Verbände haben sich in den vorliegenden Berichten nicht geäussert. Aussagen über Geldgeber aus Golfstaaten formuliert die Behörde als Annahme, nicht als nachgewiesenen Befund im Einzelfall.",
+              "sources": [
+                {
+                  "name": "WELT: Zahnputzholz, Bartöl und Boxhandschuhe – Wie Islamisten Geld verdienen",
+                  "url": "https://www.welt.de/politik/article6b1e65f2f3313e1952cca34a/verfassungsschutz-baden-wuerttemberg-zahnputzholz-bartoel-und-boxhandschuhe-wie-islamisten-geld-verdienen.html"
+                },
+                {
+                  "name": "Landtag Baden-Württemberg (dpa): Wie Islamisten mit Bartöl und Zahnputzhölzern Geld verdienen",
+                  "url": "https://www.landtag-bw.de/de/aktuelles/dpa-nachrichten/wie-islamisten-mit-bartoel-und-zahnputzhoelzern-geld-verdienen-671004"
+                },
+                {
+                  "name": "Verfassungsschutz BW: Das Geschäft salafistischer Reiseanbieter",
+                  "url": "https://www.verfassungsschutz-bw.de/,Lde/Geld+verdienen_+missionieren_+vernetzen_+Das+Geschaeft+salafistischer+Reiseanbieter"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-kanada-indien-freihandelsabkommen-cepa-95-prozent-zoelle-carney-modi",
+              "slug": "kanada-indien-freihandelsabkommen-cepa-95-prozent-zoelle-carney-modi",
+              "title": "Kanada und Indien schliessen Verhandlungen über Freihandelsabkommen ab – Zölle auf 95 Prozent des Handels fallen oder sinken",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🤝",
+              "edition": "midday",
+              "image": "https://cdn.prod.www.spiegel.de/images/c9145535-c6b2-4f4e-8d27-915a5bb88da0_w1200_r1.778_fpx39.35_fpy44.98.jpg",
+              "kurz": "Zwei Jahre nach einem diplomatischen Eklat einigen sich Ottawa und Neu-Delhi auf ein umfassendes Abkommen. Kanada will sich so unabhängiger von den USA machen.",
+              "summary": "Kanadas Premierminister Mark Carney und Indiens Premierminister Narendra Modi haben am Samstag in Ottawa den Abschluss der Verhandlungen über ein umfassendes Wirtschaftspartnerschaftsabkommen (CEPA) bekanntgegeben. Zölle auf mehr als 95 Prozent des bilateralen Handels sollen wegfallen oder sinken. Beide Seiten wollen den Handel bis 2030 auf 70 Milliarden kanadische Dollar verdoppeln.",
+              "gegenstimme": "Das Abkommen ist erst ausgehandelt, nicht unterzeichnet: Es muss noch juristisch geprüft und vom kanadischen Parlament beraten werden, den vollständigen Text kennt die Öffentlichkeit nicht. 2023 hatte Kanada der indischen Regierung vorgeworfen, an der Tötung eines Sikh-Aktivisten auf kanadischem Boden beteiligt gewesen zu sein; Indien weist das zurück. Ob und wie dieser Streit beigelegt wurde, geht aus den Erklärungen zum Abkommen nicht hervor.",
+              "sources": [
+                {
+                  "name": "Premierminister Kanadas: Gemeinsame Erklärung Carney–Modi",
+                  "url": "https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister-modi"
+                },
+                {
+                  "name": "AP: Canada and India reach free trade deal",
+                  "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
+                },
+                {
+                  "name": "CBC: Carney says Canada has concluded free trade negotiations with India",
+                  "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+                },
+                {
+                  "name": "Spiegel: Kanada und Indien schliessen Freihandelsabkommen",
+                  "url": "https://www.spiegel.de/ausland/kanada-und-indien-schliessen-freihandelsabkommen-a-d3b7362c-6032-4e95-bb85-9a37f01c0de5"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-nicaragua-ortega-militaerspital-managua-gesundheitszustand-murillo",
+              "slug": "nicaragua-ortega-militaerspital-managua-gesundheitszustand-murillo",
+              "title": "Nicaragua: Machthaber Daniel Ortega laut Exilmedien in ernstem Zustand im Militärspital",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🏥",
+              "edition": "midday",
+              "image": "https://cdn.prod.www.spiegel.de/images/92909e4f-f5b1-4c1f-83d4-c9f3bf5fa04f_w1200_r1.778_fpx54_fpy34.jpg",
+              "kurz": "Der 81-jährige Staatschef wird nach übereinstimmenden Berichten im Militärspital in Managua behandelt. Die Regierung schweigt, die Nachfolgefrage rückt in den Vordergrund.",
+              "summary": "Nicaraguas Präsident Daniel Ortega wird laut den Exilmedien Divergentes und Nicaragua Investiga nach einem Rückfall Anfang Dezember im Militärspital Alejandro Davila Bolaños in Managua behandelt, sein Zustand sei ernst. AFP erfuhr dies laut Spiegel aus informierten Kreisen, auch AP berichtet. Ortega ist seit dem 9. November nicht mehr öffentlich aufgetreten.",
+              "gegenstimme": "Die Regierung von Ortega und seiner Ehefrau, Co-Präsidentin Rosario Murillo, hat die Hospitalisierung weder bestätigt noch dementiert und keine ärztlichen Angaben veröffentlicht. Die Berichte beruhen auf anonymen Quellen aus dem Umfeld der Familie. Aussagen wie jene des US-Abgeordneten Carlos Giménez, Ortega liege im Sterben, sind nicht belegt.",
+              "sources": [
+                {
+                  "name": "AP: Nicaraguan President Ortega is in hospital in serious condition, exiled news outlets say",
+                  "url": "https://apnews.com/article/nicaragua-ortega-rosario-murillo-sandinist-86c8ed0baf3838ad605b66874ddd59aa"
+                },
+                {
+                  "name": "EFE: El presidente de Nicaragua, Daniel Ortega, está grave de salud",
+                  "url": "https://efe.com/mundo/2026-12-12/presidente-nicaragua-daniel-ortega-grave-salud/"
+                },
+                {
+                  "name": "Spiegel: 81-jähriger Machthaber Daniel Ortega ist im Krankenhaus",
+                  "url": "https://www.spiegel.de/ausland/nicaragua-81-jaehriger-machthaber-daniel-ortega-ist-im-krankenhaus-a-5e142a57-c1c1-4122-ad35-15c6d5197bce"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-13-usa-richterin-reyes-stoppt-trump-golfplatz-east-potomac-park",
+              "slug": "usa-richterin-reyes-stoppt-trump-golfplatz-east-potomac-park",
+              "title": "USA: Bundesrichterin stoppt Trumps Umbau des öffentlichen Golfplatzes East Potomac in Washington",
+              "date": "2026-12-13",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/13/1ea04b77-17e9-4522-8982-38aad698e85d/thumbnail/1200x630/3e979b8dbf7e0808b4360bba4641468c/gettyimages-2307161416.jpg",
+              "kurz": "Park und Golfplatz nahe dem Weissen Haus müssen während des Rechtsstreits offen bleiben. Trump wollte dort einen Meisterschaftsplatz bauen.",
+              "summary": "Die Bundesrichterin Ana Reyes hat am Samstagabend (Ortszeit) eine einstweilige Verfügung erlassen: Der East Potomac Park in Washington und sein öffentlicher Golfplatz müssen während des laufenden Verfahrens für die Öffentlichkeit zugänglich bleiben. Innenministerium und Nationalparkbehörde müssen den Platz «im Einklang mit der historischen Praxis» weiter betreiben und unterhalten. Geklagt hatten eine Denkmalschutzorganisation und zwei Golfer.",
+              "gegenstimme": "Die Regierung argumentiert, die Halbinsel müsse wegen einer maroden Ufermauer und Sicherheitsrisiken geschlossen werden, ein definitiver Plan für den neuen Platz liege noch nicht vor und Umwelt- und Denkmalschutzprüfungen würden durchgeführt. Zudem verbiete ein neues Gesetz zur Verfahrensbeschleunigung Richtern solche vorläufigen Verfügungen. Trump spricht davon, einen «gefährlichen und schlechten» durch einen «sicheren und guten» Golfplatz zu ersetzen. Das Justizministerium dürfte Berufung einlegen.",
+              "sources": [
+                {
+                  "name": "CBS News: Judge orders D.C. golf course and park to remain open indefinitely",
+                  "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/"
+                },
+                {
+                  "name": "Washington Post: In setback for Trump, judge orders East Potomac golf course to remain operational",
+                  "url": "https://www.washingtonpost.com/politics/2026/12/13/blow-trump-judge-orders-east-potomac-golf-course-remain-operational/"
+                },
+                {
+                  "name": "Spiegel: Donald Trump darf Naherholungsgebiet in Washington nicht in Golfplatz verwandeln",
+                  "url": "https://www.spiegel.de/ausland/usa-donald-trump-darf-naherholungsgebiet-in-washington-nicht-in-golfplatz-verwandeln-a-18e8584d-bd66-4194-b436-5db8f83979f5"
                 }
               ]
             }
