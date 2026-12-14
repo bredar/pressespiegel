@@ -1,6 +1,361 @@
 {
-  "updated": "2026-12-13T17:00:00+01:00",
+  "updated": "2026-12-14T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-14-bern-drohnenschutz-einstellhallen-thun-40000-schutzplaetze-pilotprojekt",
+              "slug": "bern-drohnenschutz-einstellhallen-thun-40000-schutzplaetze-pilotprojekt",
+              "title": "Kanton Bern testet Einstellhallen als Schutz vor Drohnenangriffen – in Thun reicht es für 40'000 Personen",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🛡️",
+              "edition": "morning",
+              "kurz": "Als erster Kanton hat Bern geprüft, wo Pendler bei einem plötzlichen Drohnen- oder Raketenangriff Schutz finden. In Thun eignen sich rund 30 Einstellhallen.",
+              "summary": "Der Kanton Bern hat in Thun ein Pilotprojekt zu sogenannten alternativen Schutzeinrichtungen abgeschlossen: Fachleute prüften 29 Einstellhallen und weitere Standorte und kamen auf ein Schutzpotenzial von rund 40'000 Plätzen. In Thun arbeiten rund 30'000 Menschen. Sicherheitsdirektor Philippe Müller (FDP) nennt die Hallen eine «pragmatische Antwort auf die neue Realität».",
+              "gegenstimme": "Offen ist, ob der Ansatz im Ernstfall trägt: Die Vorwarnzeit bei Drohnen- und Raketenangriffen ist laut Bundesrat kurz, der Kanton rechnet aber mit Fusswegen von bis zu 30 Minuten, und ohne rechtzeitige Alarmierung nützen auch nahe Schutzplätze wenig. Zudem stellt sich die Frage, ob Geld für den Zivilschutz oder für die militärische Luftabwehr Vorrang haben soll. Müller betont, es gehe nicht um Alarmismus, sondern um vorausschauendes Handeln. Kosten und Zeitplan für eine Ausweitung sind noch nicht bekannt.",
+              "sources": [
+                {
+                  "name": "NZZ: Tiefgarage statt Bunker – wie der Kanton Bern Pendler vor Drohnen schützen will",
+                  "url": "https://www.nzz.ch/schweiz/tiefgarage-statt-bunker-wie-der-kanton-bern-pendler-vor-drohnen-schuetzen-will-ld.10089775"
+                },
+                {
+                  "name": "Nau.ch (Keystone-SDA): Kanton Bern testet Einstellhallen als Schutz vor Drohnenangriffen",
+                  "url": "https://www.nau.ch/politik/regional/kanton-bern-testet-einstellhallen-als-schutz-vor-drohnenangriffen-67213924"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-graber-video-ex-schwager-bestaetigt-weitergabe-sonntagsblick",
+              "slug": "graber-video-ex-schwager-bestaetigt-weitergabe-sonntagsblick",
+              "title": "Fall Graber: Ex-Schwager sagt, er habe das Video dem «SonntagsBlick» zugespielt – «Ich wollte ihn verhindern»",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🎥",
+              "edition": "morning",
+              "kurz": "Eine Woche nach dem Rückzug von Michael Graber aus dem Bundesratsrennen bekennt sich sein früherer Schwager als Quelle des Familienvideos.",
+              "summary": "Der frühere Schwager des Walliser SVP-Nationalrats Michael Graber hat gegenüber «20 Minuten» bestätigt, die rund zehn Jahre alten Aufnahmen eines Familienstreits dem «SonntagsBlick» übergeben zu haben. Sein Motiv: «Ich wollte ihn verhindern.» Graber hatte seine Bundesratskandidatur am 6. Dezember, drei Tage vor der Wahl, zurückgezogen; gewählt wurde am 9. Dezember Marco Chiesa.",
+              "gegenstimme": "FDP-Nationalrat Marcel Dobler wirft dem «SonntagsBlick» vor, das Video bis kurz vor der Wahl «bewusst zurückgehalten» zu haben; laut einer von der «SonntagsZeitung» zitierten Quelle aus dem Medienhaus erhielt die Redaktion es aber erst am Vortag. Die «SonntagsZeitung» hält fest, dass auf den Aufnahmen keine Schläge zu sehen sind, obwohl der Titel von einer Prügelei sprach. Graber selbst sagt, er habe seinen Vater vor einem «gefährlichen Axtangriff» geschützt, und nennt den Ex-Schwager einen «verdammten Psychopathen». Die Rechtsprofessoren Urs Saxer und Markus Schefer halten die Publikation dagegen für gerechtfertigt.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Grabers Ex-Schwager hat Video verschickt – «Wollte ihn verhindern»",
+                  "url": "https://www.20min.ch/story/chiesas-bundesratswahl-grabers-ex-schwager-hat-video-verschickt-wollte-ihn-verhindern-103684659"
+                },
+                {
+                  "name": "persoenlich.com: Fall Graber – Wie das Video zum SonntagsBlick kam",
+                  "url": "https://www.persoenlich.com/medien/wie-das-video-zum-sonntagsblick-kam"
+                },
+                {
+                  "name": "Tages-Anzeiger: Michael Graber – Opfer einer Kampagne? Protokoll einer Demontage",
+                  "url": "https://www.tagesanzeiger.ch/michael-graber-video-belegt-keine-pruegelei-347798940387"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-agrarpolitik-2030-vernehmlassung-kritik-economiesuisse-bauernverband-referendum",
+              "slug": "agrarpolitik-2030-vernehmlassung-kritik-economiesuisse-bauernverband-referendum",
+              "title": "Agrarpolitik 2030+: Wirtschaft lehnt Reform ab, Bauern wehren sich gegen Kürzungen – Kleinbauern drohen mit Referendum",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🌾",
+              "edition": "morning",
+              "kurz": "Nach Ende der Vernehmlassung steht die Agrarreform des Bundesrats von mehreren Seiten unter Beschuss. Es geht um 13,8 Milliarden Franken für vier Jahre.",
+              "summary": "Die Vernehmlassung zur Agrarpolitik 2030+ ist am 8. Dezember zu Ende gegangen. Economiesuisse lehnt die Vorlage ab und kritisiert neue Markteingriffe, der Bauernverband begrüsst die Stossrichtung, lehnt aber die geplanten Kürzungen bei den Direktzahlungen ab. Die Kleinbauern-Vereinigung prüft laut NZZ ein Referendum; der Zahlungsrahmen 2030–2033 soll 13,8 Milliarden Franken betragen.",
+              "gegenstimme": "Der Bundesrat begründet die Reform mit der Ernährungssicherheit, weniger Bürokratie und mehr Wertschöpfung für die Bauern bei gleichzeitig knapperen Bundesfinanzen. Aus Sicht des Bauernverbands sind die Kürzungen dagegen angesichts tiefer bäuerlicher Einkommen «nicht akzeptabel», während Economiesuisse im Gegenteil zu viel Staat und zu wenig Markt sieht. Umweltverbände wiederum kritisieren laut NZZ einen zu schwachen Schutz der natürlichen Ressourcen.",
+              "sources": [
+                {
+                  "name": "NZZ: Der Agrarpolitik 2030+ droht das Referendum",
+                  "url": "https://www.nzz.ch/schweiz/der-agrarpolitik-2030-droht-das-referendum-ld.10088858"
+                },
+                {
+                  "name": "Schweizer Bauernverband: Agrarpolitik 2030+ braucht sichere Finanzierung (Medienmitteilung)",
+                  "url": "https://www.sbv-usp.ch/de/agrarpolitik-2030-braucht-sichere-finanzierung"
+                },
+                {
+                  "name": "Economiesuisse: Stellungnahme Agrarpolitik 2030",
+                  "url": "https://www.economiesuisse.ch/de/publikationen/agrarpolitik-2030-stellungnahme"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-bundesbern-staenderat-pflegegesetz-kernkraftwerke-nationalrat-eu-paket-budget",
+              "slug": "bundesbern-staenderat-pflegegesetz-kernkraftwerke-nationalrat-eu-paket-budget",
+              "title": "Bundesbern: Ständerat berät Arbeitszeiten in der Pflege und Energievorlagen, Nationalrat Budget und EU-Paket",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "Die letzte Woche der Wintersession beginnt: Der Ständerat entscheidet über die Höchstarbeitszeit für Pflegende, der Nationalrat setzt die EU-Debatte fort.",
+              "summary": "Der Ständerat behandelt ab Montagnachmittag das Gesetz über die Arbeitsbedingungen in der Pflege; seine Kommission will die wöchentliche Höchstarbeitszeit auf 45 Stunden senken, der Nationalrat will 50 Stunden beibehalten. Danach stehen die Finanzierung der Reservekraftwerke und eine Kommissionsmotion für den Langzeitbetrieb der Kernkraftwerke auf dem Programm. Der Nationalrat bereinigt Differenzen beim Budget 2027 und berät weiter das EU-Vertragspaket.",
+              "gegenstimme": "Bei der Pflege will der Nationalrat die Höchstarbeitszeit bei 50 Stunden belassen und damit mehr Flexibilität für Spitäler, Heime und Spitex erhalten, verlangt aber längere Fristen für Dienstpläne; die Ständeratskommission und der Bundesrat wollen die Belastung der Pflegenden mit 45 Stunden stärker begrenzen. Gegen die Kernkraft-Motion gibt es eine Minderheit um die Grüne Maya Graf; Economiesuisse unterstützt sie dagegen als Beitrag zur Versorgungssicherheit. Beim EU-Paket lehnt die SVP die Verträge geschlossen ab und kritisiert die dynamische Rechtsübernahme.",
+              "sources": [
+                {
+                  "name": "Parlament.ch (Keystone-SDA): Räte debattieren EU-Verträge und Budget und wählen einen Bundesrat",
+                  "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261130043042885194158159026_bsd013.aspx"
+                },
+                {
+                  "name": "Parlament.ch: 26.4064 Mo. UREK-S – Langzeitbetrieb der bestehenden Kernkraftwerke",
+                  "url": "https://www.parlament.ch/rm/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264064"
+                },
+                {
+                  "name": "Economiesuisse: Wintersession 2026",
+                  "url": "https://www.economiesuisse.ch/de/sessionen/wintersession-2026"
+                },
+                {
+                  "name": "schwur.ch: Sessionsprogramm Montag, 14. Dezember 2026",
+                  "url": "https://schwur.ch/parlament/sessionen/2026-iv/2026-12-14"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-regensdorf-raser-ohne-fuehrerausweis-festzelt-weihnachtsfeier-zwei-verletzte",
+              "slug": "regensdorf-raser-ohne-fuehrerausweis-festzelt-weihnachtsfeier-zwei-verletzte",
+              "title": "Regensdorf ZH: Raser ohne Führerausweis rast in Weihnachtsfeier – zwei Verletzte, Lenker verhaftet",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🚓",
+              "edition": "morning",
+              "kurz": "Ein 48-jähriger Spanier verlor mit über 500 PS die Kontrolle über sein Auto und prallte in ein Festzelt und ein Rolltor. Er fuhr trotz Ausweisentzug.",
+              "summary": "In der Nacht auf Samstag, 12. Dezember, kurz vor 1 Uhr, verlor ein 48-jähriger Spanier in Regensdorf laut Kantonspolizei Zürich mit massiv überhöhter Geschwindigkeit die Kontrolle über sein über 500 PS starkes Auto. Der Wagen verfehlte knapp eine Personengruppe, durchbrach ein Festzelt und riss das Rolltor eines Gebäudes heraus, in dem eine Weihnachtsfeier lief; ein Mann wurde mittelschwer, ein weiterer leicht verletzt. Der Lenker fuhr trotz Führerausweisentzug und wurde verhaftet.",
+              "gegenstimme": "Für den Mann gilt die Unschuldsvermutung; das Ergebnis der Blut- und Urinprobe ist nicht bekannt, ebenso wenig die gefahrene Geschwindigkeit. Die Polizei nennt die Nationalität, wie im Kanton Zürich üblich, aber keine Angaben zu Wohnsitz oder Aufenthaltsstatus. Die Medien geben die Angaben der Polizei vollständig wieder, inklusive Nationalität.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Zürich: Regensdorf – Mann nach Selbstunfall verhaftet, zwei Personen verletzt",
+                  "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261212k_regensdorf_vukoe.html"
+                },
+                {
+                  "name": "20 Minuten: Raser ohne Führerausweis kracht in Weihnachtsfeier – 2 Verletzte",
+                  "url": "https://www.20min.ch/story/regensdorf-zh-raser-ohne-fuehrerausweis-kracht-in-weihnachtsfeier-2-verletzte-103684880"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-china-erdbeben-gansu-ningxia-39-tote-schnee-rettung",
+              "slug": "china-erdbeben-gansu-ningxia-39-tote-schnee-rettung",
+              "title": "Erdbeben im Nordwesten Chinas: Mindestens 39 Tote in Gansu und Ningxia, Dutzende verschüttet",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌍",
+              "edition": "morning",
+              "kurz": "Ein Beben der Stärke 5,8 hat in der Nacht die Provinz Gansu erschüttert. Schneefall und Erdrutsche behindern die Rettung bei Temperaturen bis minus 15 Grad.",
+              "summary": "Ein Erdbeben hat am Montag um 5.13 Uhr Ortszeit (Sonntag, 22.13 Uhr MEZ) den Kreis Huining in der Provinz Gansu erschüttert. Laut Staatsmedien starben mindestens 37 Menschen in Gansu und 2 in der Nachbarregion Ningxia, 88 wurden verletzt, 41 waren noch verschüttet. Mehr als 6300 Häuser wurden beschädigt oder zerstört.",
+              "gegenstimme": "Alle Opferzahlen stammen von chinesischen Staatsmedien, die sich auf lokale Behörden berufen; unabhängig überprüfen lassen sie sich derzeit nicht. Bei der Stärke gibt es eine Differenz: Das chinesische Erdbebennetz meldet 5,8, die US-Erdbebenwarte USGS 5,4. Dass ein Beben dieser mittleren Stärke so viele Opfer fordert, deutet auf eine schwache Bausubstanz in ländlichen Gebieten hin; offizielle Angaben dazu gibt es nicht.",
+              "sources": [
+                {
+                  "name": "SRF (SDA): Mindestens 39 Tote bei Erdbeben im Nordwesten Chinas",
+                  "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas"
+                },
+                {
+                  "name": "Al Jazeera: Earthquake in northwest China kills at least 39",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-iran-revolutionsgarden-angriff-kuwait-ali-al-salem-trump-veto",
+              "slug": "iran-revolutionsgarden-angriff-kuwait-ali-al-salem-trump-veto",
+              "title": "Iran meldet Angriff auf US-Drohnenzentrum in Kuwait – Trump droht, den Krieg «zu Ende zu bringen»",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🚀",
+              "edition": "morning",
+              "kurz": "Kuwaits Luftabwehr fing in der Nacht Drohnen ab. Die Revolutionsgarden sprechen von der Zerstörung einer US-Einrichtung auf der Luftwaffenbasis Ali Al Salem.",
+              "summary": "Die iranischen Revolutionsgarden haben am Montag erklärt, sie hätten mit Raketen und Drohnen ein Kommunikations- und Steuerzentrum für US-Drohnen auf der Luftwaffenbasis Ali Al Salem in Kuwait zerstört. Kuwaits Armee meldete kurz zuvor, ihre Luftabwehr wehre «feindliche Drohnen» ab, ohne den Urheber zu nennen. Es ist laut Reuters der erste gemeldete iranische Angriff auf Kuwait seit Wochen.",
+              "gegenstimme": "Die iranische Darstellung ist nicht unabhängig bestätigt; weder Kuwait noch die USA haben sich zu Schäden geäussert. Teheran stellt den Angriff als Antwort auf einen aus seiner Sicht «erfolglosen» US-Luftangriff auf einen Telekommunikationsturm auf der Insel Hengam am Sonntagabend dar und begründet ihn mit angeblichem «Ölschmuggel» in der Strasse von Hormus. Für eine tödliche Drohnenattacke in Kuwait Ende November, bei der zwei Italiener starben, machten Italien und Kuwait Iran verantwortlich; Teheran bestritt das.",
+              "sources": [
+                {
+                  "name": "The Straits Times (Reuters): Iran's IRGC says it targeted US drone communication centre in Kuwait",
+                  "url": "https://www.straitstimes.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait"
+                },
+                {
+                  "name": "Anadolu: Iran says it destroyed US drone communications center at Kuwaiti air base",
+                  "url": "https://www.aa.com.tr/en/middle-east/iran-says-it-destroyed-us-drone-communications-center-at-kuwaiti-air-base/4157762"
+                },
+                {
+                  "name": "Al Jazeera (Liveblog): IRGC claims Kuwait attack; Trump says US may go on offensive",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-g20-gipfel-miami-putin-video-burnham-trump-ukraine-nicht-eingeladen",
+              "slug": "g20-gipfel-miami-putin-video-burnham-trump-ukraine-nicht-eingeladen",
+              "title": "G20-Gipfel in Miami beginnt: Putin per Video zugeschaltet, Burnham will ihn zur Rede stellen – Ukraine nicht eingeladen",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🌐",
+              "edition": "morning",
+              "kurz": "Trump empfängt die Staats- und Regierungschefs in seinem Golfclub Doral. Er erwartet einen «respektvollen» Gipfel, Kiew sitzt nicht am Tisch.",
+              "summary": "Der zweitägige G20-Gipfel beginnt am Montag in Trumps Golfclub Doral bei Miami mit einer Arbeitssitzung zu Wirtschaftswachstum. Russlands Präsident Wladimir Putin nimmt laut Kreml per Video teil, vor Ort vertritt ihn Aussenminister Sergei Lawrow. Der britische Premier Andy Burnham kündigte an, im Raum zu bleiben und Russlands «völkerrechtswidrige Invasion» direkt anzuprangern; Trump sagte, er sei sicher, alle würden «respektvoll» sein.",
+              "gegenstimme": "Trump begründet das Fehlen der Ukraine damit, dass Russland G20-Mitglied sei, Selenski nicht – obwohl er mehrere Nicht-Mitglieder eingeladen hat; Südafrika schloss er ganz aus. Kremlsprecher Peskow betont, die G20 sei ein Wirtschafts-, kein Politikformat. Selenski sagte Sky News, wer die Ukraine nicht einlade, stelle sie nicht ins Zentrum der Weltagenda. Befürworter von Trumps Kurs sehen im Gespräch mit allen Seiten den Weg zu einer Waffenruhe.",
+              "sources": [
+                {
+                  "name": "BBC: Burnham will call out Putin if he joins G20 via video",
+                  "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+                },
+                {
+                  "name": "Fox News: Trump expects respectful G20 summit in Miami as Putin joins by Zoom",
+                  "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom"
+                },
+                {
+                  "name": "Spiegel: G20-Gipfel in den USA – Burnham will Putin zur Rede stellen, Trump hofft auf «Respekt»",
+                  "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-andy-burnham-will-wladimir-putin-zur-rede-stellen-donald-trump-hofft-auf-respekt-a-f6610d43-a45f-4a86-96e1-ed1f78b57176"
+                },
+                {
+                  "name": "Fox News: Putin says Sarmat nuclear missile placed on combat duty",
+                  "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-israel-eisenkot-trump-mar-a-lago-eu-sanktionen-reset-kallas-prosor",
+              "slug": "israel-eisenkot-trump-mar-a-lago-eu-sanktionen-reset-kallas-prosor",
+              "title": "Israels neuer Premier Eisenkot sucht Neustart: Treffen mit Trump, Bitte an die EU um Verzicht auf Sanktionen",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/montage-2up-20261214-b6408f.jpg",
+              "kurz": "Gadi Eisenkot soll kommende Woche in Mar-a-Lago empfangen werden. Von der Leyen signalisiert Bereitschaft zu einem «Reset», EU-Aussenbeauftragte Kallas reist nach Israel.",
+              "summary": "US-Präsident Donald Trump will Israels neuen Ministerpräsidenten Gadi Eisenkot laut US-Regierungsvertretern in der Woche ab dem 20. Dezember in Mar-a-Lago empfangen, es ist dessen erste Auslandsreise im Amt. Am Sonntag bat Eisenkot Kommissionspräsidentin Ursula von der Leyen, geplante EU-Sanktionen gegen Israel von der Agenda zu nehmen; sie schrieb, Europa sei bereit, die Beziehungen neu aufzustellen. Neuer Botschafter in Washington wird Ron Prosor, bisher Botschafter in Berlin.",
+              "gegenstimme": "Netanyahu nennt die Regierung eine von «Terrorunterstützern» kontrollierte «Regierung der Täuschung», weil sie auf arabische Abgeordnete angewiesen ist, und warnt vor dem «Verlust der Kriegserfolge»; er kündigte an, sie «energisch, aber ohne Gewalt» zu bekämpfen, nachdem er sich zuvor «stolz» über die gewaltsamen Proteste vom Samstag gezeigt hatte. Von der anderen Seite bezweifeln Kritiker, etwa in Al Jazeera, dass der Regierungswechsel an der Lage in Gaza und im Westjordanland viel ändert. Die NZZ weist darauf hin, dass ausgerechnet Prosor für jenen konfrontativen Stil steht, den Aussenminister Yair Lapid hinter sich lassen will.",
+              "sources": [
+                {
+                  "name": "Times of Israel: Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says 'ready to reset' ties",
+                  "url": "https://www.timesofisrael.com/eisenkot-asks-eu-to-scrap-planned-sanctions-on-israel-as-bloc-says-ready-to-reset-ties/"
+                },
+                {
+                  "name": "Al Jazeera: Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+                },
+                {
+                  "name": "NZZ: Ron Prosor wird neuer Botschafter Israels in Washington",
+                  "url": "https://www.nzz.ch/international/ron-prosor-wird-neuer-botschafter-israels-in-washington-eisenkot-setzt-bei-den-beziehungen-zu-den-usa-auf-kontinuitaet-ld.10091129"
+                },
+                {
+                  "name": "Times of Israel: Netanyahu vows to fight government 'without violence' as protests go on",
+                  "url": "https://www.timesofisrael.com/netanyahu-vows-to-fight-government-without-violence-toning-down-rhetoric-as-protests-go-on/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-eu-aussenminister-22-sanktionspaket-russland-36-monate-sportler",
+              "slug": "eu-aussenminister-22-sanktionspaket-russland-36-monate-sportler",
+              "title": "EU will heute 22. Sanktionspaket gegen Russland beschliessen – Strafmassnahmen gelten künftig drei Jahre",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "kurz": "Die Aussenminister wollen die Sanktionen erstmals um 36 Monate verlängern. Neu betroffen sind Banken, die Schattenflotte, Krypto-Plattformen und russische Teams im Sport.",
+              "summary": "Die EU-Aussenminister wollen am Montag in Brüssel das 22. Sanktionspaket gegen Russland formell beschliessen, auf das sich die EU-Botschafter am 11. Dezember geeinigt hatten. Kern ist, dass alle bestehenden Russland-Sanktionen erstmals für 36 Monate statt für 6 oder 12 Monate verlängert werden, mit einer jährlichen Überprüfung. Neu sollen russische Mannschaften von Sportwettbewerben in der EU ausgeschlossen werden.",
+              "gegenstimme": "Bulgarien und die Slowakei gaben ihren Widerstand erst spät auf, Frankreich setzte eine Abschwächung des Visaverbots für ehemalige russische Soldaten durch. Dänemark und andere Staaten wollten auch die Ausstellung von Touristenvisa einschränken, fanden dafür aber keine Mehrheit. Befürworter sehen in der längeren Laufzeit vor allem Schutz vor Vetos einzelner Staaten; Kritiker innerhalb der EU, etwa in der Slowakei, bezweifeln seit langem die Wirkung der Sanktionen und stellen die eigenen Kosten in den Vordergrund.",
+              "sources": [
+                {
+                  "name": "Tagesschau: EU-Aussenministertreffen planen neues Sanktionspaket",
+                  "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html"
+                },
+                {
+                  "name": "Kyiv Independent: EU ambassadors agree on 22nd package of Russia sanctions",
+                  "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
+                },
+                {
+                  "name": "Politico Europe: EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+                  "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-bondi-beach-jahrestag-antisemitischer-terroranschlag-royal-commission",
+              "slug": "bondi-beach-jahrestag-antisemitischer-terroranschlag-royal-commission",
+              "title": "Ein Jahr nach dem islamistischen Anschlag auf eine Chanukka-Feier am Bondi Beach: Australien gedenkt der 16 Opfer",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕯️",
+              "edition": "morning",
+              "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26347691826047.jpg",
+              "kurz": "Mit Flaggen auf Halbmast und einer landesweiten Schweigeminute erinnert Australien an den Terroranschlag auf Juden in Sydney. Am Freitag folgt der Bericht der Royal Commission.",
+              "summary": "Am 14. Dezember 2025 eröffneten ein Vater und sein Sohn am Bondi Beach in Sydney das Feuer auf eine Chanukka-Feier und töteten 15 Menschen, darunter ein zehnjähriges Mädchen und Holocaust-Überlebende; im November starb ein 16. Opfer. Laut einer Untersuchung des australischen Parlaments richtete sich der Anschlag gezielt gegen Juden, die Täter waren von der Ideologie des sogenannten Islamischen Staats inspiriert. Am Montag gedenkt Australien mit einer Schweigeminute um 18.42 Uhr Ortszeit.",
+              "gegenstimme": "Der muslimische Obsthändler Ahmed al Ahmed, der für seinen Einsatz während des Anschlags die höchste Tapferkeitsauszeichnung erhielt, warnt vor einer Politik, die Muslime pauschal verdächtigt; die Partei One Nation von Pauline Hanson, die die Einwanderung aus «radikal-islamischen Ländern» drastisch kürzen will, hat seit dem Anschlag stark zugelegt. Jüdische Vertreter kritisieren dagegen, der Staat habe sie nicht ausreichend geschützt, und Premier Albanese räumt ein, es sei «noch viel zu tun».",
+              "sources": [
+                {
+                  "name": "Times of Israel (AFP): Australia flies flags at half-mast one year since Bondi Beach Hanukkah terror attack",
+                  "url": "https://www.timesofisrael.com/australia-flies-flags-at-half-mast-one-year-since-bondi-beach-hanukkah-terror-attack/"
+                },
+                {
+                  "name": "NZZ: Ein Jahr nach dem Terroranschlag am Bondi Beach – viele Juden machen sich wieder unsichtbar",
+                  "url": "https://www.nzz.ch/international/ein-jahr-nach-dem-terroranschlag-am-bondi-beach-viele-juden-machen-sich-wieder-unsichtbar-ld.10087781"
+                },
+                {
+                  "name": "SRF: Australien gedenkt der Opfer von Bondi Beach",
+                  "url": "https://www.srf.ch/news/international/jahrestag-des-anschlags-australien-gedenkt-der-opfer-von-bondi-beach"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-openai-verfehlt-umsatzziele-november-boersengang-erstes-halbjahr-2027",
+              "slug": "openai-verfehlt-umsatzziele-november-boersengang-erstes-halbjahr-2027",
+              "title": "OpenAI verfehlt laut WSJ fast alle Umsatzziele – Börsengang soll trotzdem im ersten Halbjahr 2027 kommen",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "kurz": "Interne Zahlen zeigen ein schwaches Wachstum im Herbst, im Geschäftskundensegment liegt OpenAI 42 Prozent unter Plan. Das IPO soll dennoch «so bald wie möglich» erfolgen.",
+              "summary": "OpenAI hat laut vom «Wall Street Journal» eingesehenen Zahlen im November seine Quartalsziele in fast allen Geschäftsbereichen verfehlt, beim Produkt für Geschäftskunden um 42 Prozent. Der Gesamtumsatz stieg gegenüber Oktober nur um rund 3 Prozent. Laut «Business Insider» signalisiert OpenAI Investoren dennoch einen Börsengang im ersten Halbjahr 2027.",
+              "gegenstimme": "Die Zahlen stammen aus internen Unterlagen, OpenAI hat sie nicht bestätigt und wollte sich zum Börsengang nicht äussern. Das Unternehmen setzt darauf, dass das neue Modell GPT-6.3 Astra das Wachstum wieder beschleunigt; ein Monat mit schwachem Wachstum sagt wenig über die längerfristige Entwicklung. Zudem wird OpenAI nach der letzten Finanzierungsrunde mit 1,25 Billionen Dollar bewertet, Investoren halten eine Platzierung dieser Grösse offenbar für machbar.",
+              "sources": [
+                {
+                  "name": "Heise: US-Medien – OpenAI verfehlt Umsatzziele und will schneller an die Börse",
+                  "url": "https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html"
+                },
+                {
+                  "name": "The Decoder: OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+                  "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-14-australien-cyberwelle-woolworths-180-millionen-albanese-ki-chefs-g20",
+              "slug": "australien-cyberwelle-woolworths-180-millionen-albanese-ki-chefs-g20",
+              "title": "Cyberwelle in Australien: Woolworths verliert 180 Millionen, Albanese fordert von KI-Chefs Hilfe und menschliche Kontrolle",
+              "date": "2026-12-14",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "kurz": "Die grösste Supermarktkette des Landes ist seit einer Woche online lahmgelegt. Am G20 traf Albanese die Chefs von OpenAI, Anthropic und Alphabet.",
+              "summary": "Der Cyberangriff vom 8. Dezember hat Woolworths laut Mitteilung an die Börse bereits rund 180 Millionen australische Dollar gekostet, davon 140 Millionen entgangene Umsätze; der Onlineshop ist weiterhin ausser Betrieb. Australia Post bestätigte Berichte, wonach Kunden- und Mitarbeiterdaten online zum Kauf angeboten werden. Premier Anthony Albanese traf am Sonntag am Rand des G20-Gipfels Sam Altman (OpenAI), Dario Amodei (Anthropic) und Sundar Pichai (Alphabet) und forderte, Menschen müssten die Kontrolle über KI behalten.",
+              "gegenstimme": "Ob KI bei den Angriffen tatsächlich eine Rolle spielte, ist nicht belegt; OpenAI erklärte, es gebe keine Hinweise auf eine Verbindung zu seinen Modellen. Albanese setzt gleichzeitig auf genau diese Firmen und verlangt Zugang zu ihren leistungsfähigsten Modellen für die Abwehr. AMP-Chefökonom Shane Oliver warnt, höhere Sicherheitskosten würden an die Konsumenten weitergegeben und kleine Firmen überproportional treffen, was aus seiner Sicht für staatliches Eingreifen spricht.",
+              "sources": [
+                {
+                  "name": "The Guardian: Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+                  "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+                },
+                {
+                  "name": "Al Jazeera: Australia's Albanese calls for human oversight as AI cyberattacks escalate",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-13",
       "editions": {
