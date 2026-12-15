@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:05:59+01:00",
+  "updated": "2026-12-15T12:09:09+01:00",
   "days": [
     {
       "date": "2026-12-15",
@@ -369,6 +369,329 @@
                 {
                   "name": "AppleInsider: US Supreme Court declines to hear Apple Watch blood oxygen challenge",
                   "url": "https://appleinsider.com/articles/26/12/14/us-supreme-court-declines-to-hear-apple-watch-blood-oxygen-challenge"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-15-staenderat-sonntagsverkaeufe-zwoelf-sonntage-abgelehnt-vier-bleiben",
+              "slug": "staenderat-sonntagsverkaeufe-zwoelf-sonntage-abgelehnt-vier-bleiben",
+              "title": "Ständerat versenkt Vorlage für bis zu zwölf Sonntagsverkäufe",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🛍️",
+              "edition": "midday",
+              "image": "https://www.watson.ch/imgdb/8c13/Z1200,675,945,554,134,134/7367342119006545",
+              "kurz": "Die Kantone dürfen weiterhin höchstens vier verkaufsoffene Sonntage pro Jahr bewilligen. Der Ständerat trat zum zweiten Mal nicht auf die Vorlage ein.",
+              "summary": "Der Ständerat ist am Dienstag mit 25 zu 19 Stimmen erneut nicht auf eine Vorlage eingetreten, die den Kantonen bis zu zwölf statt vier verkaufsoffene Sonntage pro Jahr erlaubt hätte. Weil er schon im Sommer Nein gesagt hatte, damals per Stichentscheid des Präsidenten, ist das Geschäft damit erledigt. Es bleibt bei maximal vier Sonntagsverkäufen.",
+              "gegenstimme": "Die unterlegene Kommissionsmehrheit um Tiana Angelina Moser (GLP) und Fabio Regazzi (Mitte) argumentierte, die Vorlage hätte keinen Zwang gebracht, nur Kann-Vorschriften für die Kantone; strikte Regeln trieben Kaufkraft ins Ausland. Auch der Bundesrat und der Kanton Zürich, auf dessen Standesinitiative das Projekt zurückging, hatten es unterstützt.",
+              "sources": [
+                {
+                  "name": "Watson/Keystone-SDA: Ständerat beerdigt Vorlage für mehr verkaufsoffene Sonntage",
+                  "url": "https://www.watson.ch/schweiz/gesellschaft-politik/215351072-staenderat-beerdigt-vorlage-fuer-mehr-verkaufsoffene-sonntage"
+                },
+                {
+                  "name": "SRF: Sessionsticker Wintersession – Ständerat stellt sich gegen häufigere Sonntagsverkäufe",
+                  "url": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-nicht-mehr-sonntagsverkaeufe-lockerung-von-homeoffice-regeln"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-kof-studie-ki-20000-zusaetzliche-arbeitslose-hochschulabsolventen",
+              "slug": "kof-studie-ki-20000-zusaetzliche-arbeitslose-hochschulabsolventen",
+              "title": "KOF-Studie: KI erklärt rund die Hälfte des Anstiegs der Arbeitslosigkeit",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🤖",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/48e606b677cc5defd95b660c9918592e5e4f2ac7-92544241.jpg?ver=4b9f62fd&fit=1200,900",
+              "kurz": "Laut KOF und Uni Zürich hat generative KI seit Herbst 2022 mindestens 20'000 zusätzliche Arbeitslose verursacht, besonders unter Akademikern.",
+              "summary": "Eine Studie der Konjunkturforschungsstelle KOF der ETH und der Universität Zürich schätzt, dass generative KI seit Herbst 2022 mindestens 20'000 zusätzliche Arbeitslose in der Schweiz verursacht hat. In den elf untersuchten Branchen stieg die Arbeitslosenquote von 3,7 auf 5,2 Prozent, davon führen die Forschenden 0,8 Prozentpunkte auf KI zurück. Im November waren laut «20 Minuten» 144'040 Personen arbeitslos gemeldet.",
+              "gegenstimme": "Die Zahl ist eine modellbasierte Hochrechnung, keine direkte Zählung von KI-bedingten Entlassungen; die Forschenden nennen die konjunkturelle Abschwächung selbst als zweiten Treiber. Wie gross der KI-Anteil wirklich ist, hängt von der Zuordnung der Berufe zur KI-Exposition ab, und andere Faktoren wie Zuwanderung oder Branchenzyklen lassen sich nicht vollständig herausrechnen.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Studie: KI treibt Arbeitslosigkeit in der Schweiz hoch",
+                  "url": "https://www.swissinfo.ch/ger/studie:-ki-treibt-arbeitslosigkeit-in-der-schweiz-hoch/92544254"
+                },
+                {
+                  "name": "20 Minuten: 144'000 Arbeitslose in der Schweiz – bereits 20'000 wegen KI",
+                  "url": "https://www.20min.ch/story/ki-in-der-schweiz-studie-schaetzt-20-000-zusaetzliche-arbeitslose-103685780"
+                },
+                {
+                  "name": "Tages-Anzeiger: 20'000 zusätzliche Arbeitslose in der Schweiz – wegen der KI (Abo)",
+                  "url": "https://www.tagesanzeiger.ch/ai-studie-20000-zusaetzliche-arbeitslose-in-der-schweiz-837885467086"
+                },
+                {
+                  "name": "KOF ETH: Studie KI und Schweizer Arbeitsmarkt (PDF)",
+                  "url": "https://kof.ethz.ch/content/dam/ethz/special-interest/dual/kof-dam/documents/newsletter/KOF_Studie_KI_Schweizer_Arbeitsmarkt.pdf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-cyberangriff-efj2-fischerei-jagdsystem-sechs-kantone-abgeschaltet",
+              "slug": "cyberangriff-efj2-fischerei-jagdsystem-sechs-kantone-abgeschaltet",
+              "title": "Cyberangriff legt Fischerei- und Jagdsystem von sechs Kantonen lahm, auch Bern",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🎣",
+              "edition": "midday",
+              "image": "https://image.20min.ch/2026/12/15/92af325a-929d-4ca6-99b7-07b12ed04a03.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C5959%2C3973&s=e92275eb32434e7b45",
+              "kurz": "Zürich, Bern, Solothurn, St. Gallen, Schwyz und Thurgau haben ihr gemeinsames System eFJ2 nach einem Angriff abgeschaltet. Ob Daten abflossen, ist offen.",
+              "summary": "Nach einem Cyberangriff haben die Kantone Zürich, Bern, Solothurn, St. Gallen, Schwyz und Thurgau am 11. Dezember ihr gemeinsames System für die elektronische Fischerei- und Jagdverwaltung eFJ2 vom Netz genommen. Betroffen sind der Webshop für Fischereipatente, die eFJ2-App, die Patent-Ausgabestellen und das digitale Wildbuch. Ob Daten abgeflossen sind, ist laut Kanton St. Gallen noch offen.",
+              "gegenstimme": "Die Kantone informierten erst am Dienstag, vier Tage nach der Abschaltung, öffentlich; Solothurn meldete den Ausfall seit Freitag. Wer hinter dem Angriff steckt und wie er gelang, ist nicht bekannt, ebenso wenig, welche Personendaten von Jägern und Fischern im System gespeichert waren. Dass sechs Kantone ein gemeinsames System nutzen, spart Kosten, schafft aber einen gemeinsamen Angriffspunkt.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Nach Cyberangriff: Fischer und Jäger müssen wieder Papier zücken",
+                  "url": "https://www.20min.ch/story/system-abgeschaltet-nach-cyberangriff-fischer-und-jaeger-muessen-wieder-papier-zuecken-103685807"
+                },
+                {
+                  "name": "Watson/SDA: Hacker legen Jagd- und Fischereidienste in St. Gallen und Solothurn lahm",
+                  "url": "https://www.watson.ch/digital/datenschutz/255357845-hacker-legen-st-galler-jagd-und-fischereidienste-lahm"
+                },
+                {
+                  "name": "Nau.ch/Staatskanzlei St. Gallen: Cyberangriff legt Fischerei- und Jagdsystem lahm",
+                  "url": "https://www.nau.ch/ort/region-st-gallen/kanton-st-gallen-cyberangriff-legt-fischerei-und-jagdsystem-lahm-67215542"
+                },
+                {
+                  "name": "Jagd- und Fischereiverwaltung Thurgau: Cyberangriff auf unser System eFJ",
+                  "url": "https://jfv.tg.ch/news/news-detail.html/8796/news/81098"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-bern-publibike-stadt-kuerzt-zahlung-37000-franken-verfuegbarkeit",
+              "slug": "bern-publibike-stadt-kuerzt-zahlung-37000-franken-verfuegbarkeit",
+              "title": "Stadt Bern kürzt Publibike die Zahlung um 37'000 Franken",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🚲",
+              "edition": "midday",
+              "image": "https://c.nau.ch/i/k1M9y3ZQNL5XPmewdjGG6LdjK8Aq6BpobGa2WD4R/1360/680/publibike.jpg",
+              "kurz": "An zu vielen Stationen fehlten Leihvelos: Die Stadt Bern hat «Velo Region Bern» nur unter Vorbehalt abgenommen und kürzt die Zahlung für 2026.",
+              "summary": "Die Stadt Bern hat das Veloverleihsystem «Velo Region Bern» von Publibike nur unter Vorbehalt abgenommen und kürzt ihre Zahlung für das Betriebsjahr 2026 um rund 37'000 Franken. Vertraglich vereinbart ist, dass an jeder Station während 90 Prozent der Zeit mindestens ein Velo ausleihbar ist; dieser Wert wurde nicht erreicht. Verkehrsdirektor Matthias Aebischer erwartet, dass Publibike die angekündigte Flottenvergrösserung rasch abschliesst.",
+              "gegenstimme": "Publibike verweist auf stark gestiegene Nutzung: Die Zahl der Fahrten hat sich seit 2018 auf knapp 2 Millionen im Jahr 2025 fast verdoppelt, und die Verfügbarkeit hat sich nach eigenen Massnahmen verbessert. Kritiker im Stadtrat stellen dagegen grundsätzlichere Fragen zur Qualitätssicherung und zur Übernahme durch einen ausländischen Investor; im Verhältnis zur gesamten Subvention ist die Kürzung zudem bescheiden.",
+              "sources": [
+                {
+                  "name": "Nau.ch: Bern: Stadt kürzt Zahlung an PubliBike um 37'000 Franken",
+                  "url": "https://www.nau.ch/ort/bern/bern-stadt-kurzt-zahlung-an-publibike-um-37000-franken-67215485"
+                },
+                {
+                  "name": "Der Bund: Leere Velostationen: Stadt Bern kürzt Subventionen für Publibike (Abo)",
+                  "url": "https://www.derbund.ch/publibike-bern-stadt-kuerzt-subventionen-um-37000-franken-271122721970"
+                },
+                {
+                  "name": "Stadtrat Bern: Interfraktionelle Interpellation zu PubliBike",
+                  "url": "https://stadtrat.bern.ch/de/dokumente/794a71446f3c4bbc9f2d4b17ecb475e0-332"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-schattenhalb-3-bkw-verwaltungsgericht-mehr-wasser-reichenbach",
+              "slug": "schattenhalb-3-bkw-verwaltungsgericht-mehr-wasser-reichenbach",
+              "title": "Verwaltungsgericht: BKW darf beim Kraftwerk Schattenhalb 3 mehr Wasser nutzen",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "💧",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/a447923bb4439f5e8feb4bfeb4b3d6821c9f22fd-92543426.jpg?ver=d76100ed&fit=1200,900",
+              "kurz": "Das Berner Verwaltungsgericht weist eine Beschwerde von vier Schutzorganisationen ab. Die BKW darf rund ein Fünftel mehr Wasser aus dem Reichenbach nutzen.",
+              "summary": "Das bernische Verwaltungsgericht hat eine Beschwerde von Aqua Viva, Grimselverein, Stiftung Landschaftsschutz Schweiz und Verein Schattenhalb 4 gegen eine Konzessionsanpassung abgewiesen. Die BKW darf beim Kraftwerk Schattenhalb 3 im Berner Oberland künftig rund ein Fünftel mehr Wasser aus dem Reichenbach nutzen, ohne bauliche Anpassungen. Der Grosse Rat hatte der Änderung im Juni 2025 zugestimmt.",
+              "gegenstimme": "Die Schutzorganisationen befürchten Einbussen beim Landschaftsbild am Reichenbach, besonders im Zusammenspiel mit weiteren geplanten Projekten; sie können das Urteil ans Bundesgericht weiterziehen. Befürworter verweisen auf zusätzliche einheimische Stromproduktion ohne neue Bauten, wobei der Mehrertrag mit Strom für «mehrere hundert Haushalte» vergleichsweise klein ist.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: BKW soll beim Kraftwerk Schattenhalb 3 mehr Wasser nutzen dürfen",
+                  "url": "https://www.swissinfo.ch/ger/bkw-soll-beim-kraftwerk-schattenhalb-3-mehr-wasser-nutzen-d%C3%BCrfen/92543439"
+                },
+                {
+                  "name": "Berner Zeitung: Streit um Reichenbachfall: Gericht gibt BKW grünes Licht (Abo)",
+                  "url": "https://www.bernerzeitung.ch/schattenhalb-3-bkw-darf-mehr-wasser-nutzen-827525747423"
+                },
+                {
+                  "name": "SRF Regionaljournal Bern Freiburg Wallis: BKW soll in Schattenhalb mehr Wasser nutzen dürfen",
+                  "url": "https://www.srf.ch/audio/regionaljournal-bern-freiburg-wallis/bkw-soll-in-schattenhalb-mehr-wasser-nutzen-duerfen?id=AUDI20261215_NR_0048"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-abb-investiert-200-millionen-dollar-europa-produktion-rechenzentren",
+              "slug": "abb-investiert-200-millionen-dollar-europa-produktion-rechenzentren",
+              "title": "ABB investiert 200 Millionen Dollar in europäische Werke, auch in der Schweiz",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🏭",
+              "edition": "midday",
+              "kurz": "Wegen der starken Nachfrage nach Komponenten für KI-Rechenzentren und Elektrifizierung baut ABB Produktionsstandorte in sieben europäischen Ländern aus.",
+              "summary": "Der Zürcher Technologiekonzern ABB investiert rund 200 Millionen US-Dollar in Produktionsstandorte in Europa, darunter in der Schweiz, Italien, Bulgarien, Deutschland, Finnland, Frankreich und Tschechien. Begründet wird das mit stark steigender Nachfrage nach Komponenten für Rechenzentren für KI und Cloud sowie mit der Umstellung von fossilen Energien auf Strom. Das gab ABB am Dienstag bekannt.",
+              "gegenstimme": "Der Betrag ist auf mehrere Jahre und sieben Länder verteilt; wie viel davon in die Schweiz fliesst und wie viele Stellen hier entstehen, ist offen. Zugleich zeigt die am selben Tag publizierte KOF-Studie, dass der KI-Boom in der Schweiz nicht nur Industrieaufträge bringt, sondern auch Arbeitslosigkeit in exponierten Berufen.",
+              "sources": [
+                {
+                  "name": "SRF: ABB investiert 200 Millionen Dollar in europäische Produktion",
+                  "url": "https://www.srf.ch/news/schweiz/boom-von-rechenzentren-abb-investiert-200-millionen-dollar-in-europaeische-produktion"
+                },
+                {
+                  "name": "ABB: Medienmitteilung – ABB invests $200 million in European production",
+                  "url": "https://new.abb.com/news/detail/141169/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification"
+                },
+                {
+                  "name": "Finanz und Wirtschaft: ABB investiert 200 Millionen US-Dollar in Produktion in Europa",
+                  "url": "https://www.fuw.ch/boerse/newsticker/202612150594/abb-investiert-200-millionen-us-dollar-in-produktion-in-europa"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-sachsen-anhalt-siegmund-regierungserklaerung-remigration-gendersprache-medienstaatsvertrag",
+              "slug": "sachsen-anhalt-siegmund-regierungserklaerung-remigration-gendersprache-medienstaatsvertrag",
+              "title": "Sachsen-Anhalt: Siegmund kündigt «Koordinierungsstelle Remigration» und Sparkurs an",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/99ae7630-5b6f-4e2a-bac2-283d43f698fc/AAABonlOPVw/AAABnSSvrFg/16x9-big/siegmund-304.jpg?width=1280",
+              "kurz": "In seiner ersten Regierungserklärung bietet der AfD-Ministerpräsident Gespräche an und kündigt Arbeitspflicht für Asylbewerber, ein Genderverbot und den Medienstaatsvertrags-Ausstieg an.",
+              "summary": "Ulrich Siegmund (AfD), seit einer Woche Ministerpräsident von Sachsen-Anhalt, hat am Dienstag im Landtag in Magdeburg seine erste Regierungserklärung abgegeben. Er kündigte eine «Koordinierungsstelle Remigration» in der Staatskanzlei, eine Arbeitspflicht für Asylbewerber, ein Verbot von Gendersprache in der Verwaltung, einen Corona-Untersuchungsausschuss und die Kündigung des Medienstaatsvertrags an. Die Finanzlage nannte er «noch viel dramatischer» als vermutet und lud alle Fraktionen zu Gesprächen ein.",
+              "gegenstimme": "Das Bundesamt für Verfassungsschutz hat laut WELT vor Gericht ein 682-seitiges Schreiben mit neuen Belegen für die Einstufung der AfD als «gesichert rechtsextremistisch» eingereicht, in dem auch Siegmund eine Rolle spielt; die AfD kündigte eine Klage an. Kritiker sehen im Begriff «Remigration» eine Chiffre der Neuen Rechten; Siegmund betont, es gehe um freiwillige Ausreise und um Anreize gegen illegale Migration. Die AfD regiert ohne eigene Mehrheit und braucht Stimmen anderer Fraktionen.",
+              "sources": [
+                {
+                  "name": "tagesschau.de: Siegmund kündigt Kurswechsel und Sparmassnahmen an",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html"
+                },
+                {
+                  "name": "WELT: «Finanzielle Situation ist noch viel dramatischer», sagt Siegmund",
+                  "url": "https://www.welt.de/politik/deutschland/article6b210bfd0a225cf940a8243a/sachsen-anhalt-finanzielle-situation-ist-noch-viel-dramatischer-sagt-siegmund-und-spricht-eine-einladung-aus.html"
+                },
+                {
+                  "name": "NZZ: Siegmund streckt anderen Parteien die Hand aus (Live)",
+                  "url": "https://www.nzz.ch/international/afd-ministerpraesident-siegmund-gibt-in-sachsen-anhalt-seine-erste-regierungserklaerung-ab-ld.10092848"
+                },
+                {
+                  "name": "The Guardian: Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+                  "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster"
+                },
+                {
+                  "name": "WELT: Verfassungsschutz legt neue Belege für Einstufung der AfD vor",
+                  "url": "https://www.welt.de/politik/deutschland/article6b203c380a225cf940a81a54/afd-verfassungsschutz-legt-neue-belege-fuer-einstufung-als-gesichert-rechtsextremistisch-vor.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-berlin-rigaer-94-raeumung-linksextreme-szene-34-festnahmen",
+              "slug": "berlin-rigaer-94-raeumung-linksextreme-szene-34-festnahmen",
+              "title": "Berlin: Polizei räumt Wohnungen in linksextremem Szenehaus Rigaer Strasse 94",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🚨",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/aa6c0fee-1e21-42fc-a25d-73b77ccfb599/AAABonkscuE/AAABnSSvrFg/16x9-big/rbb-blick-auf-die-balkone-der-rigaer-strasse-94-quelle-dpacarsten-koall-106.jpg?width=1280",
+              "kurz": "Besetzer verbarrikadierten sich und griffen Polizisten mit Pyrotechnik an. Bisher 34 Festnahmen, unter anderem wegen Landfriedensbruch und tätlichen Angriffen.",
+              "summary": "Die Berliner Polizei hat am Dienstagmorgen mit der Räumung mehrerer Wohnungen im teilbesetzten Haus Rigaer Strasse 94 in Friedrichshain begonnen, einem zentralen Objekt der linksextremen Szene. Die Beamten wurden mit Pyrotechnik und Gegenständen angegriffen, mindestens ein bis zwei Einsatzkräfte wurden verletzt. Bisher gab es 34 Festnahmen wegen Brandstiftung, Landfriedensbruch, Sachbeschädigung und tätlichen Angriffen auf Polizisten.",
+              "gegenstimme": "Der Anwalt der Bewohner, Lukas Theune, hält den Grosseinsatz für unverhältnismässig: Die Bewohner hätten der Gerichtsvollzieherin angeboten, das Haus ohne Polizei zu betreten, und in den Wohnungen lebten ohnehin nicht mehr die eigentlichen Mieter, gegen die sich die Titel richteten. Konservative Medien wie Apollo News kritisieren dagegen, dass der Staat die Besetzung über Jahre geduldet habe, und betonen die Gewalt gegen Polizisten.",
+              "sources": [
+                {
+                  "name": "tagesschau.de/rbb: Polizeieinsatz in der Rigaer Strasse 94 – Räumung beginnt",
+                  "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html"
+                },
+                {
+                  "name": "Spiegel: Polizei rückt mit Kettensäge und Schutzausrüstung in der Rigaer Strasse an",
+                  "url": "https://www.spiegel.de/panorama/justiz/berlin-raeumung-der-rigaer-94-hat-begonnen-a-10339123-2618-44a2-9bd7-49fc8db1725d"
+                },
+                {
+                  "name": "Apollo News (Einordnung): Räumung der Rigaer Strasse beginnt",
+                  "url": "https://apollo-news.net/raeumung-der-rigaer-strasse-beginnt-besetzer-verbarrikadieren-sich-pyrotechnik-auf-polizisten-abgefeuert/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-venezuela-rodriguez-amnestie-ueber-1000-politische-gefangene-begnadigt",
+              "slug": "venezuela-rodriguez-amnestie-ueber-1000-politische-gefangene-begnadigt",
+              "title": "Venezuela: Übergangspräsidentin Rodríguez begnadigt über 1000 politische Gefangene",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇻🇪",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/36206e0c-5954-40fd-9a27-dfecc6052d0a/AAABondlKAQ/AAABnSSvrFg/16x9-big/venezuela-1202.jpg?width=1280",
+              "kurz": "Delcy Rodríguez spricht von der «grössten Amnestie der Geschichte». Über 300 der Begnadigten sassen noch in Haft.",
+              "summary": "Venezuelas Übergangspräsidentin Delcy Rodríguez hat per Dekret mehr als 1000 Menschen begnadigt, die wegen politischer Gewaltakte und «Destabilisierung» angeklagt oder verurteilt waren, darunter über 300 Inhaftierte. Sie sprach in einer Fernsehansprache von der «grössten Amnestie der Geschichte»; die Begnadigten sollen Weihnachten mit ihren Familien verbringen. Weitere Massnahmen sollen rund 200 zusätzlichen Personen zugutekommen.",
+              "gegenstimme": "Rodríguez war Vizepräsidentin unter Nicolás Maduro, dessen Regierung laut Opposition und Menschenrechtsgruppen Inhaftierungen gezielt gegen Andersdenkende einsetzte; dass nun dieselbe Machtelite begnadigt, statt Unrecht anzuerkennen, wird von Kritikern als unzureichend gesehen. Die Formulierung «Gewaltakte und Destabilisierung» übernimmt zudem die Anklagelogik des alten Regimes. Unklar ist, wie viele politische Gefangene weiterhin in Haft bleiben.",
+              "sources": [
+                {
+                  "name": "tagesschau.de: Weitere politische Gefangene in Venezuela begnadigt",
+                  "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
+                },
+                {
+                  "name": "Spiegel: Übergangspräsidentin Delcy Rodríguez begnadigt über 1000 Gefangene",
+                  "url": "https://www.spiegel.de/ausland/venezuela-uebergangspraesidentin-delcy-rodriguez-begnadigt-ueber-1000-gefangene-a-4932ff2a-b38f-456b-87db-1990b1a84bde"
+                },
+                {
+                  "name": "Al Jazeera: Venezuelan political prisoners freed after mass pardon",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-russland-ukraine-groesster-gefangenenaustausch-belarus-3000",
+              "slug": "russland-ukraine-groesster-gefangenenaustausch-belarus-3000",
+              "title": "Russland und Ukraine beginnen grössten Gefangenenaustausch in Belarus",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🤝",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/13c72f6d-5cc6-48c7-8686-4d3b42865ad3/AAABlTfYoP8/AAABnSSvrFg/16x9-big/ukraine-2256.jpg?width=1280",
+              "kurz": "Über 3000 Gefangene sollen am 15. und 16. Dezember in Belarus ausgetauscht werden. Den Deal hatte Trump nach eigenen Angaben mit Putin vereinbart.",
+              "summary": "Russland und die Ukraine wollen am 15. und 16. Dezember in Belarus ihren bisher grössten Austausch von Kriegsgefangenen abwickeln, wie die belarussische Staatsagentur Belta meldete. Insgesamt sollen mehr als 3000 Menschen heimkehren. US-Präsident Donald Trump hatte vergangene Woche erklärt, er habe den Austausch mit Wladimir Putin vereinbart; er beruht auf einer Einigung aus direkten Verhandlungen im November.",
+              "gegenstimme": "Bisher stammen die Angaben vor allem aus belarussischen Staatsmedien; eine detaillierte Bestätigung aus Kiew lag in den geöffneten Quellen nicht vor. Gefangenenaustausche gab es in diesem Krieg wiederholt, ohne dass sie zu einem Waffenstillstand führten, und mit Lukaschenko vermittelt ein enger Verbündeter Moskaus.",
+              "sources": [
+                {
+                  "name": "tagesschau.de: Moskau und Kiew tauschen mehr als 3000 Gefangene aus",
+                  "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html"
+                },
+                {
+                  "name": "Reuters via onvista: Grosser Gefangenenaustausch von Russland und Ukraine in Belarus",
+                  "url": "https://www.onvista.de/news/2026/12-15-agentur-grosser-gefangenenaustausch-von-russland-und-ukraine-in-belarus-0-20-26592308"
+                },
+                {
+                  "name": "Belta (belarussische Staatsagentur, Primärquelle): Grösster Gefangenenaustausch am 15./16. Dezember",
+                  "url": "https://belta.by/politics/view/v-belarusi-15-16-dekabrja-projdet-krupnejshij-obmen-rossijskimi-i-ukrainskimi-voennoplennymi-815532-2026/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-hormus-katar-lng-tanker-al-kharsaah-getroffen-nakilat",
+              "slug": "hormus-katar-lng-tanker-al-kharsaah-getroffen-nakilat",
+              "title": "Strasse von Hormus: Katarischer LNG-Tanker von «unbekanntem Objekt» getroffen",
+              "date": "2026-12-15",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🚢",
+              "edition": "midday",
+              "kurz": "Die «Al Kharsaah» wurde am Montag in der Strasse von Hormus getroffen; die Crew blieb unverletzt. Es ist der dritte Vorfall mit einem katarischen Gastanker in wenigen Wochen.",
+              "summary": "Der katarische Flüssiggastanker «Al Kharsaah» ist am Montag beim Durchqueren der Strasse von Hormus von einem «nicht identifizierten Objekt» getroffen worden, wie die Reederei Nakilat am Dienstag mitteilte. Niemand von der Besatzung wurde verletzt; Nakilat prüft mögliche Umweltschäden. Es ist laut Al Jazeera der dritte Vorfall mit einem katarischen Gastanker in der Golfregion innert weniger Wochen.",
+              "gegenstimme": "Wer den Tanker angegriffen hat, ist nicht belegt; Nakilat und Katar nennen keinen Urheber. Im laufenden Krieg zwischen den USA und Israel einerseits und Iran andererseits liegt ein iranischer Hintergrund nahe, zumal Teheran mit Angriffen auf Schiffe und Minen in Hormus gedroht hat, er ist aber nicht bewiesen.",
+              "sources": [
+                {
+                  "name": "Nakilat (Primärquelle): Al Kharsaah – vessel incident in the Strait of Hormuz",
+                  "url": "https://nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"
+                },
+                {
+                  "name": "Al Jazeera: Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+                },
+                {
+                  "name": "Al Arabiya: Qatari LNG tanker damaged after being struck in Hormuz",
+                  "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/qatari-lng-tanker-damaged-after-being-struck-by-unidentified-object-in-hormuz"
                 }
               ]
             }
