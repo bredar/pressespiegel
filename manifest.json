@@ -1,6 +1,381 @@
 {
-  "updated": "2026-12-14T17:00:00+01:00",
+  "updated": "2026-12-15T06:05:59+01:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-15-nationalrat-personenfreizuegigkeit-strafregisterauszug-daueraufenthalt-entschaerft",
+              "slug": "nationalrat-personenfreizuegigkeit-strafregisterauszug-daueraufenthalt-entschaerft",
+              "title": "EU-Verträge: Nationalrat entschärft die Verschärfungen des Ständerats bei der Personenfreizügigkeit",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/14/7b0f88a1-a11e-4925-ae46-b1e91be43acd.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=4062,2285,x1193,y972&wmark=nzz",
+              "kurz": "In einer Debatte bis 1.23 Uhr kippt der Nationalrat die Strafregister-Pflicht für EU-Zuwanderer und lockert die Hürden beim neuen Daueraufenthaltsrecht.",
+              "summary": "Der Nationalrat hat in der Nacht auf Dienstag nach rund sechsstündiger Debatte mehrere Verschärfungen des Ständerats bei der Umsetzung der Personenfreizügigkeit gestrichen. Mit 116 zu 76 Stimmen bei 2 Enthaltungen lehnte er eine generelle Pflicht ab, von zuziehenden EU-Bürgern einen Strafregisterauszug zu verlangen; zudem sollen EU-Bürger das neue Daueraufenthaltsrecht bei Arbeitslosigkeit oder Sozialhilfebezug nicht pauschal verlieren. Die SVP scheiterte mit ihren Anträgen für strengere Regeln.",
+              "gegenstimme": "Die SVP lehnt die Personenfreizügigkeit grundsätzlich ab: Nationalrat Pascal Schmid nannte sie «unwürdig für ein freies und unabhängiges und selbstbestimmtes Land», Benjamin Fischer sprach von «Horrorverträgen». Die Partei verweist auf gute Erfahrungen des Tessins mit dem Strafregisterauszug und warnt vor Zuwanderung in den Sozialstaat. Grüne und SP halten die Freizügigkeit dagegen für ein «Erfolgsmodell».",
+              "sources": [
+                {
+                  "name": "NZZ: Nationalrat entschärft Begrenzungen der Personenfreizügigkeit",
+                  "url": "https://www.nzz.ch/schweiz/im-nationalrat-geht-die-mammutdebatte-ueber-die-eu-vertraege-in-die-entscheidende-phase-ld.10092003"
+                },
+                {
+                  "name": "SRF: Personenfreizügigkeit – Nationalrat korrigiert Kurs des Ständerats",
+                  "url": "https://www.srf.ch/news/schweiz/debatte-bis-tief-in-die-nacht-personenfreizuegigkeit-nationalrat-korrigiert-kurs-des-staenderats"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-staenderat-kkw-goesgen-leibstadt-80-jahre-bundesabsicherung",
+              "slug": "staenderat-kkw-goesgen-leibstadt-80-jahre-bundesabsicherung",
+              "title": "Ständerat will Gösgen und Leibstadt 80 Jahre laufen lassen – mit Absicherung durch den Bund",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚛️",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/043a07.jpg",
+              "kurz": "Mit 29 zu 12 Stimmen nimmt der Ständerat eine Motion an, die den Betrieb der beiden jüngsten AKW über 60 Jahre hinaus ermöglichen und finanziell absichern soll.",
+              "summary": "Der Ständerat hat am Montagabend mit 29 zu 12 Stimmen bei 2 Enthaltungen eine Motion seiner Energiekommission (Urek-S) angenommen, wonach die Kernkraftwerke Gösgen und Leibstadt 80 statt 60 Jahre am Netz bleiben sollen. Der Bundesrat soll vorschlagen, wie der Bund die Betreiber bei Nachrüstungen von rund zwei Milliarden Franken absichern kann. Nun entscheidet der Nationalrat.",
+              "gegenstimme": "Die Grüne Maya Graf sagte, die Motion schwäche die Sicherheit, lasse die Allgemeinheit bezahlen und bremse den Umbau der Stromversorgung. Mitte-Ständerätin Brigitte Häberli-Koller warnte vor einer Präzedenzwirkung bei Entschädigungen nach politischen Entscheiden. Die atomkritische Schweizerische Energiestiftung spricht von einer «staatlichen Vollkasko-Versicherung» für alternde AKW.",
+              "sources": [
+                {
+                  "name": "SRF: KKW Gösgen und Leibstadt sollen deutlich länger am Netz bleiben",
+                  "url": "https://www.srf.ch/news/schweiz/80-statt-60-jahre-kkw-goesgen-und-leibstadt-sollen-deutlich-laenger-am-netz-bleiben"
+                },
+                {
+                  "name": "watson/CH Media: Ständerat ebnet Terrain für längere AKW-Laufzeit",
+                  "url": "https://www.watson.ch/schweiz/energie/991817050-kernkraft-staenderat-will-akw-bis-2060-laufen-lassen"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-dettling-merz-kriegstreiberei-botschafter-potzel-fdp-kritik",
+              "slug": "dettling-merz-kriegstreiberei-botschafter-potzel-fdp-kritik",
+              "title": "SVP-Chef Dettling wirft Merz «Kriegstreiberei» vor – deutscher Botschafter und FDP kontern",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🗣️",
+              "edition": "morning",
+              "kurz": "Marcel Dettling sagt, Kanzler Merz mache ihm mehr Sorgen als die AfD. Botschafter Markus Potzel weist das als «irreführend» zurück.",
+              "summary": "SVP-Präsident Marcel Dettling hat in der «NZZ am Sonntag» gesagt, ihm mache «vor allem die Kriegstreiberei in Deutschland» Sorgen; Kanzler Friedrich Merz fahre die Rüstung hoch und «zündle» im Ukraine-Krieg. Der deutsche Botschafter in der Schweiz, Markus Potzel, wies die «irreführenden Bemerkungen» am Montag zurück. Die FDP Schweiz warf Dettling vor, die Erzählung des Kremls zu übernehmen.",
+              "gegenstimme": "Die SVP stellte sich hinter ihren Präsidenten: Laut Kommunikationschefin Andrea Sommer zeigte Dettling auf, weshalb die Schweiz neutral bleiben und in die bessere Ausrüstung der eigenen Armee investieren müsse. Dettling selbst sagt, die Schweiz solle «vermitteln, nicht zündeln». Auf X verteidigten einzelne Nutzer die Aussagen als legitime Meinungsäusserung (Meinung, keine Quelle).",
+              "sources": [
+                {
+                  "name": "NZZ: Dettling redet plötzlich wie AfD-Chefin Weidel – FDP und Botschafter reagieren scharf",
+                  "url": "https://www.nzz.ch/schweiz/marcel-dettling-redet-ploetzlich-wie-die-afd-chefin-alice-weidel-die-schweizer-fdp-und-der-deutsche-botschafter-reagieren-scharf-ld.10092048"
+                },
+                {
+                  "name": "Tages-Anzeiger: SVP-Chef attackiert Kanzler Merz – Deutschland kontert scharf",
+                  "url": "https://www.tagesanzeiger.ch/dettling-und-merz-botschafter-potzel-und-fdp-kritisieren-svp-267504245511"
+                },
+                {
+                  "name": "FDP Schweiz (Medienmitteilung): Dettling gefährdet Sicherheit der Schweiz",
+                  "url": "https://www.fdp.ch/aktuell/medienmitteilungen/medienmitteilung-detail/news/dettling-gefaehrdet-sicherheit-der-schweiz"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-freiburg-svp-beschwerde-staatsratswahl-neuauszaehlung-demierre",
+              "slug": "freiburg-svp-beschwerde-staatsratswahl-neuauszaehlung-demierre",
+              "title": "Freiburg: SVP ficht Staatsratswahl an – Amtsantritt der neuen Regierung wackelt",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "morning",
+              "kurz": "Nach 247 Stimmen Rückstand für SVP-Staatsrat Philippe Demierre verlangt die Partei beim Kantonsgericht eine Neuauszählung aller Stimmen.",
+              "summary": "Die SVP Freiburg hat am Montag beim Kantonsgericht Beschwerde gegen den zweiten Wahlgang der Staatsratswahl vom 29. November eingereicht und verlangt eine Neuauszählung in allen Gemeinden. Ihr Staatsrat Philippe Demierre verpasste die Wiederwahl um 247 Stimmen gegenüber Sylvie Bonvin-Sansonnens (Grüne); die Staatskanzlei hatte das Resultat zweimal korrigiert. Die Beschwerde hat aufschiebende Wirkung.",
+              "gegenstimme": "Die SVP betont, jeder Wähler müsse sicher sein, dass seine Stimme korrekt gezählt werde; ein verzögerter Amtsantritt sei ein «Kollateralschaden». Die Staatskanzlei hält dagegen fest, dass die festgestellten Fehler nichts an der Reihenfolge der Gewählten geändert hätten. Der neue Staatsrat verteilte die Direktionen bereits, allerdings unter Vorbehalt.",
+              "sources": [
+                {
+                  "name": "SRF: Hängepartie in Freiburg – SVP ficht Ergebnis der Regierungswahl an",
+                  "url": "https://www.srf.ch/news/schweiz/wahlen-kanton-freiburg-haengepartie-in-freiburg-svp-ficht-ergebnis-der-regierungswahl-an"
+                },
+                {
+                  "name": "SVP Freiburg (Medienmitteilung): Für volles Vertrauen in das neue Auszählungssystem",
+                  "url": "https://www.svp-fr.ch/medienmitteilungen/staatsratswahl-fuer-volles-vertrauen-in-das-neue-auszaehlungssystem/"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Freiburger Staatsrat verteilt Direktionen unter Vorbehalt",
+                  "url": "https://www.swissinfo.ch/ger/freiburger-staatsrat-verteilt-direktionen-unter-vorbehalt/92540177"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-adelboden-prozess-schuetze-rechtfertigt-schuesse-zeugen-erinnerungen",
+              "slug": "adelboden-prozess-schuetze-rechtfertigt-schuesse-zeugen-erinnerungen",
+              "title": "Adelboden-Prozess: Angeklagter Enzian-Polizist rechtfertigt tödliche Schüsse – «Ich würde wieder so handeln»",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Am ersten Verhandlungstag in Bern schildert der Schütze, er habe in einen Pistolenlauf geschaut. Zeugen erinnern sich nach sechseinhalb Jahren nur bruchstückhaft.",
+              "summary": "Vor dem Regionalgericht Oberland, das im Amthaus Bern tagt, hat am Montag der Polizist ausgesagt, der am 21. Mai 2020 in Adelboden einen 44-jährigen Schweizer mit fünf Schüssen getötet hatte. Er habe sich und seine Kollegen schützen wollen und würde wieder so handeln, sagte er. Die Staatsanwaltschaft wirft ihm vorsätzliche Tötung und Amtsmissbrauch vor, vier Vorgesetzten fahrlässige Tötung und Amtsmissbrauch.",
+              "gegenstimme": "Die Familie des Getöteten, die den Prozess mit einer Beschwerde gegen die Einstellung des Verfahrens erzwungen hatte, will wissen, wie der Einsatz eskalieren konnte. Umstritten ist, ob das Aufbrechen der Tür verhältnismässig war und ob alle fünf Schüsse nötig waren. Die Polizisten berufen sich auf Notwehr; für alle Beschuldigten gilt die Unschuldsvermutung.",
+              "sources": [
+                {
+                  "name": "Nau.ch/Keystone-SDA: Angeklagter Berner Polizist rechtfertigt Schussabgabe vor Gericht",
+                  "url": "https://www.nau.ch/news/schweiz/angeklagter-berner-polizist-rechtfertigt-schussabgabe-vor-gericht-67215294"
+                },
+                {
+                  "name": "20 Minuten: Enzian-Polizist wegen vorsätzlicher Tötung vor Gericht (Ticker)",
+                  "url": "https://www.20min.ch/story/adelboden-be-amtsmissbrauch-enzian-polizist-erschoss-berner-44-mit-5-kugeln-103683483"
+                },
+                {
+                  "name": "Frutigländer: «Wir gingen nicht von einer Fremdgefährdung aus»",
+                  "url": "https://www.frutiglaender.ch/2026/12/14/wir-gingen-nicht-von-einer-fremdgefaehrdung-aus/"
+                },
+                {
+                  "name": "Regionalgericht Oberland: Informationen zum Strafverfahren «Adelboden»",
+                  "url": "https://www.zsg.justice.be.ch/content/dam/zsg_justice/dokumente/de/verhandlungsplaene/straf/Informationen-Strafverfahren-Adelboden-rg-ol-straf.pdf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-ostermundigen-initiative-elektrobus-statt-tram-511-unterschriften",
+              "slug": "ostermundigen-initiative-elektrobus-statt-tram-511-unterschriften",
+              "title": "Ostermundigen: Tramgegner reichen Initiative für Doppelgelenk-Elektrobusse ein",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚋",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/ba1e79f80f9c1dabb3f443810d83ab9f5919fc7c-92536988.jpg?ver=c5ceaa3f&fit=1200,900",
+              "kurz": "Ein Komitee will statt des Trams Bern–Ostermundigen Elektrobusse auf der Linie 10. Ob die Initiative rechtlich zulässig ist, ist offen.",
+              "summary": "Ein Komitee um Präsident Jorgo Ananiadis (Piratenpartei) hat in Ostermundigen eine Volksinitiative mit 511 gültigen Unterschriften eingereicht; nötig waren 400. Sie verlangt, dass sich der Gemeinderat für Doppelgelenk-Elektrobusse auf dem Ast Ostermundigen Rüti–Bern einsetzt und darauf hinwirkt, dass das Tramprojekt vorläufig nicht weiterverfolgt wird. Eingereicht wurde sie bereits am 3. Dezember, öffentlich gemacht am Sonntag.",
+              "gegenstimme": "Das Bundesamt für Verkehr hat das Tramprojekt im September bewilligt; ob eine kommunale Initiative ein solches Projekt stoppen kann, war schon im Vorfeld umstritten, und laut «Bund» ist unklar, ob sie überhaupt zur Abstimmung kommt. Die Initianten stützen sich auf eigene Rechtsgutachten und halten Busse für schneller, günstiger und flexibler.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Initiative für Elektrobusse statt Tram in Ostermundigen eingereicht",
+                  "url": "https://www.swissinfo.ch/ger/initiative-f%C3%BCr-elektrobusse-statt-tram-in-ostermundigen-eingereicht/92537001"
+                },
+                {
+                  "name": "Der Bund: Tramgegner reichen Initiative ein – ihre Gültigkeit bleibt offen (Abo)",
+                  "url": "https://www.derbund.ch/ostermundigen-initiative-bus-10-gegen-tram-eingereicht-374734037311"
+                },
+                {
+                  "name": "Initiativkomitee Bus 10",
+                  "url": "https://bus10.ch/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-g20-miami-putin-video-merz-lawrow-trump-two-to-tango",
+              "slug": "g20-miami-putin-video-merz-lawrow-trump-two-to-tango",
+              "title": "G20 in Miami: Putin bestreitet die Invasion, Europäer konfrontieren Russland – Trump: «It takes two to tango»",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌐",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+              "kurz": "Am ersten Gipfeltag kritisieren Merz, Burnham, von der Leyen und andere Putin direkt. Trump nimmt den Kremlchef in Schutz und nimmt auch Selenski in die Pflicht.",
+              "summary": "Am ersten Tag des G20-Gipfels in Trumps Golfresort Doral hat Wladimir Putin per Video bestritten, dass Russland die Ukraine überfallen habe, und die Legitimität der ukrainischen Regierung in Frage gestellt. Bundeskanzler Friedrich Merz fragte den anwesenden Aussenminister Sergei Lawrow, wie viele Soldaten Russland noch «für diesen sinnlosen Krieg» opfern wolle; auch Andy Burnham, Ursula von der Leyen, Giorgia Meloni und Mark Carney kritisierten Putin. US-Präsident Trump sagte danach, es brauche zwei für einen Tango, auch Selenski müsse sich bewegen.",
+              "gegenstimme": "Putin erklärte, Russland sei zu einer Beilegung bereit, und begründete den Krieg mit dem Selbstbestimmungsrecht. Trump hatte die Teilnehmer vorab aufgefordert, Putin «respektvoll» zu behandeln, und nannte den «enormen Hass» zwischen Putin und Selenski als Hindernis. Selenski, der nicht eingeladen war, dankte den Europäern: Nur Druck vor allem aus den USA könne den Krieg beenden.",
+              "sources": [
+                {
+                  "name": "BBC: Trump says 'it takes two to tango' after Putin addresses G20",
+                  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+                },
+                {
+                  "name": "Tagesschau: Merz attackiert Lawrow bei G20-Gipfel",
+                  "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
+                },
+                {
+                  "name": "watson/CH Media: Putin durchkreuzt Trumps Friedensbotschaft",
+                  "url": "https://www.watson.ch/international/usa/362301437-g20-putin-streitet-invasion-der-ukraine-per-videocall-ab"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-usa-indien-zwischenabkommen-g20-500-milliarden-zoelle",
+              "slug": "usa-indien-zwischenabkommen-g20-500-milliarden-zoelle",
+              "title": "USA und Indien unterzeichnen am G20 ein Zwischen-Handelsabkommen",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🤝",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/c1b5f025-9390-4836-9693-b416d818541f/AAABondFqRc/AAABnSSvrFg/16x9-big/g20-modi-100.jpg?width=1280",
+              "kurz": "Trump spricht von «einem der grössten Deals aller Zeiten». Indien schützt Milchprodukte, Fleisch, Mais und Gentech-Lebensmittel weiterhin.",
+              "summary": "Die USA und Indien haben am Montag am Rand des G20-Gipfels in Doral ein Interim-Handelsabkommen unterzeichnet. Laut dem US-Handelsbeauftragten Jamieson Greer soll Indien über fünf Jahre US-Waren für rund 500 Milliarden Dollar kaufen, darunter Energie, Boeing-Flugzeuge, Technologie und Kohle, und Zölle auf Industriegüter abbauen. In Kraft tritt das Abkommen erst nach Unterzeichnung des Schlusstexts und den Verfahren in Indien.",
+              "gegenstimme": "Indien betont, Milchprodukte, Fleisch, Geflügel, Mais, Ethanol und gentechnisch veränderte Lebensmittel blieben geschützt. Ökonomen bezweifelten laut Al Jazeera schon früher die 500-Milliarden-Zahl, die einen Grossteil des indischen Staatshaushalts ausmachen würde; Rachel Ziemba (Center for a New American Security) sagt, viele Details fehlten noch.",
+              "sources": [
+                {
+                  "name": "BBC: US signs trade deals with Vietnam and India at G20",
+                  "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+                },
+                {
+                  "name": "Al Jazeera: US and India announce trade deal at G20 summit",
+                  "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+                },
+                {
+                  "name": "Tagesschau: USA schliessen Handelsabkommen mit Indien und Vietnam",
+                  "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-israel-angriff-bekaa-hisbollah-erster-unter-eisenkot",
+              "slug": "israel-angriff-bekaa-hisbollah-erster-unter-eisenkot",
+              "title": "Israel greift Hisbollah-Anlagen im Bekaa-Tal an – erster Libanon-Schlag unter Premier Eisenkot",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇱🇧",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=1920%2C1440",
+              "kurz": "Die Armee meldet Angriffe auf unterirdische Waffeninfrastruktur, darunter eine frühere Raketenfabrik. In Beirut blockieren Hisbollah-Anhänger Strassen.",
+              "summary": "Die israelische Luftwaffe hat am späten Montag unterirdische Anlagen der Hisbollah im ostlibanesischen Bekaa-Tal angegriffen, darunter laut Armee einen früher zur Raketenproduktion genutzten Standort. Laut der Zeitung Maariv war es der erste Angriff im Libanon, den Premierminister Gadi Eisenkot und Verteidigungsminister Avigdor Lieberman genehmigten. Opfer wurden zunächst nicht gemeldet.",
+              "gegenstimme": "Die Hisbollah äusserte sich zunächst nicht; sie bestreitet generell, zivile Infrastruktur für Waffen zu nutzen, und lehnt Entwaffnung und direkte Gespräche Libanons mit Israel ab. Al Jazeera hebt hervor, dass Israel weiterhin eine rund zehn Kilometer tiefe, selbst erklärte Sicherheitszone im Südlibanon besetzt hält und dort Häuser zerstört.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Israel strikes Lebanon in first attack under new Eisenkot government",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+                },
+                {
+                  "name": "WELT/AFP: Israel meldet Angriff auf Hisbollah-Waffenanlage im Libanon",
+                  "url": "https://www.welt.de/politik/ausland/article6b20b565f68742fe093ef71e/nahost-israel-meldet-angriff-auf-hisbollah-waffenanlage-im-libanon.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-iran-rezaei-droht-basen-hormus-minen-tanker-behauptung",
+              "slug": "iran-rezaei-droht-basen-hormus-minen-tanker-behauptung",
+              "title": "Iran-Krieg: Teheran droht allen Basen, von denen aus angegriffen wird – Streit um Minen in der Strasse von Hormus",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🛢️",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1797292146.jpg?resize=1920%2C1440",
+              "kurz": "Sicherheitsratssekretär Mohsen Rezaei ist nicht mehr optimistisch für Gespräche mit Washington. Iran behauptet, acht Tanker seien auf Minen gelaufen.",
+              "summary": "Irans Sicherheitsratssekretär Mohsen Rezaei hat am Montag gedroht, jede Militärbasis «nah oder fern» anzugreifen, von der aus US- oder israelische Flugzeuge Iran angreifen. Iran sei nicht mehr optimistisch für Gespräche mit den USA und halte an sieben Bedingungen fest, darunter die Aufhebung der Sanktionen und das Ende der Seeblockade. Irans Streitkräfte behaupten zudem, binnen eines Tages seien acht Tanker in der Strasse von Hormus auf Minen gelaufen.",
+              "gegenstimme": "Die USA bezeichnen die Meerenge laut Al Jazeera als sicher; Iran weist das zurück. Ein US-Vertreter nannte Irans Angaben zu Schäden beim Drohnenangriff auf die Basis Ali Al Salem in Kuwait gegenüber Fox News «falsch». Trump sagte am G20-Gipfel, er wolle eine Einigung mit Teheran, Iran dürfe aber nie eine Atomwaffe haben.",
+              "sources": [
+                {
+                  "name": "Al Jazeera (Liveblog): Rezaei threatens to hit 'any location' used for US attacks",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+                },
+                {
+                  "name": "Fox News: US fends off Iran strike on American forces in Kuwait after Hengam Island attack",
+                  "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack"
+                },
+                {
+                  "name": "watson/SDA: Behörde meldet neuen Vorfall in Strasse von Hormus",
+                  "url": "https://www.watson.ch/international/iran/324458911-behoerde-meldet-neuen-vorfall-in-strasse-von-hormus"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-comey-anklage-verjaehrt-richter-mcfadden-trump-neu-einreichen",
+              "slug": "comey-anklage-verjaehrt-richter-mcfadden-trump-neu-einreichen",
+              "title": "Dritte Anklage gegen Ex-FBI-Chef Comey abgewiesen – Trump will neu einreichen",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2078eb51-1797290219.jpg?resize=1920%2C1440",
+              "kurz": "Ein von Trump ernannter Bundesrichter erklärt die Anklage wegen Weitergabe geheimer Informationen für verjährt.",
+              "summary": "US-Bundesrichter Trevor McFadden hat am Montag in Washington die Anklage gegen den früheren FBI-Direktor James Comey wegen angeblicher Weitergabe von Informationen zur nationalen Sicherheit abgewiesen. Die Regierung habe statt einer Grand-Jury-Anklage nur eine «criminal information» eingereicht; damit greife die zehnjährige Verjährungsfrist für Sicherheitsdelikte nicht. Trump nannte den Entscheid «sehr unfair» und kündigte an, der Fall werde neu eingereicht.",
+              "gegenstimme": "Trump hält Comey für schuldig und sagt, in Washington sei es für die Regierung «unmöglich zu gewinnen». Comeys Anwalt Patrick Fitzgerald spricht dagegen von einer «rachsüchtigen» Strafverfolgung; Comey selbst nennt die Verfahren einen «Missbrauch des Justizministeriums».",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Judge tosses Trump's classified leak case against ex-FBI head James Comey",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey"
+                },
+                {
+                  "name": "Spiegel: Klage gegen Ex-FBI-Chef Comey scheitert erneut",
+                  "url": "https://www.spiegel.de/ausland/donald-trump-klage-gegen-ex-fbi-chef-james-comey-scheitert-erneut-a-7cc01cd9-8ecc-4b88-977c-fb39a4f28f5b"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-stockholm-prozess-anschlagsplaene-synagogen-koeln-malmoe-hayi-iran",
+              "slug": "stockholm-prozess-anschlagsplaene-synagogen-koeln-malmoe-hayi-iran",
+              "title": "Stockholm: Prozess gegen Iraker wegen geplanter Anschläge auf Synagogen in Köln und Malmö",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕍",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/44d957a8-afb7-46b8-ab2e-ea154c02bd91/AAABonbIpYg/AAABnSSvrFg/16x9-big/synagoge-koeln-102.jpg?width=1280",
+              "kurz": "Der 36-Jährige soll im Namen der iran-nahen Terrorgruppe HAYI Anschläge auf zwei Synagogen und eine Person aus der jüdischen Gemeinde Schwedens vorbereitet haben.",
+              "summary": "Vor dem Bezirksgericht Stockholm beginnt am Dienstag der Prozess gegen einen 36-jährigen Iraker mit Wohnsitz in Belgien. Die schwedische Staatsanwaltschaft wirft ihm Vorbereitung terroristischer Straftaten und schwere Beteiligung an einer Terrororganisation vor: Er soll im März und April 2026 Anschläge auf die Synagogen in Malmö und Köln sowie auf eine Person mit Verbindung zur jüdischen Gemeinde Schwedens vorbereitet haben. Er soll im Namen der Gruppe Harakat Ashab al-Yamin al-Islamiya (HAYI) gehandelt haben, die laut Anklagebehörde mit dem iranischen Regime verbunden ist.",
+              "gegenstimme": "Für den Angeklagten gilt die Unschuldsvermutung. Die Anklage stützt sich wesentlich auf ausgewertete verschlüsselte Chats; ob er wie behauptet eine Schlüsselrolle hatte, muss das Gericht klären. Stellungnahmen der Verteidigung oder Teherans lagen in den Quellen nicht vor.",
+              "sources": [
+                {
+                  "name": "Tagesschau/dpa: Terrorpläne gegen Kölner Synagoge vor Gericht",
+                  "url": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html"
+                },
+                {
+                  "name": "Åklagarmyndigheten (schwedische Staatsanwaltschaft): Åtal väckt för terroristbrott",
+                  "url": "https://www.aklagare.se/for-media/pressmeddelanden/2026/december/atal-vackt-for-terroristbrott/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-openai-skydive-chatgpt-steuert-mac-nicht-in-schweiz-eu",
+              "slug": "openai-skydive-chatgpt-steuert-mac-nicht-in-schweiz-eu",
+              "title": "OpenAI lanciert «Skydive»: ChatGPT steuert den Mac per Sprache – vorerst nicht in der Schweiz",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+              "kurz": "Die neue Computersteuerung soll Aufgaben ein Vielfaches schneller erledigen als bisher. Nutzer in der Schweiz, im EWR und in Grossbritannien bleiben vorerst aussen vor.",
+              "summary": "OpenAI hat am Montag «Skydive» vorgestellt, eine Oberfläche in der ChatGPT-Desktop-App für macOS, mit der die KI per Stimme Apps bedient, Dateien bearbeitet und im Browser arbeitet. Grundlage ist das neue Modell GPT-6.1 Terra, das einen Live-Videostream des Bildschirms verarbeitet statt einzelner Screenshots. Verfügbar ist Skydive für Pro-Nutzer ausserhalb von EWR, Schweiz und Grossbritannien sowie für alle Business-Premium-Kunden.",
+              "gegenstimme": "Die Geschwindigkeitsangaben stammen von OpenAI selbst; Apps und Websites können die Ausführung weiterhin bremsen. Datenschutzfragen bleiben: Bilder werden laut OpenAI nicht gespeichert, Transkripte, Bildschirmzusammenfassungen und Aktionsprotokolle aber dann, wenn Schutzmechanismen eine mögliche unsichere Aktion melden.",
+              "sources": [
+                {
+                  "name": "The Verge: OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+                  "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+                },
+                {
+                  "name": "Al Jazeera: OpenAI launches AI interface for controlling computer by voice",
+                  "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-15-supreme-court-apple-watch-masimo-blutsauerstoff-einspruch-abgelehnt",
+              "slug": "supreme-court-apple-watch-masimo-blutsauerstoff-einspruch-abgelehnt",
+              "title": "Supreme Court weist Apples Einspruch im Apple-Watch-Streit mit Masimo ab",
+              "date": "2026-12-15",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "⌚",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/8/9/United_States_Supreme_Court_Building_on_a_Clear_Day-f2e17da5577f18ad.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Das US-Importverbot wegen der Blutsauerstoffmessung bleibt bestehen. Apple muss bei der Umgehungslösung über das iPhone bleiben.",
+              "summary": "Das Oberste Gericht der USA hat es am Montag abgelehnt, Apples Beschwerde gegen einen Entscheid der Handelskommission ITC zu prüfen (Apple v. ITC, 26-316). Die ITC hatte Ende 2023 wegen Verletzung von Patenten des Medizintechnikers Masimo ein Importverbot für Apple-Watch-Modelle mit Blutsauerstoffmessung verhängt. Damit ist der Entscheid der Vorinstanz endgültig.",
+              "gegenstimme": "Apple erklärte laut Reuters, der Entscheid ändere nichts an der Verfügbarkeit der Blutsauerstoffmessung in den USA, da die Berechnung inzwischen auf dem iPhone erfolge. Der Konzern bestreitet Masimos Vorwurf, Mitarbeitende abgeworben und Technik gestohlen zu haben.",
+              "sources": [
+                {
+                  "name": "Heise: Niederlage für Apple – Oberstes Gericht der USA lehnt Einspruch ab",
+                  "url": "https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html"
+                },
+                {
+                  "name": "AppleInsider: US Supreme Court declines to hear Apple Watch blood oxygen challenge",
+                  "url": "https://appleinsider.com/articles/26/12/14/us-supreme-court-declines-to-hear-apple-watch-blood-oxygen-challenge"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-14",
       "editions": {
