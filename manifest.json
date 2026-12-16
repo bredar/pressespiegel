@@ -1,6 +1,277 @@
 {
-  "updated": "2026-12-15T17:06:29+01:00",
+  "updated": "2026-12-16T06:09:30+01:00",
   "days": [
+    {
+      "date": "2026-12-16",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-16-nationalrat-eu-vertraege-rekordsitzung-svp-fragen-kohaesion",
+              "slug": "nationalrat-eu-vertraege-rekordsitzung-svp-fragen-kohaesion",
+              "title": "EU-Verträge: Nationalrat tagt bis 1.23 Uhr – SVP prägt die Debatte, verliert aber die Abstimmungen",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "kurz": "Rekordsitzung im Nationalrat: Über 400 SVP-Zwischenfragen, keine Abstimmungen am Dienstag – heute folgt die Debatte zum Ständemehr.",
+              "summary": "Der Nationalrat hat in der Nacht auf Dienstag bis 1.23 Uhr über die neuen EU-Verträge debattiert, so lange wie noch nie. Die SVP-Fraktion stellte laut NZZ über 400 Zwischenfragen; am Dienstag fanden wegen der langen Debatte keine Abstimmungen statt. Für Mittwoch ist erneut eine Sitzung ohne festes Ende angesetzt, weil eine grosse Debatte zum Ständemehr erwartet wird.",
+              "gegenstimme": "Befürworter wie FDP-Nationalrat Hans-Peter Portmann bezeichneten das Vorgehen der SVP als «Kasperlitheater». Die SVP hält dagegen: Magdalena Martullo-Blocher sagte, die anderen Parteien seien nicht bereit, sich mit den Details und praktischen Folgen der Verträge zu befassen; die Fragen machten wenig beachtete Punkte sichtbar, die im Abstimmungskampf wiederkommen dürften.",
+              "sources": [
+                {
+                  "name": "NZZ: «Kasperlitheater»: Die Debatte zu den EU-Verträgen bringt einen neuen Rekord",
+                  "url": "https://www.nzz.ch/schweiz/kasperlitheater-die-debatte-zu-den-eu-vertraegen-bringt-einen-neuen-rekord-und-neue-fragen-ld.10093425"
+                },
+                {
+                  "name": "20 Minuten: Warum der Nationalrat bis 1.23 Uhr debattierte",
+                  "url": "https://www.20min.ch/story/eu-vertraege-warum-der-nationalrat-bis-123-uhr-debattierte-103685832"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-demokratie-initiative-einbuergerung-fuenf-jahre-kampagne-28-februar",
+              "slug": "demokratie-initiative-einbuergerung-fuenf-jahre-kampagne-28-februar",
+              "title": "Demokratie-Initiative: Linke Allianz startet Kampagne für Einbürgerung nach fünf Jahren",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🛂",
+              "edition": "morning",
+              "kurz": "SP, Grüne, Gewerkschaften und Migrantenorganisationen werben für einen Anspruch auf Einbürgerung nach fünf Jahren; abgestimmt wird am 28. Februar 2027.",
+              "summary": "Ein Komitee aus SP, Grünen, Gewerkschaftsbund, Unia, Operation Libero und Migrantenorganisationen hat am Dienstag in Bern den Abstimmungskampf für die «Demokratie-Initiative» lanciert. Wer seit fünf Jahren rechtmässig in der Schweiz lebt und Grundkenntnisse einer Landessprache hat, soll Anspruch auf Einbürgerung erhalten. Die Abstimmung findet am 28. Februar 2027 statt.",
+              "gegenstimme": "Bundesrat und bürgerliche Parlamentsmehrheit lehnen die Initiative ab. Kritisch gesehen wird insbesondere, dass Integrationskriterien und finanzielle Kriterien wie Sozialhilfebezug wegfallen würden und Kantone und Gemeinden ihre Mitsprache beim ordentlichen Verfahren verlören. Die Initianten sprechen dagegen von einer «Lotterie» je nach Wohnort und von einem «System krasser Willkür».",
+              "sources": [
+                {
+                  "name": "SRF: Initiative fordert einheitliche Kriterien für die Einbürgerung",
+                  "url": "https://www.srf.ch/news/schweiz/einbuergerungsinitiative-initiative-fordert-einheitliche-kriterien-fuer-die-einbuergerung"
+                },
+                {
+                  "name": "20 Minuten: Linke Allianz kämpft für Einbürgerung nach fünf Jahren",
+                  "url": "https://www.20min.ch/story/demokratie-initiative-linke-allianz-lanciert-kampf-fuer-einbuergerung-nach-fuenf-jahren-103685889"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-moutier-einbruch-waffengeschaeft-vier-festnahmen-waffen-sichergestellt",
+              "slug": "moutier-einbruch-waffengeschaeft-vier-festnahmen-waffen-sichergestellt",
+              "title": "Moutier: Einbruch in Waffengeschäft – vier Festnahmen, alle Waffen sichergestellt",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🚔",
+              "edition": "morning",
+              "kurz": "Vier vermummte Männer schlugen in Moutier die Vitrine eines Waffengeschäfts ein; die Polizei fasste alle nach einer Verfolgung bis Soyhières und in einem Zug.",
+              "summary": "In der Nacht auf Dienstag gegen 3 Uhr haben mehrere Personen in Moutier JU die Schaufenster eines Waffengeschäfts eingeschlagen und Waffen gestohlen. Die Kantonspolizei Jura nahm nach einer Verfolgung bis Soyhières zwei Personen fest, eine dritte nach einer Suche im Wald, eine vierte kurz nach Mittag in einem Zug zwischen Delémont und Porrentruy. Alle gestohlenen Waffen wurden laut Polizei sichergestellt.",
+              "gegenstimme": "Der Einsatz gilt als Erfolg der Polizei, doch der Fall wirft Fragen zur Sicherheit von Waffengeschäften im Grenzraum auf: Laut Le Quotidien Jurassien war es bereits der dritte Angriff auf dasselbe Geschäft innerhalb eines Jahres. Herkunft und Motiv der Täter sind offen; Polizei und Medien machten dazu in den geöffneten Berichten keine Angaben.",
+              "sources": [
+                {
+                  "name": "Blick: Vier Festnahmen nach Einbruch in Waffengeschäft in Moutier JU",
+                  "url": "https://www.blick.ch/schweiz/westschweiz/jura/einbruch-in-waffengeschaeft-in-moutier-ju-vier-festnahmen/zv561hl"
+                },
+                {
+                  "name": "Le Quotidien Jurassien: L'armurerie de Moutier prise une troisième fois pour cible",
+                  "url": "https://www.lqj.ch/articles/video-larmurerie-de-moutier-prise-une-troisieme-fois-pour-cible-cette-annee-les-quatre-malfrats-ont-ete-interceptes-par-la-police-152316"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-flor-bressers-15-jahre-haft-kokain-antwerpen-festnahme-zuerich",
+              "slug": "flor-bressers-15-jahre-haft-kokain-antwerpen-festnahme-zuerich",
+              "title": "In Zürich gefasster Kokainboss Flor Bressers zu 15 Jahren Haft verurteilt",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Ein Gericht in Brügge verurteilt den Belgier, der 2022 in einer Luxuswohnung in Zürich West verhaftet wurde, wegen des Schmuggels von 16 Tonnen Kokain.",
+              "summary": "Der belgische Drogenboss Flor Bressers (40) ist in Brügge zu 15 Jahren Gefängnis verurteilt worden. Er war laut Gericht an der Einfuhr von 16 Tonnen Kokain über den Hafen Antwerpen beteiligt; dazu kommen eine Busse von 780 000 Euro und die Einziehung von 150 Millionen Euro. Bressers war 2022 in einer Luxuswohnung in Zürich West festgenommen worden.",
+              "gegenstimme": "Die NZZ berichtet, ausgerechnet die Aussage eines ehemaligen Justizministers habe Bressers vor der Höchststrafe bewahrt; damit stellt sich die Frage, ob das Strafmass der Dimension des Falls gerecht wird. Der Fall zeigt zudem, dass international gesuchte Kriminelle in der Schweiz untertauchen konnten.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Drogenboss aus Zürcher Luxuswohnung muss 15 Jahre ins Gefängnis",
+                  "url": "https://www.20min.ch/story/flor-bressers-drogenboss-aus-zuercher-luxuswohnung-muss-15-jahre-ins-gefaengnis-103686045"
+                },
+                {
+                  "name": "NZZ: Von einer Jacht auf den Seychellen aus führt Flor Bressers sein Kokainimperium",
+                  "url": "https://www.nzz.ch/international/flor-bressers-aufstieg-und-fall-eines-der-maechtigsten-kokainbosse-europas-ld.10091856"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-selenski-ruecktritt-angebot-kriegsende-kiew-raketenangriff-sieben-tote",
+              "slug": "selenski-ruecktritt-angebot-kriegsende-kiew-raketenangriff-sieben-tote",
+              "title": "Selenski bietet Rücktritt bei Kriegsende an – russischer Raketenangriff tötet sieben Menschen in Kiew",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "kurz": "Selenski würde laut Reuters zurücktreten und nicht wieder kandidieren, wenn das den Krieg beendet; Trump: «Let him do it». In Kiew sterben sieben Menschen.",
+              "summary": "Der ukrainische Präsident Wolodimir Selenski hat in einem Reuters-Interview erklärt, er sei bereit zurückzutreten und nicht erneut zu kandidieren, falls dies den Krieg beende. US-Präsident Trump sagte dazu am G20-Gipfel in Miami: «Let him do it». Am Dienstagabend töteten russische ballistische Raketen in Kiew nach Angaben von Bürgermeister Klitschko sieben Menschen, zwölf wurden verletzt, darunter vier Kinder.",
+              "gegenstimme": "Putin hatte am G20-Gipfel argumentiert, die Ukraine brauche eine legitime Regierung, bevor ein Friedensvertrag unterzeichnet werden könne; Selenskis Amtszeit endete regulär 2024. Selenski wirft Putin vor, die Legitimitätsfrage nur als Vorwand zu nutzen; das Kriegsrecht verbietet Wahlen, und laut Umfragen wollen die Ukrainer keine Wahlen im Krieg.",
+              "sources": [
+                {
+                  "name": "ABC News (AU): Zelenskyy says he is willing to step down if it will help end war",
+                  "url": "https://www.abc.net.au/news/2026-12-16/vlodymyr-zelenskyy-willing-to-step-down/107505300"
+                },
+                {
+                  "name": "SRF: Bericht: Selenski bei Kriegsende bereit zum Rücktritt",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-bericht-selenski-bei-kriegsende-bereit-zum-ruecktritt"
+                },
+                {
+                  "name": "Kyiv Independent: Russian ballistic missile attack kills 7 in Kyiv",
+                  "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+                },
+                {
+                  "name": "WELT: Sieben Tote bei Raketenangriffen auf Kiew",
+                  "url": "https://www.welt.de/politik/ausland/article6b21c324f68742fe093f105d/ukraine-krieg-in-der-ganzen-stadt-sind-explosionen-zu-hoeren-sieben-tote-bei-raketenangriffen-auf-kiew.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-alex-pretti-grenzschutzbeamter-mordanklage-minnesota",
+              "slug": "alex-pretti-grenzschutzbeamter-mordanklage-minnesota",
+              "title": "Fall Alex Pretti: Grenzschutzbeamter in Minnesota wegen Mordes angeklagt",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Knapp elf Monate nach den tödlichen Schüssen auf den Krankenpfleger Alex Pretti klagt Hennepin County einen Border-Patrol-Agenten an.",
+              "summary": "Die Staatsanwältin von Hennepin County, Mary Moriarty, hat am Dienstag den Border-Patrol-Agenten Jesus Ochoa in zwei Punkten wegen Mordes zweiten Grades angeklagt. Ochoa soll Ende Januar 2026 in Minneapolis während der Bundesoperation «Metro Surge» den Krankenpfleger Alex Pretti erschossen haben. Pro Anklagepunkt drohen bis zu 40 Jahre Haft.",
+              "gegenstimme": "Moriarty wirft der Bundesregierung vor, die Ermittlungen zu «behindern», weil sie nicht alle Beweise herausgegeben habe. Eine Stellungnahme des Beschuldigten, seiner Verteidigung oder des Heimatschutzministeriums lag in den geöffneten Quellen nicht vor; deren Sicht auf den Einsatz fehlt im Bild. Zu erwarten ist ein Streit darüber, ob ein Bundesbeamter für einen Diensteinsatz vor einem Gericht des Bundesstaats angeklagt werden kann.",
+              "sources": [
+                {
+                  "name": "Minnesota Reformer: Minnesota files charges against a federal agent in killing of Alex Pretti",
+                  "url": "https://minnesotareformer.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/"
+                },
+                {
+                  "name": "SRF: Nach tödlichem ICE-Einsatz in Minnesota: US-Beamter angeklagt",
+                  "url": "https://www.srf.ch/news/international/usa/fall-alex-pretti-nach-toedlichem-ice-einsatz-in-minnesota-us-beamter-angeklagt"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-usa-repraesentantenhaus-ndaa-verteidigungsgesetz-scheitert-erneut-iran",
+              "slug": "usa-repraesentantenhaus-ndaa-verteidigungsgesetz-scheitert-erneut-iran",
+              "title": "US-Repräsentantenhaus: Verteidigungsgesetz scheitert erneut an Republikaner-Rebellen",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "kurz": "Vier Republikaner stimmten mit den Demokraten: Erstmals seit 65 Jahren droht das jährliche Verteidigungsgesetz NDAA zu scheitern.",
+              "summary": "Das US-Repräsentantenhaus hat am Dienstag zum zweiten Mal innert einer Woche eine Verfahrensabstimmung über das Verteidigungsgesetz NDAA (1,14 Billionen Dollar) verloren, mit 212 zu 216 Stimmen. Die Republikaner Thomas Massie, Warren Davidson, Tim Burchett und Victoria Spartz stimmten mit allen anwesenden Demokraten. Das Gesetz wurde in den letzten 65 Jahren jedes Jahr verabschiedet.",
+              "gegenstimme": "Die Demokraten verlangen Einschränkungen für den Iran-Krieg und verweigern ohne diese ihre Zustimmung; Trump hat für diesen Fall ein Veto in Aussicht gestellt. Aus Sicht von Speaker Mike Johnson blockieren die Demokraten Soldzulagen für Truppen; die vier republikanischen Abweichler wiederum stellen sich gegen ihre eigene Parteiführung, wobei ihre Begründungen in den geöffneten Quellen nicht im Detail genannt werden.",
+              "sources": [
+                {
+                  "name": "ABC News: House again fails to advance crucial defense spending bill",
+                  "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
+                },
+                {
+                  "name": "The Guardian: $1.14tn defense bill fails to pass House",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-trump-bbc-klage-aussage-unter-eid-19-januar",
+              "slug": "trump-bbc-klage-aussage-unter-eid-19-januar",
+              "title": "Trump sagt in seiner Klage gegen die BBC am 19. und 20. Januar unter Eid aus",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "international",
+              "icon": "📺",
+              "edition": "morning",
+              "kurz": "In der Zehn-Milliarden-Dollar-Verleumdungsklage gegen die BBC wird Trump sieben Stunden lang von der Gegenseite befragt.",
+              "summary": "US-Präsident Donald Trump wird in seiner Verleumdungsklage über zehn Milliarden Dollar gegen die BBC am 19. und 20. Januar 2027 unter Eid aussagen. Die Parteien einigten sich vor einem Bundesgericht in Florida auf eine Befragung von insgesamt sieben Stunden. Hintergrund ist ein «Panorama»-Zusammenschnitt von Trumps Rede vom 6. Januar 2021.",
+              "gegenstimme": "Die BBC wehrt sich gegen die Klage und versuchte erfolglos, sie abweisen zu lassen; auch ein Berufungsgericht lehnte ihren Einspruch ab. Trump wirft dem Sender vor, durch das Zusammenschneiden zweier Redeteile ein falsches Bild seiner Rede vom 6. Januar 2021 erzeugt zu haben. Weil Trump selbst klagt, muss er sich nun den Fragen der BBC-Anwälte stellen.",
+              "sources": [
+                {
+                  "name": "BBC: Trump agrees to answer questions under oath in BBC defamation lawsuit",
+                  "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko"
+                },
+                {
+                  "name": "SRF: US-Präsident Trump will unter Eid aussagen",
+                  "url": "https://www.srf.ch/news/international/klage-gegen-bbc-us-praesident-trump-will-unter-eid-aussagen"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-esa-eigene-astronautenfluege-260-millionen-autonomie-nasa-spacex",
+              "slug": "esa-eigene-astronautenfluege-260-millionen-autonomie-nasa-spacex",
+              "title": "Esa-Staaten beschliessen Einstieg in eigene bemannte Raumfahrt",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🚀",
+              "edition": "morning",
+              "kurz": "Die Esa-Minister geben 260 Millionen Euro frei: Europa soll eigene Astronauten ins All bringen, unabhängig von Nasa und SpaceX.",
+              "summary": "Die Minister der Esa-Mitgliedstaaten, darunter Grossbritannien, haben am Dienstag in Rom beschlossen, ein eigenes Programm für bemannte Raumflüge zu entwickeln. Ein erster Fonds von 260 Millionen Euro wurde freigegeben; das gesamte Programm soll über rund zehn Jahre 10 Milliarden Euro kosten. Über die volle Finanzierung entscheiden die Staaten in zwei Jahren.",
+              "gegenstimme": "Esa-Generaldirektor Josef Aschbacher spricht von einer «historischen» Entscheidung. Relativierend: Die 260 Millionen waren laut Guardian ursprünglich für gemeinsame Programme mit der Nasa vorgesehen, sind also kein zusätzliches Geld, und ob die Staaten in zwei Jahren die vollen 10 Milliarden bewilligen, ist offen. Der Forscher Simeon Barber (Open University) sieht im Beschluss vor allem ein Stimmungsbild der Branche in unsicheren Zeiten.",
+              "sources": [
+                {
+                  "name": "BBC: Europe votes to develop independent astronaut programme",
+                  "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go"
+                },
+                {
+                  "name": "The Guardian: Europe takes €260m step towards becoming independent space power",
+                  "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-frankreich-wettbewerbsbehoerde-meta-275-millionen-busse-werbung",
+              "slug": "frankreich-wettbewerbsbehoerde-meta-275-millionen-busse-werbung",
+              "title": "Frankreich büsst Meta mit 275 Millionen Euro wegen Missbrauchs der Marktmacht",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💶",
+              "edition": "morning",
+              "kurz": "Die französische Wettbewerbsbehörde wirft Meta vor, Anbieter von Werbeprüfung diskriminiert zu haben, darunter die französische Firma Adloox.",
+              "summary": "Die französische Wettbewerbsbehörde hat Meta am Dienstag eine Busse von 275 Millionen Euro auferlegt. Der Konzern habe seine marktbeherrschende Stellung bei der Werbung in sozialen Netzwerken missbraucht, indem er unabhängigen Werbeprüfern den Zugang zu Daten unfair erschwert und die französische Firma Adloox diskriminierend ausgeschlossen habe.",
+              "gegenstimme": "Eine Stellungnahme von Meta zum Entscheid lag in den geöffneten Quellen nicht vor; der Konzern kann ihn anfechten. Aus Sicht von Kritikern europäischer Regulierung belasten die wiederholten Bussen gegen US-Techkonzerne die transatlantischen Beziehungen; die Behörde betont dagegen, es gehe um fairen Zugang für kleinere, auch europäische Anbieter wie Adloox.",
+              "sources": [
+                {
+                  "name": "France 24: Publicité en ligne : Meta sanctionné en France à hauteur de 275 millions d'euros",
+                  "url": "https://www.france24.com/fr/%C3%A9co-tech/20261215-publicit%C3%A9-en-ligne-meta-sanctionn%C3%A9-en-france-%C3%A0-hauteur-de-275-millions-d-euros"
+                },
+                {
+                  "name": "DER SPIEGEL: Frankreich verhängt 275 Millionen Euro Strafe gegen Meta",
+                  "url": "https://www.spiegel.de/wirtschaft/unternehmen/meta-frankreich-verhaengt-275-millionen-euro-strafe-gegen-us-konzern-a-2f1cb100-45fc-415c-bb77-82af45591b9b#ref=rss"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-haiti-carrefour-297-tote-anti-banden-einsatz-uno-tuerk",
+              "slug": "haiti-carrefour-297-tote-anti-banden-einsatz-uno-tuerk",
+              "title": "Haiti: Fast 300 Tote bei Einsatz gegen Banden – Uno mahnt Menschenrechte an",
+              "date": "2026-12-16",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇭🇹",
+              "edition": "morning",
+              "kurz": "Zwischen dem 2. und 10. Dezember starben in Carrefour bei Port-au-Prince laut Uno 297 Menschen bei Operationen haitianischer und salvadorianischer Kräfte.",
+              "summary": "Bei einem Sicherheitseinsatz gegen kriminelle Banden in Carrefour bei Port-au-Prince sind laut Uno zwischen dem 2. und 10. Dezember mindestens 297 Menschen getötet und 150 verletzt worden. Uno-Menschenrechtskommissar Volker Türk forderte, solche Einsätze müssten das Völkerrecht respektieren. Beteiligt sind haitianische Kräfte und neu eingetroffene Truppen aus El Salvador.",
+              "gegenstimme": "Türk selbst betont, dass die Banden in Carrefour seit 2024 ein «schreckliches System krimineller Herrschaft» mit Tötungen, sexueller Gewalt und Erpressung errichtet hätten und Sicherheit dringend sei. Befürworter eines harten Vorgehens nach salvadorianischem Vorbild sehen darin den einzigen Weg, die Kontrolle zurückzugewinnen; offen ist, wie viele der Toten Bandenmitglieder und wie viele Unbeteiligte waren.",
+              "sources": [
+                {
+                  "name": "BBC: UN decries Haiti raids that killed nearly 300 people",
+                  "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo"
+                },
+                {
+                  "name": "Al Jazeera: UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-15",
       "editions": {
