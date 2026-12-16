@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:03:25+01:00",
+  "updated": "2026-12-16T17:01:23+01:00",
   "days": [
     {
       "date": "2026-12-16",
@@ -566,6 +566,257 @@
                 {
                   "name": "Golem: Kritische VMware-Lücke wird aktiv ausgenutzt",
                   "url": "https://www.golem.de/news/admin-zugriff-moeglich-kritische-vmware-luecke-wird-aktiv-ausgenutzt-2612-216433.html"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-16-gpk-bericht-zollstreit-budliger-goldbarren-amtsgeheimnis",
+              "slug": "gpk-bericht-zollstreit-budliger-goldbarren-amtsgeheimnis",
+              "title": "GPK-Bericht zum Zollstreit: Seco-Chefin Budliger organisierte Trump-Besuch samt Goldbarren mit",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🔍",
+              "edition": "evening",
+              "kurz": "Die Ständerats-GPK sieht institutionelle Mängel in den US-Zollverhandlungen und verlangt eine Prüfung wegen möglicher Amtsgeheimnisverletzung.",
+              "summary": "Die Geschäftsprüfungskommission des Ständerats hat am Mittwoch ihren Bericht zu den US-Zollverhandlungen von April bis November 2025 veröffentlicht. Sie lobt das frühe Risikomanagement, stellt aber institutionelle Mängel fest: Wirtschaftsvertreter erhielten vertrauliche Informationen ohne klare Regeln, und Seco-Chefin Helene Budliger Artieda spielte beim Oval-Office-Besuch mit Goldbarren und Rolex-Uhr laut Bericht eine aktivere Rolle als von ihr dargestellt. Der Bundesrat muss bis März 2027 Stellung nehmen.",
+              "gegenstimme": "Die Kommission selbst hält den engen Einbezug der Wirtschaft für notwendig; er habe wesentlich zur Senkung des Zolls von angekündigten 39 auf 15 Prozent beigetragen. Grüne (Lisa Mazzone) fordern Budligers sofortige Freistellung, die SP (Jon Pult) kritisiert Verhandlungen «von Milliardären und Konzernchefinnen». Von bürgerlicher Seite will die FDP vor allem klären, wie weit Bundespräsident Guy Parmelin im Bild war. Eine Stellungnahme Budligers zum Bericht lag in den konsultierten Quellen nicht vor.",
+              "sources": [
+                {
+                  "name": "SRF: Zollstreit mit den USA – Kommission stellt Mängel fest",
+                  "url": "https://www.srf.ch/news/schweiz/goldbarren-und-rolex-fuer-trump-zollstreit-mit-den-usa-kommission-stellt-maengel-fest"
+                },
+                {
+                  "name": "20 Minuten: «Per sofort freistellen» – Budliger nach GPK-Bericht unter Druck",
+                  "url": "https://www.20min.ch/story/geschenke-an-trump-per-sofort-freistellen-budliger-nach-gpk-bericht-unter-druck-103686418"
+                },
+                {
+                  "name": "Blick: GPK rügt Rolle Privater bei Zollgesprächen",
+                  "url": "https://www.blick.ch/politik/schweiz-und-usa-gpk-ruegt-rolle-privater-bei-zollgespraechen/yzjdbjk"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-hamas-verbot-festnahmen-basel-bundesanwaltschaft",
+              "slug": "hamas-verbot-festnahmen-basel-bundesanwaltschaft",
+              "title": "Verdacht auf Hamas-Unterstützung: Drei Festnahmen in Basel",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚔",
+              "edition": "evening",
+              "kurz": "Die Bundesanwaltschaft hat drei Personen aus dem radikalen Pro-Palästina-Umfeld festgenommen – erstmals sichtbare Zugriffe nach dem Hamas-Verbotsgesetz.",
+              "summary": "Die Bundesanwaltschaft hat am Mittwochmorgen drei Hausdurchsuchungen und drei Festnahmen durchgeführt, zusammen mit Fedpol und der Kriminalpolizei Basel-Stadt. Die Verfahren laufen wegen Verdachts auf Unterstützung einer terroristischen Organisation (Art. 260ter StGB) und Verstosses gegen das Hamas-Verbotsgesetz. Zwei Beschuldigte sind Schweizer, eine Person hat die spanische Staatsangehörigkeit.",
+              "gegenstimme": "Eine Stellungnahme der Beschuldigten oder ihrer Verteidigung lag nicht vor; es gilt die Unschuldsvermutung. Einordnung: Das Verfahren dürfte die Grenze zwischen strafbarer Propaganda und von der Meinungsfreiheit gedeckten politischen Äusserungen ausloten. Für Befürworter des Verbots zeigt der Fall dagegen, dass die Unterstützung der Hamas auch in der Schweiz offen propagiert wird.",
+              "sources": [
+                {
+                  "name": "SRF: Verdacht auf Hamas-Unterstützung – Festnahmen in Basel-Stadt",
+                  "url": "https://www.srf.ch/news/schweiz/razzien-in-der-schweiz-verdacht-auf-hamas-unterstuetzung-festnahmen-in-basel-stadt"
+                },
+                {
+                  "name": "Watson: Drei Personen wegen Verdacht auf Hamas-Unterstützung festgenommen",
+                  "url": "https://www.watson.ch/schweiz/basel/836885509-moegliche-hamas-unterstuetzung-drei-personen-in-der-schweiz-festgenommen"
+                },
+                {
+                  "name": "RSI: Basilea, tre arresti per sospetto sostegno a Hamas",
+                  "url": "https://www.rsi.ch/info/svizzera/Basilea-tre-arresti-per-sospetto-sostegno-a-Hamas--4321477.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-axpo-cyberangriff-netze-kraftwerke-nicht-betroffen",
+              "slug": "axpo-cyberangriff-netze-kraftwerke-nicht-betroffen",
+              "title": "Cyberangriff auf Axpo – Netze und Kraftwerke laut Konzern nicht betroffen",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🔌",
+              "edition": "evening",
+              "image": "https://image.20min.ch/2026/12/16/a9de70c6-5121-410d-be10-c260e3858248.webp?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C4096%2C2730&s=1470d2128f36bb6f2138d3e0ca3f5119",
+              "kurz": "Der grösste Stromkonzern der Schweiz meldet einen Cyberangriff; welche Systeme betroffen sind und wer dahintersteckt, ist offen.",
+              "summary": "Axpo ist Ziel eines Cyberangriffs geworden, wie der Konzern am Mittwochnachmittag in einer knappen Medienmitteilung bekanntgab. Netze und Kraftwerke seien nicht betroffen und liefen reibungslos, die zuständigen Behörden seien informiert. Axpo deckt laut 20 Minuten rund 40 Prozent des in der Schweiz verbrauchten Stroms ab.",
+              "gegenstimme": "Axpo betont, die Stromversorgung sei sicher. Kritisch bleibt, dass der Konzern weder Art noch Umfang des Angriffs nennt; ob Daten abgeflossen sind oder Schadsoftware eingeschleust wurde, ist unbekannt. Bei einem systemrelevanten Unternehmen dürfte der Ruf nach mehr Transparenz lauter werden.",
+              "sources": [
+                {
+                  "name": "Axpo: Medienmitteilung – Axpo reagiert auf Cyberangriff",
+                  "url": "https://www.axpo.com/ch/de/newsroom/medienmitteilungen.html"
+                },
+                {
+                  "name": "20 Minuten: Hackerangriff auf Axpo",
+                  "url": "https://www.20min.ch/story/hackerangriff-auf-axpo-groesster-stromversorger-der-schweiz-im-visier-103686501"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-parrino-bundesgerichtspraesident-hartmann-vize",
+              "slug": "parrino-bundesgerichtspraesident-hartmann-vize",
+              "title": "Francesco Parrino wird nach Turbulenzen Präsident des Bundesgerichts",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Die Bundesversammlung wählt den Tessiner SP-Richter Parrino für 2027/28 zum Gerichtspräsidenten, Stephan Hartmann (Grüne) wird Vize.",
+              "summary": "Die Vereinigte Bundesversammlung hat am Mittwoch Francesco Parrino (SP) mit 139 von 207 gültigen Stimmen zum Präsidenten des Bundesgerichts für 2027 und 2028 gewählt. Er folgt auf François Chaix (FDP). Vizepräsident wird Stephan Hartmann (Grüne) mit 157 von 212 Stimmen.",
+              "gegenstimme": "Das Gericht hatte zunächst SVP-Bundesrichter Thomas Müller vorgeschlagen, ohne den amtierenden Präsidenten Chaix zu informieren; die Gerichtskommission wies das zurück, laut Kommissionspräsident Leo Müller nicht wegen der Person. Aus Sicht der SVP kann man darin eine Benachteiligung der wählerstärksten Partei sehen; 52 Stimmen gingen bei der Vizewahl an Patrick Guidon (SVP). Für die Kommission ging es darum, dem Gericht eine geordnete Neubesetzung zu ermöglichen.",
+              "sources": [
+                {
+                  "name": "SRF: Parlament akzeptiert keinen Intrigantenstadl in Lausanne",
+                  "url": "https://www.srf.ch/news/schweiz/turbulenzen-am-bundesgericht-parlament-akzeptiert-keinen-intrigantenstadl-in-lausanne"
+                },
+                {
+                  "name": "Nau.ch: Francesco Parrino ist neuer Präsident des Bundesgerichts",
+                  "url": "https://www.nau.ch/news/schweiz/francesco-parrino-ist-neuer-prasident-des-bundesgerichts-67216012"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-flughafen-bern-belp-vini-zehn-neue-ziele-2027",
+              "slug": "flughafen-bern-belp-vini-zehn-neue-ziele-2027",
+              "title": "Flughafen Bern: Plattform Vini bietet ab 2027 zehn zusätzliche Ziele an",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "✈️",
+              "edition": "evening",
+              "kurz": "Nach dem Test mit Bern–München baut Vini aus: feste Verbindungen via Friedrichshafen nach Berlin, Hamburg, Paris, Graz und Usedom, dazu Flüge auf Abruf.",
+              "summary": "Die deutsche Flugvermittlungsplattform Vini nimmt ab März 2027 schrittweise zehn Destinationen ab dem Flughafen Bern ins Angebot, wie sie am Mittwoch mitteilte. Ab Mai gibt es sechs feste Verbindungen: Friedrichshafen direkt sowie mit Umstieg dort Berlin, Hamburg, Paris, Graz und Usedom. Direktflüge nach München, Karlsruhe/Baden-Baden, Mailand und Saint-Tropez finden nur bei genügend Anmeldungen statt.",
+              "gegenstimme": "Das Unternehmen spricht von einer erfolgreichen Testphase, legt aber laut den konsultierten Berichten keine Passagierzahlen vor. Einordnung: Kleinflugzeug-Verbindungen mit Umstieg und Flüge auf Abruf ersetzen keine klassischen Linienflüge; Kritiker des Regionalflugverkehrs dürften zudem auf Lärm und Emissionen pro Passagier verweisen.",
+              "sources": [
+                {
+                  "name": "Bärnerbär/Keystone-SDA: Plattform Vini baut Angebot am Flughafen Bern aus",
+                  "url": "https://baernerbaer.ch/news/wirtschaft/plattform-vini-baut-angebot-am-flughafen-bern-aus-67216110"
+                },
+                {
+                  "name": "Travel Inside: Neue Flugziele ab Bern-Belp",
+                  "url": "https://abouttravel.ch/reisebranche/neue-flugziele-ab-bern-belp/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-ukraine-russland-gefangenenaustausch-2004-witkoff-kushner-belarus",
+              "slug": "ukraine-russland-gefangenenaustausch-2004-witkoff-kushner-belarus",
+              "title": "Grösster Gefangenenaustausch des Kriegs: Über 2000 Gefangene in zwei Tagen frei",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🤝",
+              "edition": "evening",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+              "kurz": "Russland und die Ukraine haben in Belarus je 502 weitere Kriegsgefangene ausgetauscht – im Beisein der US-Gesandten Witkoff und Kushner.",
+              "summary": "Russland und die Ukraine haben am Mittwoch in Belarus je 502 weitere Kriegsgefangene ausgetauscht; damit kamen in zwei Tagen 2004 Menschen frei. Es ist der grösste Austausch seit Beginn der russischen Vollinvasion im Februar 2022. Die US-Sondergesandten Steve Witkoff und Jared Kushner waren vor Ort; insgesamt sollen laut Kushner 3404 Gefangene freikommen.",
+              "gegenstimme": "Witkoff sprach von einem «ziemlich erstaunlichen Tag», Kushner von einem «grossen Durchbruch». Einordnung: Gefangenenaustausche gab es seit 2022 immer wieder, auch ohne Fortschritte bei Waffenruhe oder Grenzfragen; dass die US-Gesandten Putin und Selenski gleichermassen dankten, dürfte in Kiew und bei europäischen Verbündeten kritisch gesehen werden. Macron sagte am Mittwoch laut Guardian, wenn ein Land Frieden wolle, dann die Ukraine.",
+              "sources": [
+                {
+                  "name": "BBC: US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+                  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+                },
+                {
+                  "name": "SRF: Russland und Ukraine tauschen über 1000 Gefangene aus",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-und-ukraine-tauschen-ueber-1000-gefangene-aus"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-israel-granate-undof-syrien-zwei-tote-blauhelme",
+              "slug": "israel-granate-undof-syrien-zwei-tote-blauhelme",
+              "title": "Israelische Artilleriegranate trifft Uno-Posten in Syrien – zwei Tote",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "evening",
+              "kurz": "Eine israelische Granate traf einen Stützpunkt der Uno-Beobachtertruppe Undof im Süden Syriens; laut Armee und Uno-Quellen starben zwei Menschen.",
+              "summary": "Eine von israelischen Truppen im Süden Syriens abgefeuerte Artilleriegranate ist am Mittwoch laut israelischer Armee von ihrer Bahn abgewichen und hat einen Posten der Uno-Beobachtertruppe Undof getroffen. Nach vorläufigen Angaben der Armee wurden zwei Menschen getötet und rund 15 verletzt. Der Posten war laut Times of Israel mit nepalesischen Soldaten besetzt. Die Armee bedauert den «unbeabsichtigten» Treffer und kündigt eine Untersuchung an.",
+              "gegenstimme": "Israel spricht von einem Versehen und hat nach eigenen Angaben medizinische Hilfe und Evakuierung angeboten. Al Jazeera setzt «unbeabsichtigt» in Anführungszeichen und stützt sich auf Uno-Quellen; Kritiker verweisen darauf, dass Israel die Pufferzone seit Dezember 2024 besetzt hält und Uno-Truppen dadurch zwischen die Fronten geraten. Eine offizielle Stellungnahme der Uno lag in den konsultierten Quellen noch nicht vor.",
+              "sources": [
+                {
+                  "name": "Times of Israel: Errant Israeli shell hits UN facility in Syria, IDF says",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-errant-israeli-shell-hit-un-facility-in-syria-2-reported-killed/"
+                },
+                {
+                  "name": "Al Jazeera: Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2"
+                },
+                {
+                  "name": "NZZ: Israel trifft versehentlich Einrichtung der Uno in Syrien",
+                  "url": "https://www.nzz.ch/international/israel-versehentlich-uno-einrichtung-in-syrien-getroffen-ld.10094511"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-sachsen-anhalt-landtag-kuendigung-rundfunkstaatsvertraege-afd-bsw",
+              "slug": "sachsen-anhalt-landtag-kuendigung-rundfunkstaatsvertraege-afd-bsw",
+              "title": "Sachsen-Anhalt: Landtag stimmt für Kündigung der Rundfunkstaatsverträge",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "📺",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b22a62313d9c2a4b2c3e1d1/2aea44e67d892c89edd98006875e38f8-master/ci16x9-w1200/dpa-com-261216-936-177034-jpg",
+              "kurz": "Mit 43 zu 39 Stimmen fordert der Landtag die AfD-Regierung auf, alle sieben Medienstaatsverträge per Ende 2029 zu kündigen.",
+              "summary": "Der Landtag von Sachsen-Anhalt hat am Mittwoch einen Antrag der regierenden AfD angenommen, die Rundfunk- und Medienstaatsverträge zum 31. Dezember 2029 zu kündigen. 43 Abgeordnete von AfD und BSW stimmten dafür, 39 dagegen. Ministerpräsident Ulrich Siegmund (AfD) kündigte auf X an, die sieben Verträge noch im Dezember zu kündigen.",
+              "gegenstimme": "Die Intendanten von ARD, ZDF und Deutschlandradio warnten vorab, die Entscheidung sei «ein falsches Signal für das gesamte deutsche Mediensystem» und der «Versuch, eine Stimme der Öffentlichkeit auszuschalten». Die AfD hält dagegen, der öffentlich-rechtliche Rundfunk sei zu gross; ihr medienpolitischer Sprecher Tobias Rausch will weniger Programme und Social-Media-Kanäle.",
+              "sources": [
+                {
+                  "name": "WELT: Landtag in Sachsen-Anhalt stimmt für Kündigung der Rundfunkstaatsverträge",
+                  "url": "https://www.welt.de/politik/deutschland/article6b22a62313d9c2a4b2c3e1d1/oerr-landtag-in-sachsen-anhalt-stimmt-fuer-kuendigung-der-rundfunkstaatsvertraege.html"
+                },
+                {
+                  "name": "SRF: Sachsen-Anhalts Landtag will Rundfunkstaatsverträge kündigen",
+                  "url": "https://www.srf.ch/news/international/oeffentlich-rechtliche-medien-sachsen-anhalts-landtag-will-rundfunkstaatsvertraege-kuendigen"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-us-bundesstaaten-klage-openai-anthropic-google-meta-ultragefaehrliche-ki",
+              "slug": "us-bundesstaaten-klage-openai-anthropic-google-meta-ultragefaehrliche-ki",
+              "title": "Vier US-Bundesstaaten verklagen KI-Konzerne wegen «ultragefährlicher» KI",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+              "kurz": "Kentucky, New Hampshire, New Mexico und Rhode Island verlangen per Bundesklage unabhängige Aufsicht und Haftung für die grossen KI-Labore.",
+              "summary": "Die Generalstaatsanwälte von Kentucky, New Hampshire, New Mexico und Rhode Island haben am Mittwoch eine gemeinsame Bundesklage gegen OpenAI, Anthropic, Alphabet, Meta und SpaceX sowie die chinesischen Firmen Alibaba, DeepSeek, Moonshot AI und Z.ai eingereicht. Sie verlangen Sicherheitsauflagen, unabhängige Aufsicht und die Haftung der Firmen für Schäden ihrer Modelle. Hintergrund sind laut Spiegel eigenständige Hackingangriffe durch KI.",
+              "gegenstimme": "Stellungnahmen der beklagten Firmen lagen in den konsultierten Quellen nicht vor. Einordnung: Die Branche und die Trump-Regierung setzen auf möglichst wenig Regulierung, um im Wettlauf mit China nicht zurückzufallen; Kritiker der Klage dürften einwenden, dass ein Flickenteppich einzelstaatlicher Auflagen Innovation bremst, während chinesische Anbieter kaum belangt werden können.",
+              "sources": [
+                {
+                  "name": "BBC: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+                  "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+                },
+                {
+                  "name": "Spiegel: US-Bundesstaaten klagen gegen KI-Schwergewichte",
+                  "url": "https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte-a-67067265-4a6f-4580-9251-0b240e472ac2"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-16-tsmc-texas-chipfabrik-22-6-milliarden-brazos-county",
+              "slug": "tsmc-texas-chipfabrik-22-6-milliarden-brazos-county",
+              "title": "TSMC baut für 22,6 Milliarden Dollar eine Chipfabrik in Texas",
+              "date": "2026-12-16",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🏭",
+              "edition": "evening",
+              "kurz": "Der weltgrösste Auftragsfertiger wählt College Station für seinen zweiten US-Standort; über 2000 Stellen in der ersten Phase.",
+              "summary": "TSMC baut im texanischen Brazos County einen neuen Halbleiter-Campus für 22,6 Milliarden Dollar, wie Gouverneur Greg Abbott am Mittwoch mitteilte. Die erste Phase soll 2099 Stellen schaffen; der Standort College Station liegt rund 120 Kilometer nordwestlich von Houston. Es ist nach Arizona der zweite US-Campus des taiwanischen Konzerns.",
+              "gegenstimme": "Abbott spricht von einer «generationenübergreifenden» Wirkung und mehr nationaler Sicherheit durch heimische Lieferketten. Anwohner im Brazos County stellen laut Heise Fragen zu Wasser- und Stromversorgung, Schadstoffen und Lärm. Zudem fliessen Steuergelder: Texas gewährt einen Zuschuss von rund 31,5 Millionen Dollar aus dem Texas Enterprise Fund.",
+              "sources": [
+                {
+                  "name": "Office of the Texas Governor: Governor Abbott Announces TSMC Expansion In Brazos County",
+                  "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+                },
+                {
+                  "name": "Heise: TSMC baut zweiten US-Campus in Texas",
+                  "url": "https://www.heise.de/news/TSMC-Weltgroesster-Chipauftragsfertiger-baut-zweiten-US-Campus-in-Texas-11563044.html"
                 }
               ]
             }
