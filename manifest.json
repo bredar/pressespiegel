@@ -1,6 +1,394 @@
 {
-  "updated": "2026-12-16T17:01:23+01:00",
+  "updated": "2026-12-17T06:12:42+01:00",
   "days": [
+    {
+      "date": "2026-12-17",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-17-nationalrat-volksmehr-eu-vertraege-staendemehr-differenz",
+              "slug": "nationalrat-volksmehr-eu-vertraege-staendemehr-differenz",
+              "title": "EU-Verträge: Nationalrat will kein Ständemehr – Differenz zum Ständerat",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/16/9c3e0789-5cb7-4546-bd1e-3376b7435a37.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=7163,4029,x0,y0&wmark=nzz",
+              "kurz": "Mit 104 zu 93 Stimmen lehnt der Nationalrat das Ständemehr für das EU-Vertragspaket ab; nun ist wieder der Ständerat am Zug.",
+              "summary": "Der Nationalrat hat sich am Mittwoch zum Abschluss seiner rund 30-stündigen Debatte zum EU-Vertragspaket mit 104 zu 93 Stimmen bei einer Enthaltung für das fakultative Referendum ausgesprochen. An der Urne würde damit das Volksmehr genügen. Der Ständerat hatte im Herbst ein obligatorisches Referendum mit Ständemehr beschlossen; die Frage geht in der Frühjahrssession 2027 zurück an die kleine Kammer.",
+              "gegenstimme": "SVP sowie Teile von FDP und Mitte halten das Ständemehr wegen dynamischer Rechtsübernahme und Streitbeilegung unter Einbezug des EuGH für zwingend; Gerhard Pfister erinnerte daran, dass der Bundesrat beim Rahmenabkommen 2021 noch das Ständemehr in Aussicht gestellt hatte. Ex-Botschafter Thomas Borer fragte auf X, weshalb Bundesrat und Ratsmehrheit eine Abstimmung mit Ständemehr fürchteten, wenn sie von den Verträgen überzeugt seien (Meinung). Die Befürworter des Volksmehrs verweisen auf die Praxis bei den Bilateralen I und II sowie Schengen/Dublin; 15 von 26 Kantonsregierungen sprachen sich laut SRF für das fakultative Referendum aus.",
+              "sources": [
+                {
+                  "name": "NZZ: Patt im Parlament: Der Nationalrat spricht sich gegen das Ständemehr aus",
+                  "url": "https://www.nzz.ch/schweiz/patt-im-parlament-der-nationalrat-spricht-sich-gegen-das-staendemehr-aus-ld.10094414"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Nationalrat will ausschliesslich Volksmehr für EU-Paket",
+                  "url": "https://www.swissinfo.ch/ger/nationalrat-will-ausschliesslich-volksmehr-f%c3%bcr-eu-paket/92555415"
+                },
+                {
+                  "name": "SRF: Bilaterale III: Der Kampf ums Ständemehr spitzt sich zu",
+                  "url": "https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu"
+                },
+                {
+                  "name": "SRF: Trotz Redemarathon keine Erfolge für die SVP",
+                  "url": "https://www.srf.ch/news/schweiz/eu-debatte-im-nationalrat-trotz-redemarathon-keine-erfolge-fuer-die-svp"
+                },
+                {
+                  "name": "X: Thomas Borer (Meinung)",
+                  "url": "https://x.com/ThomasBorer/status/2133427783040921722"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-gpk-zollstreit-anruf-drohung-keller-sutter-gantner",
+              "slug": "gpk-zollstreit-anruf-drohung-keller-sutter-gantner",
+              "title": "GPK-Bericht: Unternehmer soll Keller-Sutter am Telefon gedroht haben – laut Medien Alfred Gantner",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "☎️",
+              "edition": "morning",
+              "kurz": "Der GPK-Bericht zum Zollstreit erwähnt einen «problematischen» Anruf mit Drohung bei Keller-Sutter; laut Tages-Anzeiger war es Partners-Group-Mitgründer Alfred Gantner.",
+              "summary": "Laut dem am Mittwoch veröffentlichten Bericht der Geschäftsprüfungskommission des Ständerats informierte die damalige Bundespräsidentin Karin Keller-Sutter den Bundesrat über einen «problematischen» Anruf eines Unternehmers am 8. September 2025, bei dem dieser «gedroht» habe. Der Name ist im Bericht anonymisiert; laut Tages-Anzeiger bestätigten mehrere Quellen, dass es sich um Alfred Gantner handelte. Er soll ihr nahegelegt haben, Trump nicht mehr zu treffen oder zu sprechen.",
+              "gegenstimme": "Gantner wollte sich gegenüber dem Tages-Anzeiger nicht äussern. Bereits im November 2025 sagte er, er habe in enger Absprache mit dem Bund gehandelt, selbst keine Verhandlungen geführt und keine geheimen Dokumente eingesehen. Wer den Einsatz der Unternehmer verteidigt, verweist auf das Resultat: Die US-Zölle sanken von 39 auf 15 Prozent. Laut NZZ fand die GPK keine eindeutige Erklärung für das Scheitern von Keller-Sutters Telefonat mit Trump – die Kritik trifft damit auch die Regierung, nicht nur die Unternehmer.",
+              "sources": [
+                {
+                  "name": "NZZ: Was im Schweizer Zollstreit wirklich geschah",
+                  "url": "https://www.nzz.ch/wirtschaft/ein-ahnungsloser-bundesrat-eine-vorpreschende-staatssekretaerin-und-bestens-vernetzte-unternehmer-was-im-schweizer-zollstreit-wirklich-geschah-ld.10093319"
+                },
+                {
+                  "name": "Nau.ch: Milliardär Gantner drohte Keller-Sutter am Telefon",
+                  "url": "https://www.nau.ch/politik/bundeshaus/milliardar-gantner-drohte-keller-sutter-am-telefon-67216181"
+                },
+                {
+                  "name": "Blick: Drohte Milliardär Karin Keller-Sutter am Telefon?",
+                  "url": "https://www.blick.ch/politik/gantner-soll-keller-sutter-im-zollstreit-gedroht-haben/fttbhyq"
+                },
+                {
+                  "name": "20 Minuten: Milliardär Gantner soll Keller-Sutter am Telefon gedroht haben",
+                  "url": "https://www.20min.ch/story/zollstreit-mit-den-usa-milliardaer-gantner-soll-keller-sutter-am-telefon-gedroht-haben-103686610"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-hotels-gaestedaten-gestohlen-dolder-grand-laudinella-betrug",
+              "slug": "hotels-gaestedaten-gestohlen-dolder-grand-laudinella-betrug",
+              "title": "Angriffe auf Hotel-Software: Gästedaten von Dolder Grand und Laudinella gestohlen",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🏨",
+              "edition": "morning",
+              "image": "https://www.watson.ch/imgdb/24bf/Z1200,675,2365,1558,386,386/454555190376755",
+              "kurz": "Über externe Buchungs-Software erbeuten Kriminelle Gästedaten auch von Schweizer Hotels – und nutzen sie für täuschend echte Betrugsnachrichten.",
+              "summary": "Das Zürcher Luxushotel Dolder Grand hat Gäste über einen Datenabfluss informiert: Über die Plattform eines externen Softwareanbieters wurden Namen, E-Mail-Adressen, Telefonnummern und Buchungsdaten entwendet, Kreditkartendaten laut Hotel nicht. Auch die Laudinella Group mit Hotels in St. Moritz und Celerina ist betroffen. Weltweit trifft eine Angriffswelle seit Mitte November Tausende Hotels und Buchungsplattformen.",
+              "gegenstimme": "Die Hotels betonen, Zahlungsdaten seien nicht betroffen und die Lücke beim Dienstleister geschlossen. Kritisch bleibt, dass das Dolder weder die Zahl der Betroffenen noch den Anbieter nennt; Gäste können ihr Risiko so schlecht einschätzen. 20 Minuten führt die Häufung von Angriffen auf KI-Agenten zurück, die Lücken automatisiert finden – ein direkter Nachweis für diese konkreten Fälle liegt nicht vor.",
+              "sources": [
+                {
+                  "name": "Watson: Hacker stehlen Gästedaten von Dolder Grand und weiteren Hotels",
+                  "url": "https://www.watson.ch/schweiz/digital/660328991-hackerangriff-auf-dolder-grand-in-zuerich-gaestedaten-gestohlen"
+                },
+                {
+                  "name": "Inside IT: Gästedaten von Schweizer Hotels gestohlen",
+                  "url": "https://www.inside-it.ch/gaestedaten-von-schweizer-hotels-gestohlen-20261216"
+                },
+                {
+                  "name": "20 Minuten: Hacking-Welle trifft Tausende Hotels",
+                  "url": "https://www.20min.ch/story/scam-versuche-hacking-welle-trifft-tausende-hotels-das-musst-du-jetzt-wissen-103686546"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-ezb-hernandez-de-cos-praesident-ernannt",
+              "slug": "ezb-hernandez-de-cos-praesident-ernannt",
+              "title": "Pablo Hernández de Cos wird erster spanischer EZB-Präsident",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "💶",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/73caf244-5f2a-458f-9fd0-9be76a3603d5/AAABohxA2Y0/AAABnSSvrFg/16x9-big/de-cos-106.jpg?width=1280",
+              "kurz": "Der EU-Gipfel ernennt den BIZ-Chef offiziell zum Nachfolger von Christine Lagarde; er übernimmt die Notenbank am 8. Februar.",
+              "summary": "Die Staats- und Regierungschefs der EU haben den 55-jährigen Spanier Pablo Hernández de Cos am Mittwoch in Brüssel offiziell zum Präsidenten der Europäischen Zentralbank ernannt. Er tritt am 8. Februar die Nachfolge von Christine Lagarde an, die vorzeitig an die Spitze des Weltwirtschaftsforums wechselt. Die Amtszeit dauert acht Jahre, eine Wiederwahl ist ausgeschlossen.",
+              "gegenstimme": "Hernández de Cos gilt laut dpa als Vertreter einer eher lockeren Geldpolitik mit niedrigeren Zinsen. Einordnung: Bei einer Inflation von 3,7 Prozent dürften Verfechter einer straffen Linie genau verfolgen, ob er die Teuerung entschlossen genug bekämpft. Ratspräsident António Costa sieht den Euro dagegen «in guten Händen».",
+              "sources": [
+                {
+                  "name": "Tagesschau: Hernández de Cos zum nächsten EZB-Chef ernannt",
+                  "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+                },
+                {
+                  "name": "WELT: «Euro in guten Händen» – Hernández de Cos wird neuer EZB-Präsident",
+                  "url": "https://www.welt.de/wirtschaft/article6b2310fd2f70ce7336a30a99/europaeische-zentralbank-euro-in-guten-haenden-hernandez-de-cos-wird-neuer-ezb-praesident.html"
+                },
+                {
+                  "name": "20 Minuten: Spanier Hernández de Cos wird neuer EZB-Präsident",
+                  "url": "https://www.20min.ch/story/nachfolger-von-lagarde-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-103686862"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-eu-gipfel-ukraine-moldau-alle-beitrittskapitel-jahresende",
+              "slug": "eu-gipfel-ukraine-moldau-alle-beitrittskapitel-jahresende",
+              "title": "EU-Gipfel will bis Jahresende alle Beitrittskapitel mit der Ukraine öffnen",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/23fbd9be-88e5-4908-8806-5b424da8e2e8/AAABooGahqQ/AAABnSSvrFg/16x9-big/ukraine-eu-128.jpg?width=1280",
+              "kurz": "Die 27 erwarten, dass die letzten beiden Themenblöcke für die Ukraine und Moldau noch dieses Jahr eröffnet werden – Ungarn hatte gebremst.",
+              "summary": "Die Staats- und Regierungschefs der EU haben am Mittwoch in Brüssel den Weg für Beitrittsverhandlungen in allen sechs Themenblöcken mit der Ukraine freigemacht. Laut Gipfelerklärung sollen die verbleibenden zwei Cluster, darunter Agrar- und Umweltpolitik, für die Ukraine und Moldau bis Jahresende eröffnet werden. Kommissionspräsidentin Ursula von der Leyen sagte, die Ukraine reformiere sich, «während sie um ihr Überleben kämpft».",
+              "gegenstimme": "Ungarn hatte sich laut EU-Diplomaten gegen die Eröffnung der letzten Cluster gestellt. Skeptiker verweisen auf die von der Kommission selbst gerügten Reformrückstände und auf wiederkehrende Korruptionsskandale in der Ukraine. Kiew fordert dagegen einen Sonderweg für eine möglichst rasche Aufnahme.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Beitrittsverhandlungen mit Ukraine sollen voran gehen",
+                  "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+                },
+                {
+                  "name": "WELT: EU macht Weg frei für volle Beitrittsverhandlungen mit der Ukraine",
+                  "url": "https://www.welt.de/politik/ausland/article6b233c3813d9c2a4b2c3ebaa/europaeische-union-sie-reformiert-sich-eu-macht-weg-frei-fuer-volle-beitrittsverhandlungen-mit-der-ukraine.html"
+                },
+                {
+                  "name": "SRF: Newsticker Krieg in der Ukraine",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-trump-steht-auf-russlands-seite"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-selenski-wirft-trump-parteinahme-fuer-russland-vor",
+              "slug": "selenski-wirft-trump-parteinahme-fuer-russland-vor",
+              "title": "Selenski: Trump steht auf Russlands Seite",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🗣️",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b2310d32f70ce7336a30a91/74c9a744f203ebfda5fc19fea8d9fc5a/ci16x9-w1200/dpa-com-261214-935-1808543-jpg",
+              "kurz": "Nach Trumps Kritik am G20-Gipfel wirft der ukrainische Präsident dem US-Präsidenten «gefährliche Signale» vor; einen Rücktritt im Krieg schliesst er aus.",
+              "summary": "Der ukrainische Präsident Wolodimir Selenski hat US-Präsident Donald Trump im französischen Sender BFMTV Parteinahme für Russland vorgeworfen. Wenn Trump sage, Putin wolle den Krieg beenden, der ukrainische Präsident aber nicht, zeige das, «dass er auf Russlands Seite steht». Zugleich relativierte Selenski sein Rücktrittsangebot vom Vortag: Während des Krieges könne er nicht zurücktreten, «so sehr das auch Putin oder andere möchten».",
+              "gegenstimme": "Washington sieht sich als Vermittler und drängt auf ein rasches Kriegsende; Jared Kushner betonte laut SRF-Ticker, die USA seien Verbündete der Ukraine. Trump hatte Putin als «Freund» bezeichnet und Selenski nach dessen Äusserung ebenfalls zum Rücktritt aufgefordert. In der Ukraine stellt sich auch die Opposition hinter Kiews Linie: Kira Rudik (Holos) sagte Fox News, Wahlen seien erst nach mindestens drei Monaten Waffenruhe möglich; derzeit verlangten sie nur «Diktator Putin» und der US-Präsident.",
+              "sources": [
+                {
+                  "name": "WELT: Selenskyj wirft Trump gefährliche Nähe zu Putin vor",
+                  "url": "https://www.welt.de/politik/ausland/article6b2310d32f70ce7336a30a91/ukraine-krieg-steht-auf-russlands-seite-selenskyj-wirft-trump-gefaehrliche-naehe-zu-putin-vor.html"
+                },
+                {
+                  "name": "SRF: Selenski: Trump steht auf Russlands Seite (Ticker)",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-trump-steht-auf-russlands-seite"
+                },
+                {
+                  "name": "Fox News: Kyiv slams Trump's Ukraine wartime election demands",
+                  "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-kanada-geheimdienst-iran-schuesse-synagogen-toronto",
+              "slug": "kanada-geheimdienst-iran-schuesse-synagogen-toronto",
+              "title": "Kanadas Geheimdienst sieht «Handschrift Irans» hinter Schüssen auf Synagogen in Toronto",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕍",
+              "edition": "morning",
+              "kurz": "CSIS-Chef Dan Rogers bringt Angriffe auf jüdische Einrichtungen und das US-Konsulat mit Iran in Verbindung – direkt beschuldigen will er Teheran nicht.",
+              "summary": "Der Direktor des kanadischen Geheimdienstes CSIS, Dan Rogers, hat am Mittwoch in seiner Jahresrede gesagt, die Schüsse auf Synagogen, jüdische Geschäfte und das US-Konsulat in Toronto trügen «die Handschrift iranischer Geheimdienstmethoden». Zudem habe CSIS 2026 eine Person gestoppt, die im Auftrag des iranischen Geheimdienstministeriums mutmasslich tödliche Anschläge vorbereitete; sie sei aus Kanada entfernt worden. Laut CBC verknüpft damit erstmals ein so hoher Sicherheitsvertreter die Angriffsserie öffentlich mit einem Staat.",
+              "gegenstimme": "Rogers selbst bremst: Er habe seine Worte «sorgfältig gewählt» und wolle aus operativen Gründen nicht weiter gehen. Deutsche Schlagzeilen wie «macht Iran verantwortlich» gehen über diese Wortwahl hinaus. Die Globe and Mail merkt an, dass Indien in der Rede – anders als früher – nicht vorkam; Rogers sagte, das bedeute keine nachlassende Wachsamkeit.",
+              "sources": [
+                {
+                  "name": "CBC: Toronto synagogue, U.S. Consulate shootings have 'hallmarks of Iran tradecraft'",
+                  "url": "https://www.cbc.ca/news/politics/iran-synagogue-consulate-shootings-9.7464235"
+                },
+                {
+                  "name": "The Globe and Mail: Head of Canada's spy agency links drive-by shootings in Toronto to Iran",
+                  "url": "https://www.theglobeandmail.com/politics/article-csis-links-toronto-drive-by-shootings-to-iran/"
+                },
+                {
+                  "name": "Spiegel: Kanada beschuldigt Iran nach Angriffen auf jüdische Einrichtungen",
+                  "url": "https://www.spiegel.de/ausland/kanada-geheimdienst-macht-iran-fuer-angriffe-auf-juedische-einrichtungen-verantwortlich-a-45cfc654-045f-470b-9b01-0ee21bfb22e7"
+                },
+                {
+                  "name": "WELT: Kanada vermutet iranischen Geheimdienst hinter Anschlägen",
+                  "url": "https://www.welt.de/politik/ausland/article6b234f732f70ce7336a30bbb/toronto-kanada-vermutet-iranischen-geheimdienst-hinter-anschlaegen-auf-synagogen-und-us-konsulat.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-le-pen-kassationsgericht-verfassungsfragen-abgewiesen-4-maerz",
+              "slug": "le-pen-kassationsgericht-verfassungsfragen-abgewiesen-4-maerz",
+              "title": "Le Pen scheitert mit Verfassungsrügen – Kassationsgericht verhandelt am 4. März",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/dba0fbe8-2803-40c7-82d8-a666418e6cd0_w1200_r1.778_fpx66.66_fpy50.jpg",
+              "kurz": "Frankreichs höchstes Gericht leitet Le Pens Verfassungsfragen nicht weiter; ein Urteil zur Revision wird kurz vor der Präsidentschaftswahl erwartet.",
+              "summary": "Das französische Kassationsgericht hat am Mittwoch entschieden, die von Marine Le Pens Verteidigung eingereichten Verfassungsfragen nicht an den Verfassungsrat weiterzuleiten. Die Anwälte hatten unter anderem argumentiert, EU-Gelder seien keine öffentlichen Gelder. Über Le Pens Revision gegen ihre Verurteilung wegen Veruntreuung verhandelt das Gericht am 4. März; ein Entscheid wird rund einen Monat später erwartet, kurz vor dem ersten Wahlgang am 18. April 2027.",
+              "gegenstimme": "Le Pen bestreitet jedes Fehlverhalten. Sie würde notfalls «mit einer Kugel am Fuss» und «mit auf den Rücken gebundenen Händen» Wahlkampf machen, «um mein Land zu retten», sagte sie BFMTV. Einordnung: Ihre Anhänger sehen im Verfahren einen Eingriff in den Wahlkampf; Befürworter des Urteils halten dagegen, für eine Spitzenkandidatin müssten dieselben Regeln gelten wie für alle, und das Gericht schaffe mit seinem Zeitplan Klarheit vor der Wahl.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: France's top court rejects Marine Le Pen's graft case challenge",
+                  "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+                },
+                {
+                  "name": "Spiegel: Rechtspopulistin Le Pen würde auch mit Fussfessel antreten",
+                  "url": "https://www.spiegel.de/ausland/rechtspopulistin-marin-le-pen-wuerde-auch-mit-fussfessel-wahlkampf-machen-a-032d1258-d06d-4427-961b-fe75dd8f7df6"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-deutschland-bamf-schutzstatus-syrer-pruefung-frauen-familien",
+              "slug": "deutschland-bamf-schutzstatus-syrer-pruefung-frauen-familien",
+              "title": "Deutschland: Bamf überprüft Schutzstatus von Syrern – später auch Frauen und Familien",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/86ef1982-8bdf-421a-876a-721382d186b1/AAABooIiTSQ/AAABnSSvrFg/16x9-big/bamf-240.jpg?width=1280",
+              "kurz": "Nach alleinstehenden Männern mit Sozialleistungen sollen auch syrische Frauen und Familien geprüft werden; der Schutz kann aberkannt werden.",
+              "summary": "Das deutsche Bundesamt für Migration und Flüchtlinge (Bamf) hat begonnen, den Schutzstatus bestimmter Syrer zu überprüfen und gegebenenfalls abzuerkennen. Zuerst sind volljährige, alleinstehende, arbeitsfähige Männer arabischer Volks- und sunnitischer Religionszugehörigkeit an der Reihe, vorrangig Bezieher von Sozialleistungen. Danach sollen laut Bamf auch alleinstehende Frauen und Familien derselben Gruppe folgen, die nicht als besonders schutzbedürftig gelten.",
+              "gegenstimme": "Das Bamf argumentiert, mit dem Sturz des Assad-Regimes sei der Fluchtgrund entfallen und eine Rückkehr zumutbar; Schutz sei an diesen Grund gebunden. Kritiker verweisen darauf, dass viele Betroffene seit über zehn Jahren in Deutschland leben, und auf die Lage in Syrien, wo laut WDR Sicherheit, Arbeit, Schulen und medizinische Versorgung fehlen. Einordnung: Die Auswahl nach Volks- und Religionszugehörigkeit dürfte vor Gericht umstritten sein; das Bamf rechnet selbst mit mehr Klagen.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Regierung will mehr Syrern den Schutz aberkennen",
+                  "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
+                },
+                {
+                  "name": "WELT: Bamf nimmt Sozialleistungsempfänger aus Syrien ins Visier",
+                  "url": "https://www.welt.de/politik/deutschland/article6b22c1ca10ac5a83e014b8dd/migration-bamf-nimmt-sozialleistungsempfaenger-aus-syrien-ins-visier.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-google-ftc-eine-milliarde-ki-kinder-schulen",
+              "slug": "google-ftc-eine-milliarde-ki-kinder-schulen",
+              "title": "Google zahlt eine Milliarde Dollar wegen KI für Kinder – Schulen können KI-Suche abschalten",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22fafe-1797454590.jpg?resize=1920%2C1440",
+              "kurz": "Rekordvergleich mit der US-Handelsbehörde FTC: Google soll Kindern Gemini und KI-Suche ohne Zustimmung der Eltern aufgeschaltet haben.",
+              "summary": "Google zahlt der US-Handelsbehörde FTC eine Milliarde Dollar, um Vorwürfe wegen Verstössen gegen das Kinderdatenschutzgesetz COPPA beizulegen – der bisher höchste Vergleich unter diesem Gesetz. Die FTC wirft dem Konzern vor, den Gemini-Chatbot für Kinder unter 13 Jahren ohne Zustimmung von Eltern und Schulen standardmässig aktiviert zu haben. Schulen sollen künftig eine Google-Suche ohne AI Overviews, AI Mode und Lens wählen können, Eltern ebenso über Family Link.",
+              "gegenstimme": "Google stellt die Änderungen als Reaktion auf Rückmeldungen von Lehrpersonen, Eltern und Politik dar; ein Fehlverhalten räumt der Konzern in seiner Stellungnahme nicht ein. Einordnung: Gemessen an der Grösse von Alphabet ist eine Milliarde Dollar verkraftbar – die Aktie schloss 1,3 Prozent höher. Ob die Wahlmöglichkeit auch Schweizer Schulen erreicht, hängt von der Umsetzung ab; Google spricht von Schulen «weltweit».",
+              "sources": [
+                {
+                  "name": "Heise: Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
+                  "url": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html"
+                },
+                {
+                  "name": "Al Jazeera: Google agrees to $1bn settlement over AI use in schools",
+                  "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
+                },
+                {
+                  "name": "The Verge: Google scraps plan to force schools to allow AI summaries",
+                  "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-nvidia-new-york-generalstaatsanwaeltin-ermittlungen-huang",
+              "slug": "nvidia-new-york-generalstaatsanwaeltin-ermittlungen-huang",
+              "title": "Nvidia-Affäre: Auch New Yorks Generalstaatsanwältin ermittelt",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔍",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/829c08b5-1763-4d1b-a4e7-42c1b276d8bd_w1200_r1.778_fpx31_fpy39.jpg",
+              "kurz": "Letitia James will wissen, was Nvidias Führung über Jensen Huangs Affären und die Kontakte zu einem mutmasslichen Chip-Schmuggler wusste.",
+              "summary": "Die New Yorker Generalstaatsanwältin Letitia James hat laut Wall Street Journal, CNN und USA Today im November eine Untersuchung gegen Nvidia eröffnet und den Konzern zur Herausgabe von Unterlagen verpflichtet. Im Zentrum steht, was Verwaltungsrat und Management über die Affären von CEO Jensen Huang wussten, darunter mit Alice Huang, einer früheren Managerin des Singapurer Unternehmens Megaspeed, die US-Behörden dem chinesischen Geheimdienst zuordnen. Es ist nach Kalifornien die zweite Untersuchung eines Bundesstaates.",
+              "gegenstimme": "Huang bestreitet eine Mitverantwortung dafür, dass Nvidia-Chips trotz Exportbeschränkungen nach China gelangten; die Beziehung zu Alice Huang habe keine Warnsignale ausgelöst. Präsident Trump versicherte dem Verwaltungsrat, es gebe keine Beweise für rechtswidriges Verhalten. Einordnung: James hatte bereits Trump und dessen Firma verklagt, was Kritiker an politischen Motiven zweifeln lassen dürfte; das linke Magazin Mother Jones sieht in ihr dagegen die einzige ernsthafte Kontrolle, wo Bundesbehörden zögerten.",
+              "sources": [
+                {
+                  "name": "CNN: New York Attorney General Letitia James opened probe into Nvidia",
+                  "url": "https://www.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia"
+                },
+                {
+                  "name": "USA Today: NY Attorney General investigating Nvidia over Jensen Huang scandal",
+                  "url": "https://www.usatoday.com/story/tech/2026/12/16/letitia-james-nvidia-jensen-huang-investigation/93259379007/"
+                },
+                {
+                  "name": "Spiegel: New York ermittelt im Spionageskandal gegen Nvidia",
+                  "url": "https://www.spiegel.de/ausland/nvidia-new-yorker-staatsanwaltschaft-ermittelt-im-spionageskandal-a-45aa9eab-1d45-4600-b6a8-b2fbdd0c1c7b"
+                },
+                {
+                  "name": "Mother Jones: Letitia James Is Investigating Nvidia Where the Feds Won't (Einordnung)",
+                  "url": "https://www.motherjones.com/politics/2026/12/letitia-james-new-york-ag-nvidia-investigation-subpoena-board-huang-scandal/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-uno-sicherheitsrat-guterres-nachfolge-erneut-blockiert",
+              "slug": "uno-sicherheitsrat-guterres-nachfolge-erneut-blockiert",
+              "title": "Uno droht führungslos ins neue Jahr zu gehen – keine Einigung auf Guterres-Nachfolge",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇳",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/fe83c0a6-6f83-4751-824f-8513ada7ca81/AAABooFFI1M/AAABnSSvrFg/16x9-big/un-generalsekretaer-120.jpg?width=1280",
+              "kurz": "Auch die elfte Probeabstimmung im Sicherheitsrat bringt keine Einigung; Favoritin Rebeca Grynspan scheitert an Gegenstimmen von Vetomächten.",
+              "summary": "Der Uno-Sicherheitsrat hat sich am Mittwoch in der elften Probeabstimmung erneut nicht auf eine Nachfolge für Generalsekretär António Guterres geeinigt, dessen Amtszeit am 31. Dezember endet. Die Costa-Ricanerin Rebeca Grynspan erhielt laut Diplomaten zehn zustimmende, aber zwei ablehnende Stimmen von Vetomächten; Lana Nusseibeh aus den Vereinigten Arabischen Emiraten kam auf acht Zustimmungen und eine Ablehnung. Der letzte Sitzungstag des Rats vor der Pause ist Freitag.",
+              "gegenstimme": "Panamas Botschafter vermutet eine gezielte Blockade von Kandidaturen aus Lateinamerika, das nach der informellen Rotation an der Reihe wäre. Gegen Nusseibeh spricht für Kritiker die mutmassliche Unterstützung der Emirate für die RSF-Miliz im Sudankrieg. Guterres selbst kritisierte zum Abschied einen «Mangel an Führungsstärke» in der Welt und richtete Kritik an die USA und Russland; diese wiederum gehören mit China, Frankreich und Grossbritannien zu den Vetomächten, ohne deren Zustimmung niemand gewählt wird.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Security Council fails to break deadlock over next UN secretary-general",
+                  "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+                },
+                {
+                  "name": "Tagesschau: Sicherheitsrat uneinig über Guterres-Nachfolge",
+                  "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html"
+                },
+                {
+                  "name": "SRF: Die UNO droht führungslos ins neue Jahr zu taumeln",
+                  "url": "https://www.srf.ch/news/international/nachfolge-von-antonio-guterres-die-uno-droht-fuehrungslos-ins-neue-jahr-zu-taumeln"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-london-akhtar-20-jahre-haft-terrorplaene-soldaten-koenigsfamilie",
+              "slug": "london-akhtar-20-jahre-haft-terrorplaene-soldaten-koenigsfamilie",
+              "title": "London: 20 Jahre Haft für Islamisten, der Soldaten und die Königsfamilie töten wollte",
+              "date": "2026-12-17",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b22d94d2f70ce7336a307fd/49e22ded74df5d0e86a6aea3912e879f-master/ci16x9-w1200/dpa-com-261214-99-580756-jpg",
+              "kurz": "Der 22-jährige Ilyas Akhtar aus Slough plante Messerangriffe auf Soldaten in Windsor und notierte, er wolle die Königsfamilie köpfen.",
+              "summary": "Das Londoner Strafgericht Old Bailey hat am Mittwoch den 22-jährigen Ilyas Akhtar aus Slough zu 20 Jahren Haft und zehn weiteren Jahren unter verlängerter Aufsicht verurteilt. Er hatte gestanden, zwischen Juli 2024 und Mai 2025 Terrorakte vorbereitet zu haben, dazu Brandstiftung in drei Fällen und das Platzieren einer Bombenattrappe. Laut Anklagebehörde war er von einer «extremen islamistischen Ideologie» angetrieben.",
+              "gegenstimme": "Akhtar nannte in Vernehmungen Rache für die britische Aussenpolitik und den «Krieg gegen den Terror» als Motiv. Die Richterin hielt einzelne Pläne, etwa eine Flugzeugentführung und das Köpfen der Royals, für «unrealistisch», sprach aber von «anhaltenden und eskalierenden» Vorbereitungen eines Massenangriffs. Einordnung: Akhtar war den Behörden zuvor unbekannt und wurde nur wegen einer gefilmten Brandstiftung gefasst – das wirft Fragen zur Früherkennung auf.",
+              "sources": [
+                {
+                  "name": "The Independent: 'Lone wolf' terrorist who plotted to 'behead' the royal family jailed for 20 years",
+                  "url": "https://www.independent.co.uk/news/uk/crime/ilyas-akhtar-terrorist-jailed-royal-family-beheading-plot-b3103933.html"
+                },
+                {
+                  "name": "Gulf News/AFP: UK jails would-be jihadist who plotted to behead royals",
+                  "url": "https://gulfnews.com/world/court-crime/uk-jails-would-be-jihadist-who-plotted-to-behead-royals-1.500786539"
+                },
+                {
+                  "name": "WELT: Britisches Gericht verhängt 20 Jahre Haft gegen Mann, der die Royals köpfen wollte",
+                  "url": "https://www.welt.de/politik/article6b22d94d2f70ce7336a307fd/islamismus-britisches-gericht-verhaengt-20-jahre-haft-gegen-mann-der-die-royals-koepfen-wollte.html"
+                },
+                {
+                  "name": "Yahoo News UK/Sky News: Terrorist who planned mass casualty attack jailed",
+                  "url": "https://uk.news.yahoo.com/terrorist-planned-mass-casualty-attack-155700952.html"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-16",
       "editions": {
