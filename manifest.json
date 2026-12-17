@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:12:42+01:00",
+  "updated": "2026-12-17T12:10:03+01:00",
   "days": [
     {
       "date": "2026-12-17",
@@ -382,6 +382,347 @@
                 {
                   "name": "Yahoo News UK/Sky News: Terrorist who planned mass casualty attack jailed",
                   "url": "https://uk.news.yahoo.com/terrorist-planned-mass-casualty-attack-155700952.html"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-17-titlis-gondelabsturz-sust-bericht-windalarm-ignoriert",
+              "slug": "titlis-gondelabsturz-sust-bericht-windalarm-ignoriert",
+              "title": "Titlis-Gondelabsturz: Bahn lief über zwei Stunden trotz Windalarm",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🚡",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/f131dab.jpg",
+              "kurz": "Laut Schlussbericht der Sust führten starke Seitenböen zum tödlichen Absturz am Titlis; der Betrieb wurde trotz aktivem Windalarm nicht eingestellt.",
+              "summary": "Die Schweizerische Sicherheitsuntersuchungsstelle (Sust) hat am Donnerstag ihren Schlussbericht zum Absturz einer Kabine des «Titlis Xpress» vom 18. März 2026 veröffentlicht, bei dem eine 61-jährige Frau starb. Ursache war laut Bericht starker Seitenwind, der die Kabine gegen eine Stütze pendeln liess. Der Windalarm war zu diesem Zeitpunkt seit über zwei Stunden aktiv, die Bahn lief dennoch weiter.",
+              "gegenstimme": "Die Titlis-Bergbahnen schreiben, sie nähmen die Erkenntnisse «sehr ernst»; CEO Norbert Patt sagt, das Personal sei im Umgang mit den Sicherheitsrichtlinien geschult worden, Windmessung und Überwachung würden verbessert. Mit Verweis auf die laufende Strafuntersuchung äussern sie sich nicht im Detail. Die Sust betont, sie kläre keine Schuld- und Haftungsfragen.",
+              "sources": [
+                {
+                  "name": "SRF: Gondelunglück am Titlis – Windalarm wurde zwei Stunden lang ignoriert",
+                  "url": "https://www.srf.ch/news/schweiz/gondelunglueck-am-titlis-windalarm-wurde-zwei-stunden-lang-ignoriert"
+                },
+                {
+                  "name": "20 Minuten: Tödlicher Gondelabsturz: Bahn lief trotz Windalarm weiter",
+                  "url": "https://www.20min.ch/story/windalarm-ignoriert-toedlicher-gondelabsturz-am-titlis-jetzt-ist-der-sust-bericht-da-103686982"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-hamas-verbot-basel-festnahmen-beschuldigte-wieder-frei",
+              "slug": "hamas-verbot-basel-festnahmen-beschuldigte-wieder-frei",
+              "title": "Verdacht auf Hamas-Unterstützung: Drei Festnahmen in Basel, Beschuldigte wieder frei",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/ff3fea.jpg",
+              "kurz": "Die Bundesanwaltschaft hat in Basel drei Personen aus dem radikalen Pro-Palästina-Umfeld festgenommen und befragt; inzwischen sind sie wieder auf freiem Fuss.",
+              "summary": "Bei drei Hausdurchsuchungen in Basel-Stadt sind am Mittwoch drei Personen festgenommen und von der Bundesanwaltschaft befragt worden. Ermittelt wird wegen Verdachts auf Unterstützung einer terroristischen Organisation (Art. 260ter StGB) und Verstosses gegen das Hamas-Verbot. Zwei Beschuldigte sind Schweizer, eine Person ist Spanierin oder Spanier; laut Bundesanwaltschaft wurden alle noch am Mittwoch wieder freigelassen.",
+              "gegenstimme": "Für alle Beschuldigten gilt die Unschuldsvermutung; die Bundesanwaltschaft hat nach eigenen Angaben derzeit keine Hinweise auf Gewalt. Die Gruppierung, über deren Instagram-Kanal die betreffende Rede verbreitet wurde, reagierte laut SRF nicht auf Anfragen. Aus pro-palästinensischen Kreisen wird das Hamas-Verbot generell als Kriminalisierung der Solidaritätsbewegung kritisiert, wie die Rednerin selbst in ihrer Rede sagte.",
+              "sources": [
+                {
+                  "name": "SRF: Verdacht auf Hamas-Unterstützung: Beschuldigte wieder in Freiheit",
+                  "url": "https://www.srf.ch/news/schweiz/razzien-in-basel-stadt-verdacht-auf-hamas-unterstuetzung-beschuldigte-wieder-in-freiheit"
+                },
+                {
+                  "name": "Watson: Mögliche Hamas-Unterstützung: Drei Personen in der Schweiz festgenommen",
+                  "url": "https://www.watson.ch/schweiz/basel/836885509-moegliche-hamas-unterstuetzung-drei-personen-in-der-schweiz-festgenommen"
+                },
+                {
+                  "name": "NZZ: Die Bundesanwaltschaft leitet ein Verfahren gegen mutmassliche Hamas-Unterstützer ein",
+                  "url": "https://www.nzz.ch/schweiz/als-helden-des-widerstandes-gefeiert-bundesanwaltschaft-leitet-verfahren-gegen-mutmassliche-hamas-unterstuetzer-ein-ld.10094293"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-kantonspolizei-bern-telefonbetrug-mutmassliche-taeter-angehalten",
+              "slug": "kantonspolizei-bern-telefonbetrug-mutmassliche-taeter-angehalten",
+              "title": "Telefonbetrug: Kantonspolizei Bern fasst mutmassliche Geldabholer in vier Gemeinden",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🚓",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/8804ddbad8e88521c539debfeb4128abce919d0d-92559069.jpg?ver=0f9b70e5&fit=1200,900",
+              "kurz": "In Trubschachen, Aeschi bei Spiez, Schüpfen und Bern hat die Polizei innert zwei Wochen mutmassliche Telefonbetrüger in flagranti angehalten.",
+              "summary": "Die Kantonspolizei Bern hat in den vergangenen zwei Wochen in Trubschachen, Aeschi bei Spiez, Schüpfen und der Stadt Bern Personen auf frischer Tat angehalten, die mutmasslich an Telefonbetrugsversuchen beteiligt waren. Die Täter gaben sich als Polizisten, Bankangestellte oder Fedpol-Mitarbeitende aus. Bei der Polizei gehen derzeit zahlreiche Meldungen über solche Anrufe ein.",
+              "gegenstimme": "Die Polizei nennt weder Zahl, Alter noch Herkunft der Angehaltenen. Zumindest der in Trubschachen Gefasste handelte laut Polizei im Auftrag Dritter; die Festnahmen treffen damit vorerst Geldabholer, nicht die Drahtzieher. Für alle Angehaltenen gilt die Unschuldsvermutung.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Telefonbetrugswelle hält an – mehrere mutmassliche Täter angehalten",
+                  "url": "https://www.police.be.ch/de/start.html?newsID=f2d2fc00-e9d6-4d04-be06-187be2357a74"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Kantonspolizei Bern stoppt mutmassliche Telefonbetrüger",
+                  "url": "https://www.swissinfo.ch/ger/kantonspolizei-bern-stoppt-mutmassliche-telefonbetr%c3%bcger/92559082"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-stadt-bern-tiefenau-besetzer-gebrauchsleihvertrag",
+              "slug": "stadt-bern-tiefenau-besetzer-gebrauchsleihvertrag",
+              "title": "Stadt Bern bietet Tiefenau-Besetzern Gratis-Leihvertrag für zwei Jahre an",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🏚️",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/f41cd5391208a347378cac2850303254e04c5b68-92558558.jpg?ver=9cb30ed8&fit=1200,900",
+              "kurz": "Weil das Kollektiv «Allianza Ambulanza» die Brandschutzauflagen mehrheitlich erfüllt hat, will die Stadt die Besetzung in eine befristete Zwischennutzung überführen.",
+              "summary": "Der Berner Gemeinderat will dem Kollektiv «Allianza Ambulanza», das seit Oktober 2025 das ehemalige Verwaltungsgebäude des Tiefenauspitals besetzt, einen auf zwei Jahre befristeten Gebrauchsleihvertrag unterbreiten. Die Stadt überlässt das Gebäude unentgeltlich, das Kollektiv trägt Heiz- und Nebenkosten. Das Bauinspektorat hatte am 3. Dezember festgestellt, dass die Brandschutzmassnahmen umgesetzt sind.",
+              "gegenstimme": "Die Besetzung war nie bewilligt; mit dem Vertrag erhält das Kollektiv ein städtisches Gebäude unentgeltlich, während die übrigen Gebäude auf dem Areal laut Zwischennutzungskonzept vermietet werden sollen. Die Stadt argumentiert, so werde eine geduldete Besetzung in eine geregelte und brandschutzkonforme Nutzung überführt; das Kollektiv habe die Sicherheitsmassnahmen selbst finanziert.",
+              "sources": [
+                {
+                  "name": "Stadt Bern: Besetzung Tiefenau: Sicherheitsauflagen sind mehrheitlich erfüllt",
+                  "url": "https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/besetzung-tiefenau-sicherheitsauflagen-sind-mehrheitlich-erfuellt"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Stadt Bern will Leihvertrag mit Tiefenau-Besetzern abschliessen",
+                  "url": "https://www.swissinfo.ch/ger/stadt-bern-will-leihvertrag-mit-tiefenau-besetzern-abschliessen/92558571"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-adelboden-enzian-prozess-staatsanwaltschaft-fordert-freisprueche",
+              "slug": "adelboden-enzian-prozess-staatsanwaltschaft-fordert-freisprueche",
+              "title": "Tödlicher Enzian-Einsatz in Adelboden: Staatsanwaltschaft fordert Freisprüche für fünf Polizisten",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/325bdb6398714235f4b06e6302e39d9ae190717a-92557619.jpg?ver=980cd44e&fit=1200,900",
+              "kurz": "Der Schütze habe in Notwehr gehandelt, die Vorgesetzten ihre Sorgfaltspflicht nicht verletzt, sagte die Staatsanwältin im Prozess um den Tod eines 44-Jährigen 2020.",
+              "summary": "Im Prozess um einen tödlichen Polizeieinsatz in Adelboden vom Mai 2020 hat die Staatsanwaltschaft am Donnerstag für alle fünf angeklagten Angehörigen der Kantonspolizei Bern Freisprüche gefordert. Ein Polizist der Sondereinheit Enzian hatte einen Mann in dessen Schlafzimmer mit fünf Schüssen getötet, nachdem dieser laut Anklage eine Pistole auf die Polizisten gerichtet hatte. Angeklagt sind der Schütze sowie vier Vorgesetzte wegen vorsätzlicher bzw. fahrlässiger Tötung und Amtsmissbrauchs.",
+              "gegenstimme": "Die Familie des Getöteten, zwei Brüder und die Mutter, hatte die ursprüngliche Einstellung des Verfahrens angefochten und vor Obergericht teilweise Recht erhalten. Ein Anwalt der Privatklägerschaft hielt einem Angeklagten vor, die Polizei habe gewusst, dass der Mann Autist war, und fragte, wie man mit einem Autisten spreche; mehrere angeklagte Polizisten verweigerten Antworten auf Fragen der Privatklägerschaft.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Staatsanwaltschaft fordert Freisprüche für Berner Polizisten",
+                  "url": "https://www.swissinfo.ch/ger/staatsanwaltschaft-fordert-freispr%c3%bcche-f%c3%bcr-berner-polizisten/92557632"
+                },
+                {
+                  "name": "20 Minuten: Fünf Schüsse im Schlafzimmer: Polizisten nach tödlichem Einsatz in Adelboden vor Gericht",
+                  "url": "https://www.20min.ch/story/adelboden-be-amtsmissbrauch-enzian-polizist-erschoss-berner-44-mit-5-kugeln-103683483"
+                },
+                {
+                  "name": "Watson/SDA: Fünf Polizisten wegen Amtsmissbrauch vor Gericht",
+                  "url": "https://www.watson.ch/schweiz/bern/109145528-bern-fuenf-polizisten-wegen-amtsmissbrauch-vor-gericht"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-seco-prognose-wachstum-2027-angehoben",
+              "slug": "seco-prognose-wachstum-2027-angehoben",
+              "title": "Bund hebt Wachstumsprognose für 2027 leicht auf 1,7 Prozent an",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "📈",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/811bfa.jpg",
+              "kurz": "Die Expertengruppe des Bundes erwartet 2026, 2027 und 2028 je 1,7 Prozent Wachstum; Iran-Konflikt und US-Zollpolitik bleiben Risiken.",
+              "summary": "Die Expertengruppe Konjunkturprognosen des Bundes rechnet für 2027 neu mit einem Wachstum des sportevent-bereinigten BIP von 1,7 Prozent statt 1,6 Prozent, wie das Seco am Donnerstag mitteilte. Für 2026 bleibt die Prognose bei 1,7 Prozent, für 2028 wird erstmals ebenfalls 1,7 Prozent erwartet. Die Teuerung dürfte 2027 bei 0,8 Prozent liegen.",
+              "gegenstimme": "Seco-Chefökonom Ronald Indergand betont selbst: «Das ist nach wie vor kein Boom.» Die Arbeitslosenquote sinkt laut Prognose nur langsam auf 3,0 Prozent 2027. Andere Institute sind ähnlich: BAK Economics und OECD erwarten für 2027 ebenfalls 1,7 Prozent. Zudem gehen von Finanzmarktkorrekturen und der globalen Verschuldung laut Seco weitere Risiken aus.",
+              "sources": [
+                {
+                  "name": "SRF: Seco-Prognose – Schweizer Wirtschaft wächst trotz globaler Risiken",
+                  "url": "https://www.srf.ch/news/schweiz/seco-prognose-schweizer-wirtschaft-waechst-trotz-globaler-risiken"
+                },
+                {
+                  "name": "Moneycab/SDA: Bundesökonomen erwarten noch etwas höheres Wachstum",
+                  "url": "https://www.moneycab.com/schweiz/bundesoekonomen-erwarten-noch-etwas-hoeheres-wachstum/"
+                },
+                {
+                  "name": "Seco: Konjunkturtendenzen Winter 2026 (PDF)",
+                  "url": "https://www.seco.admin.ch/dam/de/sd-web/AbD9uepHo1aH/2026-4-KT-Prognose-SECO.pdf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-aussenhandel-november-exporte-usa-minus-14-prozent",
+              "slug": "aussenhandel-november-exporte-usa-minus-14-prozent",
+              "title": "Aussenhandel im November: Exporte in die USA sinken um 14 Prozent",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "📦",
+              "edition": "midday",
+              "image": "https://www.watson.ch/imgdb/40d0/Z1200,675,544,222,87,87/2112237775493543",
+              "kurz": "Die Schweizer Exporte gingen im November um 1,6 Prozent zurück; fast der ganze Einbruch in die USA geht auf die Pharmabranche zurück.",
+              "summary": "Die Schweizer Exporte sanken im November saisonbereinigt um 1,6 Prozent auf 24,32 Milliarden Franken, wie das Bundesamt für Zoll und Grenzsicherheit (BAZG) am Donnerstag mitteilte. In die USA gingen 543 Millionen Franken weniger Waren als im Oktober, ein Minus von 14,2 Prozent. Die Handelsbilanz wies einen Überschuss von rund 3,1 Milliarden Franken aus.",
+              "gegenstimme": "Ohne die volatilen Chemie- und Pharmaexporte hätte laut BAZG ein Plus resultiert; das Amt spricht von einem leichten Rückgang «auf hohem Niveau». Die Uhrenexporte stiegen im Vorjahresvergleich um 16 Prozent, vor allem dank der USA; der Vergleich ist laut SDA aber verzerrt, weil die Ausfuhren nach Einführung des 39-Prozent-Zolls im August 2025 eingebrochen waren. Monatswerte schwanken wegen konzerninterner Pharmalieferungen stark.",
+              "sources": [
+                {
+                  "name": "BAZG: November 2026: Aussenhandel auf hohem Niveau leicht rückläufig",
+                  "url": "https://www.bazg.admin.ch/de/newnsb/9uFI-GyshB8P"
+                },
+                {
+                  "name": "Watson/SDA: Exporte in die USA brechen ein",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/588317203-aussenhandel-november-2026-schweizer-exporte-in-die-usa-brechen-ein"
+                },
+                {
+                  "name": "Moneycab/AWP: Schweizer Aussenhandel im November leicht rückläufig",
+                  "url": "https://www.moneycab.com/schweiz/schweizer-aussenhandel-im-november-leicht-ruecklaeufig/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-aleno-reservationssystem-gehackt-phishing-restaurants",
+              "slug": "aleno-reservationssystem-gehackt-phishing-restaurants",
+              "title": "Reservationssystem Aleno gehackt: Phishing im Namen von Schweizer Restaurants",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🍽️",
+              "edition": "midday",
+              "image": "https://c.nau.ch/i/gyP45P/1360/680/a.jpg",
+              "kurz": "Nach einem Cyberangriff auf den Reservationsdienst Aleno erhalten Gäste gefälschte Bestätigungen, die Kreditkartendaten oder Zahlungen verlangen.",
+              "summary": "Der von vielen Schweizer Gastrobetrieben genutzte Reservationsdienst Aleno ist Opfer eines Cyberangriffs geworden. Im Namen von Restaurants wie der Zürcher Kronenhalle, den Betrieben von Michel Péclard oder der Gastronomie des EV Zug werden gefälschte Reservationsbestätigungen per E-Mail und Whatsapp verschickt. Die Empfänger sollen über einen Link Kartendaten angeben oder eine Zahlung leisten.",
+              "gegenstimme": "Aleno hat die betroffenen Betriebe laut Péclard selbst auf den Angriff aufmerksam gemacht. Welche Daten genau abgeflossen sind und wie der Zugriff erfolgte, hat das Unternehmen in den geöffneten Berichten nicht öffentlich erklärt; die Restaurants betonen, bestehende Reservationen blieben gültig.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Achtung, Betrugsfalle: Auch Kronenhalle warnt ihre Gäste",
+                  "url": "https://www.20min.ch/story/cyberangriff-achtung-betrugsfalle-gastro-reservationssystem-gehackt-103686923"
+                },
+                {
+                  "name": "Nau.ch: Reservationssystem von Zürcher Restaurants gehackt",
+                  "url": "https://www.nau.ch/news/schweiz/reservationssystem-von-zurcher-restaurants-gehackt-67216215"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-eu-kommission-tiktok-rekordstrafe-1-9-milliarden-suchtdesign",
+              "slug": "eu-kommission-tiktok-rekordstrafe-1-9-milliarden-suchtdesign",
+              "title": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "📱",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+              "kurz": "Wegen süchtig machenden Designs muss TikTok 1,91 Milliarden Euro zahlen und Funktionen wie das endlose Scrollen in der EU abschalten.",
+              "summary": "Die EU-Kommission hat am Donnerstag gegen TikTok eine Busse von 1,91 Milliarden Euro wegen Verstössen gegen das Gesetz über digitale Dienste (DSA) verhängt. Die Plattform tue nicht genug gegen die Risiken ihres süchtig machenden Designs, vor allem für Minderjährige. Es ist die höchste Strafe, die die Kommission bisher unter dem DSA ausgesprochen hat.",
+              "gegenstimme": "TikTok lehnt den Entscheid «entschieden» ab und will ihn anfechten; die Kommission habe eigene Vorschläge ignoriert, der Entscheid beruhe nicht auf «objektiven Beweisen». Aus den USA wird die Durchsetzung des DSA gegen Tech-Konzerne seit Längerem als Zensur und Handelshemmnis kritisiert. Die Kommission verweist auf die Gesundheit der rund 189 Millionen EU-Nutzer.",
+              "sources": [
+                {
+                  "name": "Tagesschau: TikTok muss 1,9 Milliarden Euro zahlen",
+                  "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html"
+                },
+                {
+                  "name": "BBC: TikTok fined €1.9bn and told to stop addictive features",
+                  "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+                },
+                {
+                  "name": "WELT: EU verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+                  "url": "https://www.welt.de/wirtschaft/article6b23c1352f70ce7336a315cf/eu-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-und-verlangt-umbau-der-app.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-trump-veto-epstein-gesetz-kongress-override",
+              "slug": "trump-veto-epstein-gesetz-kongress-override",
+              "title": "Trump legt Veto gegen zweites Epstein-Gesetz ein – Kongress will es überstimmen",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇺🇸",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+              "kurz": "Zwanzig Minuten vor Fristablauf stoppte Trump ein Gesetz, das Epstein-Opfern Klagen gegen das Justizministerium ermöglicht hätte; auch Republikaner widersprechen.",
+              "summary": "US-Präsident Donald Trump hat in der Nacht auf Donnerstag sein Veto gegen den «Epstein Files Transparency Act II» eingelegt, rund 20 Minuten bevor das Gesetz automatisch in Kraft getreten wäre. Es hätte Opfern, Kongressmitgliedern und Generalstaatsanwälten der Bundesstaaten erlaubt, das Justizministerium auf Herausgabe zurückgehaltener oder geschwärzter Akten zu verklagen. Der Kongress hatte das Gesetz mit 419 zu 4 Stimmen im Repräsentantenhaus und einstimmig im Senat verabschiedet.",
+              "gegenstimme": "Trump nennt das Gesetz «offenkundig verfassungswidrig»: Es würde private Informationen und Wohnorte von Opfern und Zeugen offenlegen und keine zusätzliche Transparenz bringen; einem verfassungskonformen Entwurf würde er zustimmen. Das Weisse Haus verweist darauf, dass Trump das erste Epstein-Gesetz unterzeichnet und über drei Millionen Dokumente freigegeben habe. Kritiker beider Parteien, darunter die Republikaner Nancy Mace und Tom Cotton, widersprechen und fordern die Überstimmung.",
+              "sources": [
+                {
+                  "name": "BBC: Trump vetoes Epstein files bill minutes before deadline",
+                  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+                },
+                {
+                  "name": "Fox News: Trump vetoes Epstein files bill, calls legislation unconstitutional",
+                  "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+                },
+                {
+                  "name": "Tagesschau: Trump legt Veto gegen Freigabe weiterer Epstein-Akten ein",
+                  "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-israel-artillerie-uno-blauhelme-nepal-syrien-getoetet",
+              "slug": "israel-artillerie-uno-blauhelme-nepal-syrien-getoetet",
+              "title": "Israelische Artillerie tötet vier nepalesische Uno-Blauhelme in Syrien",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇺🇳",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+              "kurz": "Eine israelische Granate traf am Mittwoch eine Stellung der Undof-Mission am Hermon; vier Soldaten aus Nepal starben, zwölf wurden verletzt.",
+              "summary": "Vier nepalesische Soldaten der Uno-Beobachtermission Undof sind am Mittwoch im Gebiet des Bergs Hermon im Süden Syriens durch israelisches Artilleriefeuer getötet worden, zwölf weitere wurden verletzt. Die israelische Armee spricht von einem «unbeabsichtigten» Treffer und hat eine Untersuchung angekündigt. Nepals Regierung verurteilt den Angriff als «inakzeptabel» und fordert eine gründliche Untersuchung.",
+              "gegenstimme": "Israel bedauert den Vorfall: Premierminister Gadi Eisenkot und Aussenminister Yair Lapid sprachen Nepal ihr Beileid aus, die Armee versorgte Verletzte und brachte mehrere in israelische Spitäler. Laut dem Sender Kan sollte die Granate bei einer Übung über die Stellung hinweg in offenes Gelände fliegen und schlug zu kurz ein. Israel begründet seine Präsenz in Südsyrien mit dem Schutz vor Angriffen bewaffneter Gruppen.",
+              "sources": [
+                {
+                  "name": "BBC: Four UN peacekeepers killed by Israeli artillery in southern Syria",
+                  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+                },
+                {
+                  "name": "Al Jazeera: Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+                  "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-philippinen-senat-enthebt-vizepraesidentin-sara-duterte",
+              "slug": "philippinen-senat-enthebt-vizepraesidentin-sara-duterte",
+              "title": "Philippinen: Senat enthebt Vizepräsidentin Sara Duterte des Amtes",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇵🇭",
+              "edition": "midday",
+              "image": "https://cdn.prod.www.spiegel.de/images/116ae660-55f3-4640-a12f-9ed3713ce2ec_w1200_r1.778_fpx49.99_fpy44.99.jpg",
+              "kurz": "Wegen unerklärten Vermögens befand der Senat die Favoritin für die Präsidentschaftswahl 2028 für schuldig; sie darf nicht mehr kandidieren.",
+              "summary": "Der philippinische Senat hat Vizepräsidentin Sara Duterte am Donnerstag in einem Amtsenthebungsverfahren wegen unerklärten Vermögens schuldig gesprochen und damit ihres Amtes enthoben. Laut Al Jazeera stimmten 15 der 20 anwesenden Senatoren für die Absetzung, nötig waren 14. Die Tochter von Ex-Präsident Rodrigo Duterte galt als Favoritin für die Präsidentschaftswahl 2028.",
+              "gegenstimme": "Duterte bestreitet jedes Fehlverhalten und bezeichnete das Verfahren als «politische Verfolgung» im Machtkampf mit Präsident Ferdinand Marcos Jr. Ihr Anwalt Michael Poa sagte laut Spiegel, sie werde den Entscheid akzeptieren. Vor dem Senat demonstrierten Anhänger und Gegner; laut einer Umfrage befürwortet eine knappe Mehrheit der Filipinos die Verurteilung.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Philippine Senate votes to impeach VP Sarah Duterte",
+                  "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+                },
+                {
+                  "name": "Spiegel: Philippinische Vizepräsidentin Duterte des Amtes enthoben",
+                  "url": "https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-17-indien-eu-freihandelsabkommen-unterzeichnet",
+              "slug": "indien-eu-freihandelsabkommen-unterzeichnet",
+              "title": "Indien und EU unterzeichnen Freihandelsabkommen nach fast 20 Jahren",
+              "date": "2026-12-17",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🤝",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+              "kurz": "Das von Ursula von der Leyen «Mutter aller Deals» genannte Abkommen umfasst einen Markt von fast zwei Milliarden Menschen; nun muss das EU-Parlament zustimmen.",
+              "summary": "Indien und die EU haben am Mittwochabend in Brüssel ein Freihandelsabkommen unterzeichnet, über das seit fast zwei Jahrzehnten verhandelt worden war. Es liberalisiert laut BBC den Handel für über 96 Prozent der EU-Exporte nach Indien und 99 Prozent der indischen Exporte in die EU. Die beiden Partner stehen zusammen für rund ein Viertel der globalen Wirtschaftsleistung.",
+              "gegenstimme": "Das Abkommen ist unvollständig: Ein Investitionsschutzabkommen und ein Kapitel zum öffentlichen Beschaffungswesen fehlen, wie The Hindu festhält. Streit gibt es weiter um den CO2-Grenzausgleich der EU (CBAM), der indische Exporteure belastet. Fachleute wie Garima Mohan vom German Marshall Fund betonen, der Nutzen hänge von der Umsetzung ab.",
+              "sources": [
+                {
+                  "name": "BBC: India and EU sign mother of all deals as Trump reshapes global trade",
+                  "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+                },
+                {
+                  "name": "The Hindu: A historic turning point in India-EU relations, says Modi as FTA is signed",
+                  "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
                 }
               ]
             }
