@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:07:19+01:00",
+  "updated": "2026-12-18T12:02:05+01:00",
   "days": [
     {
       "date": "2026-12-18",
@@ -316,6 +316,299 @@
                 {
                   "name": "Golem: Bundesnetzagentur: Bis zu 25 GW Kraftwerksleistung fehlen bald",
                   "url": "https://www.golem.de/news/bundesnetzagentur-bis-zu-25-gw-kraftwerksleistung-fehlen-bald-2612-216521.html"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-18-nationalrat-versenkt-mwst-erhoehung-armee-ruestungsfonds",
+              "slug": "nationalrat-versenkt-mwst-erhoehung-armee-ruestungsfonds",
+              "title": "Wintersession: Nationalrat versenkt MWST-Erhöhung für die Armee – Rüstungsfonds kommt trotzdem",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇨🇭",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d2ad5c50fd9d863d59eac1268671ab4c085bc204-92565284.jpg?ver=38354861&fit=1200,900",
+              "kurz": "In der Schlussabstimmung lehnt der Nationalrat die Mehrwertsteuer-Erhöhung für die Armee deutlich ab, stimmt aber dem entkoppelten Rüstungsfonds zu.",
+              "summary": "Der Nationalrat hat am Freitagmorgen in der Schlussabstimmung zum Ende der Wintersession beide Bundesbeschlüsse zur Erhöhung der Mehrwertsteuer zugunsten der Armee mit 151 zu 44 sowie 152 zu 43 Stimmen abgelehnt. Neben SVP und FDP stimmten diesmal auch SP und Grüne dagegen. Gleichzeitig hiessen National- und Ständerat das neue Bundesgesetz über einen Rüstungsfonds gut, im Nationalrat mit 127 zu 59 Stimmen bei neun Enthaltungen.",
+              "gegenstimme": "Die Ratslinke lehnt den entkoppelten Rüstungsfonds ab, weil nun ein neuer Ausgabenkanal ohne gesicherte Gegenfinanzierung geschaffen wird und Kürzungen in anderen Bundesbereichen drohen; ein Referendum steht im Raum. Befürworter der MWST-Erhöhung argumentieren hingegen, ohne zusätzliche Einnahmen lasse sich die Armee-Aufrüstung nicht seriös finanzieren.",
+              "sources": [
+                {
+                  "name": "SRF News: Schlussabstimmungen – Nationalrat lehnt MWST-Erhöhung für Armee ab",
+                  "url": "https://www.srf.ch/news/schweiz/wintersession-im-bundeshaus-schlussabstimmungen-nationalrat-lehnt-mwst-erhoehung-fuer-armee-ab"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Nationalrat versenkt Mehrwertsteuer-Erhöhung zugunsten der Armee",
+                  "url": "https://www.swissinfo.ch/ger/nationalrat-versenkt-mehrwertsteuer-erh%c3%b6hung-zugunsten-der-armee/92565297"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-bundesrat-legt-kostenziele-gesundheitswesen-2028-2031-fest",
+              "slug": "bundesrat-legt-kostenziele-gesundheitswesen-2028-2031-fest",
+              "title": "Gesundheitskosten: Bundesrat legt erstmals Wachstumsziele für Krankenkassen (2028–2031) fest",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🏥",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/c3da7df7257f96d42cce85155e6aa3ac3663e89f-92566226.jpg?ver=a716b0db&fit=1200,900",
+              "kurz": "Erstmals definiert der Bundesrat Zielwerte für das Kostenwachstum in der Grundversicherung: 2028 gelten 2,3 Prozent stationär und 4,6 Prozent ambulant im Spital.",
+              "summary": "Der Bundesrat hat am Freitag erstmals Ziele für das Kostenwachstum in der obligatorischen Krankenpflegeversicherung (OKP) für die Jahre 2028 bis 2031 festgelegt. Für 2028 liegt der Zielwert für stationäre Behandlungen bei 2,3 Prozent und für ambulante Spitalbehandlungen bei 4,6 Prozent. Gleichzeitig wurden die geltenden Qualitätsziele bis 2031 verlängert.",
+              "gegenstimme": "Kritiker aus bürgerlichen Kreisen und der Gesundheitsbranche bemängeln, dass die unverbindlichen Zielwerte ein staatlich einkalkuliertes Kostenwachstum normalisieren statt echte strukturelle Reformen oder Wettbewerb zu fördern. Umgekehrt bezweifeln Befürworter strengerer Kostenbremsen, dass ein reines Monitoring ohne automatische Sanktionen die Prämienlast wirksam dämpft.",
+              "sources": [
+                {
+                  "name": "Bundesrat / BAG (Primärquelle): Gesundheitswesen – Bundesrat legt Kostenziele für 2028 bis 2031 fest",
+                  "url": "https://www.admin.ch/de/newnsb/3Z-SGs2Rl9of"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Bundesrat setzt Ziele für das Wachstum der Gesundheitskosten",
+                  "url": "https://www.swissinfo.ch/ger/bundesrat-setzt-ziele-f%c3%bcr-das-wachstum-der-gesundheitskosten/92566239"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-spital-wetzikon-zh-konkurs-eroeffnet",
+              "slug": "spital-wetzikon-zh-konkurs-eroeffnet",
+              "title": "Kanton Zürich: Bezirksgericht Hinwil schickt Spital Wetzikon in Konkurs",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🏥",
+              "edition": "midday",
+              "image": "https://www.watson.ch/imgdb2/fe8b/1200x675/filters:focal(3282x1120:4103x1943)/7152303678839143",
+              "kurz": "Nach dem Scheitern des Sanierungsplans eröffnet das Bezirksgericht Hinwil den Konkurs über die GZO Spital Wetzikon AG; der Betrieb läuft vorerst weiter.",
+              "summary": "Das Bezirksgericht Hinwil hat am Freitagmorgen den Nachlassvertrag abgelehnt und mit sofortiger Wirkung den Konkurs über die GZO Spital Wetzikon AG eröffnet. Das Zürcher Oberländer Spital hat über 220 Millionen Franken Schulden; grosse Gläubiger hatten den Sanierungsplan nicht mitgetragen. Der Spitalbetrieb wird laut Zürcher Gesundheitsdirektion vorerst weitergeführt.",
+              "gegenstimme": "Kritiker werfen der Spitalführung und den zwölf Trägergemeinden jahrelange Fehlplanung beim unvollendeten Neubau und mangelnde Transparenz vor. Andererseits kritisieren Vertreter der Region, dass der Kanton Zürich das Regionalspital nicht mit einer Finanzspritze rettete und die regionale Grundversorgung nun einem erheblichen Risiko aussetzt.",
+              "sources": [
+                {
+                  "name": "NZZ: Jetzt ist es Tatsache – Das Spital Wetzikon ist konkurs",
+                  "url": "https://www.nzz.ch/zuerich/jetzt-ist-es-offiziell-das-spital-wetzikon-ist-konkurs-wie-geht-es-nun-weiter-ld.10095650"
+                },
+                {
+                  "name": "Watson/Keystone-SDA: Das Spital Wetzikon ist Konkurs",
+                  "url": "https://www.watson.ch/schweiz/zuerich/434130418-das-spital-wetzikon-ist-konkurs"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-digitec-galaxus-datendiebstahl-servicepartner-syntax",
+              "slug": "digitec-galaxus-datendiebstahl-servicepartner-syntax",
+              "title": "Cybersicherheit: Digitec Galaxus bestätigt erneuten Datendiebstahl bei Servicepartner",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "midday",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/01bad7b4d606ac7272b0ae72ff3ef4c3ea39fa3a-92564958.jpg?ver=8b0fad20&fit=1200,900",
+              "kurz": "Die Hackergruppe Syntax behauptet, 450'000 Galaxus-Kundendaten erbeutet zu haben; Galaxus bestätigt einen Abfluss älterer Daten bei einem ehemaligen Servicepartner.",
+              "summary": "Digitec Galaxus hat am Freitag bestätigt, dass erneut Kundendaten über einen externen Partner abgeflossen sind. Die Hackergruppe «Syntax» behauptet, 450'000 Datensätze zu besitzen, und droht mit deren Veröffentlichung an Weihnachten, falls kein Lösegeld gezahlt wird. Laut Galaxus wurden die eigenen Systeme nicht gehackt; der überprüfte Auszug stamme aus dem Jahr 2019 von einem Servicepartner, mit dem seit 2024 keine Zusammenarbeit mehr besteht.",
+              "gegenstimme": "Datenschützer und Betroffene kritisieren, dass es bereits der zweite Datenabfluss im Umfeld von Galaxus innert weniger Wochen ist, nachdem Ende November Daten beim Logistikpartner Planzer gestohlen wurden. Bemängelt wird, dass Unternehmen Kundendaten bei Drittanbietern offenbar zu wenig wirksam gegen lange Aufbewahrung und unzureichende Sicherheitsstandards absichern.",
+              "sources": [
+                {
+                  "name": "Galaxus (Primärquelle): Hacker-Drohung gegen Galaxus – Das musst du wissen",
+                  "url": "https://www.galaxus.ch/de/page/hacker-drohung-gegen-galaxus-das-musst-du-wissen-44777"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Galaxus bestätigt Datendiebstahl bei Servicepartner",
+                  "url": "https://www.swissinfo.ch/ger/galaxus-best%c3%a4tigt-datendiebstahl-bei-servicepartner/92564971"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-deutscher-bundesrat-pruefung-afd-verbotsverfahren-arbeitsgruppe",
+              "slug": "deutscher-bundesrat-pruefung-afd-verbotsverfahren-arbeitsgruppe",
+              "title": "Deutschland: Bundesrat berät über Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/ecbe9d19-8ec5-4676-aba8-0275bb2cb1e9/AAABooboGGY/AAABnSSvrFg/16x9-big/bundesrat-496.jpg?width=1280",
+              "kurz": "Zehn deutsche Bundesländer beantragen im Bundesrat eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots; Innenminister Dobrindt legt einen Gegenvorschlag vor.",
+              "summary": "Der deutsche Bundesrat entscheidet am Freitag über einen Entschliessungsantrag von zehn Bundesländern zur Einrichtung einer Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD. Das Gremium soll bis zum 1. November 2027 ergebnisoffen prüfen, ob ein Parteiverbotsverfahren oder ein Ausschluss von der staatlichen Parteienfinanzierung Aussicht auf Erfolg hat. Bundesinnenminister Alexander Dobrindt (CSU) stellte kurz zuvor als Gegenvorschlag ein unabhängiges Gremium aus sechs ehemaligen Höchstrichtern vor.",
+              "gegenstimme": "Die AfD – erstmals mit Ministerpräsident Ulrich Siegmund aus Sachsen-Anhalt im Bundesrat vertreten – bezeichnet den Vorstoss als demokratiefeindlichen Versuch, einen politischen Konkurrenten juristisch auszuschalten. Auch konservative Stimmen und Verfassungsrechtler warnen vor einem Scheitern vor dem Bundesverfassungsgericht, das die AfD politisch weiter stärken würde, und bevorzugen eine inhaltliche Auseinandersetzung.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Initiative von zehn Bundesländern – Bundesrat berät über AfD-Prüfverfahren",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
+                },
+                {
+                  "name": "NZZ: Der deutsche Bundesrat stimmt über Arbeitsgruppe zur Prüfung von AfD-Verbotsverfahren ab",
+                  "url": "https://www.nzz.ch/international/der-deutsche-bundesrat-stimmt-ueber-arbeitsgruppe-zu-pruefung-von-afd-verbotsverfahren-ab-ld.10096413"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-deutscher-bundesrat-beschliesst-spritpreisdeckel-ab-januar",
+              "slug": "deutscher-bundesrat-beschliesst-spritpreisdeckel-ab-januar",
+              "title": "Deutschland: Bundesrat beschliesst Spritpreisdeckel ab 6. Januar",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "⛽",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/a9f242ca-84fb-4473-bb09-f42760583ba8/AAABooitSrI/AAABnSSvrFg/16x9-big/spritpreise-354.jpg?width=1280",
+              "kurz": "Nach Zugeständnissen der Bundesregierung stimmt der deutsche Bundesrat dem Spritpreisdeckel ab 6. Januar zu; gleichzeitig fällt die umstrittene 12-Uhr-Regel.",
+              "summary": "Der deutsche Bundesrat hat am Freitag dem Gesetz zur Einführung eines Spritpreisdeckels zugestimmt, der erstmals am 6. Januar 2027 greifen soll. Zuvor hatte die Bundesregierung den Ländern mit einer Protokollerklärung Zugeständnisse gemacht, sodass diese auf die Anrufung des Vermittlungsausschusses verzichteten. Mit dem Gesetz wird zudem die bisherige 12-Uhr-Regel an Tankstellen abgeschafft.",
+              "gegenstimme": "Ökonomen wie jene des Instituts RWI warnen, dass der Preisdeckel das Auslaufen des Tankrabatts von knapp 17 Cent pro Liter bei Weitem nicht ausgleicht und Preisspitzen höchstens dämpft. Ländervertreter wie Bremens Finanzsenator Björn Fecker (Grüne) kritisierten zudem die Länderöffnungsklausel als drohenden «Flickenteppich» mit hohem Verwaltungsaufwand.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Nach Zugeständnissen der Regierung – Bundesrat beschliesst Spritpreisdeckel",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
+                },
+                {
+                  "name": "Der Spiegel: Bundesrat beschliesst Spritpreisdeckel ab Januar",
+                  "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-eu-parlament-fordert-importverbot-waren-israelische-siedlungen",
+              "slug": "eu-parlament-fordert-importverbot-waren-israelische-siedlungen",
+              "title": "EU-Parlament fordert Importverbot für Waren aus israelischen Siedlungen im Westjordanland",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇪🇺",
+              "edition": "midday",
+              "image": "https://images.welt.de/6b24e81dc07b4235d0165415/f0228a92185eaa60255e496cd0f03db5-master/ci16x9-w1200/1795452533584-afp-d8dg4zl-jpg",
+              "kurz": "Mit 286 zu 239 Stimmen verlangt das EU-Parlament von der Kommission ein Einfuhrverbot für Produkte aus israelischen Siedlungen; die Resolution ist rechtlich unverbindlich.",
+              "summary": "Das Europäische Parlament hat am Donnerstag in Strassburg in einer rechtlich unverbindlichen Resolution ein EU-weites Importverbot für Waren aus israelischen Siedlungen im Westjordanland gefordert. Der entsprechende Änderungsantrag erhielt 286 Ja-Stimmen bei 239 Nein-Stimmen und 46 Enthaltungen. Die Gesamtresolution, die ursprünglich wegen jüngster Siedlerangriffe auf Kirchen und Moscheen eingebracht worden war, passierte mit 462 zu 24 Stimmen.",
+              "gegenstimme": "Die christdemokratische EVP-Fraktion – darunter CDU und CSU – sowie Konservative (EKR) und Patrioten lehnten den Änderungsantrag mehrheitlich ab. CDU-Politikerin Hildegard Bentele sprach von einer «Instrumentalisierung» der Resolution, und in der FDP löste das Ja eigener Abgeordneter parteiinterne Kritik aus. Israelische Vertreter verurteilen Boykottforderungen regelmässig als einseitig und wirtschaftlich schädlich auch für palästinensische Beschäftigte.",
+              "sources": [
+                {
+                  "name": "WELT: EU-Parlament fordert Importverbot für Waren aus israelischen Siedlungen – Ärger in der FDP",
+                  "url": "https://www.welt.de/politik/ausland/article6b24e81dc07b4235d0165415/westjordanland-eu-parlament-fordert-importverbot-fuer-waren-aus-israelischen-siedlungen-aerger-in-der-fdp.html"
+                },
+                {
+                  "name": "Israel National News: EU Parliament calls for import ban on Judea and Samaria goods",
+                  "url": "https://www.israelnationalnews.com/news/438917"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-ukraine-angriff-krim-bruecke-zugverkehr-unterbrochen",
+              "slug": "ukraine-angriff-krim-bruecke-zugverkehr-unterbrochen",
+              "title": "Ukraine-Krieg: Erneuter Angriff auf Krim-Brücke – Zugverkehr zeitweise gestoppt",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🌉",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+              "kurz": "Nach einem nächtlichen Drohnenangriff auf die Krim-Brücke setzt Russland den Bahnverkehr vorübergehend aus; Kiew hat sich bislang nicht offiziell bekannt.",
+              "summary": "Nach Angaben russischer Behörden haben ukrainische Drohnen in der Nacht auf Freitag erneut die 19 Kilometer lange Krim-Brücke angegriffen, die Russland mit der annektierten Halbinsel verbindet. Der von Moskau eingesetzte Krim-Verwaltungschef Sergej Aksjonow meldete eine Unterbrechung des Zugverkehrs; das russische Verkehrsministerium erklärte später, der Bahnverkehr sei wieder aufgenommen worden. Der Strassenabschnitt der Brücke ist bereits seit einem Angriff im November zerstört.",
+              "gegenstimme": "Unabhängige Überprüfungen des tatsächlichen Schadensausmasses liegen nicht vor, und Kiew hat sich bislang nicht offiziell zu dem nächtlichen Angriff bekannt. Kritiker weisen darauf hin, dass sowohl russische Beschwichtigungen über rasche Wiederaufnahmen als auch ukrainische Erfolgsdarstellungen im Informationskrieg mit Vorsicht zu prüfen sind.",
+              "sources": [
+                {
+                  "name": "BBC News: Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+                  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+                },
+                {
+                  "name": "The Guardian: Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+                  "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-bank-of-japan-erhoeht-leitzins-auf-1-5-prozent-1995",
+              "slug": "bank-of-japan-erhoeht-leitzins-auf-1-5-prozent-1995",
+              "title": "Japan: Zentralbank erhöht Leitzins auf 1,5 Prozent – höchster Stand seit 1995",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "💴",
+              "edition": "midday",
+              "image": "https://jen.jiji.com/wp-content/uploads/jiji/original/2026/12/18144010/20261218at14S_o.jpg",
+              "kurz": "Die Bank of Japan hebt den Leitzins zum dritten Mal in diesem Jahr an – auf rund 1,5 Prozent – und stellt wegen Inflationsrisiken weitere Schritte in Aussicht.",
+              "summary": "Die japanische Zentralbank (Bank of Japan) hat am Freitag mit sieben zu zwei Stimmen entschieden, ihren Leitzins von rund 1,25 Prozent auf rund 1,5 Prozent anzuheben. Es ist die dritte Zinserhöhung im laufenden Jahr nach Juni und September und das höchste Zinsniveau seit 1995. Notenbankchef Kazuo Ueda bezeichnete die Finanzierungsbedingungen dennoch als weiterhin «recht akkommodierend» und liess weitere Schritte für 2027 offen.",
+              "gegenstimme": "Zwei Mitglieder des geldpolitischen Rats stimmten gegen die Erhöhung. Kritiker warnen, dass steigende Zinsen die enorm hohe Staatsverschuldung Japans verteuern und die ohnehin verhaltene Binnennachfrage abwürgen könnten, während Befürworter eine zu langsame Straffung für die anhaltende Yen-Schwäche und steigende Importpreise verantwortlich machen.",
+              "sources": [
+                {
+                  "name": "Jiji Press: BOJ Decides to Hike Policy Rate to 1.5 Pct",
+                  "url": "https://jen.jiji.com/business/economy/2026121800671/"
+                },
+                {
+                  "name": "Financial News (Korea): Interest Rates at 31-Year High, but BOJ Says Conditions Are Still Quite Accommodative",
+                  "url": "https://en.fnnews.com/news/202612181723068947"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-australien-untersuchung-bondi-terroranschlag-antisemitismus",
+              "slug": "australien-untersuchung-bondi-terroranschlag-antisemitismus",
+              "title": "Australien: Untersuchung zum Bondi-Terroranschlag entlastet Geheimdienste – scharfe Kritik",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇦🇺",
+              "edition": "midday",
+              "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AFP__20261214__E2EQ6CT__v1__HighRes__AustraliaBondiAttackAnniversary-e1797226854497.jpg",
+              "kurz": "Die australische Untersuchungskommission zum antisemitischen Terroranschlag am Bondi Beach sieht kein Geheimdienstversagen, warnt aber vor anhaltender Gefahr für Juden.",
+              "summary": "Eine australische Untersuchungskommission (Royal Commission) unter Leitung der früheren Höchstrichterin Virginia Bell hat am Freitag ihren über 1000-seitigen Bericht zum Terroranschlag auf eine jüdische Chanukka-Feier am Bondi Beach vom Dezember 2025 vorgelegt. Der Bericht entlastet die Geheimdienste vom Vorwurf, ein Versagen oder zu geringe Mittel hätten die Tat ermöglicht, spricht jedoch 74 Empfehlungen aus und warnt vor einer «erheblichen und anhaltenden» Bedrohung für australische Juden. Premierminister Anthony Albanese akzeptierte alle Empfehlungen grundsätzlich.",
+              "gegenstimme": "Die australische Opposition kritisiert den Bericht scharf: Sie weist die Einschätzung zurück, das Massaker sei nicht verhinderbar gewesen, und rügt, dass der Bericht den islamistischen Extremismus ausklammere, obwohl die Staatsanwaltschaft den Tätern eine Inspiration durch den «Islamischen Staat» vorwirft. Auch die jüdische Gemeinschaft hatte den Behörden nach der Tat Versäumnisse beim Schutz vor dem stark gestiegenen Antisemitismus vorgeworfen.",
+              "sources": [
+                {
+                  "name": "Times of Israel / AFP: Antisemitism probe after Bondi Beach massacre finds significant ongoing threat to Australian Jews",
+                  "url": "https://www.timesofisrael.com/antisemitism-probe-following-bondi-beach-attack-finds-significant-threat-to-australian-jews/"
+                },
+                {
+                  "name": "BBC News: Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+                  "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-anthropic-biologische-ki-hypothesen-100-millionen-dollar",
+              "slug": "anthropic-biologische-ki-hypothesen-100-millionen-dollar",
+              "title": "KI-Forschung: Anthropic veröffentlicht hunderte biologische Hypothesen und schreibt 100 Millionen Dollar aus",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🧬",
+              "edition": "midday",
+              "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04156-y/d41586-026-04156-y_54110518.jpg",
+              "kurz": "Anthropic lässt tausende Claude-Agenten Genomdaten durchsuchen, veröffentlicht hunderte biologische «Vermutungen» und stellt 100 Millionen Dollar für Labortests bereit.",
+              "summary": "Das US-KI-Unternehmen Anthropic hat hunderte von seinem Modell Claude generierte biologische Hypothesen («Conjectures») veröffentlicht und stellt externen Forschenden bis zu 100 Millionen Dollar an Fördergeldern zur experimentellen Überprüfung bereit. Laut Anthropic durchsuchten tausende Claude-Agenten zwei Monate lang öffentliche Genom- und Proteinstrukturdatenbanken nach bislang unbekannten Mustern. Keine der Annahmen wurde bislang in lebenden Organismen bestätigt.",
+              "gegenstimme": "Wissenschaftler mahnen zur Nüchternheit: Computergestützte Mustererkennung erzeugt leicht spektakulär klingende, im Labor aber unhaltbare Korrelationen. Kritiker verweisen zudem darauf, dass die breite Veröffentlichung solcher «Vermutungen» auch ein Marketinginstrument im Wettbewerb der KI-Labore ist, während die eigentliche, aufwendige Beweislast bei den Universitäten liegt.",
+              "sources": [
+                {
+                  "name": "Nature: Anthropic releases hundreds of AI biology conjectures and offers $100 million for testing them",
+                  "url": "https://www.nature.com/articles/d41586-026-04156-y"
+                },
+                {
+                  "name": "BBC News: Anthropic unveils hundreds of potential biological AI discoveries",
+                  "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-broadcom-vmware-kritische-sicherheitsluecken-vm-ausbruch",
+              "slug": "broadcom-vmware-kritische-sicherheitsluecken-vm-ausbruch",
+              "title": "IT-Sicherheit: Broadcom warnt vor kritischen VMware-Lücken mit Risiko für VM-Ausbruch",
+              "date": "2026-12-18",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🛡️",
+              "edition": "midday",
+              "image": "https://www.golem.de/2612/216536-614830-614827.jpg",
+              "kurz": "Broadcom schliesst 13 Schwachstellen in VMware-Produkten, darunter drei kritische Lücken (CVSS 9,3), die Code-Ausführung auf dem Hostsystem ermöglichen.",
+              "summary": "Broadcom hat Sicherheitsupdates für mehrere VMware-Produkte veröffentlicht, mit denen insgesamt 13 Schwachstellen geschlossen werden. Drei davon – CVE-2026-149556, CVE-2026-149557 und CVE-2026-149558 – sind mit einem CVSS-Wert von jeweils 9,3 als kritisch eingestuft. Ein Angreifer mit lokalen Administratorrechten innerhalb einer virtuellen Maschine kann darüber aus der VM ausbrechen und Schadcode direkt auf dem Hostsystem ausführen.",
+              "gegenstimme": "IT-Verantwortliche kritisieren den ungünstigen Zeitpunkt der Sicherheitswarnung unmittelbar vor den Feiertagen, den VMware selbst als «nicht optimal» bezeichnet. Zudem erfordert der empfohlene Workaround – das Deaktivieren der 3D-Grafik – einen Neustart jedes betroffenen Gastbetriebssystems, was in produktiven Rechenzentren kurzfristig für erheblichen Aufwand sorgt.",
+              "sources": [
+                {
+                  "name": "Golem.de: Broadcom warnt – Kritische VMware-Lücken ermöglichen VM-Ausbruch",
+                  "url": "https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html"
+                },
+                {
+                  "name": "The Register: Three critical VMware vulns allow attackers to execute code on the host",
+                  "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
                 }
               ]
             }
