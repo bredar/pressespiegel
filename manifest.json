@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:02:05+01:00",
+  "updated": "2026-12-18T17:07:51+01:00",
   "days": [
     {
       "date": "2026-12-18",
@@ -609,6 +609,283 @@
                 {
                   "name": "The Register: Three critical VMware vulns allow attackers to execute code on the host",
                   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-18-spital-thun-kanton-bern-externe-untersuchung-operationsbereich",
+              "slug": "spital-thun-kanton-bern-externe-untersuchung-operationsbereich",
+              "title": "Kanton Bern lässt Operationsbereich am Spital Thun extern untersuchen",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🏥",
+              "edition": "evening",
+              "image": "https://www.watson.ch/imgdb2/89da/1200x675/filters:focal(2675x970:3319x1614)/3811941353146571",
+              "kurz": "Nach einer Aufsichtsanzeige und Vorwürfen von Mitarbeitenden lässt das Berner Gesundheitsamt die Chirurgie am Spital Thun extern begutachten.",
+              "summary": "Das Gesundheitsamt der Berner Gesundheits-, Sozial- und Integrationsdirektion (GSI) hat am Freitag eine externe Untersuchung des Operationsbereichs am Spital Thun angeordnet. Mit der Begutachtung wurde Christoph A. Meier, ehemaliger ärztlicher Direktor des Universitätsspitals Basel, beauftragt; die Resultate sollen im Frühling 2027 vorliegen. Zudem verpflichtet der Kanton die Spital STS AG, eine unabhängige Meldestelle für aktuelle und ehemalige Mitarbeitende einzurichten.",
+              "gegenstimme": "Laut GSI liegen die meisten beanstandeten Sachverhalte bereits Jahre zurück, und die berufsrechtlichen Abklärungen betreffen ehemals am Spital Thun tätige Chirurgen. Kritiker bemängeln jedoch, dass die kantonale Aufsicht erst nach öffentlichem Druck durch Medienberichte und eine Aufsichtsanzeige eine umfassende externe Prüfung ausgelöst habe.",
+              "sources": [
+                {
+                  "name": "Watson/Keystone-SDA: Kanton Bern lässt Operationsbereich am Spital Thun extern untersuchen",
+                  "url": "https://www.watson.ch/schweiz/gesundheit/782994605-kanton-bern-laesst-operationsbereich-am-spital-thun-extern-untersuchen"
+                },
+                {
+                  "name": "Nau.ch: Thun – Vorwürfe am Spital werden extern untersucht",
+                  "url": "https://www.nau.ch/ort/thun/thun-vorwurfe-am-spital-thun-werden-extern-untersucht-67217246"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-bundesrat-nein-atomwaffenverbotsinitiative-ohne-gegenvorschlag",
+              "slug": "bundesrat-nein-atomwaffenverbotsinitiative-ohne-gegenvorschlag",
+              "title": "Bundesrat bleibt bei Nein zur Atomwaffenverbotsinitiative – ohne Gegenvorschlag",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "☢️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/6d494b.jpg",
+              "kurz": "Die Landesregierung empfiehlt Volk und Ständen die Ablehnung der Atomwaffenverbotsinitiative und verzichtet auf jeden Gegenvorschlag.",
+              "summary": "Der Bundesrat hat am Freitag seine Botschaft zur Atomwaffenverbotsinitiative verabschiedet und beantragt dem Parlament, das Volksbegehren ohne direkten Gegenentwurf oder indirekten Gegenvorschlag zur Ablehnung zu empfehlen. Die Initiative verlangt, dass die Schweiz dem UNO-Vertrag über das Verbot von Kernwaffen (TPNW) beitritt und diesen Schritt in der Bundesverfassung verankert. Laut Landesregierung würde ein Beitritt derzeit keinen konkreten Beitrag zur Abrüstung leisten.",
+              "gegenstimme": "Befürworter der Initiative verweisen darauf, dass das Parlament den Bundesrat bereits 2018 zum Beitritt aufgefordert hatte und die Schweiz ihrer humanitären Tradition entsprechend ein klares völkerrechtliches Zeichen gegen Nuklearwaffen setzen sollte. Sicherheitspolitische Realisten wenden dagegen ein, dass keiner der Atomwaffenstaaten den Vertrag unterzeichnet hat und ein Beitritt die Kooperation mit westlichen Partnern erschweren würde.",
+              "sources": [
+                {
+                  "name": "SRF News: Ohne Gegenvorschlag – Bundesrat bleibt beim Nein zum Atomwaffenverbot",
+                  "url": "https://www.srf.ch/news/schweiz/ohne-gegenvorschlag-bundesrat-bleibt-beim-nein-zum-atomwaffenverbot"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Bundesrat lehnt Atomwaffenverbotsinitiative nach wie vor ab",
+                  "url": "https://www.swissinfo.ch/ger/bundesrat-lehnt-atomwaffenverbotsinitiative-nach-wie-vor-ab/92567468"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-wiederaufbau-blatten-bundesrat-bis-66-millionen-bundeshilfe",
+              "slug": "wiederaufbau-blatten-bundesrat-bis-66-millionen-bundeshilfe",
+              "title": "Bergsturz Blatten: Bundesrat plant bis zu 66 Millionen Franken zusätzliche Hilfe",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏔️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/392a09.jpg",
+              "kurz": "Für den Wiederaufbau der Walliser Gemeinde Blatten nach dem Bergsturz von 2025 schlägt der Bundesrat weitere 59 bis 66 Millionen Franken vor.",
+              "summary": "Der Bundesrat will die vom Bergsturz 2025 schwer getroffene Walliser Gemeinde Blatten mit einer weiteren ausserordentlichen Bundeshilfe von rund 59 bis 66 Millionen Franken unterstützen. Laut Schätzungen der Landesregierung verbleiben nach Abzug bisheriger Hilfen und Versicherungsleistungen Restkosten zwischen 90 und 102 Millionen Franken. Bund und Kanton Wallis sollen diese gemeinsam tragen, während bei Blatten ein Eigenanteil von 1500 Franken pro Einwohnerin und Einwohner bleiben soll.",
+              "gegenstimme": "Finanzpolitische Kritiker geben zu bedenken, dass ausserordentliche Bundesbeiträge in zweistelliger Millionenhöhe angesichts angespannter Bundesfinanzen Präzedenzfälle für künftige Naturereignisse im Alpenraum schaffen. Befürworter argumentieren hingegen, eine kleine Berggemeinde könne eine Katastrophe dieses Ausmasses ohne nationale Solidarität unmöglich stemmen.",
+              "sources": [
+                {
+                  "name": "SRF News: Wiederaufbau nach Bergsturz – Bund will Blatten mit weiteren Millionen unterstützen",
+                  "url": "https://www.srf.ch/news/wiederaufbau-nach-bergsturz-bund-will-blatten-mit-weiteren-millionen-unterstuetzen"
+                },
+                {
+                  "name": "Watson/Keystone-SDA: Weitere bis 66 Millionen Franken vom Bund zugunsten von Blatten",
+                  "url": "https://www.watson.ch/schweiz/bundesrat/913657957-weitere-bis-66-millionen-franken-vom-bund-zugunsten-von-blatten"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-bundesrat-verschaerft-umweltrecht-pfas-verbote-2027",
+              "slug": "bundesrat-verschaerft-umweltrecht-pfas-verbote-2027",
+              "title": "Umweltrecht: Bundesrat schränkt Einsatz von PFAS-Chemikalien ab 2027 deutlich ein",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🧪",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/3e1a7c7.jpg",
+              "kurz": "Mit der Revision von sechs Umweltverordnungen verbietet der Bundesrat ab Februar 2027 den Verkauf PFAS-haltiger Schaumfeuerlöscher und bestimmter Verpackungen.",
+              "summary": "Der Bundesrat hat am Freitag sechs Verordnungen im Umweltbereich angepasst und damit den Einsatz langlebiger PFAS-Chemikalien spürbar eingeschränkt. Ab dem 1. Februar 2027 dürfen in der Schweiz unter anderem keine PFAS-haltigen Schaumfeuerlöscher sowie bestimmte belastete Lebensmittelverpackungen wie Pappteller, Einwegbesteck oder Backpapier mehr in Verkehr gebracht werden. Für bestehende Feuerlöscher gilt ein Verwendungsverbot ab Anfang 2032, für Industrieanlagen und Tanklager der Armee bis 2037.",
+              "gegenstimme": "Wirtschafts- und Gewerbevertreter warnen vor erheblichen Umrüstungskosten und Übergangsproblemen, da in der Schweiz rund drei Millionen fluorhaltige Schaumfeuerlöscher im Umlauf sind und Alternativen bei gewissen Industriebränden technisch anspruchsvoller sind. Umweltverbänden gehen die Übergangsfristen von bis zu elf Jahren hingegen zu weit.",
+              "sources": [
+                {
+                  "name": "BAFU / Bundesrat (Primärquelle): Umwelt – Bundesrat beschliesst neue Regelungen in mehreren Bereichen",
+                  "url": "https://www.bafu.admin.ch/de/newnsb/928Yg0gmYhHW"
+                },
+                {
+                  "name": "SRF News: Verschärfung des Umweltrechts – Bundesrat zieht Schraube bei PFAS-Chemikalien an",
+                  "url": "https://www.srf.ch/news/schweiz/verschaerfung-des-umweltrechts-bundesrat-zieht-schraube-bei-pfas-chemikalien-an"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-simon-geissbuehler-neuer-staatssekretaer-eda",
+              "slug": "simon-geissbuehler-neuer-staatssekretaer-eda",
+              "title": "Wechsel an der EDA-Spitze: Simon Geissbühler wird neuer Schweizer Chefdiplomat",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🏛️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/6ca91b4.jpg",
+              "kurz": "Der derzeitige Schweizer Botschafter in Israel übernimmt vor dem Sommer 2027 als Staatssekretär im Aussendepartement von Alexandre Fasel.",
+              "summary": "Der Bundesrat hat am Freitag den 53-jährigen Diplomaten Simon Geissbühler zum neuen Staatssekretär im Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) ernannt. Der in Bern geborene derzeitige Botschafter in Israel folgt vor dem Sommer 2027 auf Alexandre Fasel, der in Pension geht. Als Nummer zwei hinter Aussenminister Ignazio Cassis übernimmt Geissbühler die Leitung des Staatssekretariats und des weltweiten Aussennetzes.",
+              "gegenstimme": "Beobachter verweisen darauf, dass Geissbühler zwar ausgewiesene Erfahrung in Krisenregionen und in der Menschenrechtsdiplomatie mitbringt, bisher aber kaum mit dem politisch heikelsten Dossier des EDA – den Beziehungen zur Europäischen Union – befasst war. Befürworter der Wahl betonen dagegen gerade seine breite aussenpolitische Erfahrung abseits eingefahrener Brüsseler Routinen.",
+              "sources": [
+                {
+                  "name": "SRF News: Nachfolger von Alexandre Fasel – Simon Geissbühler wird neuer Staatssekretär im EDA",
+                  "url": "https://www.srf.ch/news/schweiz/nachfolger-von-alexandre-fasel-simon-geissbuehler-wird-neuer-staatssekretaer-im-eda"
+                },
+                {
+                  "name": "NZZ: Ein krisenerprobter Botschafter wird neuer Schweizer Chefdiplomat",
+                  "url": "https://www.nzz.ch/schweiz/ein-krisenerprobter-botschafter-wird-neuer-schweizer-chefdiplomat-simon-geissbuehler-folgt-auf-alexandre-fasel-ld.10096586"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-bgh-urteil-cookie-drittanbieter-haftung-einwilligung",
+              "slug": "bgh-urteil-cookie-drittanbieter-haftung-einwilligung",
+              "title": "BGH-Urteil: Drittanbieter von Cookies können selbst für fehlende Einwilligung haften",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🍪",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/9/9/Weihnachtsgebaeck-85c00645277798e5.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Der deutsche Bundesgerichtshof stellt klar, dass neben Website-Betreibern auch Tracking- und Werbedienstleister direkt für rechtswidrig gesetzte Cookies haften können.",
+              "summary": "Wenn ein Cookie ohne Einwilligung der Nutzer gesetzt wird, haftet dafür künftig nicht mehr zwingend nur der Website-Betreiber, sondern unter bestimmten Umständen auch der Anbieter des Cookies selbst. Das hat der deutsche Bundesgerichtshof (BGH) am Donnerstag in Karlsruhe entschieden (Az. I ZR 5/26) und den konkreten Fall zur erneuten Prüfung an das Oberlandesgericht Frankfurt am Main zurückverwiesen. Das Grundsatzurteil betrifft Unternehmen, die Tracking-, Werbe- oder Analyse-Cookies auf fremden Webseiten einsetzen.",
+              "gegenstimme": "Die Anwälte des beklagten Technologieunternehmens argumentierten, Drittanbieter hätten keinen direkten Einfluss auf Gestaltung und Einwilligungsbanner von Millionen Kunden-Websites und könnten diese nicht sinnvoll kontrollieren. Datenschützer begrüssen das Urteil hingegen als notwendigen Druck auf die Werbe- und Trackingbranche, Einwilligungen technisch abzusichern.",
+              "sources": [
+                {
+                  "name": "Heise Online: BGH – Cookie-Anbieter können selbst für fehlende Einwilligung haften",
+                  "url": "https://www.heise.de/news/BGH-Cookie-Anbieter-koennen-selbst-fuer-fehlende-Einwilligung-haften-11566035.html"
+                },
+                {
+                  "name": "MTR Legal: BGH Clarifies Liability of Third-Party Cookie Providers (Az. I ZR 5/26)",
+                  "url": "https://www.mtrlegal.com/magazin/en/bgh-clarifies-liability-third-party-cookie-providers/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-us-senat-nvidia-verwaltungsrat-chipschmuggel-china",
+              "slug": "us-senat-nvidia-verwaltungsrat-chipschmuggel-china",
+              "title": "KI-Exportkontrollen: US-Senat lädt Nvidia-Verwaltungsrat wegen Chipschmuggel vor",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🖥️",
+              "edition": "evening",
+              "image": "https://www.golem.de/2612/216556-614909-614906.jpg",
+              "kurz": "Der Bankenausschuss des US-Senats verlangt öffentliche Aussagen von Nvidias Verwaltungsratschef und drei Direktoren zu mutmasslichem Schmuggel von KI-Chips nach China.",
+              "summary": "Der Bankenausschuss des US-Senats hat Nvidia-Verwaltungsratschef Harvey Jones, drei weitere Verwaltungsräte sowie Chefjurist Tim Teter aufgefordert, spätestens bis am 29. Januar 2027 öffentlich zum mutmasslichen Schmuggel von KI-Chips nach China auszusagen. Das parteiübergreifende Schreiben von Ausschussvorsitzendem Tim Scott (Republikaner) und Elizabeth Warren (Demokraten) droht bei einer Weigerung mit verbindlichen Vorladungen (Subpoenas). Die Angeschriebenen müssen bis zum 31. Dezember 2026 ihre Verfügbarkeit mitteilen.",
+              "gegenstimme": "Branchenbeobachter weisen darauf hin, dass Chiphersteller den Weiterverkauf von Hardware über verschachtelte Drittländer und Rechenzentrumsbetreiber nur begrenzt lückenlos überwachen können, ohne legitime globale Lieferketten massiv zu bremsen. Kritiker im US-Kongress werfen Nvidia hingegen vor, Kontrollmechanismen zugunsten rascher Umsatzsteigerungen zu lange vernachlässigt zu haben.",
+              "sources": [
+                {
+                  "name": "Golem.de: KI-Exportkontrollen – Nvidia-Verwaltungsrat soll zu Chipschmuggel befragt werden",
+                  "url": "https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html"
+                },
+                {
+                  "name": "TechCrunch: Nvidia's board told to testify publicly about chip smuggling next year",
+                  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-deutschland-e-auto-foerderung-meiste-bewilligungen-china",
+              "slug": "deutschland-e-auto-foerderung-meiste-bewilligungen-china",
+              "title": "Deutsche E-Auto-Prämie: Meiste Bewilligungen gehen an Fahrzeuge aus China",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🚗",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/9/9/Model_3-48480b77a4f7654d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Laut einer Auswertung von BAFA-Daten entfallen 26,5 Prozent der bewilligten deutschen E-Auto-Förderfälle auf in China gefertigte Fahrzeuge – knapp mehr als aus Deutschland.",
+              "summary": "Von der deutschen E-Auto-Kaufprämie profitieren laut einer neuen Auswertung von Transport & Environment (T&E) mehr Fahrzeuge aus chinesischen Werken als aus deutscher Produktion. Von den bis 1. November 2026 durch das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) bewilligten 138'108 Förderanträgen entfielen 36'533 Fälle (26,5 Prozent) auf Autos aus chinesischer Fertigung und 35'361 Fälle (25,6 Prozent) auf Fahrzeuge aus Deutschland. Insgesamt wird rund 37 Prozent der geförderten Flotte ausserhalb der EU gebaut.",
+              "gegenstimme": "Die Bundesregierung hatte im September betont, chinesische Marken hätten keinen systematischen Vorteil, da für die Herkunftsstatistik nicht der Konzernsitz, sondern das Produktionsland zählt – darunter fallen etwa auch in China gebaute Tesla Model 3. Kritiker der Kaufprämie sehen in den Zahlen dennoch einen Beleg dafür, dass Milliarden an deutschen Steuergeldern vor allem ausländische Produktionsstandorte stützen.",
+              "sources": [
+                {
+                  "name": "Heise Autos: E-Auto-Förderung – Meiste Bewilligungen für Autos aus China",
+                  "url": "https://www.heise.de/news/E-Auto-Praemie-Autos-aus-China-und-Deutschland-Kopf-an-Kopf-11566233.html"
+                },
+                {
+                  "name": "Merkur: Umstrittene Kaufprämie – Milliarden-Förderung treibt Absatz chinesischer E-Autos an",
+                  "url": "https://www.merkur.de/wirtschaft/auto-praemie-nuetzt-china-eu-verhandelt-ueber-verbrenner-aus-zr-94645528.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-verfassungsgericht-rheinland-pfalz-afd-wahlausschluss-ludwigshafen",
+              "slug": "verfassungsgericht-rheinland-pfalz-afd-wahlausschluss-ludwigshafen",
+              "title": "Verfassungsgericht billigt Verfassungstreue-Prüfung nach AfD-Ausschluss in Ludwigshafen",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://images.swr.de/image/08729cfc-078b-4a3c-bc27-16dd168776bb/AAABoofq0W8/AAABknV5FpI/16x9-L/afd-klage-vor-dem-verfassungsgerichtshof-100.jpg",
+              "kurz": "Der Verfassungsgerichtshof Rheinland-Pfalz weist die AfD-Klage ab: Wahlausschüsse dürfen Bürgermeisterkandidaten weiter wegen Zweifeln an der Verfassungstreue ausschliessen.",
+              "summary": "Der Verfassungsgerichtshof Rheinland-Pfalz in Koblenz hat am Freitag einen Normenkontrollantrag der AfD-Landtagsfraktion abgewiesen und die gesetzlichen Vorgaben zur Verfassungstreue von Bürgermeisterkandidaten für verfassungsgemäss erklärt. Auslöser war der Ausschluss des AfD-Politikers Joachim Paul von der Oberbürgermeisterwahl in Ludwigshafen im August 2025. Damit dürfen Wahlausschüsse Bewerber weiterhin zurückweisen, wenn Zweifel bestehen, dass diese jederzeit für die freiheitliche demokratische Grundordnung eintreten.",
+              "gegenstimme": "Die AfD und konservative Kritiker wie Apollo News bemängeln, dass politisch besetzte, ehrenamtliche Wahlausschüsse – im Fall Ludwigshafen mit Vertretern von SPD, CDU und Freien Wählern – über die Zulassung politischer Konkurrenten entscheiden und Gerichte dies vor der Wahl nur auf offensichtliche Fehler prüfen. Selbst der Verfassungsgerichtshof bezeichnete die fehlende besondere Sachkunde der Ausschussmitglieder im Urteil als «nicht völlig unbedenklich».",
+              "sources": [
+                {
+                  "name": "SWR Aktuell: AfD scheitert mit Klage gegen Pflicht zur Verfassungstreue bei Oberbürgermeisterwahl",
+                  "url": "https://www.swr.de/swraktuell/rheinland-pfalz/ludwigshafen/afd-scheitert-mit-klage-gegen-pflicht-zur-verfassungstreue-100.html"
+                },
+                {
+                  "name": "Süddeutsche Zeitung/dpa: Gericht – Regeln für Bürgermeisterkandidaten bleiben",
+                  "url": "https://www.sueddeutsche.de/panorama/justiz-gericht-regeln-fuer-buergermeisterkandidaten-bleiben-dpa.urn-newsml-dpa-com-20090101-261218-930-169422"
+                },
+                {
+                  "name": "Apollo News (Einordnung/Gegenperspektive): AfD-Wahlausschluss in Ludwigshafen – Verfassungsgericht billigt Vorgehen",
+                  "url": "https://apollo-news.net/afd-wahlausschluss-in-ludwigshafen-verfassungsgericht-billigt-vorgehen/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-japan-schweres-erdbeben-staerke-7-2-hokkaido",
+              "slug": "japan-schweres-erdbeben-staerke-7-2-hokkaido",
+              "title": "Schweres Erdbeben der Stärke 7,2 erschüttert Japans Nordküste vor Hokkaido",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🌏",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/18/94d74686-1ba6-4054-88f1-24f94f069777.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=3407,1916,x0,y177&wmark=nzz",
+              "kurz": "Vor der Ostküste der nordjapanischen Insel Hokkaido ereignet sich ein Beben der Stärke 7,2; eine Tsunami-Gefahr besteht laut japanischer Wetterbehörde nicht.",
+              "summary": "Vor der Ostküste der nordjapanischen Insel Hokkaido hat sich am Freitag um 21:55 Uhr Ortszeit (13:55 Uhr Schweizer Zeit) ein schweres Erdbeben der vorläufigen Stärke 7,2 ereignet. Die japanische Wetterbehörde (JMA) gab keine Tsunami-Warnung aus; auch Berichte über Opfer oder grössere Schäden lagen zunächst nicht vor. In der Stadt Nemuro wurde auf der japanischen Intensitätsskala eine Stärke von 5+ (von maximal 7) gemessen.",
+              "gegenstimme": "Während japanische Behörden unmittelbar Entwarnung bezüglich eines Tsunamis gaben, löste das US-Tsunami-Warnsystem kurzfristig eine Warnung aus, bevor diese rasch wieder aufgehoben wurde. Seismologen warnen zudem routinemässig, dass nach starken Beben dieser Grössenordnung in den folgenden Tagen kräftige Nachbeben drohen können.",
+              "sources": [
+                {
+                  "name": "NZZ/dpa: Schweres Erdbeben vor Japans Küste",
+                  "url": "https://www.nzz.ch/panorama/schweres-erdbeben-vor-japans-kueste-ld.10096804"
+                },
+                {
+                  "name": "Le Parisien/AFP: Japon – séisme de magnitude 7,2 au large des côtes nord du pays",
+                  "url": "https://www.leparisien.fr/international/japon-seisme-de-magnitude-72-au-large-des-cotes-nord-du-pays-pas-dalerte-au-tsunami-18-12-2026-SVA6HGPHKFFQXGACVB4GTGKMFY.php"
+                },
+                {
+                  "name": "ORF.at: Schweres Erdbeben vor Japans Küste",
+                  "url": "https://orf.at/stories/3451428/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-lampedusa-bootsunglueck-mindestens-15-migranten-tot",
+              "slug": "lampedusa-bootsunglueck-mindestens-15-migranten-tot",
+              "title": "Bootsunglück vor Lampedusa: Mindestens 15 Migranten sterben – darunter sieben Kinder",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🌊",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/bf18cda8-4dd2-44a8-afe5-29547b02ac94/AAABookT1wQ/AAABnSSvrFg/16x9-big/rettungskraefte-lampedusa-100.jpg?width=1280",
+              "kurz": "Ein aus Libyen gestartetes Schlauchboot mit 49 Menschen prallt vor der italienischen Insel Lampedusa gegen Felsen; 32 Menschen werden gerettet, zwei gelten als vermisst.",
+              "summary": "Beim Untergang eines Schlauchboots kurz vor der Küste der italienischen Mittelmeerinsel Lampedusa sind in der Nacht auf Freitag mindestens 15 Migranten ums Leben gekommen. Laut der italienischen Küstenwache befanden sich 49 Menschen an Bord, darunter zahlreiche Frauen und Kinder; 32 Personen wurden gerettet, zwei gelten weiterhin als vermisst. Das Boot war am Mittwochmorgen von der libyschen Stadt Suwara aus gestartet und prallte nahe Cala Maluk gegen Felsen.",
+              "gegenstimme": "Menschenrechtsorganisationen und Seenotretter machen fehlende sichere Fluchtwege und eine mangelnde staatliche Seenotrettung Europas für die anhaltend hohen Opferzahlen im zentralen Mittelmeer verantwortlich. Migrationskritische Regierungen und Konservative entgegnen, dass nur eine konsequente Zerschlagung der Schleppernetzwerke in Libyen und strenge Aussengrenzen verhindern könnten, dass Menschen überhaupt seeuntüchtige Boote besteigen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera/AFP: Boat sinks off Italy's Lampedusa killing at least 15 migrants",
+                  "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
+                },
+                {
+                  "name": "Tagesschau/ANSA: Mindestens 15 Tote nach Bootsunglück bei Lampedusa",
+                  "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html"
                 }
               ]
             }
