@@ -1,6 +1,328 @@
 {
-  "updated": "2026-12-17T17:20:00+01:00",
+  "updated": "2026-12-18T06:07:19+01:00",
   "days": [
+    {
+      "date": "2026-12-18",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-18-adelboden-prozess-staatsanwaltschaft-fordert-freisprueche-berner-polizisten",
+              "slug": "adelboden-prozess-staatsanwaltschaft-fordert-freisprueche-berner-polizisten",
+              "title": "Adelboden-Prozess: Staatsanwaltschaft fordert Freisprüche für fünf Berner Polizisten",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://c.nau.ch/i/dzny9M/1360/680/amtshaus-bern.jpg",
+              "kurz": "Im Prozess um den tödlichen Einsatz der Sondereinheit Enzian 2020 in Adelboden beantragt die Staatsanwaltschaft Freisprüche für den Schützen und vier Vorgesetzte.",
+              "summary": "Im Prozess um den tödlichen Polizeieinsatz im Mai 2020 in Adelboden BE hat die Staatsanwaltschaft am Donnerstag im Berner Amthaus Freisprüche für alle fünf angeklagten Angehörigen der Kantonspolizei Bern beantragt. Dem Polizisten der Sondereinheit Enzian, der einen 44-jährigen Mann mit fünf Schüssen tötete, bescheinigte die Staatsanwältin Notwehr, da der Mann mit einer Pistole auf die Beamten gezielt habe. Auch die vier mitangeklagten Vorgesetzten hätten ihre Sorgfaltspflicht nicht verletzt.",
+              "gegenstimme": "Die Familie des Getöteten hatte nach der ursprünglichen Verfahrenseinstellung 2021 erfolgreich beim Berner Obergericht Beschwerde eingelegt; die Oberrichter sahen 2022 gute Gründe für eine Anklageerhebung. Strittig bleibt, ob tatsächlich sämtliche fünf abgegebenen Schüsse als verhältnismässige Notwehr gelten können.",
+              "sources": [
+                {
+                  "name": "Nau.ch/Keystone-SDA: Staatsanwaltschaft fordert Freisprüche für Berner Polizisten",
+                  "url": "https://www.nau.ch/news/schweiz/staatsanwaltschaft-fordert-freispruche-fur-berner-polizisten-67216805"
+                },
+                {
+                  "name": "SRF: Tödliche Schüsse in Adelboden: Fünf Polizisten vor Gericht",
+                  "url": "https://www.srf.ch/news/schweiz/polizeieinsatz-in-adelboden-be-toedliche-schuesse-in-adelboden-fuenf-polizisten-vor-gericht"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-stadt-bern-sauberkeitsrappen-bis-2031-sistiert-sauberkeitscharta",
+              "slug": "stadt-bern-sauberkeitsrappen-bis-2031-sistiert-sauberkeitscharta",
+              "title": "Stadt Bern: Gemeinderat will Sauberkeitsrappen bis Ende 2031 sistieren",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "♻️",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/36e72bac92447221be79bcd06901c5cdaa107353-92557576.jpg?ver=beccf1ae&fit=1200,900",
+              "kurz": "Der Berner Gemeinderat beantragt dem Stadtrat, den Sauberkeitsrappen um weitere fünf Jahre auszusetzen und auf die freiwillige Sauberkeitscharta zu setzen.",
+              "summary": "Der Berner Gemeinderat hat am Donnerstag beantragt, die Arbeiten am ursprünglich geplanten «Sauberkeitsrappen» um weitere fünf Jahre bis Ende 2031 zu sistieren. Statt einer Abgabe für Läden soll die 2022 lancierte, freiwillige Sauberkeitscharta fortgeführt werden. Laut Gemeinderat sank die Abfallmenge in öffentlichen Eimern zwischen 2019 und 2025 trotz Bevölkerungswachstums von 3216 auf 2891 Tonnen, und das Wischgut in der Innenstadt ging um 22 Prozent zurück.",
+              "gegenstimme": "Mehrere Kernziele der Charta wurden deutlich verfehlt: Der Anteil rezyklierbarer Wertstoffe wie Aludosen, PET-Flaschen und Verpackungstüten in Innenstadt-Eimern sollte um 40 Prozent sinken, nahm 2025 aber erneut stark zu. Zudem stagniert die Zahl der teilnehmenden Betriebe, weshalb Kritiker an der Wirksamkeit rein freiwilliger Massnahmen zweifeln.",
+              "sources": [
+                {
+                  "name": "Stadt Bern (Primärquelle): Die Sauberkeitscharta soll fortgeführt werden",
+                  "url": "https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/die-sauberkeitscharta-soll-fortgefuehrt-werden"
+                },
+                {
+                  "name": "Swissinfo/Keystone-SDA: Berner Gemeinderat will Sauberkeitsrappen bis Ende 2031 sistieren",
+                  "url": "https://www.swissinfo.ch/ger/berner-gemeinderat-will-sauberkeitsrappen-bis-ende-2031-sistieren/92557589"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-alpstein-appenzell-innerrhoden-gesetz-gegen-wildcamping",
+              "slug": "alpstein-appenzell-innerrhoden-gesetz-gegen-wildcamping",
+              "title": "Overtourism im Alpstein: Appenzell Innerrhoden plant Gesetz gegen Wildcampen",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⛺",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/09bb2a.jpg",
+              "kurz": "Nach einer Verdoppelung der gemeldeten Wildcamping-Fälle im Sommer 2026 arbeitet Appenzell Innerrhoden ein Gesetzespaket mit Bussen aus.",
+              "summary": "Die Regierung von Appenzell Innerrhoden will mit einem neuen Gesetzespaket und Bussen gegen das zunehmende Wildcampen im Alpstein vorgehen. Nach Angaben des Kantons wurden im Sommer 2026 mehr als doppelt so viele Fälle registriert wie im Vorjahr. Gleichzeitig sollen die bisherigen Sensibilisierungsmassnahmen wie das 2026 gestartete Ranger-Projekt im kommenden Jahr weitergeführt werden.",
+              "gegenstimme": "Der Tourismus ist für Appenzell Innerrhoden ein zentraler Wirtschaftsfaktor; Befürworter eines liberalen Bergzugangs warnen vor übermässiger Regulierung und verweisen darauf, dass pauschale Verbote auch rücksichtsvolle Biwakierende treffen könnten. Zudem nennt der Kanton keine genauen Fallzahlen, was die Überprüfung des tatsächlichen Ausmasses erschwert.",
+              "sources": [
+                {
+                  "name": "SRF: Wildcampen im Alpstein: Bussen in Appenzell Innerrhoden geplant",
+                  "url": "https://www.srf.ch/news/schweiz/overtourism-im-alpstein-innerrhoder-regierung-will-gesetz-gegen-wildcamping"
+                },
+                {
+                  "name": "Appenzell24: Massnahmen gegen Wildcampen geplant",
+                  "url": "https://appenzell24.ch/news/massnahmen-gegen-wildcampen-geplant/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-us-kongress-ueberstimmt-trump-veto-epstein-gesetz-in-kraft",
+              "slug": "us-kongress-ueberstimmt-trump-veto-epstein-gesetz-in-kraft",
+              "title": "US-Senat überstimmt Trumps Veto: Neues Epstein-Gesetz tritt in Kraft",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+              "kurz": "Nach dem Repräsentantenhaus weist auch der US-Senat mit 98 zu 1 Stimmen Trumps Veto gegen das Epstein-Transparenzgesetz zurück – erstmals in seiner zweiten Amtszeit.",
+              "summary": "Der US-Senat hat am Donnerstagabend mit 98 zu 1 Stimmen das Veto von Präsident Donald Trump gegen ein Gesetz zur weiteren Offenlegung von Akten im Fall Jeffrey Epstein überstimmt. Zuvor hatte bereits das Repräsentantenhaus mit 415 zu 5 Stimmen gegen Trump votiert. Damit tritt das Gesetz unmittelbar in Kraft; es ist die erste Veto-Überstimmung in Trumps zweiter Amtszeit.",
+              "gegenstimme": "Trump begründete sein Veto damit, das Gesetz gefährde die Privatsphäre von Epstein-Opfern und setze US-Beamte möglichen rechtlichen Angriffen aus. Justizminister Todd Blanche deutete laut BBC an, dass die Regierung rechtliche Schritte prüfen könnte, um die Umsetzung des Gesetzes zu blockieren.",
+              "sources": [
+                {
+                  "name": "BBC: New Epstein files bill becomes law after US Congress overrides Trump veto",
+                  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+                },
+                {
+                  "name": "SRF: US-Kongress überstimmt Präsidenten-Veto bei Epstein-Gesetz",
+                  "url": "https://www.srf.ch/news/international/niederlage-fuer-trump-us-kongress-ueberstimmt-praesidenten-veto-bei-epstein-gesetz"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-usa-militaerplanung-kuba-havanna-verstaerkt-verteidigung",
+              "slug": "usa-militaerplanung-kuba-havanna-verstaerkt-verteidigung",
+              "title": "USA verstärken Militärplanung für Kuba – Havanna rüstet Luftabwehr nach",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260128__94992CT__v2__HighRes__TopshotCubaPoliticsAnniversaryMarti-1796631200.jpg?resize=1920%2C1440",
+              "kurz": "Hochrangige US-Militärs planen laut Medienberichten mögliche Spezialoperationen gegen Kuba; Havanna meldet verstärkte Luftabwehrpläne und US-Aufklärungsflüge.",
+              "summary": "Hochrangige Vertreter des US-Militärs arbeiten laut übereinstimmenden Berichten von CNN und Fox News an konkreten Plänen für eine mögliche Militäroperation in Kuba. Kriegsminister Pete Hegseths Stabschef Ricky Buria habe diese Woche ein Planungstreffen mit dem SOUTHCOM-Kommandanten General Frank Donovan und dem Chef der Spezialkräfte geleitet. In Havanna erklärte Kubas Vize-Verteidigungsminister General Roberto Legra Sotolongo am Donnerstag vor dem Parlament, das Land habe seine Notfallpläne gegen mögliche US-Luftschläge aktualisiert.",
+              "gegenstimme": "Kuba wirft der Regierung Trump vor, durch Treibstoffbeschränkungen und verstärkte Aufklärungsflüge gezielt soziale Unruhen schüren zu wollen, um eine Intervention zu rechtfertigen. In Washington betonen Vertreter laut US-Medien hingegen, es handle sich um Eventualplanungen ohne gefällten Einsatzentscheid; Kritiker warnen vor einer weiteren militärischen Eskalation nach der US-Operation in Venezuela im Januar.",
+              "sources": [
+                {
+                  "name": "Fox News: Washington ramps up high-level planning for possible military operation in Cuba",
+                  "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report"
+                },
+                {
+                  "name": "Al Jazeera/Reuters: Cuba strengthens defences as US military pressure mounts",
+                  "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-board-of-peace-aegypten-abkommen-ausbildung-gaza-polizei",
+              "slug": "board-of-peace-aegypten-abkommen-ausbildung-gaza-polizei",
+              "title": "«Board of Peace» und Ägypten vereinbaren Ausbildung neuer Gaza-Polizei",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕊️",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+              "kurz": "Ägypten soll unter einem neuen Abkommen mit Trumps «Board of Peace» und dem palästinensischen Verwaltungskomitee NCAG eine zivile Polizeitruppe für Gaza ausbilden.",
+              "summary": "Ägypten hat am Donnerstag ein Abkommen mit dem von US-Präsident Donald Trump initiierten «Board of Peace» und dem US-gestützten palästinensischen Nationalkomitee zur Verwaltung Gazas (NCAG) unterzeichnet. Ägyptens Innenministerium soll demnach neue palästinensische Polizistinnen und Polizisten ausbilden, um langfristig die Hamas als Ordnungsmacht im Gazastreifen abzulösen. Laut New York Times sollen zunächst fast 400 Rekruten am Programm in Ägypten teilnehmen.",
+              "gegenstimme": "Beobachter weisen darauf hin, dass der Wiederaufbau in Gaza fast ein Jahr nach Inkrafttreten der Waffenruhe kaum begonnen hat und völlig unklar bleibt, wann und unter welchen Sicherheitsbedingungen die neue Truppe überhaupt eingesetzt werden kann. Kritiker bemängeln zudem, dass zentrale Fragen wie die Entwaffnung der Hamas und die politische Legitimation des NCAG ungelöst sind.",
+              "sources": [
+                {
+                  "name": "BBC: Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+                  "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+                },
+                {
+                  "name": "Al Jazeera/Reuters: Egypt signs agreement with Board of Peace, Gaza body for police training",
+                  "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-israel-proteste-regierung-eisenkot-wasserwerfer-blockaden",
+              "slug": "israel-proteste-regierung-eisenkot-wasserwerfer-blockaden",
+              "title": "Israel: Heftige Proteste gegen neue Regierung Eisenkot – Polizei setzt Wasserwerfer ein",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://www.jta.org/wp-content/uploads/2026/12/F261217CG702.jpg",
+              "kurz": "Rechte Anhänger von Ex-Premier Netanjahu blockieren landesweit Strassen gegen die neue Regierung von Gadi Eisenkot; in Jerusalem setzt die Polizei Wasserwerfer ein.",
+              "summary": "In Israel haben rechte Gegner der neuen Minderheitsregierung von Premierminister Gadi Eisenkot am Donnerstagabend erneut Hauptverkehrsachsen im Norden, Zentrum und Süden des Landes blockiert. In Jerusalem setzte die Polizei an der Saitenbrücke Wasserwerfer und Blendgranaten ein; laut dem Sender Kan wurden sieben Personen festgenommen und ein TV-Team angegriffen. Die Proteste richten sich gegen Eisenkots seit dem 10. Dezember amtierende Regierung und deren mögliche Abhängigkeit von arabischen Parteien.",
+              "gegenstimme": "Die Demonstrierenden und Oppositionspolitiker wie der frühere Polizeiminister Itamar Ben Gvir werfen der Regierung Eisenkot fehlende demokratische Legitimation vor und kündigten an, die Proteste in alle Städte zu tragen. Ex-Premier Benjamin Netanjahu verurteilte zwar Gewalt bei den Kundgebungen, hatte zuvor jedoch angekündigt, «die Strassen in Brand zu setzen», und rief für Samstag zu neuen Demonstrationen auf.",
+              "sources": [
+                {
+                  "name": "Jewish Telegraphic Agency (JTA): Anti-government demonstrators block roads, clash with police across Israel",
+                  "url": "https://www.jta.org/2026/12/17/israel/anti-government-demonstrators-block-roads-clash-with-police-across-israel"
+                },
+                {
+                  "name": "Al Jazeera: Political violence grips Israel for another night",
+                  "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-spanien-polizei-vox-zentrale-madrid-eu-betrugsermittlungen",
+              "slug": "spanien-polizei-vox-zentrale-madrid-eu-betrugsermittlungen",
+              "title": "Spanien: Polizei in Vox-Zentrale in Madrid wegen EU-Betrugsermittlungen",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇪🇸",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/32eb/live/a7f8fad0-fa3c-11f1-b462-6bbda1ac84cb.jpg",
+              "kurz": "Auf Anordnung der Europäischen Staatsanwaltschaft fordert die spanische Polizei in der Madrider Zentrale der Rechtspartei Vox Unterlagen zu möglichen EU-Förderverstössen an.",
+              "summary": "Beamte der spanischen Wirtschaftskriminalitätseinheit UDEF haben am Donnerstag im Auftrag der Europäischen Staatsanwaltschaft (EPPO) die Parteizentrale der spanischen Rechtspartei Vox in Madrid aufgesucht. Untersucht wird der Verdacht auf missbräuchliche Verwendung von EU-Geldern bei der Anstellung von Parlamentsassistenten, unter anderem im Umfeld des Europaabgeordneten Jorge Buxadé. Der Einsatz erfolgte mitten in den Koalitionsgesprächen zwischen Vox und der konservativen Volkspartei (PP) nach den Wahlen vom Vormonat.",
+              "gegenstimme": "Vox sicherte «vollständige Zusammenarbeit» zu, zeigte sich aber «völlig überrascht» über das Polizeiaufgebot, da fehlende Dokumente auch auf normalem Weg hätten angefordert werden können. Kritiker der Justizaktion verweisen auf den politisch heiklen Zeitpunkt während der laufenden Regierungsverhandlungen.",
+              "sources": [
+                {
+                  "name": "BBC: Police sent to HQ of Spain’s far-right Vox party in EU fraud inquiry",
+                  "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo"
+                },
+                {
+                  "name": "El País: Police descend on Spanish far-right party Vox’s headquarters in EU fraud probe",
+                  "url": "https://english.elpais.com/spain/2026-12-17/police-descend-on-spanish-far-right-party-voxs-headquarters-in-eu-fraud-probe.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-rumaenien-geheimdienst-russische-sabotageversuche-nato-basis-vereitelt",
+              "slug": "rumaenien-geheimdienst-russische-sabotageversuche-nato-basis-vereitelt",
+              "title": "Rumänien meldet Vereitelung russisch koordinierter Sabotageversuche gegen NATO-Basis",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🛡️",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24910f-1797558543.jpg?resize=1920%2C1440",
+              "kurz": "Rumäniens Inlandsgeheimdienst SRI und das Verteidigungsministerium melden mehrere seit Ende November vereitelte Sabotageversuche mit Ziel NATO-Basis und Rüstungsbetriebe.",
+              "summary": "Rumänische Behörden haben nach eigenen Angaben seit Ende November mehrere von Russland koordinierte Sabotageversuche vereitelt. Laut dem rumänischen Verteidigungsministerium und dem Inlandsgeheimdienst SRI richteten sich die Pläne gegen den stark von den USA und der NATO genutzten Luftwaffenstützpunkt Mihail Kogalniceanu, gegen staatliche und private Drohnen- sowie Sprengstoffhersteller und gegen Energie-Infrastruktur in Bukarest und drei Bezirken. Der Geheimdienst rief die Bevölkerung zu erhöhter Wachsamkeit auf.",
+              "gegenstimme": "Die Angaben stammen bislang ausschliesslich von den rumänischen Sicherheitsbehörden; öffentlich zugängliche Beweise, Namen von Tatverdächtigen oder Anklageschriften wurden bisher nicht vorgelegt. Moskau hat ähnliche europäische Sabotagevorwürfe in der Vergangenheit stets zurückgewiesen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera/AP: Romania says it foiled multiple Russian-linked sabotage attempts",
+                  "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+                },
+                {
+                  "name": "Watson: Rumäniens Geheimdienst: Russische Sabotageversuche vereitelt",
+                  "url": "https://www.watson.ch/international/russland/447006566-rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-eu-22-russland-sanktionspaket-krypto-plattformen-kirgisistan",
+              "slug": "eu-22-russland-sanktionspaket-krypto-plattformen-kirgisistan",
+              "title": "EU beschliesst 22. Russland-Sanktionspaket – erstmals Krypto-Verbot gegen Kirgisistan",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/7/6/1/shutterstock_1696906258-de686f8273fe7932.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Die EU aktiviert im 22. Sanktionspaket erstmals ihr Krypto-Anti-Umgehungsinstrument gegen Kirgisistan und verlängert alle Wirtschaftssanktionen bis Ende 2029.",
+              "summary": "Die EU-Mitgliedstaaten haben am Donnerstag das 22. Sanktionspaket gegen Russland verabschiedet und alle bestehenden Wirtschaftssanktionen von 12 auf 36 Monate bis Ende 2029 verlängert. Erstmals aktiviert die EU ihr Anti-Umgehungsinstrument für Kryptowährungen und verhängt ein umfassendes Transaktionsverbot gegen Krypto-Plattformen in Kirgisistan. Zusätzlich werden 82 Personen, 81 Organisationen, 64 weitere russische Finanzinstitute sowie 19 Krypto- und Zahlungsplattformen in Drittstaaten sanktioniert.",
+              "gegenstimme": "Kritiker der EU-Sanktionspolitik wenden ein, dass selbst nach 21 vorangegangenen Paketen immer neue Umgehungsrouten über Drittstaaten entstehen und pauschale Verbote gegen ganze Länder wie Kirgisistan auch legale Wirtschaftsakteure treffen können. Zudem dürfte die Verlängerung auf 36 Monate den politischen Spielraum einzelner EU-Staaten einschränken, die regelmässige Überprüfungen fordern.",
+              "sources": [
+                {
+                  "name": "Europäische Kommission (Primärquelle): EU adopts 22nd package of sanctions against Russia",
+                  "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17-0_en"
+                },
+                {
+                  "name": "Heise: Russland: EU verhängt neues Sanktionspaket, nimmt Krypto-Plattformen ins Visier",
+                  "url": "https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-krypto-diebstahl-rekord-10-milliarden-dollar-nordkorea-2026",
+              "slug": "krypto-diebstahl-rekord-10-milliarden-dollar-nordkorea-2026",
+              "title": "Krypto-Diebstahl erreicht 2026 Rekord von über 10 Milliarden Dollar – Nordkorea dominiert",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🪙",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/8/2/9/shutterstock_1976944238-5e18b8fbf881e81c.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Laut Chainalysis wurden 2026 Kryptowährungen im Wert von über 10 Milliarden US-Dollar gestohlen – fast 86 Prozent gehen demnach auf mutmasslich nordkoreanische Hacker zurück.",
+              "summary": "Im laufenden Jahr 2026 sind weltweit Kryptowährungen im Wert von mehr als 10 Milliarden US-Dollar gestohlen worden – mehr als doppelt so viel wie im bisherigen Rekordjahr 2025. Laut einem neuen Bericht der Blockchain-Analysefirma Chainalysis, der über 350 Angriffe auswertet, entfallen fast 86 Prozent der Beute oder rund 8 Milliarden Dollar auf mutmasslich nordkoreanische Hackergruppen. Den grössten Einzelfall bildete ein Angriff auf die Börse Binance im Oktober mit einem Schaden von 6,4 Milliarden Dollar, wovon rund die Hälfte eingefroren werden konnte.",
+              "gegenstimme": "Nordkorea bestreitet jegliche Beteiligung an Krypto-Raubzügen kategorisch. Sicherheitsexperten weisen zudem darauf hin, dass ein einzelner Mega-Hack auf Binance die Jahresstatistik stark verzerrt und Rückschlüsse auf staatliche Auftraggeber bei Blockchain-Analysen teils auf Indizien beruhen.",
+              "sources": [
+                {
+                  "name": "Heise: Enormer Anstieg: Kryptogeld im Wert von 10 Milliarden US-Dollar gestohlen",
+                  "url": "https://www.heise.de/news/Nordkorea-stiehlt-Kryptogeld-fuer-8-Milliarden-Dollar-Rekordjahr-fuer-Diebe-11565090.html"
+                },
+                {
+                  "name": "South China Morning Post: North Korean hackers take record US$8 billion in crypto",
+                  "url": "https://www.scmp.com/week-asia/economics/article/3378540/north-korean-hackers-take-record-us8-billion-crypto-ai-fuels-huge-heists"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-bgh-legt-eugh-urheberrecht-ki-training-laion-fotos-vor",
+              "slug": "bgh-legt-eugh-urheberrecht-ki-training-laion-fotos-vor",
+              "title": "Urheberrecht bei KI-Training: BGH legt EuGH Grundsatzfragen zu LAION-Datensatz vor",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/8/2/6/shutterstock_1626422404-924873b68d9f74f8.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Der deutsche Bundesgerichtshof setzt das Verfahren eines Fotografen gegen den Verein LAION aus und überweist Grundsatzfragen zum KI-Training an den Europäischen Gerichtshof.",
+              "summary": "Der I. Zivilsenat des deutschen Bundesgerichtshofs (BGH) hat am Donnerstag das Urheberrechtsverfahren des Fotografen Robert Kneschke gegen den Hamburger Verein LAION ausgesetzt und mehrere Grundsatzfragen dem Europäischen Gerichtshof (EuGH) vorgelegt (Az. I ZR 281/25). Der Fotograf klagt auf Unterlassung, weil LAION sein Foto ohne Zustimmung heruntergeladen hat, um einen kostenfreien Datensatz mit 5,85 Milliarden Bild-Text-Paaren für KI-Training zu erstellen. Der EuGH muss nun die europarechtlichen Grenzen für Text- und Data-Mining beim KI-Training klären.",
+              "gegenstimme": "Vertreter der KI-Forschung und offener Projekte warnen, eine zu strenge Auslegung des Urheberrechts könnte offene europäische Trainingsdatensätze ausbremsen und die Abhängigkeit von US-amerikanischen sowie chinesischen Konzernen vergrössern. Urheber und Verbände halten dagegen, dass das massenhafte Abschöpfen geschützter Werke ohne Vergütung ihre wirtschaftliche Grundlage bedrohe.",
+              "sources": [
+                {
+                  "name": "Heise: Urheberrecht bei KI-Training: EuGH prüft Datensatz-Nutzung",
+                  "url": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html"
+                },
+                {
+                  "name": "beck-aktuell: BGH legt EuGH Fragen zu KI-Training mit Fotos vor (I ZR 281/25)",
+                  "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-18-deutschland-bundesnetzagentur-stromluecke-25-gw-kapazitaetsmarkt",
+              "slug": "deutschland-bundesnetzagentur-stromluecke-25-gw-kapazitaetsmarkt",
+              "title": "Deutsche Stromversorgung: Bundesnetzagentur sieht bis zu 25 GW Kraftwerksbedarf bis 2037",
+              "date": "2026-12-18",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "⚡",
+              "edition": "morning",
+              "image": "https://www.golem.de/2612/216521-614715-614712.jpg",
+              "kurz": "Deutschlands Kabinett billigt den Bericht der Bundesnetzagentur: Um Stromlücken ab 2032 zu vermeiden, braucht es laut Planbild bis zu 25,3 GW neue Kraftwerksleistung.",
+              "summary": "Die deutsche Bundesregierung hat am Donnerstag das Versorgungssicherheitsmonitoring 2026 der Bundesnetzagentur gebilligt und damit den ersten formalen Schritt für Kapazitätsausschreibungen ab 2027 eingeleitet. Laut dem Bericht gerät das deutsche Stromsystem in den 2030er-Jahren bei Dunkelflauten und Netzengpässen unter Druck: Im gesetzlichen Planbild fehlen bis 2035 rund 25,3 Gigawatt (GW) an neuer Kraftwerksleistung, im Trendszenario 11 GW. Für den Zeitraum November 2031 bis Oktober 2032 bestätigte das Kabinett einen Gesamtbedarf von 102,1 reduzierten Gigawatt.",
+              "gegenstimme": "Kritiker aus konservativer und wirtschaftsnaher Sicht (u. a. in der Debatte um Gaskraftwerke) bemängeln, dass der Zubau steuerbarer Kraftwerke viel zu langsam vorankomme und selbst mit geplanten Ausschreibungen der Zuverlässigkeitsstandard verfehlt werden könnte. Energiewende-Befürworter und Golem weisen hingegen darauf hin, dass die Bundesnetzagentur bei Batteriespeichern sehr vorsichtig rechne und 12 GW bereits ausgeschriebene Leistung noch nicht eingerechnet seien.",
+              "sources": [
+                {
+                  "name": "Heise: Kapazitätsmarkt soll drohende Stromlücken ab 2032 abfedern",
+                  "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html"
+                },
+                {
+                  "name": "Golem: Bundesnetzagentur: Bis zu 25 GW Kraftwerksleistung fehlen bald",
+                  "url": "https://www.golem.de/news/bundesnetzagentur-bis-zu-25-gw-kraftwerksleistung-fehlen-bald-2612-216521.html"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-17",
       "editions": {
