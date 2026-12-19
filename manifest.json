@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:04:26+01:00",
+  "updated": "2026-12-19T12:04:11+01:00",
   "days": [
     {
       "date": "2026-12-19",
@@ -307,6 +307,315 @@
                 {
                   "name": "20 Minuten: Cyberangriffe vor Weihnachten – Experte sieht hinter dem Zeitpunkt Kalkül",
                   "url": "https://www.20min.ch/story/hunderte-vorfaelle-cyberangriffe-kurz-vor-weihnachten-das-ist-kalkuel-103687868"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-19-uni-basel-cyberangriff-54000-datensaetze-forschungsportal-universe",
+              "slug": "uni-basel-cyberangriff-54000-datensaetze-forschungsportal-universe",
+              "title": "Universität Basel: 54'000 Personendatensätze bei Cyberangriff auf Forschungsportal erbeutet",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🎓",
+              "edition": "midday",
+              "image": "https://cleaver.cue.rsi.ch/public/incoming/4329532-jrfgrp-keystone-highres-600129610.jpg/alternates/r16x9_1000/4329532-jrfgrp-keystone-highres-600129610.jpg",
+              "kurz": "Unbekannte haben bei einem Cyberangriff auf das Forschungsportal «Universe» der Universität Basel rund 54'000 Datensätze mit privaten E-Mail-Adressen und Telefonnummern gestohlen.",
+              "summary": "Bei einem Cyberangriff auf die Universität Basel sind rund 54'000 Personendatensätze aus dem Forschungsportal «Universe» abgeflossen, darunter private Telefonnummern und E-Mail-Adressen. Die Universität entdeckte den Einbruch am Donnerstagabend um 23.42 Uhr, sperrte das Portal umgehend und informierte die Öffentlichkeit am Freitagabend beziehungsweise Samstagmorgen. Nach aktuellem Kenntnisstand blieben die übrigen IT-Systeme der Hochschule unversehrt.",
+              "gegenstimme": "IT-Sicherheitsexperten bemängeln, dass Schweizer Hochschulen und öffentliche Institutionen trotz wiederholter Warnungen des Bundesamts für Cybersicherheit oft offene Forschungsportale mit umfangreichen Personendaten betreiben. Hochschulvertreter verweisen dagegen auf den offenen Wissenschaftsauftrag und begrenzte IT-Budgets, die eine vollständige Abschottung erschweren.",
+              "sources": [
+                {
+                  "name": "RSI: Università di Basilea sotto attacco informatico",
+                  "url": "https://www.rsi.ch/info/svizzera/Universit%C3%A0-di-Basilea-sotto-attacco-informatico--4329535.html"
+                },
+                {
+                  "name": "Watson: Cyberangriffe auf die Schweiz (Meldung Uni Basel)",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-digitec-galaxus-bestaetigt-datendiebstahl"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-schweiz-cyberwelle-rolex-datenklau-digitec-galaxus-iban-ex-partner",
+              "slug": "schweiz-cyberwelle-rolex-datenklau-digitec-galaxus-iban-ex-partner",
+              "title": "Schweizer Cyberwelle: Rolex bestätigt Datenklau – bei Digitec-Galaxus-Ex-Partner auch IBAN-Daten betroffen",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🔐",
+              "edition": "midday",
+              "image": "https://c.nau.ch/i/KnrOL/1360/680/rolex-schaufenster.jpg",
+              "kurz": "Rolex meldet den Diebstahl von Kundendaten, und im Fall Digitec Galaxus bestätigen neue Proben der Hackergruppe Syntax auch erbeutete IBAN-Nummern.",
+              "summary": "Die Angriffswelle auf Schweizer Unternehmen trifft zwei weitere bekannte Namen: Der Genfer Luxusuhrenhersteller Rolex hat Kundinnen und Kunden per E-Mail über einen unbefugten Systemzugriff informiert, bei dem Namen und E-Mail-Adressen exportiert wurden. Gleichzeitig bestätigte Digitec Galaxus am Freitagabend, dass die Erpressergruppe «Syntax» neben Adressdaten von 2019 auch IBAN-Nummern vorgelegt hat, die mutmasslich bei einem ehemaligen Versicherungspartner gestohlen wurden.",
+              "gegenstimme": "Datenschützer kritisieren, dass Unternehmen Kundendaten oft jahrelang über Drittpartner speichern und selbst nach Beendigung der Zusammenarbeit – bei Digitec Galaxus bereits 2024 – sensible Bankverbindungen ungelöscht bleiben. Unternehmensvertreter betonen hingegen, dass ihre eigenen Kernsysteme nicht kompromittiert wurden und betroffene Kunden rasch informiert würden.",
+              "sources": [
+                {
+                  "name": "Digitec Galaxus (Primärquelle): Cyberattack on Galaxus? What you need to know",
+                  "url": "https://www.galaxus.ch/en/page/cyberattack-on-galaxus-what-you-need-to-know-44777"
+                },
+                {
+                  "name": "Nau.ch: Jetzt wird auch Luxusuhren-Hersteller Rolex gehackt",
+                  "url": "https://www.nau.ch/news/schweiz/jetzt-wurde-auch-luxusuhren-hersteller-rolex-gehackt-67217630"
+                },
+                {
+                  "name": "Watson: Cyberattacken – Rolex bestätigt Datenklau, IBAN-Nummern bei Digitec-Partner erbeutet",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-digitec-galaxus-bestaetigt-datendiebstahl"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-bundesrat-atomwaffenverbots-initiative-ablehnung-ohne-gegenvorschlag",
+              "slug": "bundesrat-atomwaffenverbots-initiative-ablehnung-ohne-gegenvorschlag",
+              "title": "Atomwaffenverbots-Initiative: Bundesrat empfiehlt Ablehnung ohne Gegenvorschlag",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "☢️",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/18/12d73f6d-1705-4039-9a5b-04383aa5d7a6.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=6763,3804,x0,y125&wmark=nzz",
+              "kurz": "Der Bundesrat beantragt dem Parlament, die Atomwaffenverbots-Initiative abzulehnen, weil ein Beitritt zum UNO-Vertrag die Sicherheitspolitik der Schweiz einschränke.",
+              "summary": "Der Bundesrat hat am Freitag seine Botschaft zur Volksinitiative für den Beitritt der Schweiz zum UNO-Atomwaffenverbotsvertrag (TPNW) verabschiedet und empfiehlt sie ohne Gegenvorschlag zur Ablehnung. Die im Dezember 2025 mit 105'674 gültigen Unterschriften eingereichte Initiative will den Beitritt verbindlich in der Bundesverfassung verankern. Nach Ansicht der Landesregierung würde ein Beitritt keinen wirksamen Beitrag zur Abrüstung leisten, aber die sicherheitspolitische Zusammenarbeit mit wichtigen Partnern erschweren.",
+              "gegenstimme": "Das Initiativkomitee sowie friedenspolitische und linke Kreise werfen dem Bundesrat vor, die humanitäre Tradition der Schweiz zu verraten und sich faktisch dem nuklearen Abschreckungsschirm der Nato unterzuordnen. Befürworter argumentieren, dass gerade neutrale Staaten wie Österreich mit ihrem Beitritt ein völkerrechtliches Zeichen zur Ächtung von Kernwaffen setzen.",
+              "sources": [
+                {
+                  "name": "Bundesrat (admin.ch, Primärquelle): Atomwaffenverbots-Initiative – Bundesrat empfiehlt Ablehnung",
+                  "url": "https://www.admin.ch/de/newnsb/XqUCgMlxokb3"
+                },
+                {
+                  "name": "SRF: Ohne Gegenvorschlag – Bundesrat erteilt Atomwaffenverbot eine Absage",
+                  "url": "https://www.srf.ch/news/schweiz/ohne-gegenvorschlag-bundesrat-erteilt-atomwaffenverbot-eine-absage"
+                },
+                {
+                  "name": "NZZ: Bundesrat bleibt bei Kooperation und Abrüstung statt einem Atomwaffenverbot",
+                  "url": "https://www.nzz.ch/schweiz/der-bundesrat-bleibt-bei-der-nuklearen-zurueckhaltung-ld.10096512"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-kanton-schaffhausen-notrufnummern-112-117-118-ausfall-behoben",
+              "slug": "kanton-schaffhausen-notrufnummern-112-117-118-ausfall-behoben",
+              "title": "Kanton Schaffhausen: Notrufnummern 112, 117 und 118 vier Stunden lang ausgefallen",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "midday",
+              "image": "https://image.20min.ch/2026/12/19/911d06ec-98fe-40fe-a795-b44d63d93e28.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C3500%2C2336&s=7679896601442ae9c939c778818d267a",
+              "kurz": "In der Nacht auf Samstag waren im gesamten Kanton Schaffhausen die Notrufnummern 112, 117 und 118 rund vier Stunden nicht erreichbar; die Ursache ist noch offen.",
+              "summary": "Im gesamten Kanton Schaffhausen sind in der Nacht auf Samstag die Notrufnummern 112, 117 (Polizei) und 118 (Feuerwehr) vollständig ausgefallen. Der Kanton warnte am Freitagabend um 23.33 Uhr über Alertswiss und richtete vier Mobilnummern als Ersatz ein, bevor am Samstagmorgen um 03.28 Uhr Entwarnung gegeben wurde. Auch bei der regulären Telefonie und Datendiensten konnte es zu Störungen kommen.",
+              "gegenstimme": "Sicherheitspolitiker und Telekommunikationsexperten bemängeln nach wiederkehrenden kantonalen Notrufausfällen mangelnde Redundanz in der Schweizer Notrufinfrastruktur, da Ausweich-Handynummern ältere oder in Panik befindliche Personen im Ernstfall kaum zuverlässig erreichen. Behörden verweisen darauf, dass Alertswiss-Warnungen und Ersatznummern rasch aktiviert wurden.",
+              "sources": [
+                {
+                  "name": "Swissinfo / Keystone-SDA: Ausfall der Notrufnummern im Kanton Schaffhausen behoben",
+                  "url": "https://www.swissinfo.ch/ger/ausfall-der-notrufnummern-im-kanton-schaffhausen-behoben/92570475"
+                },
+                {
+                  "name": "20 Minuten: Notrufnummern im Kanton Schaffhausen ausgefallen – Diese Ersatznummern gelten",
+                  "url": "https://www.20min.ch/story/notruf-ersatznummern-notrufnummern-im-kanton-schaffhausen-ausgefallen-103688113"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-kanton-bern-polizei-fasst-vier-mutmassliche-telefonbetrueger",
+              "slug": "kanton-bern-polizei-fasst-vier-mutmassliche-telefonbetrueger",
+              "title": "Kanton Bern: Kantonspolizei fasst vier mutmassliche Telefonbetrüger in flagranti",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "regional",
+              "icon": "🚔",
+              "edition": "midday",
+              "image": "https://c.nau.ch/i/Mpl6XA/1360/680/kanton-bern.jpg",
+              "kurz": "Nach gehäuften Anrufen falscher Polizisten und Bankangestellter hat die Kantonspolizei Bern in vier Gemeinden mutmassliche Täter angehalten.",
+              "summary": "Angesichts einer anhaltenden Welle von Telefonbetrugsversuchen hat die Kantonspolizei Bern innert zweier Wochen in der Stadt Bern sowie in Trubschachen, Aeschi bei Spiez und Schüpfen vier mutmassliche Täter auf frischer Tat angehalten. Die Betrüger gaben sich am Telefon als Polizisten oder Bankangestellte aus und setzten ihre Opfer massiv unter Druck. Die Polizei ruft die Bevölkerung im Kanton Bern vor den Feiertagen zu erhöhter Wachsamkeit auf.",
+              "gegenstimme": "Kriminologen und Opferschutzstellen weisen darauf hin, dass festgenommene Abholer vor Ort meist nur austauschbare Kuriere am unteren Ende internationaler Callcenter-Netzwerke sind und die Hintermänner im Ausland selten gefasst werden. Präventionskampagnen allein reichten daher nicht aus, solange Telekommunikationsanbieter gefälschte Rufnummern (Spoofing) nicht konsequenter blockieren.",
+              "sources": [
+                {
+                  "name": "Plattform J (mit Verweis auf Kapo Bern): Kantonspolizei Bern schnappt vier mutmassliche Telefonbetrüger",
+                  "url": "https://www.plattformj.ch/artikel/249615/"
+                },
+                {
+                  "name": "Nau.ch / Kantonspolizei Bern: Kanton Bern – Kantonspolizei warnt vor Telefonbetrügern",
+                  "url": "https://www.nau.ch/ort/bern/kanton-bern-falsche-polizisten-am-telefon-mehrere-manner-angehalten-67216771"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-booking-com-datenpanne-ausweisdaten-identitaetspruefung",
+              "slug": "booking-com-datenpanne-ausweisdaten-identitaetspruefung",
+              "title": "Booking.com: Zweite Datenpanne 2026 legt womöglich Ausweisdaten und Selfies offen",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🪪",
+              "edition": "midday",
+              "image": "https://www.golem.de/2612/216567-614978-614975.jpg",
+              "kurz": "Nach einem Vorfall bei einem externen Prüfdienstleister warnt Booking.com betroffene Kunden vor einem möglichen Diebstahl von Ausweisdokumenten und Prüfungsbildern.",
+              "summary": "Die Reiseplattform Booking.com warnt Kundinnen und Kunden vor einer Datenpanne bei einem unabhängigen Dienstleister für Identitätsprüfungen. Unbefugte könnten dabei Zugriff auf Angaben aus Ausweisdokumenten, während der Verifizierung aufgenommene Bilder sowie Prüfergebnisse erlangt haben. Es ist bereits der zweite gemeldete Datenvorfall bei Booking.com im laufenden Jahr.",
+              "gegenstimme": "Datenschutz- und Sicherheitsfachleute kritisieren die mangelnde Transparenz des Konzerns, da Booking.com weder den Namen des betroffenen Dienstleisters noch den Zeitpunkt des Zugriffs oder die Zahl der Betroffenen nennt. Zudem wird bemängelt, dass Ausweiskopien und biometrische Selfies nach abgeschlossener Verifizierung überhaupt bei Drittanbietern gespeichert bleiben.",
+              "sources": [
+                {
+                  "name": "Golem: Datenpanne bei Identitätsprüfung – Booking.com warnt vor Diebstahl von Ausweisdaten",
+                  "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html"
+                },
+                {
+                  "name": "Help Net Security: Booking.com discloses second breach this year, customers' ID verification data exposed",
+                  "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-bundestag-beschliesst-vorratsdatenspeicherung-ip-adressen-drei-monate",
+              "slug": "bundestag-beschliesst-vorratsdatenspeicherung-ip-adressen-drei-monate",
+              "title": "Deutschland: Bundestag beschliesst dreimonatige Vorratsdatenspeicherung für IP-Adressen",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "midday",
+              "image": "https://www.golem.de/2612/216565-614958-614955.jpg",
+              "kurz": "CDU/CSU und SPD haben im Bundestag eine anlasslose dreimonatige Speicherpflicht für IP-Adressen und Portnummern samt Quick-Freeze-Verfahren verabschiedet.",
+              "summary": "Der Deutsche Bundestag hat mit den Stimmen der schwarz-roten Koalition aus CDU/CSU und SPD eine dreimonatige Speicherpflicht für IP-Adressen beschlossen. Internetanbieter müssen künftig auch ohne konkreten Anfangsverdacht aufzeichnen, welchem Anschluss zu welchem Zeitpunkt welche IP-Adresse und Portnummer zugewiesen war. Zusätzlich führt das Gesetz ein sogenanntes Quick-Freeze-Verfahren zur anlassbezogenen Sicherung weiterer Verkehrsdaten ein.",
+              "gegenstimme": "Der Bundesdatenschutzbeauftragte hält eine dreimonatige Speicherdauer für zu lang, und Bürgerrechtsorganisationen sowie der Internetverband eco warnen vor anlassloser Massenüberwachung, unklaren Milliardenkosten für Provider und erneuten Klagen vor dem Bundesverfassungsgericht oder dem EuGH. Befürworter in Union, SPD und Ermittlungsbehörden argumentieren hingegen, ohne IP-Speicherung liefen Ermittlungen etwa gegen Kindesmissbrauch und Terrorismus ins Leere.",
+              "sources": [
+                {
+                  "name": "Golem: Bundestag – IP-Adressen drei Monate auf Vorrat",
+                  "url": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html"
+                },
+                {
+                  "name": "ComputerBase: Speicherpflicht für IP-Adressen – Bundestag beschliesst neue Vorratsdatenspeicherung",
+                  "url": "https://www.computerbase.de/news/netzpolitik/speicherpflicht-fuer-ip-adressen-bundestag-beschliesst-neue-vorratsdatenspeicherung.100897/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-usa-suedkorea-trump-droht-truppenabzug-handelsdefizit-kim-treffen",
+              "slug": "usa-suedkorea-trump-droht-truppenabzug-handelsdefizit-kim-treffen",
+              "title": "USA–Südkorea: Trump droht mit Truppenabzug wegen Handelsdefizit und plant Treffen mit Kim Jong-un",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇺🇸",
+              "edition": "midday",
+              "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/donald-trump-south-korea-troop-withdrawal-1.jpg",
+              "kurz": "Bei einem Treffen in Mar-a-Lago verknüpft US-Präsident Trump den Verbleib der US-Truppen in Südkorea mit Handel und Militärkosten und kündigt ein Treffen mit Kim Jong-un an.",
+              "summary": "US-Präsident Donald Trump hat am Freitag bei einem Treffen mit Südkoreas Präsident Lee Jae Myung in Mar-a-Lago mit dem Abzug amerikanischer Truppen von der koreanischen Halbinsel gedroht, falls Seoul seinen Handelsüberschuss gegenüber den USA nicht abbaut und sich nicht stärker an den Stationierungskosten beteiligt. Gleichzeitig erklärte Trump, er plane für «irgendwann im nächsten Jahr» ein Treffen mit Nordkoreas Machthaber Kim Jong-un. Die US-Regierung arbeite zudem an einem neuen Militärabkommen mit Seoul.",
+              "gegenstimme": "Sicherheitsexperten in Washington und Seoul warnen, dass ein US-Truppenabzug die Abschreckung gegenüber Nordkorea und China massiv schwächen und Südkorea zu einer eigenen nuklearen Aufrüstung drängen könnte. Befürworter von Trumps «America First»-Kurs halten dagegen, wohlhabende Verbündete wie Südkorea müssten einen deutlich höheren Anteil ihrer eigenen Verteidigungskosten tragen, statt sich dauerhaft auf US-Steuerzahler zu verlassen.",
+              "sources": [
+                {
+                  "name": "Fox News: Trump threatens to pull US troops from South Korea over trade and military costs",
+                  "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+                },
+                {
+                  "name": "The Guardian: Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+                  "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+                },
+                {
+                  "name": "Al Jazeera: Trump threatens to pull US troops from South Korea over trade deficit",
+                  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-usa-oklahoma-verklagt-justizministerium-epstein-akten-veto",
+              "slug": "usa-oklahoma-verklagt-justizministerium-epstein-akten-veto",
+              "title": "Fall Epstein: Republikanischer Bundesstaat Oklahoma verklagt US-Justizministerium auf Aktenherausgabe",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2025/07/10/38b5fd94-f356-49e8-9337-19d2b5ef40bd.jpeg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=7910,4449,x0,y682&wmark=nzz",
+              "kurz": "Einen Tag nach der Überstimmung von Trumps Veto im Kongress klagt Oklahomas Generalstaatsanwalt gegen das US-Justizministerium wegen zurückgehaltener Epstein-Akten.",
+              "summary": "Als erster US-Bundesstaat hat das republikanisch regierte Oklahoma das US-Justizministerium auf Herausgabe zurückgehaltener Dokumente zum verstorbenen Sexualstraftäter Jeffrey Epstein verklagt. Generalstaatsanwalt Gentner Drummond reichte die Klage gegen US-Justizminister Todd Blanche am Freitag ein und eröffnete zugleich eigene Ermittlungen zu mutmasslichen Epstein-Verbrechen gegen Frauen aus Oklahoma. Grundlage ist der «Epstein Files Transparency Act II», den der US-Kongress erst am Donnerstag gegen das Veto von Präsident Donald Trump durchgesetzt hatte.",
+              "gegenstimme": "Das Weisse Haus und Verteidiger von Trumps Veto argumentierten, eine pauschale Freigabe sensibler Ermittlungsakten gefährde laufende Verfahren, Opferschutzrechte und rechtsstaatliche Schutzprivilegien des Justizministeriums. Kritiker bis tief in Trumps eigene republikanische Partei werten das Veto und die Zurückhaltung der Akten dagegen als politisches Eigentor und Versuch, mächtige Weggefährten Epsteins zu schützen.",
+              "sources": [
+                {
+                  "name": "Oklahoma Attorney General (Primärquelle): Drummond sues U.S. Department of Justice to force release of withheld Epstein files",
+                  "url": "https://content.govdelivery.com/accounts/OKAG/bulletins/436eb30"
+                },
+                {
+                  "name": "NZZ: Der Fall Epstein – Oklahoma verklagt das Justizministerium wegen zurückgehaltener Akten",
+                  "url": "https://www.nzz.ch/international/der-fall-epstein-die-neusten-entwicklungen-ld.1896828"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-ukraine-drohnenangriff-kertsch-bruecke-krim-bahnverkehr-unterbrochen",
+              "slug": "ukraine-drohnenangriff-kertsch-bruecke-krim-bahnverkehr-unterbrochen",
+              "title": "Ukraine greift Kertsch-Brücke zur Krim mit Drohnen an – Bahnverkehr zeitweise gestoppt",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🌉",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+              "kurz": "Nach russischen Angaben hat die Ukraine die Eisenbahnverbindung der Kertsch-Brücke mit Drohnen angegriffen; Moskau meldet rasche Wiederaufnahme und keine kritischen Schäden.",
+              "summary": "Die Ukraine hat nach russischen Angaben in der Nacht auf Freitag erneut die strategisch wichtige Kertsch-Brücke zwischen Russland und der annektierten Halbinsel Krim mit Drohnen angegriffen. Der von Moskau eingesetzte Krim-Verwaltungschef Sergei Aksjonow meldete zunächst eine Einstellung des Zugverkehrs auf dem verbliebenen Schienenabschnitt, ehe das russische Verkehrsministerium später die Wiederaufnahme bekanntgab. Verletzte wurden nicht gemeldet; Russlands Vizepremier Marat Chusnullin sprach von keinen «kritischen Schäden».",
+              "gegenstimme": "Während Kiew und westliche Militäranalysten die Brücke als zentrales Nachschubziel für die russische Kriegsführung im Süden der Ukraine betrachten, kritisieren Skeptiker einen erneuten Angriff knapp eine Woche vor einer von den USA vermittelten möglichen Feiertags-Waffenruhe als Eskalationsrisiko. Unabhängige Beobachter weisen zudem darauf hin, dass russische Schadensangaben in der Vergangenheit oft beschönigend ausfielen.",
+              "sources": [
+                {
+                  "name": "BBC News: Ukraine strikes Russian bridge to Crimea, Russia says",
+                  "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+                },
+                {
+                  "name": "The Guardian: Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+                  "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-usa-regierung-beendet-fluechtlingsstatus-somalische-staatsangehoerige",
+              "slug": "usa-regierung-beendet-fluechtlingsstatus-somalische-staatsangehoerige",
+              "title": "USA: Trump-Regierung hebt Flüchtlingsstatus für über 4'440 Somalier auf",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🛂",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+              "kurz": "US-Aussenminister Marco Rubio stuft somalische Flüchtlinge ohne dauerhafte Aufenthaltsbewilligung als Sicherheitsrisiko ein und macht den Weg für Abschiebungen frei.",
+              "summary": "Die US-Regierung hat am Freitag den Flüchtlingsstatus für alle somalischen Staatsangehörigen aufgehoben, die zwar aus humanitären Gründen in die USA aufgenommen wurden, aber keine dauerhafte Aufenthaltsbewilligung (Green Card) besitzen. Laut dem Weissen Haus sind mehr als 4'440 Personen betroffen, gegen die das Heimatschutzministerium (DHS) nun Abschiebeverfahren einleiten kann. Aussenminister Marco Rubio begründete den Schritt mit nationalen Sicherheitsinteressen und «schwerwiegenden aussenpolitischen Folgen».",
+              "gegenstimme": "Menschenrechtsorganisationen, Flüchtlingshilfswerke und Juristen kritisieren die Massnahme als pauschale Kollektivzuschreibung gegen bereits sicherheitsgeprüfte Flüchtlinge und verweisen auf die anhaltende Gewalt und Instabilität in Somalia. Befürworter der Regierungslinie verweisen hingegen auf anhaltende Terrorgefahren mit Bezug zu Somalia, fehlende Einbürgerungs- oder Green-Card-Anträge der Betroffenen sowie hohe Sozialkosten.",
+              "sources": [
+                {
+                  "name": "The White House (Primärquelle): Fact Sheet – Trump Administration Terminates Refugee Status for Somali Nationals",
+                  "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/"
+                },
+                {
+                  "name": "AP News: Rubio determines thousands of Somali refugees can be deported",
+                  "url": "https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3bf6cee21b34cc00b669b15bfb"
+                },
+                {
+                  "name": "BBC News: US says thousands of Somali refugees could be deported",
+                  "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-19-westjordanland-israel-verstaerkt-truppen-anti-terror-einsatz-strassensperren",
+              "slug": "westjordanland-israel-verstaerkt-truppen-anti-terror-einsatz-strassensperren",
+              "title": "Westjordanland: Israel verstärkt Truppen für Anti-Terror-Einsatz und sperrt Dutzende Kontrollpunkte",
+              "date": "2026-12-19",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🪖",
+              "edition": "midday",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6adf9372ee25-1793037170.jpg?resize=1920%2C1440",
+              "kurz": "Nach einer Sicherheitswarnung erhöht das israelische Militär im Westjordanland die Einsatzbereitschaft und riegelt laut palästinensischen Angaben über 50 Kontrollpunkte ab.",
+              "summary": "Die israelischen Streitkräfte (IDF) haben am Samstag ihre Truppen im besetzten Westjordanland verstärkt und nach eigenen Angaben «proaktive offensive Operationen zur Terrorabwehr» gestartet. Das zuständige Zentralkommando erhöhte die Einsatzbereitschaft nach einer nächtlichen Sicherheitswarnung. Laut Berichten von Al Jazeera und der palästinensischen Nachrichtenagentur Wafa schloss die Armee am Samstagmorgen mehr als 50 Kontrollpunkte sowie Zufahrten zu Städten wie Ramallah, Nablus, Qalqilya, Salfit und Tubas.",
+              "gegenstimme": "Palästinensische Vertreter und Menschenrechtsorganisationen kritisieren die grossflächigen Strassensperren als unverhältnismässige Kollektivstrafe, die Hunderttausende Zivilisten vom Alltag und von medizinischer Versorgung abschneidet. Das israelische Militär und Sicherheitsvertreter der Siedlungen verweisen hingegen auf konkrete Terrorwarnungen und die Notwendigkeit präventiver Einsätze zur Verhinderung von Anschlägen.",
+              "sources": [
+                {
+                  "name": "The Times of Israel: IDF confirms it bolstered forces in West Bank, says troops conducting anti-terror operations",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-bolstered-forces-in-west-bank-says-troops-conducting-anti-terror-operations/"
+                },
+                {
+                  "name": "Al Jazeera: Israeli army shuts roads, tightens restrictions across occupied West Bank",
+                  "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
                 }
               ]
             }
