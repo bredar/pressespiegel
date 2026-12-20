@@ -1,6 +1,324 @@
 {
-  "updated": "2026-12-19T17:09:01+01:00",
+  "updated": "2026-12-20T06:05:25+01:00",
   "days": [
+    {
+      "date": "2026-12-20",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-20-swisscom-siegt-vor-bundesgericht-glasfaserstreit-init7",
+              "slug": "swisscom-siegt-vor-bundesgericht-glasfaserstreit-init7",
+              "title": "Swisscom siegt vor Bundesgericht im Glasfaserstreit gegen Init7",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🌐",
+              "edition": "morning",
+              "image": "https://c.nau.ch/i/ynex4d/1360/680/sdfsdf.jpg",
+              "kurz": "Das Bundesgericht weist eine Beschwerde des Providers Init7 ab. Damit kann die Swisscom rund 140'000 bereits gebaute Glasfaseranschlüsse in Betrieb nehmen.",
+              "summary": "Das Bundesgericht hat eine Beschwerde des Winterthurer Internet- und TV-Anbieters Init7 gegen die Swisscom abgewiesen. Damit bleibt ein Urteil des Bundesverwaltungsgerichts von Ende September bestehen, das vorsorgliche Massnahmen der Wettbewerbskommission (Weko) gegen die Glasfaser-Bauweise der Swisscom aufgehoben hatte. Laut Medienberichten kann die Swisscom nun rund 140'000 bislang blockierte Glasfaseranschlüsse in Betrieb nehmen.",
+              "gegenstimme": "Init7 und weitere kleinere Telekommunikationsanbieter kritisieren die Multipunkt-Bauweise der Swisscom seit Jahren als wettbewerbswidrig. Sie argumentieren, dass eine einzige Zuleitung bis zum Strassenschacht die Netzneutralität und die Wahlfreiheit der Kunden einschränke und kleinere Anbieter stärker von der Swisscom abhängig mache.",
+              "sources": [
+                {
+                  "name": "Watson (Keystone-SDA): Swisscom siegt vor Bundesgericht im Glasfaserstreit gegen Init7",
+                  "url": "https://www.watson.ch/schweiz/swisscom/831867244-swisscom-siegt-vor-bundesgericht-im-glasfaserstreit-gegen-init7"
+                },
+                {
+                  "name": "Nau.ch (Keystone-SDA): Swisscom siegt vor Bundesgericht im Glasfaserstreit gegen Init7",
+                  "url": "https://www.nau.ch/news/wirtschaft/swisscom-siegt-vor-bundesgericht-im-glasfaserstreit-gegen-init7-67217714"
+                },
+                {
+                  "name": "cash.ch: Bundesgericht weist Beschwerde von Init7 ab",
+                  "url": "https://www.cash.ch/news/swisscom-siegt-im-glasfaserstreit-bundesgericht-weist-beschwerde-von-init7-ab-994120"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-celine-amaudruz-rechnet-nach-bundesratswahl-mit-svp-spitze-ab",
+              "slug": "celine-amaudruz-rechnet-nach-bundesratswahl-mit-svp-spitze-ab",
+              "title": "Nach Bundesratswahl: Céline Amaudruz rechnet mit SVP-Spitze und Blocher ab",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/ae38b1e7055e222cc4cd5ca3ab992dfa8742cdb1-92573105.jpg?ver=60e98fdd&fit=1200,900",
+              "kurz": "SVP-Vizepräsidentin Céline Amaudruz wirft der Parteiführung vor, bei der Bundesratswahl gezielt Thomas Aeschi bevorzugt und ihre eigene Kandidatur verhindert zu haben.",
+              "summary": "Die Genfer SVP-Nationalrätin und Parteivizepräsidentin Céline Amaudruz hat in Interviews mit der «SonntagsZeitung» und «Le Matin Dimanche» schwere Vorwürfe gegen die eigene Parteiführung erhoben. Diese habe bei der Bundesratswahl gezielt Fraktionschef Thomas Aeschi zur Wahl verhelfen wollen und andere Kandidaturen nicht mit derselben Loyalität behandelt. Zudem griff sie alt Bundesrat Christoph Blocher wegen dessen Äusserungen zum Berner Regierungsrat Pierre Alain Schnegg scharf an.",
+              "gegenstimme": "Innerhalb der SVP-Führung und bei Unterstützern von Thomas Aeschi wird die Ticketbildung als legitimer demokratischer Entscheid der Fraktion verteidigt. Kritiker von Amaudruz bemängelten zudem bereits während des Wahlkampfs fehlende Geschlossenheit und stellten infrage, ob sie im Parlament genügend mehrheitsfähig gewesen wäre.",
+              "sources": [
+                {
+                  "name": "Swissinfo (Keystone-SDA): Amaudruz wirft SVP gezielte Verhinderung ihrer Kandidatur vor",
+                  "url": "https://www.swissinfo.ch/ger/amaudruz-wirft-svp-gezielte-verhinderung-ihrer-kandidatur-vor/92573118"
+                },
+                {
+                  "name": "20 Minuten: Céline Amaudruz rechnet mit SVP-Spitze ab",
+                  "url": "https://www.20min.ch/story/genf-nach-bundesrats-pleite-amaudruz-rechnet-mit-svp-spizte-ab-103688561"
+                },
+                {
+                  "name": "Blick: Amaudruz rechnet mit Blocher, Köppel und der SVP-Spitze ab",
+                  "url": "https://www.blick.ch/politik/celine-amaudruz-rechnet-nach-bundesratswahl-mit-svp-ab/bk6jgv9"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-schweiz-auslandhilfe-nothilfe-statt-entwicklungshilfe-us-kuerzungen",
+              "slug": "schweiz-auslandhilfe-nothilfe-statt-entwicklungshilfe-us-kuerzungen",
+              "title": "Bundesbericht zu Hilfsgeldern: Schweiz stärkt Nothilfe auf Kosten der Entwicklungshilfe",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🌍",
+              "edition": "morning",
+              "image": "https://c.nau.ch/i/BJmlB5/1360/680/usaid.jpg",
+              "kurz": "Nach den massiven US-Kürzungen bei USAID richtet die Schweiz ihre Auslandhilfe neu aus: Akute Nothilfe erhält Vorrang, langfristige Entwicklungsprojekte geraten unter Druck.",
+              "summary": "Der drastische Rückzug der USA aus der internationalen Entwicklungshilfe zwingt auch die Schweiz zu einer Neuausrichtung ihrer Auslandhilfe. Wie aus einem vom Bundesrat verabschiedeten Bericht hervorgeht, sind 72 bilaterale Schweizer Projekte direkt oder indirekt mit US-Finanzierungen verknüpft, und zahlreiche Schweizer Hilfswerke spüren die Ausfälle deutlich. Laut SRF priorisiert die Schweiz künftig stärker die akute Nothilfe auf Kosten der langfristigen Entwicklungshilfe.",
+              "gegenstimme": "Entwicklungsorganisationen warnen, dass der Abbau langfristiger Projekte etwa bei Bildung, Wasserversorgung oder Beschäftigung künftige Krisen verschärft und später noch teurere Nothilfe nötig macht. Bürgerliche Politiker fordern dagegen seit längerem eine fokussiertere, kosteneffiziente Auslandhilfe mit klarer Priorität auf humanitärer Nothilfe vor Ort.",
+              "sources": [
+                {
+                  "name": "SRF: Schweiz stärkt die Nothilfe auf Kosten der Entwicklungshilfe",
+                  "url": "https://www.srf.ch/news/schweiz/bundesbericht-zu-hilfsgeldern-schweiz-staerkt-die-nothilfe-auf-kosten-der-entwicklungshilfe"
+                },
+                {
+                  "name": "Nau.ch (Keystone-SDA): US-Kürzungen schwächen Wirkung zahlreicher Schweizer Hilfsprogramme",
+                  "url": "https://www.nau.ch/politik/bundeshaus/us-kurzungen-schwachen-wirkung-zahlreicher-schweizer-hilfsprogramme-67217379"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-bag-zahlen-corona-faelle-verdoppelt-grippewelle-gestartet",
+              "slug": "bag-zahlen-corona-faelle-verdoppelt-grippewelle-gestartet",
+              "title": "BAG-Zahlen: Corona-Fälle in der Schweiz verdoppelt – gleichzeitig startet die Grippewelle",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🩺",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/12/09/d8b2d852-7d1f-461e-930e-bd8ea03b89f0.webp?auto=format%2Ccompress%2Cenhance&amp;fit=max&amp;w=1200&amp;h=1200&amp;rect=0%2C0%2C646%2C363&amp;s=785d9ceabd9deda31f5ee00bd99ccc85",
+              "kurz": "In einer Woche meldeten Schweizer Labore 1310 Corona-Fälle und 642 Influenza-Nachweise. Das BAG plant keine neuen Massnahmen, doch erste Spitäler verschärfen Regeln.",
+              "summary": "In der Schweiz nehmen sowohl Corona- als auch Grippeinfektionen kurz vor den Feiertagen deutlich zu. Laut den aktuellen Zahlen des Bundesamts für Gesundheit (BAG) wurden in der Woche vom 7. bis 13. Dezember 1310 bestätigte Corona-Fälle gemeldet – mehr als doppelt so viele wie im Vorjahr (603 Fälle). Gleichzeitig hat die saisonale Grippewelle mit 642 gemeldeten Influenza-Fällen begonnen, was einem Plus von 63 Prozent innert einer Woche entspricht.",
+              "gegenstimme": "Epidemiologen und Spitalvertreter weisen darauf hin, dass Laborzahlen nur einen Teil des Infektionsgeschehens abbilden und dass die parallele Zirkulation von Corona und Grippe Spitäler sowie Betriebe personell stark belasten kann. Kritiker strengerer Vorgaben betonen hingegen, dass Atemwegswellen im Winter normal seien und freiwillige Schutzmassnahmen ausreichten.",
+              "sources": [
+                {
+                  "name": "20 Minuten: BAG-Zahlen – Corona-Fälle verdoppelt und jetzt kommt die Grippewelle dazu",
+                  "url": "https://www.20min.ch/story/bag-zahlen-corona-faelle-verdoppelt-und-jetzt-kommt-die-grippewelle-dazu-103688130"
+                },
+                {
+                  "name": "Blick: Corona und Grippe – Welle 2026 aussergewöhnlich?",
+                  "url": "https://www.blick.ch/schweiz/corona-und-grippe-welle-2026-aussergewoehnlich/yy5rfcd"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-stanford-student-rekonstruiert-mit-gpt-6-3-geschredderte-epstein-akten",
+              "slug": "stanford-student-rekonstruiert-mit-gpt-6-3-geschredderte-epstein-akten",
+              "title": "KI-Sicherheit: Student rekonstruiert mit GPT-6.3 geschredderte Epstein-Akten zu 90 Prozent",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/8/0/4/Epstein-Schredder-578b1b30025abafe.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Ein Stanford-Student hat mit OpenAIs Modell GPT-6.3 Astra geschredderte Dokumente aus öffentlichen FBI-Akten weitgehend wieder zusammengesetzt – weit besser als das FBI-Labor 2021.",
+              "summary": "Dem Stanford-Studenten Thijs Simonian ist es mithilfe des KI-Modells GPT-6.3 Astra von OpenAI gelungen, einen geschredderten Teil der öffentlich zugänglichen FBI-Akten im Fall Jeffrey Epstein nach eigenen Angaben zu knapp 90 Prozent wieder lesbar zu machen. Das eigene Kriminallabor des FBI hatte 2021 bei demselben Material lediglich rund 25 Prozent geschafft. Neue strafrechtlich relevante Enthüllungen zum Epstein-Netzwerk ergaben sich daraus zwar nicht, doch sorgt das Experiment für eine Debatte über Datensicherheit.",
+              "gegenstimme": "Sicherheitsexperten und Kritiker weisen darauf hin, dass das zugrunde liegende FBI-Material ohnehin stark geschwärzt war und die KI-Rekonstruktion teils fehlerhafte visuelle Rückschlüsse und Textinterpretationen produzierte. Entsprechend seien Ergebnisse von KI-Puzzles forensisch nicht ohne Weiteres als Beweismittel verwertbar.",
+              "sources": [
+                {
+                  "name": "Heise online: Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
+                  "url": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html"
+                },
+                {
+                  "name": "XDA Developers: Someone used OpenAI's GPT-6.3 Astra to reconstruct shredded documents",
+                  "url": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-reconstruct-shredded-documents-from-pile-of-cut-up-paper/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-australien-cyberangriffswelle-innenministerium-aldi-kmart",
+              "slug": "australien-cyberangriffswelle-innenministerium-aldi-kmart",
+              "title": "Cyberangriffswelle in Australien trifft Innenministerium, Aldi und Kmart",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛡️",
+              "edition": "morning",
+              "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9ae3a5fa430a3711e38763940709b08",
+              "kurz": "In Australien hat eine Welle von Cyberangriffen nun auch das Innenministerium sowie die Handelsketten Aldi und Kmart getroffen. Die Regierung warnt vor weiteren Attacken.",
+              "summary": "Eine anhaltende Welle von Cyberangriffen in Australien hat nun das Bundesinnenministerium (Department of Home Affairs) sowie die Einzelhandelsketten Aldi und Kmart getroffen. Das für Cybersicherheit und kritische Infrastruktur zuständige Ministerium musste mehrere Online-Formulare und Portale vorübergehend vom Netz nehmen. Innen- und Cybersicherheitsminister Tony Burke warnte die Bevölkerung, dass die Angriffe in den kommenden Monaten weiter zunehmen dürften.",
+              "gegenstimme": "Oppositionspolitiker und Datenschützer in Australien kritisieren, dass Unternehmen und Behörden weiterhin viel zu viele sensible Kundendaten zentral speichern und damit attraktive Ziele bieten. Zudem wird der Regierung vorgeworfen, die nationale Cyberabwehr trotz wiederkehrender Grossangriffe noch nicht ausreichend gehärtet zu haben.",
+              "sources": [
+                {
+                  "name": "The Guardian: Home affairs, Aldi, Kmart among latest affected by cyber-attacks",
+                  "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+                },
+                {
+                  "name": "Al Jazeera: Australia’s Department of Home Affairs hit by cyberattack",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-baden-wuerttemberg-baugenehmigung-gigawatt-batteriespeicher",
+              "slug": "baden-wuerttemberg-baugenehmigung-gigawatt-batteriespeicher",
+              "title": "Energiewende: Baugenehmigung für 1-Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🔋",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/7/9/7/ADS-TEC-Energy_SWLB_BESS5000_Delivery_Ludwigsburg_2026-df33038923e11265.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Im Kreis Ludwigsburg darf einer der grössten Batteriespeicher Europas entstehen: 1 Gigawatt Leistung und 4 Gigawattstunden Kapazität sollen das süddeutsche Stromnetz stabilisieren.",
+              "summary": "Die Behörden in Baden-Württemberg haben die bau- und immissionsschutzrechtliche Genehmigung für eines der grössten Batteriespeicherkraftwerke Europas erteilt. Die Anlage des Unternehmens ADS-TEC Energy soll nahe dem Umspannwerk Pulverdingen im Kreis Ludwigsburg entstehen und rund 1 Gigawatt Leistung sowie 4 Gigawattstunden Speicherkapazität bieten. Laut Betreiber entspricht dies etwa dem Tagesstromverbrauch von rund 400'000 Einfamilienhäusern.",
+              "gegenstimme": "Energieökonomen und Kritiker verweisen darauf, dass Batteriespeicher zwar kurzfristige Netzschwankungen und Tagesspitzen ausgleichen können, jedoch mehrwöchige Dunkelflauten im Winter nicht überbrücken. Zudem ist die endgültige Projektfinanzierung mit Investoren noch nicht abgeschlossen, sodass Zeitplan und Wirtschaftlichkeit weiterhin von den Marktbedingungen abhängen.",
+              "sources": [
+                {
+                  "name": "Heise online (dpa): Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
+                  "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html"
+                },
+                {
+                  "name": "Windkraft-Journal (ADS-TEC Energy): Genehmigung für 1GW-Batteriespeicherkraftwerk erteilt",
+                  "url": "https://www.windkraft-journal.de/2026/12/18/genehmigung-fuer-das-1gw-batteriespeicherkraftwerk-der-ads-tec-energy-in-sueddeutschland-erteilt/230406"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-israel-proteste-tel-aviv-regierung-eisenkot-polizisten-verletzt",
+              "slug": "israel-proteste-tel-aviv-regierung-eisenkot-polizisten-verletzt",
+              "title": "Israel: Zehntausende demonstrieren in Tel Aviv gegen neue Regierung – Dutzende Polizisten verletzt",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b2700318046f03a1d38de95/3ce913bac4024060c08d08060f1ba28a-master/ci16x9-w1200/dpa-com-261219-99-629002-jpg",
+              "kurz": "Bei gewaltsamen Protesten der rechten Opposition gegen Ministerpräsident Gadi Eisenkot blockierten Demonstranten die Ayalon-Autobahn in Tel Aviv. Mindestens 29 Polizisten wurden verletzt.",
+              "summary": "Zehntausende Anhänger der rechten Opposition haben am Samstagabend in Tel Aviv gegen die neue israelische Regierung unter Ministerpräsident Gadi Eisenkot demonstriert. Nach Polizeiangaben eskalierte die Kundgebung: Demonstranten blockierten die Ayalon-Stadtautobahn, legten Feuer und warfen Steine, Eisenstangen sowie Feuerwerkskörper auf Einsatzkräfte, die Wasserwerfer und Tränengas einsetzten. Laut BBC und Al Jazeera wurden 29 Polizisten verletzt (WELT spricht unter Berufung auf neuere Angaben sogar von über 40) und mindestens 20 Personen festgenommen.",
+              "gegenstimme": "Die Demonstrierenden und Ex-Regierungschef Benjamin Netanjahu bezeichnen das neue Kabinett als «Regierung des Betrugs», weil die Minderheitsregierung bei Abstimmungen auf arabische Abgeordnete angewiesen ist. Netanjahu rief seine Anhänger zwar zur Fortsetzung der Proteste bis zum Sturz der Regierung auf, mahnte dabei jedoch ausdrücklich zum Gewaltverzicht.",
+              "sources": [
+                {
+                  "name": "WELT: Rechte Opposition protestiert in Tel Aviv – Netanjahu will Sturz von Regierung Eisenkot",
+                  "url": "https://www.welt.de/politik/article6b2700318046f03a1d38de95/israel-rechte-opposition-protestiert-in-tel-aviv-netanjahu-will-sturz-von-regierung-eisenkot.html"
+                },
+                {
+                  "name": "BBC News: Police officers injured as Israel anti-government protests turn violent",
+                  "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+                },
+                {
+                  "name": "Fox News: Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+                  "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+                },
+                {
+                  "name": "Al Jazeera: Thousands join Israel’s biggest protest yet against new government",
+                  "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-usa-planen-waffenlieferungen-sechs-bis-sieben-milliarden-israel",
+              "slug": "usa-planen-waffenlieferungen-sechs-bis-sieben-milliarden-israel",
+              "title": "USA planen Waffenlieferungen für bis zu 7 Milliarden Dollar an Israel – Demokraten empört",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+              "kurz": "Die Trump-Regierung informiert den Kongress über ein Rüstungspaket von insgesamt 7,8 Milliarden Dollar für vier Länder – der grösste Teil geht an Israel.",
+              "summary": "Die US-Regierung unter Präsident Donald Trump treibt umfangreiche neue Waffenverkäufe an Israel voran und stösst damit auf heftigen Protest führender Demokraten im Kongress. Das US-Aussenministerium bestätigte der BBC und Reuters, dass es den Kongress über 13 Rüstungsgeschäfte im Gesamtwert von rund 7,8 Milliarden Dollar an vier Länder – Israel, die Vereinigten Arabischen Emirate, El Salvador und Georgien – informiert habe. Laut Medienberichten entfällt der weitaus grösste Anteil von rund 6 bis 7 Milliarden Dollar auf Israel.",
+              "gegenstimme": "Das US-Aussenministerium verteidigt die Lieferungen damit, dass der Kongress vollständig konsultiert worden sei und die Waffen dazu dienten, Israels Bestände nach den Gefechten gegen die Hamas, die Hisbollah und weitere Gegner wieder aufzufüllen. Unterstützer der Trump-Regierung betonen, eine starke Abschreckung Israels liege im amerikanischen Sicherheitsinteresse.",
+              "sources": [
+                {
+                  "name": "BBC News: Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+                  "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+                },
+                {
+                  "name": "The Guardian (mit Reuters/NYT): Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-serbien-explosion-sprengstofffabrik-us-geheimdienste-vermuten-russland",
+              "slug": "serbien-explosion-sprengstofffabrik-us-geheimdienste-vermuten-russland",
+              "title": "Serbien: US-Geheimdienste vermuten russischen Geheimdienst GRU hinter Fabrik-Explosionen",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/8d8f51a3-ba26-4d62-b11f-81a222fccc90/AAABopD-C10/AAABnSSvrFg/16x9-big/serbien-298.jpg?width=1280",
+              "kurz": "Nach den verheerenden Explosionen in einer serbischen Sprengstofffabrik mit 16 Toten bittet Belgrad um internationale Ermittlungshilfe. US-Dienste verdächtigen Moskau.",
+              "summary": "Nach den schweren Explosionen in der serbischen Sprengstofffabrik Prva Iskra in Barič südwestlich von Belgrad mit 16 Toten und mehr als 1700 Verletzten vermuten US-Geheimdienste laut einem Bericht der «New York Times» den russischen Militärgeheimdienst GRU hinter der Katastrophe. Die Detonationen vom 12. Dezember wären demnach kein Unfall, sondern ein gezielter Sabotageakt. Serbiens Übergangspräsident Aleksandar Čupić kündigte am Samstag an, internationale Unterstützung für die Ermittlungen anzufordern.",
+              "gegenstimme": "Moskau wies die Vorwürfe scharf zurück: Eine russische Sprecherin erklärte laut BBC, man sei empört über Mutmassungen einer «russischen Verbindung» zu der tödlichen Explosion. Auch die serbische Staatsanwaltschaft hat die Ursache bislang nicht festgelegt und schliesst offiziell noch keine Möglichkeit aus.",
+              "sources": [
+                {
+                  "name": "Tagesschau: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+                  "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+                },
+                {
+                  "name": "BBC News: Serbia seeks international help to investigate factory explosion",
+                  "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+                },
+                {
+                  "name": "WELT: US-Geheimdienste vermuten russischen Geheimdienst hinter Explosion in Serbien",
+                  "url": "https://www.welt.de/politik/article6b26dcb9b95cbfb855acc79e/serbien-us-geheimdienste-vermuten-laut-nyt-russischen-geheimdienst-hinter-explosion.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-jordanien-richtet-neun-terroristen-hin-darunter-taeter-kirchenanschlag",
+              "slug": "jordanien-richtet-neun-terroristen-hin-darunter-taeter-kirchenanschlag",
+              "title": "Jordanien richtet neun wegen Terrorismus Verurteilte hin – darunter drei Täter des Kirchenanschlags",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://dam.mediacorp.sg/image/upload/s--glRLNDIJ--/c_crop,h_1125,w_2000,x_0,y_81/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/10/24/000_d48x36n.jpg?itok=IV51MdJC",
+              "kurz": "In der grössten Massenhinrichtung seit fast zehn Jahren hat Jordanien neun Männer gehängt – darunter drei Attentäter, die im Oktober bei einem Angriff auf eine orthodoxe Kirche zehn Menschen töteten.",
+              "summary": "Jordanien hat am Sonntag im Morgengrauen im Gefängnis Sawaqa neun wegen Terrorismusdelikten verurteilte Männer durch den Strang hingerichtet. Unter den Hingerichteten befinden sich drei Männer – zwei jordanische Brüder und ihr Schwager –, die im November wegen des tödlichen Anschlags vom 23. Oktober 2026 auf eine griechisch-orthodoxe Kirche im Dorf Hammoud (Gouvernement Karak) zum Tod verurteilt worden waren. Bei jenem gezielten Angriff auf Christen waren zehn Menschen getötet worden.",
+              "gegenstimme": "Menschenrechtsorganisationen lehnen die Todesstrafe grundsätzlich ab und kritisieren Massenhinrichtungen sowie die rasche Urteilsvollstreckung in Jordanien als unvereinbar mit internationalen Rechtsstandards. Befürworter in Jordanien betonen dagegen die Abschreckungswirkung und verweisen darauf, dass sich sogar die Familien der Täter von ihnen losgesagt hätten.",
+              "sources": [
+                {
+                  "name": "Channel News Asia (AFP): Jordan hangs nine over terrorism offences, including deadly church attack",
+                  "url": "https://www.channelnewsasia.com/world/jordan-hangs-nine-terrorism-offences-deadly-church-attack-6727736"
+                },
+                {
+                  "name": "Al Jazeera: Jordan executes three men for deadly church attack",
+                  "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-20-ukraine-ex-armeechef-saluschnyj-reicht-ruecktritt-als-botschafter-ein",
+              "slug": "ukraine-ex-armeechef-saluschnyj-reicht-ruecktritt-als-botschafter-ein",
+              "title": "Ukraine: Ex-Armeechef Walerij Saluschnyj reicht Rücktritt als Botschafter in London ein",
+              "date": "2026-12-20",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "image": "https://i.guim.co.uk/img/media/15085fc100257b4c63137d4d2b65f4e835651bb7/442_0_4421_3537/master/4421.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ccd8b64636577e4633de60d34dec8eff",
+              "kurz": "Der populäre frühere Oberbefehlshaber der ukrainischen Armee will seinen Botschafterposten in Grossbritannien aufgeben – kurz nachdem er eine Meinungsumfrage anführte.",
+              "summary": "Der ehemalige ukrainische Armeechef Walerij Saluschnyj hat ein Rücktrittsgesuch als Botschafter in Grossbritannien eingereicht. Wie seine Medienberaterin Oksana Torop gegenüber Radio Free Europe/Radio Liberty (RFE/RL) bestätigte, wurde das an Präsident Wolodymyr Selenskyj gerichtete Schreiben formell über das Aussenministerium eingereicht. Der Schritt folgt kurz auf eine Meinungsumfrage, in der Saluschnyj an der Spitze der Beliebtheitswerte lag.",
+              "gegenstimme": "Das ukrainische Präsidialamt hatte zuvor erklärt, kein Rücktrittsschreiben erhalten zu haben, und betonte, Selenskyj und Saluschnyj hätten kürzlich nicht miteinander gesprochen. Politische Beobachter warnen zudem davor, den Rücktritt vorschnell als Beginn eines Wahlkampfs zu deuten, da in der Ukraine wegen des Kriegsrechts derzeit keine Wahlen stattfinden.",
+              "sources": [
+                {
+                  "name": "The Guardian: Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+                  "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+                },
+                {
+                  "name": "RFE/RL: Ukraine's Ambassador To UK And Ex-Military Chief Zaluzhniy Submits Resignation",
+                  "url": "https://www.rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-19",
       "editions": {
