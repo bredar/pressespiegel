@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:00:00+01:00",
+  "updated": "2026-12-21T12:02:07+01:00",
   "days": [
     {
       "date": "2026-12-21",
@@ -304,6 +304,299 @@
                 {
                   "name": "dpa international: Death toll rises to 20 after refugee boat sinks off Lampedusa",
                   "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261219-930-175757"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-21-migros-thomas-eisele-neuer-ceo-martin-lutz-supermarkt",
+              "slug": "migros-thomas-eisele-neuer-ceo-martin-lutz-supermarkt",
+              "title": "Migros ernennt Thomas Eisele zum neuen CEO – Martin Lutz führt Supermarkt AG",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🛒",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/21/e79e91f5-ca01-46ef-8813-42a433b5f3fa.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=4587,2580,x127,y0&wmark=nzz",
+              "kurz": "Der Migros-Genossenschafts-Bund beruft Thomas Eisele per 1. Juli 2027 als Nachfolger von Mario Irminger. Martin Lutz übernimmt gleichzeitig die Migros Supermarkt AG.",
+              "summary": "Die Verwaltung des Migros-Genossenschafts-Bundes (MGB) hat am Montag den 52-jährigen Thomas Eisele per 1. Juli 2027 zum neuen CEO der Migros-Gruppe ernannt. Er folgt auf Mario Irminger, der den Konzern seit 2023 führt. Gleichzeitig übernimmt der 53-jährige Martin Lutz von Peter Diethelm die Leitung der Migros Supermarkt AG.",
+              "gegenstimme": "Kritiker bezweifeln, dass eine rein interne Nachfolgelösung genug Abstand zu den gewachsenen Genossenschaftsstrukturen bietet, um den laufenden Umbau konsequent durchzusetzen; zudem bleibt offen, ob die geplante Gruppengenossenschaft bei den regionalen Genossenschaften auf genügend Rückhalt stösst.",
+              "sources": [
+                {
+                  "name": "SRF News: Nachfolger von Mario Irminger – Migros ernennt Thomas Eisele zum neuen CEO",
+                  "url": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo"
+                },
+                {
+                  "name": "NZZ: Neues Führungsduo für die Migros – Thomas Eisele wird CEO, Martin Lutz übernimmt die Supermarkt AG",
+                  "url": "https://www.nzz.ch/wirtschaft/neues-fuehrungsduo-fuer-die-migros-thomas-eisele-wird-ceo-martin-lutz-uebernimmt-die-supermarkt-ag-ld.10098446"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-galaxus-datendiebstahl-hackergruppe-syntax-korrigiert-zahlen",
+              "slug": "galaxus-datendiebstahl-hackergruppe-syntax-korrigiert-zahlen",
+              "title": "Galaxus-Datendiebstahl: Hackergruppe korrigiert Angaben drastisch nach unten",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "midday",
+              "image": "https://www.galaxus.ch/im/Files/7/8/2/7/6/7/1/0/Vorschaubild%20Hacker-Drohung%202272x227221.png?impolicy=teaser&resizeWidth=1136&resizeHeight=568",
+              "kurz": "Statt 450'000 spricht die Hackergruppe Syntax neu von rund 36'000 betroffenen Galaxus- und Digitec-Datensätzen. Die Daten stammen laut Galaxus von einem früheren Versicherungspartner.",
+              "summary": "Die Hackergruppe Syntax hat am Wochenende ihre Angaben zum mutmasslichen Datendiebstahl rund um Digitec Galaxus massiv reduziert: Statt ursprünglich 450'000 nennt sie nun rund 36'000 betroffene Datensätze. Laut einem Update von Galaxus vom Montagmorgen flossen die Daten beim Versicherungsanbieter Bolttech (ehemals I-Surance) ab, mit dem der Händler seit 2024 nicht mehr zusammenarbeitet.",
+              "gegenstimme": "Datenschützer und Sicherheitsfachleute betonen, dass auch 36'000 kompromittierte Kundendatensätze ein erhebliches Risiko für Phishing und Identitätsmissbrauch darstellen und zeigen, wie lange Kundendaten nach dem Ende einer Geschäftspartnerschaft bei Drittanbietern verbleiben.",
+              "sources": [
+                {
+                  "name": "NZZ: Cyberattacken in Europa – Hackergruppe korrigiert Angaben zu Galaxus-Datendiebstahl deutlich nach unten",
+                  "url": "https://www.nzz.ch/wissenschaft/cyberattacken-in-europa-outdoor-haendler-transa-meldet-ki-gestuetzten-angriff-ld.10096507"
+                },
+                {
+                  "name": "Digitec Galaxus (Primärquelle): Hacker-Drohung gegen Galaxus? Das musst du wissen (Update 21.12.2026)",
+                  "url": "https://www.galaxus.ch/de/page/hacker-drohung-gegen-galaxus-das-musst-du-wissen-44777"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-gruyere-aop-krise-produktionskuerzung-zehn-prozent",
+              "slug": "gruyere-aop-krise-produktionskuerzung-zehn-prozent",
+              "title": "Gruyère AOP unter Druck: Sortenorganisation kürzt Produktion um zehn Prozent",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🧀",
+              "edition": "midday",
+              "image": "https://img.rts.ch/medias/2026/image/dcc2e7b6-29454312.image?w=1200&h=630",
+              "kurz": "Wegen sinkender Verkäufe in der Schweiz und hoher US-Zölle halbiert die Interprofession du Gruyère ihre Quoten nicht, verdoppelt aber die Kürzung von fünf auf zehn Prozent.",
+              "summary": "Die Branchenorganisation Interprofession du Gruyère verschärft die Produktionsbeschränkung für Gruyère AOP und erhöht die Kürzung der Quoten ab 2027 von bisher fünf auf zehn Prozent. Grund sind rückläufige Absätze im Inland, eine Milchüberproduktion in der Schweiz sowie US-Zölle, die den Käse in den Vereinigten Staaten um rund 50 Prozent verteuert haben.",
+              "gegenstimme": "Milchproduzenten warnen vor empfindlichen Einkommenseinbussen – ein Neuenburger Landwirt beziffert den Verlust gegenüber RTS auf mehr als einen Monatslohn pro Jahr – und kritisieren, dass die Branche zu spät auf die Überproduktion im Schweizer Milchmarkt reagiert habe.",
+              "sources": [
+                {
+                  "name": "RTS: Baisse des ventes – le Gruyère AOP réduit sa production",
+                  "url": "https://www.rts.ch/info/economie/2026/article/baisse-des-ventes-le-gruyere-aop-reduit-sa-production-29454343.html"
+                },
+                {
+                  "name": "Watson / Keystone-SDA: Gruyère AOP steckt in der Krise – das sind die Gründe",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/164898211-gruyere-aop-steckt-in-der-krise-das-sind-die-gruende"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-micasa-finanzierung-geplatzt-ausstehende-bestellungen",
+              "slug": "micasa-finanzierung-geplatzt-ausstehende-bestellungen",
+              "title": "Micasa in akuter Krise: Zugesagte Finanzspritze ist geplatzt",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🛋️",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf/0eb880d.jpg",
+              "kurz": "Beim früheren Migros-Möbelhaus Micasa ist eine schriftlich zugesagte Finanzierung nicht zustande gekommen. Rund 500 Mitarbeitende und zahlreiche Kunden bangen weiter.",
+              "summary": "Der finanziell angeschlagene Möbelhändler Micasa muss weiter um sein Überleben kämpfen: Eine zuletzt schriftlich in Aussicht gestellte Finanzierung ist nicht zustande gekommen. Das Unternehmen mit rund 500 Mitarbeitenden sucht nun nach alternativen Geldgebern, während Kunden weiterhin auf ausstehende Möbelbestellungen warten.",
+              "gegenstimme": "Konsumentenschützer raten angesichts der geplatzten Finanzierung und offener Lieferungen zur Vorsicht bei Vorauszahlungen und bezweifeln, ob der Zweckoptimismus der Unternehmensführung angesichts der anhaltenden Krise im Möbelhandel gerechtfertigt ist.",
+              "sources": [
+                {
+                  "name": "SRF Kassensturz Espresso: Krise bei Möbelhändler – Ausstehende Bestellungen, Micasa ist trotz Krise zuversichtlich",
+                  "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/krise-bei-moebelhaendler-ausstehende-bestellungen-micasa-ist-trotz-krise-zuversichtlich"
+                },
+                {
+                  "name": "Blick: Micasa – Finanzierung nicht zustande gekommen",
+                  "url": "https://www.blick.ch/wirtschaft/micasa-finanzierung-nicht-zustande-gekommen/hew8636"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-telekom-bayern-ki-gigafactory-schweinfurt",
+              "slug": "telekom-bayern-ki-gigafactory-schweinfurt",
+              "title": "Deutsche Telekom und Bayern planen KI-Gigafactory in Schweinfurt",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🖥️",
+              "edition": "midday",
+              "image": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ca682705-cece-4194-8b3b-4234c218d82e/as/image.webp?quality=90",
+              "kurz": "Auf dem Gelände einer ehemaligen US-Kaserne in Schweinfurt will die Deutsche Telekom mit dem Freistaat Bayern eine grosse KI-Fabrik errichten und sich um EU-Förderung bewerben.",
+              "summary": "Die Deutsche Telekom und der Freistaat Bayern haben am Montag eine Absichtserklärung (Memorandum of Understanding) für den Bau einer sogenannten KI-Gigafactory im bayerischen Schweinfurt unterzeichnet. Das grosse KI-Rechenzentrum soll auf dem Gelände einer ehemaligen US-Militärkaserne entstehen und als Grundlage für eine Bewerbung um eine europäische AI Gigafactory dienen.",
+              "gegenstimme": "Branchenbeobachter bemängeln, dass bislang weder Investitionsvolumen noch Zeitplan, Strombedarf oder technische Eckdaten genannt wurden; zudem warnen Energieexperten, dass grosse KI-Rechenzentren die ohnehin hohen Strompreise und Netzengpässe in Süddeutschland weiter verschärfen könnten.",
+              "sources": [
+                {
+                  "name": "Heise online: Telekom will erste KI-Gigafactory in Bayern bauen",
+                  "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html"
+                },
+                {
+                  "name": "Deutsche Telekom (Primärquelle): Deutsche Telekom und Freistaat Bayern beschliessen nächsten Schritt für souveräne KI-Infrastruktur",
+                  "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-meta-muse-ki-chats-werbung-facebook-instagram",
+              "slug": "meta-muse-ki-chats-werbung-facebook-instagram",
+              "title": "Kehrtwende bei Meta: Muse-KI-Chats sollen nun doch für Werbung genutzt werden",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "📱",
+              "edition": "midday",
+              "image": "https://images.axios.com/HQQbPz0-w85sTvo67sXaetjSt8Y=/0x0:1920x1080/1366x768/2026/12/18/1797637480913.jpg",
+              "kurz": "Nur wenige Wochen nach gegenteiligen Zusicherungen zum EU-Start will Meta über einen neuen Konnektor Interessen aus Muse-KI-Gesprächen für Werbung auf Facebook und Instagram nutzen.",
+              "summary": "Meta kündigt eine Kurskorrektur bei seinem persönlichen KI-Agenten Muse an: Über eine neue, laut Konzern optionale Funktion namens «Interests» sollen künftig aus Nutzer-Chats abgeleitete Interessen und Kaufpräferenzen zur Personalisierung von Werbung auf Facebook und Instagram weitergegeben werden. Noch beim EU-Start von Muse Anfang Dezember hatte Meta eine Weitergabe an Werbesysteme ausgeschlossen.",
+              "gegenstimme": "Datenschützer sehen in der raschen Kehrtwende einen weiteren Vertrauensbruch und warnen, dass Nutzer KI-Assistenten deutlich intimere Lebenspläne und Kaufabsichten anvertrauen als klassischen Suchmaschinen, weshalb selbst zusammengefasste Interessenprofile hochsensibel seien.",
+              "sources": [
+                {
+                  "name": "Heise online: Meta will nun doch Muse-Chats für Werbung auf Facebook und Instagram nutzen",
+                  "url": "https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html"
+                },
+                {
+                  "name": "Axios: Meta's AI ambitions circle back to advertising",
+                  "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-lyten-kaufvertrag-northvolt-reste-heide",
+              "slug": "lyten-kaufvertrag-northvolt-reste-heide",
+              "title": "US-Start-up Lyten unterzeichnet Kaufvertrag für Northvolt-Reste bei Heide",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🔋",
+              "edition": "midday",
+              "image": "https://cdn.prod.www.spiegel.de/images/40c70fc6-4c9a-4a35-b4db-6acd105ed095_w1200_r1.778_fpx68.51_fpy49.98.jpg",
+              "kurz": "Das US-Unternehmen Lyten übernimmt das rund 110 Hektar grosse Gelände der insolventen Northvolt Drei in Schleswig-Holstein – geplant ist zunächst ein Rechenzentrum statt einer Batteriefabrik.",
+              "summary": "Das US-Start-up Lyten hat einen Kaufvertrag zur Übernahme der Vermögenswerte des insolventen Batterieherstellers Northvolt Drei bei Heide in Schleswig-Holstein unterzeichnet, wie das Unternehmen am Montag bekanntgab. Zum Paket gehören das rund 110 Hektar grosse Gelände samt Maschinen; die Pläne fallen jedoch deutlich kleiner aus als ursprünglich vorgesehen und sehen zunächst ein Rechenzentrum statt einer riesigen Batteriezellfabrik vor.",
+              "gegenstimme": "Kritiker aus Wirtschaft und Politik verweisen darauf, dass das einstige Prestigeprojekt mit hohen staatlichen Fördergeldern angeschoben wurde und nun deutlich weniger Arbeitsplätze sowie keine sofortige europäische Batteriezellproduktion bietet; zudem müssen die betroffenen Gemeinden dem Vorhaben erst noch zustimmen.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: Northvolt-Reste bei Heide in Schleswig-Holstein – Lyten unterzeichnet Kaufvertrag",
+                  "url": "https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2"
+                },
+                {
+                  "name": "NDR: Northvolt-Verkauf – Lyten-Vertrag ist unterschrieben",
+                  "url": "https://www.ndr.de/nachrichten/schleswig-holstein/northvolt-verkauf-lyten-vertrag-ist-unterschrieben,lyten-signing-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-erfurt-steinwuerfe-ice-syrer-aufenthaltsrecht-thueringen",
+              "slug": "erfurt-steinwuerfe-ice-syrer-aufenthaltsrecht-thueringen",
+              "title": "Steinwürfe auf ICE in Erfurt: Ministerin fordert Prüfung des Schutzstatus von Syrern",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🚆",
+              "edition": "midday",
+              "image": "https://images.welt.de/6b28eb358046f03a1d38f874/acccf8070f454acd01bddc40c15c9d86-master/ci16x9-w1200/633665170-jpg",
+              "kurz": "Nachdem ein 24-jähriger Syrer am Erfurter Hauptbahnhof Schottersteine auf einen ICE und Reisende warf, verlangt Thüringens Migrationsministerin Beate Meissner aufenthaltsrechtliche Konsequenzen.",
+              "summary": "Nach einem Angriff am Erfurter Hauptbahnhof, bei dem ein 24-jähriger syrischer Staatsangehöriger im Gleisbereich Schottersteine auf einen ICE und Reisende warf und ein Zugbegleiter verletzt wurde, fordert Thüringens Justiz- und Migrationsministerin Beate Meissner (CDU) eine grundlegende Überprüfung der Aufenthaltstitel syrischer Staatsangehöriger. Reisende stoppten den Mann, ehe die Polizei ihn in Gewahrsam nahm.",
+              "gegenstimme": "Menschenrechtsorganisationen und linke Parteien lehnen es ab, aus einzelnen Straftaten pauschale Konsequenzen für den Schutzstatus ganzer Nationalitäten abzuleiten, und verweisen auf das individuelle Asyl- und Strafrecht; zudem sorgte ein Video des Vorfalls für Kritik, weil darauf ein Tritt eines Passanten gegen den gestellten Täter zu sehen sein soll.",
+              "sources": [
+                {
+                  "name": "WELT: Syrer warf Steine auf ICE und Passagiere – Ministerin fordert Konsequenzen für Aufenthaltsrecht",
+                  "url": "https://www.welt.de/politik/deutschland/article6b28eb358046f03a1d38f874/erfurt-syrer-warf-steine-auf-ice-und-passagiere-ministerin-fordert-konsequenzen-fuer-aufenthaltsrecht.html"
+                },
+                {
+                  "name": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz (Primärquelle): Meissner – Prüfung des Aufenthaltsstatus von Syrern richtig",
+                  "url": "https://justiz.thueringen.de/aktuelles/medieninformationen/detailseite/62-2026"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-serbien-sprengstofffabrik-explosion-eu-ermittler-russland-verdacht",
+              "slug": "serbien-sprengstofffabrik-explosion-eu-ermittler-russland-verdacht",
+              "title": "Explosion in serbischer Sprengstofffabrik: EU-Ermittler helfen – Verdacht auf Russland",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+              "kurz": "Nach der tödlichen Explosion in einer Munitionsfabrik bei Belgrad mit 16 Toten reisen heute Eurojust-Ermittler nach Serbien. US-Geheimdienste vermuten russische Sabotage.",
+              "summary": "Ein Team europäischer Ermittler und Staatsanwälte der EU-Justizbehörde Eurojust reist am Montag nach Serbien, um bei der Aufklärung der verheerenden Explosion in einer Sprengstoff- und Munitionsfabrik in Barič nahe Belgrad zu helfen. Bei dem Unglück vom 12. Dezember kamen 16 Menschen ums Leben, über 1700 wurden verletzt; laut US-Medienberichten vermuten US-Geheimdienste den russischen Militärgeheimdienst hinter der Tat.",
+              "gegenstimme": "Moskau weist jede Verwicklung kategorisch zurück. Kritiker mahnen zudem, dass die Geheimdienstvermutungen bislang ausschliesslich auf anonymen Quellen in US-Medien («New York Times», «Financial Times») beruhen und weder Serbien noch Eurojust bislang forensische Beweise für eine Sabotage vorgelegt haben.",
+              "sources": [
+                {
+                  "name": "BBC News: European investigators to help Serbia establish cause of deadly explosion",
+                  "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"
+                },
+                {
+                  "name": "SRF News: Zerstörte Sprengstofffabrik – Steckt Russland hinter Explosionen in Serbien?",
+                  "url": "https://www.srf.ch/news/international/zerstoerte-sprengstofffabrik-steckt-russland-hinter-explosionen-in-serbien"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-ukraine-angriffe-krim-bruecke-bahnverkehr-gestoppt",
+              "slug": "ukraine-angriffe-krim-bruecke-bahnverkehr-gestoppt",
+              "title": "Ukraine meldet Stopp des Bahnverkehrs nach neuen Angriffen auf Krim-Brücke",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🌉",
+              "edition": "midday",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T180434Z_1662084828_RC2XAPA4DHZ6_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-CRIMEA-1797838240.jpg?resize=1920%2C1440",
+              "kurz": "Nach massiven Drohnen- und Raketenangriffen am Wochenende meldet Kiew eine vollständige Unterbrechung des Bahnverkehrs über die Kertsch-Brücke. Auch russische Behörden bestätigen Sperrungen.",
+              "summary": "Der ukrainische Generalstab hat nach mehrstufigen Angriffen am Freitag und Sonntag gemeldet, den Bahnverkehr über die strategisch wichtige Krim-Brücke (Kertsch-Brücke) vollständig unterbrochen zu haben. Der von Russland eingesetzte Krim-Chef Sergej Aksjonow sprach von über 200 eingesetzten ukrainischen Drohnen und Raketen; der Verkehr über die Brücke wurde für Schadensinspektionen ausgesetzt.",
+              "gegenstimme": "Militäranalysten weisen darauf hin, dass Russland seine Nachschublinien auf die annektierte Halbinsel in den vergangenen Jahren teilweise über das besetzte südukrainische Festland diversifiziert hat, sodass ein vorübergehender Ausfall der Brücke zwar symbolisch und logistisch schmerzhaft ist, die russische Versorgung aber nicht sofort kollabieren lässt.",
+              "sources": [
+                {
+                  "name": "BBC News: Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+                  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+                },
+                {
+                  "name": "Al Jazeera: Russia's Crimea crisis – How is Ukraine striking the Kerch Bridge again?",
+                  "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-polen-geheimdienst-mutmasslich-russischer-brandanschlag-danzig",
+              "slug": "polen-geheimdienst-mutmasslich-russischer-brandanschlag-danzig",
+              "title": "Polnischer Geheimdienst vereitelt mutmasslich russischen Brandanschlag in Danzig",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🔥",
+              "edition": "midday",
+              "image": "https://cdn.prod.www.spiegel.de/images/d9bfd1bb-f0ed-4a09-b153-8f3580ef9443_w1200_r1.778_fpx52_fpy40.jpg",
+              "kurz": "Polens Inlandsgeheimdienst ABW hat polnische Staatsbürger festgenommen, die im Auftrag Russlands ein Lager mit Reifen für die ukrainische Armee anzünden wollten.",
+              "summary": "Polens Inlandsgeheimdienst ABW hat mutmassliche Saboteure festgenommen, die im Auftrag Russlands einen Brandanschlag auf ein Lager mit Reifen für die ukrainische Armee in Danzig geplant haben sollen. Wie Innenminister und Geheimdienstkoordinator Tomasz Siemoniak am Montag mitteilte, wurden im Zusammenhang mit dem Fall insgesamt vier polnische Staatsbürger im Alter von 30 bis 42 Jahren gefasst.",
+              "gegenstimme": "Rechtsexperten und Beobachter betonen, dass die Vorwürfe der russischen Auftraggeberschaft bislang auf Angaben der polnischen Sicherheitsbehörden beruhen und erst in einem ordentlichen Gerichtsverfahren bewiesen werden müssen; Moskau bestreitet regelmässig, Sabotageakte in EU-Staaten zu steuern.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: Polen will mutmasslich russischen Brandanschlag verhindert haben",
+                  "url": "https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3"
+                },
+                {
+                  "name": "Euronews: Russische Spione? Polnischer Geheimdienst vereitelt Brandanschlag",
+                  "url": "https://de.euronews.com/2026/12/21/russische-spione-polnischer-geheimdienst-vereitelt-brandanschlag"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-israel-untersuchungskommission-7-oktober-neue-angriffe-gaza",
+              "slug": "israel-untersuchungskommission-7-oktober-neue-angriffe-gaza",
+              "title": "Neue Angriffe in Gaza – Israel setzt Untersuchungskommission zum 7. Oktober ein",
+              "date": "2026-12-21",
+              "time": "12:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/11/04fb8a62-2db2-4e47-9dc5-5afa86275923.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5242,2949,x0,y273&wmark=nzz",
+              "kurz": "Mehr als drei Jahre nach dem Hamas-Massaker billigt Israels neue Regierung eine Untersuchungskommission. Zugleich wurden am Montag erneut sieben Tote im Gazastreifen gemeldet.",
+              "summary": "Mehr als drei Jahre nach dem Terrorangriff der Hamas vom 7. Oktober 2023 hat Israels neue Regierung die Einsetzung einer Untersuchungskommission zur Aufarbeitung der politischen und militärischen Versäumnisse auf den Weg gebracht. Gleichzeitig zeichnet sich im Gazastreifen kein Kurswechsel ab: Laut palästinensischen Angaben wurden in der Nacht und am Montagmorgen sieben Menschen bei israelischen Angriffen getötet.",
+              "gegenstimme": "Während Angehörige der Opfer des 7. Oktober eine lückenlose, politisch unabhängige Aufklärung fordern, kritisieren Anhänger der früheren Regierung Netanjahu das Gremium als parteipolitisch motiviert. Auf palästinensischer Seite werfen Hilfsorganisationen Israel vor, trotz instabiler Waffenruhe weiterhin Zivilisten in einem ohnehin von Winterregen gezeichneten Katastrophengebiet zu gefährden.",
+              "sources": [
+                {
+                  "name": "NZZ: Lage im Gazastreifen – Wieder Tote bei Angriffen Israels in Gaza / Israel will Massaker vom 7. Oktober untersuchen",
+                  "url": "https://www.nzz.ch/international/lage-im-gazastreifen-news-und-hintergruende-zum-konflikt-im-nahen-osten-ld.1920307"
+                },
+                {
+                  "name": "Tagesschau: Israels Aufarbeitung des Hamas-Angriffs – Angehörige hoffen wieder auf Antworten zum 7. Oktober",
+                  "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
                 }
               ]
             }
