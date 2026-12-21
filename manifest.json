@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:02:07+01:00",
+  "updated": "2026-12-21T17:12:00+01:00",
   "days": [
     {
       "date": "2026-12-21",
@@ -597,6 +597,303 @@
                 {
                   "name": "Tagesschau: Israels Aufarbeitung des Hamas-Angriffs – Angehörige hoffen wieder auf Antworten zum 7. Oktober",
                   "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-21-tesla-assisted-driving-astra-bewilligung-schweiz",
+              "slug": "tesla-assisted-driving-astra-bewilligung-schweiz",
+              "title": "Tesla bringt «Assisted Driving» nach ASTRA-Bewilligung in die Schweiz",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚗",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/32a499.jpg",
+              "kurz": "Das Bundesamt für Strassen (ASTRA) hat «Tesla Assisted Driving» für Schweizer Strassen bewilligt. Das System kostet 99 Franken pro Monat, die Verantwortung bleibt bei der Person am Steuer.",
+              "summary": "Das Bundesamt für Strassen (ASTRA) hat das Gesuch von Tesla für das Fahrerassistenzsystem «Tesla Assisted Driving» bewilligt, wie ASTRA-Sprecher Thomas Rohrbach gegenüber der Nachrichtenagentur Keystone-SDA bestätigte. Das System soll in Kürze in der Schweiz freigeschaltet werden und kostet 99 Franken pro Monat. Die Person am Steuer bleibt laut Hersteller und Behörden jederzeit verantwortlich und muss das Fahrzeug aktiv überwachen.",
+              "gegenstimme": "Verkehrssicherheitsexperten warnen seit Langem, dass weitreichende Assistenzsysteme Lenkerinnen und Lenker zu Unaufmerksamkeit verleiten können, weil sie im Alltag wie autonomes Fahren wirken, rechtlich und technisch aber keines sind.",
+              "sources": [
+                {
+                  "name": "SRF News: «Assisted Driving» – Tesla bringt neuen Fahrassistenten in die Schweiz",
+                  "url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz"
+                },
+                {
+                  "name": "RTS: Conduite assistée – l'OFROU homologue le système de Tesla",
+                  "url": "https://www.rts.ch/info/suisse/2026/article/conduite-assistee-l-ofrou-homologue-le-systeme-de-tesla-29455871.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-universitaetsspital-genf-hug-it-ausfall-krisenstab",
+              "slug": "universitaetsspital-genf-hug-it-ausfall-krisenstab",
+              "title": "Schwerer IT-Ausfall am Universitätsspital Genf – Krisenstab eingerichtet",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏥",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/5b69db.jpg",
+              "kurz": "Am Universitätsspital Genf (HUG) beeinträchtigt seit dem frühen Montagmorgen eine IT-Panne den Betrieb. Geplante Operationen wurden verschoben, ein Krisenstab ist im Einsatz.",
+              "summary": "Das Universitätsspital Genf (HUG) mit rund 13'000 Mitarbeitenden kämpft seit dem frühen Montagmorgen um 3.45 Uhr mit einem schweren Informatikausfall. Die Spitalleitung richtete einen Krisenstab ein und verschob geplante Eingriffe; die Operationssäle blieben lediglich für Notfalloperationen geöffnet. Die Ursache der Störung war am Montagnachmittag weiterhin unklar.",
+              "gegenstimme": "IT-Sicherheitsexperten kritisieren regelmässig, dass grosse Spitäler oft zu spät und zu wenig transparent über mögliche Cyberangriffe oder Schwachstellen in ihrer kritischen Infrastruktur informieren, was das Vertrauen von Patientinnen und Patienten beeinträchtigt.",
+              "sources": [
+                {
+                  "name": "SRF News: Ursache unklar – Universitätsspital Genf kämpft mit IT-Ausfall",
+                  "url": "https://www.srf.ch/news/schweiz/ursache-unklar-universitaetsspital-genf-kaempft-mit-it-ausfall"
+                },
+                {
+                  "name": "Le Temps: Die HUG kämpfen mit einer Informatikpanne, ein Krisenstab wurde eingesetzt",
+                  "url": "https://www.letemps.ch/de/schweiz/genf/die-hug-kampfen-mit-einer-informatikpanne-ein-krisenstab-wurde-eingesetzt"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-lausanne-ausschreitungen-gen-z-demo-polizei-radikalisierung",
+              "slug": "lausanne-ausschreitungen-gen-z-demo-polizei-radikalisierung",
+              "title": "Ausschreitungen in Lausanne: Staatsanwaltschaft ermittelt – Polizei warnt vor Radikalisierung",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚔",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/0753486.jpg",
+              "kurz": "Nach Gewalt bei einer unbewilligten Gen-Z-Demonstration in Lausanne ermittelt die Staatsanwaltschaft wegen Landfriedensbruchs. Der Waadtländer Polizeiverband warnt vor zunehmender Radikalisierung.",
+              "summary": "Nach Ausschreitungen bei einer unbewilligten Demonstration in Lausanne am Samstag hat die Waadtländer Staatsanwaltschaft eine Untersuchung wegen Landfriedensbruchs eröffnet. An dem Protest gegen hohe Lebenshaltungskosten nahmen 400 bis 550 Personen teil, darunter laut Polizei 80 bis 100 Randalierende, die Schaufenster mit Eisenstangen und Hämmern einschlugen, Busse beschädigten und einen Präventionsstand der Polizei am Weihnachtsmarkt anzündeten. Es war bereits die dritte Demonstration mit Gewalt gegen Einsatzkräfte seit Ende November.",
+              "gegenstimme": "Organisatoren und Sympathisanten der Proteste verweisen auf reale wirtschaftliche Sorgen junger Menschen und lehnen es ab, die gesamte Demonstration wegen einer gewaltbereiten Minderheit zu kriminalisieren; Teile der Linken werfen der Waadtländer Polizei zudem eine zu harte Einsatzdoktrin vor.",
+              "sources": [
+                {
+                  "name": "SRF News: Ausschreitungen in Lausanne – Die Waadtländer Polizei befürchtet radikalere Demonstrationen",
+                  "url": "https://www.srf.ch/news/dialog/ausschreitungen-in-lausanne-die-waadtlaender-polizei-befuerchtet-radikalere-demonstrationen"
+                },
+                {
+                  "name": "20 Minuten: Landfriedensbruch in Lausanne – Staatsanwaltschaft ermittelt nach Gen-Z-Demo",
+                  "url": "https://www.20min.ch/story/lausanne-gen-z-demo-mit-eisenstangen-gegen-schaufenster-103689339"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-just-eat-schweiz-sozialplan-stellenabbau-373",
+              "slug": "just-eat-schweiz-sozialplan-stellenabbau-373",
+              "title": "Just Eat Schweiz schliesst Sozialplan für 373 abgebaute Stellen ab",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚲",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/0a9d98.jpg",
+              "kurz": "Nach der Ankündigung, in der Schweiz 373 Stellen zu streichen, hat der Essenslieferdienst Just Eat einen Sozialplan abgeschlossen. Konkrete Beträge nennt das Unternehmen nicht.",
+              "summary": "Der Essenslieferdienst Just Eat hat am Montag im Zuge seines im Oktober angekündigten Umbaus in der Schweiz einen Sozialplan abgeschlossen. Von der Restrukturierung sind 373 Stellen betroffen; den angestellten Kurierinnen und Kurieren wurde nach dem Konsultationsverfahren fristgerecht gekündigt. Künftig will die Plattform in der Schweiz verstärkt auf selbstständige Kuriere setzen.",
+              "gegenstimme": "Gewerkschaften wie Syndicom kritisieren den Wechsel von Festanstellungen zu selbstständigen Kurieren seit Langem als Abbau von sozialer Sicherheit und Verlagerung des unternehmerischen Risikos auf die Lieferfahrerinnen und -fahrer.",
+              "sources": [
+                {
+                  "name": "SRF News: Im Zuge des Stellenabbaus – Essenslieferant Just Eat Schweiz schliesst Sozialplan ab",
+                  "url": "https://www.srf.ch/news/schweiz/im-zuge-des-stellenabbaus-essenslieferant-just-eat-schweiz-schliesst-sozialplan-ab"
+                },
+                {
+                  "name": "SWI swissinfo.ch / Keystone-SDA: Just Eat e i 373 posti tagliati, accordo su piano sociale",
+                  "url": "https://www.swissinfo.ch/ita/just-eat-e-i-373-posti-tagliati%2c-accordo-su-piano-sociale/92579277"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-hsg-universitaet-st-gallen-verschaerft-studiumsregeln-9500",
+              "slug": "hsg-universitaet-st-gallen-verschaerft-studiumsregeln-9500",
+              "title": "Universität St. Gallen verschärft Studiumsregeln wegen Begrenzung auf 9500 Studierende",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🎓",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/21/1804786a-ec0d-4760-977e-d0975c486cf6.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=6581,3702,x0,y0&wmark=nzz",
+              "kurz": "Weil der Kanton St. Gallen die Finanzierung der HSG auf 9500 Studierende begrenzt, verschärft die Universitätsleitung die Studienbedingungen. Aktuell sind deutlich über 10'000 Personen immatrikuliert.",
+              "summary": "Die Universität St. Gallen (HSG) verschärft ab dem Herbstsemester 2027 die Regeln für das Studium, um die Zahl der Studierenden zu begrenzen. Auslöser ist der Beschluss des St. Galler Kantonsrats im Rahmen des Entlastungspakets 2026, die Staatsbeiträge künftig auf maximal 9500 zahlende Studierende zu deckeln. Derzeit sind an der HSG deutlich mehr als 10'000 Studierende immatrikuliert.",
+              "gegenstimme": "Studierendenvertreter und Bildungspolitiker warnen, dass schärfere Hürden und eine politisch verordnete Obergrenze die Chancengleichheit schwächen und die internationale Attraktivität einer der führenden Schweizer Wirtschaftsuniversitäten mindern könnten.",
+              "sources": [
+                {
+                  "name": "NZZ: Schon jetzt zu viele Studierende – Die HSG verschärft die Regeln für das Studium",
+                  "url": "https://www.nzz.ch/schweiz/hsg-verschaerft-zulassungsbedingungen-begrenzung-auf-9500-studierende-ld.10098407"
+                },
+                {
+                  "name": "Universität St. Gallen (Primärquelle): Studienqualität langfristig sichern – Massnahmen ab Herbstsemester 2027",
+                  "url": "https://www.unisg.ch/de/newsdetail/news/studienqualitaet-langfristig-sichern-massnahmen-ab-herbstsemester-2027/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-blatten-loetschental-seilbahn-winter-erreichbarkeit",
+              "slug": "blatten-loetschental-seilbahn-winter-erreichbarkeit",
+              "title": "Zehn-Millionen-Seilbahn macht Blatten im Lötschental wieder ganzjährig erreichbar",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚡",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/884fec.jpg",
+              "kurz": "Anderthalb Jahre nach dem Bergsturz hat in Blatten VS am Montag eine provisorische Seilbahn für 10,1 Millionen Franken den Betrieb aufgenommen. Sie sichert den Zugang im Winter.",
+              "summary": "Anderthalb Jahre nach dem verheerenden Bergsturz im Lötschental ist Blatten VS wieder ganzjährig erreichbar: Am Montag wurde eine provisorische Seilbahn zwischen Wiler und dem Weiler Weissenried offiziell eingeweiht. Die Anlage kostete 10,1 Millionen Franken und erschliesst 86 Wohneinheiten sowie vier Kraftwerke. Sie soll in Betrieb bleiben, bis die neue Kantonsstrasse fertiggestellt ist.",
+              "gegenstimme": "Kritiker hoher Wiederaufbaukosten in alpinen Gefahrenzonen stellen grundsätzlich die Frage, bis zu welchem finanziellen Aufwand abgeschiedene Bergsiedlungen nach schweren Naturkatastrophen mit öffentlichen Mitteln dauerhaft erschlossen werden sollen.",
+              "sources": [
+                {
+                  "name": "SRF News: Zehn-Millionen-Bahn – Eine Seilbahn bringt Blatten sicher durch den Winter",
+                  "url": "https://www.srf.ch/news/schweiz/zehn-millionen-bahn-eine-seilbahn-bringt-blatten-sicher-durch-den-winter"
+                },
+                {
+                  "name": "Blick: Blatten VS – Neue Seilbahn sichert Zugang nach Bergsturz",
+                  "url": "https://www.blick.ch/schweiz/westschweiz/wallis/blatten-vs-neue-seilbahn-sichert-zugang-nach-bergsturz/wlp46mq"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-eu-kommission-prueft-nvidia-uebernahme-hugging-face",
+              "slug": "eu-kommission-prueft-nvidia-uebernahme-hugging-face",
+              "title": "EU-Kommission prüft Nvidias 12,93-Milliarden-Dollar-Übernahme von Hugging Face",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/5/6/1/shutterstock_1742705531-f14549039f50ae78.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Die EU-Kommission übernimmt die wettbewerbsrechtliche Prüfung von Nvidias geplantem Kauf der KI-Plattform Hugging Face für 12,93 Milliarden Dollar – auf ausdrücklichen Antrag von Nvidia selbst.",
+              "summary": "Die Europäische Kommission hat am Montag mitgeteilt, dass sie die geplante Übernahme der Open-Source-KI-Plattform Hugging Face durch den Chipkonzern Nvidia prüfen wird. Der im September angekündigte Deal im Wert von 12,93 Milliarden US-Dollar liegt eigentlich unter den regulären EU-Umsatzschwellen, doch Nvidia beantragte selbst eine zentrale Prüfung in Brüssel statt mehrerer nationaler Verfahren. Kein EU-Mitgliedstaat erhob Einspruch gegen die Verweisung.",
+              "gegenstimme": "Wettbewerbsrechtler und Open-Source-Entwickler befürchten, dass Nvidia durch die Kontrolle über Hugging Face seine ohnehin dominante Stellung bei KI-Hardware auf die weltweit wichtigste offene Modell- und Entwicklerplattform ausdehnen könnte.",
+              "sources": [
+                {
+                  "name": "Heise online: Wettbewerb – EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
+                  "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568478.html"
+                },
+                {
+                  "name": "The Next Web: EU will review Nvidia's $12.93bn Hugging Face deal after Nvidia asked it to",
+                  "url": "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-openai-bonitaet-kreditgeber-kuerzere-laufzeiten",
+              "slug": "openai-bonitaet-kreditgeber-kuerzere-laufzeiten",
+              "title": "Zweifel an OpenAIs Bonität: Kreditgeber fordern kürzere Laufzeiten",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "💳",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/4/9/4/OpenAI-Logo-Sam_Altman-16ed9c98799d9033.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Kreditgeber verlangen laut einem Bericht der Financial Times von OpenAI schärfere Bedingungen für chipbesicherte Kredite – teils drei statt fünf Jahre Laufzeit.",
+              "summary": "Bei der Finanzierung seiner KI-Infrastruktur stösst OpenAI laut einem Bericht der Financial Times auf wachsende Skepsis unter Kreditgebern. In jüngsten Gesprächen forderten Geldgeber für chipbesicherte Kredite teils Laufzeiten von nur noch drei statt der branchenüblichen fünf Jahre sowie eine vollständige Rückzahlung bis zum Ende der jeweiligen Leasingverträge. Das KI-Unternehmen soll sich laut dem Bericht im laufenden Jahr auf einen Verlust von rund 45 Milliarden US-Dollar zubewegen.",
+              "gegenstimme": "Befürworter der massiven KI-Investitionen argumentieren, dass strenge Kreditbedingungen angesichts der schnellen technischen Alterung von KI-Chips eine normale Risikoprüfung darstellen und nicht zwingend auf eine akute Zahlungskrise bei OpenAI schliessen lassen.",
+              "sources": [
+                {
+                  "name": "Heise online: Zweifel an OpenAIs Bonität – Kreditgeber fordern schnellere Rückzahlung",
+                  "url": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html"
+                },
+                {
+                  "name": "The Next Web: OpenAI's lenders want chip debt repaid in three years, not five, FT says",
+                  "url": "https://thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-meyer-werft-msc-cruises-milliardenauftrag-kreuzfahrtschiffe",
+              "slug": "meyer-werft-msc-cruises-milliardenauftrag-kreuzfahrtschiffe",
+              "title": "Meyer Werft und Schweizer Reederei MSC Cruises schliessen Milliardenauftrag ab",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🚢",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/06/29/08f3fc24-e138-40c6-bde9-82bf7b8fe3fd.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=4500,2531,x0,y234&wmark=nzz",
+              "kurz": "Die vom deutschen Staat gerettete Meyer Werft baut für die Schweizer Kreuzfahrtreederei MSC Cruises vier neue Schiffe – mit Option auf zwei weitere. Der Deal sichert Arbeit bis weit in die 2030er-Jahre.",
+              "summary": "Die vom deutschen Staat gerettete Meyer Werft in Papenburg hat am Montag mit der Schweizer Kreuzfahrtreederei MSC Cruises einen Milliardenauftrag über den Bau von vier neuen Kreuzfahrtschiffen abgeschlossen. Die Schiffe sollen ab 2030 im Jahrestakt ausgeliefert werden; zusätzlich umfasst der Vertrag eine Option auf zwei weitere Schiffe derselben Klasse. Gleichzeitig unterzeichnete die MSC Group eine Absichtserklärung mit dem Bund und dem Land Niedersachsen als Gesellschaftern der Werft.",
+              "gegenstimme": "Kritiker von Staatshilfen bemängeln, dass die Rettung der Werft durch Steuerzahler Milliardenrisiken auf die öffentliche Hand abgeladen hat, während die Kreuzfahrtbranche trotz neuer Antriebe wegen ihrer hohen Emissionen klimapolitisch umstritten bleibt.",
+              "sources": [
+                {
+                  "name": "NZZ: Meyer Werft und MSC Cruises schliessen Milliardendeal ab",
+                  "url": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736"
+                },
+                {
+                  "name": "WELT: Milliardendeal für angeschlagene Meyer Werft – Bau von vier Kreuzfahrtschiffen geplant",
+                  "url": "https://www.welt.de/wirtschaft/article6b293f2caa1b70b3025aa937/milliardendeal-fuer-angeschlagene-meyer-werft-bau-von-vier-kreuzfahrtschiffen-geplant.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-volkswagen-tarifkonflikt-ig-metall-warnstreiks-januar",
+              "slug": "volkswagen-tarifkonflikt-ig-metall-warnstreiks-januar",
+              "title": "Tarifkonflikt bei Volkswagen eskaliert: IG Metall bereitet Warnstreiks ab Januar vor",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🏭",
+              "edition": "evening",
+              "image": "https://cdn.prod.www.spiegel.de/images/3b4d43aa-a1d3-492a-ade0-9a91ab7a5706_w1200_r1.778_fpx48_fpy31.jpg",
+              "kurz": "Die Tarifkommission der IG Metall hat einstimmig den Weg für Warnstreiks bei Volkswagen ab Anfang Januar freigemacht. Die Friedenspflicht endet an Silvester.",
+              "summary": "Im festgefahrenen Tarifkonflikt bei Europas grösstem Autobauer Volkswagen stehen die Zeichen auf Arbeitskampf: Die Tarifkommission der IG Metall stimmte am Montag einstimmig dafür, ab Anfang Januar zu Warnstreiks aufzurufen. Die aktuelle Friedenspflicht läuft an Silvester aus. Volkswagen verlangt im Gegenzug unter anderem längere Arbeitszeiten ohne Lohnausgleich sowie Einschnitte bei Sonderzahlungen.",
+              "gegenstimme": "Wirtschaftsökonomen und die Konzernführung betonen, dass Volkswagen angesichts schwacher Nachfrage, hoher deutscher Standortkosten und scharfer chinesischer Konkurrenz ohne tiefgreifende Kostensenkungen massiv an Wettbewerbsfähigkeit verliert und Arbeitskämpfe die Lage weiter verschärfen.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: Volkswagen – IG Metall ruft zu Warnstreiks auf",
+                  "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ig-metall-ruft-zu-warnstreiks-auf-a-c7fe6303-2a1d-4444-90e4-5a2c635a01fe"
+                },
+                {
+                  "name": "WELT: Streit um Arbeitszeit – Warnstreiks bei Volkswagen ab Januar möglich",
+                  "url": "https://www.welt.de/wirtschaft/video6b293fe9369371d2290f0a4c/streit-um-arbeitszeit-warnstreiks-bei-volkswagen-ab-januar-moeglich-tarifkommission-stimmt-einstimmig-dafuer.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-muehlhausen-grundschule-messerangriff-17-jaehriger-festgenommen",
+              "slug": "muehlhausen-grundschule-messerangriff-17-jaehriger-festgenommen",
+              "title": "Messerangriff an Grundschule in Mühlhausen: Drei Verletzte, 17-Jähriger festgenommen",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚨",
+              "edition": "evening",
+              "image": "https://images.mdr.de/image/ffd64b5f-541d-4250-9885-8f62f4f43d3e/AAABopjNdrg/AAABnSSvrFg/16x9-big/polizeieinsatz-schule-muehlhausen-100.webp?width=1920",
+              "kurz": "An einer Grundschule im thüringischen Mühlhausen griff ein 17-jähriger Deutscher mehrere Menschen mit einem Messer und Reizgas an. Drei Personen wurden leicht verletzt, ein Vater stoppte den Täter.",
+              "summary": "Bei einem Messerangriff an der Forstbergschule im thüringischen Mühlhausen sind am Montagvormittag zwei Schulkinder und ein Vater leicht verletzt worden. Laut Ermittlungsbehörden setzte der Angreifer im Schulgebäude ein Messer sowie Reizgas ein, bevor ihn der Vater eines Schülers und weitere Erwachsene überwältigten. Die Polizei nahm den Tatverdächtigen – laut Behörden ein 17-jähriger deutscher Staatsangehöriger – wegen des Verdachts eines versuchten Tötungsdelikts fest.",
+              "gegenstimme": "Nach solchen Taten fordern Elternverbände und Politiker regelmässig strengere Zugangskontrollen an Schulen, während Pädagogen und Sicherheitsfachleute warnen, dass offene Grundschulen sich kaum vollständig abschirmen lassen, ohne den Schulalltag massiv zu beeinträchtigen.",
+              "sources": [
+                {
+                  "name": "MDR Thüringen: Drei Verletzte bei Gewalttat in Mühlhäuser Schule – Vater stoppt Angreifer",
+                  "url": "https://www.mdr.de/nachrichten/thueringen/nord-thueringen/unstrut-hainich/gewaltvorfall-forstbergschule-verletzte-festnahme,polizeieinsatz-210.html"
+                },
+                {
+                  "name": "Euronews: Messerangriff an Grundschule in Thüringen – 17-Jähriger festgenommen",
+                  "url": "https://de.euronews.com/2026/12/21/messerangriff-grundschule-thuringen-17-jahriger-festgenommen"
+                },
+                {
+                  "name": "WELT: Thüringen – Drei Verletzte bei Messerattacke an Schule",
+                  "url": "https://www.welt.de/vermischtes/video6b293f8f369371d2290f0a37/thueringen-drei-verletzte-bei-messerattacke-an-schule-17-jaehriger-wird-von-erwachsenen-ueberwaeltigt.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-21-sudan-nyala-drohnenangriff-markt-fussballplatz-43-tote",
+              "slug": "sudan-nyala-drohnenangriff-markt-fussballplatz-43-tote",
+              "title": "Sudan: Drohnenangriff auf Markt und Fussballplatz in Nyala tötet mindestens 43 Menschen",
+              "date": "2026-12-21",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🕊️",
+              "edition": "evening",
+              "image": "https://img.msf.org/AssetLink/56el463d34282o241s72e5jmy2a16g00.jpg",
+              "kurz": "In der sudanesischen Stadt Nyala (Süd-Darfur) hat ein Drohnenangriff auf einen Markt und einen Fussballplatz laut Ärzte ohne Grenzen mindestens 43 Zivilisten getötet, darunter zehn Kinder.",
+              "summary": "Bei einem Drohnenangriff auf einen belebten Markt und einen angrenzenden Fussballplatz in Nyala im sudanesischen Bundesstaat Süd-Darfur sind laut der Hilfsorganisation Ärzte ohne Grenzen (MSF) mindestens 43 Menschen getötet worden, darunter zehn Kinder. Mehr als 150 weitere Personen wurden verletzt. Die Menschenrechtsgruppe Emergency Lawyers macht die sudanesische Armee für den Angriff auf die von der RSF-Miliz kontrollierte Stadt verantwortlich.",
+              "gegenstimme": "Die sudanesische Armee und die verfeindete RSF-Miliz werfen sich regelmässig gegenseitig vor, militärische Stellungen inmitten dicht besiedelter Wohngebiete und Vertriebenenlager zu verstecken und zivile Infrastruktur als Schutzschild zu missbrauchen.",
+              "sources": [
+                {
+                  "name": "Ärzte ohne Grenzen / MSF (Primärquelle): Sudan – MSF condemns drone attack in Nyala that killed at least 43 people",
+                  "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+                },
+                {
+                  "name": "Al Jazeera: Sudan drone attack kills more than 40 civilians, says MSF",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf"
                 }
               ]
             }
