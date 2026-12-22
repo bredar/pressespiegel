@@ -1,6 +1,328 @@
 {
-  "updated": "2026-12-21T17:12:00+01:00",
+  "updated": "2026-12-22T06:16:09+01:00",
   "days": [
+    {
+      "date": "2026-12-22",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-22-bern-jona-neidhart-ukraine-kaempfer-untersuchungshaft",
+              "slug": "bern-jona-neidhart-ukraine-kaempfer-untersuchungshaft",
+              "title": "Bern: Ukraine-Kämpfer Jona Neidhart sitzt wegen Fluchtgefahr in Untersuchungshaft",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚔",
+              "edition": "morning",
+              "image": "https://cdn.unitycms.io/images/FkwnQKUbq4M94Igp3a1f4T.jpg?op=ocroped&val=1200,600,885,664,11,56&sum=X2oprrfILX4",
+              "kurz": "Der 39-jährige Zürcher Jona Neidhart sitzt seit Montag im Regionalgefängnis Bern in Untersuchungshaft, weil Fluchtgefahr bestehe.",
+              "summary": "Der Schweizer Ukraine-Kämpfer Jona Neidhart (39) aus Zollikofen BE sitzt seit Montag, 21. Dezember 2026, im Regionalgefängnis Bern in Untersuchungshaft. Er hatte trotz einer Ausreisesperre der Militärjustiz versucht, in die Ukraine zurückzukehren, und war an der polnisch-ukrainischen Grenze angehalten worden. Die Militärjustiz wirft ihm vor, von 2022 bis 2025 fremden Militärdienst geleistet zu haben; ein Prozesstermin steht noch nicht fest.",
+              "gegenstimme": "Neidhart bezeichnet seinen Einsatz als humanitäre Hilfe für die von Russland angegriffene Ukraine und nennt die Schweizer Gesetze gegen fremden Militärdienst «lächerlich»; er hofft, dass Proteste gegen seine Inhaftierung die Debatte über diese Gesetze und die mangelnde Unterstützung für die Ukraine in Bewegung bringen.",
+              "sources": [
+                {
+                  "name": "Blick: Jetzt sitzt Schweizer Ukraine-Söldner in Bern hinter Gittern",
+                  "url": "https://www.blick.ch/ausland/jetzt-sitzt-schweizer-ukraine-soeldner-in-bern-hinter-gittern/px37b63"
+                },
+                {
+                  "name": "Tages-Anzeiger: Jona Neidhart sitzt in Bern in Untersuchungshaft",
+                  "url": "https://www.tagesanzeiger.ch/jona-neidhart-sitzt-in-bern-in-untersuchungshaft-442974896254"
+                },
+                {
+                  "name": "20 Minuten: Ukraine-Kämpfer Jona Neidhart sitzt in Bern in U-Haft",
+                  "url": "https://www.20min.ch/story/bern-schweizer-ukraine-soeldner-jona-neidhart-in-u-haft-103689514"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-uno-sicherheitsrat-catherine-pollard-vorlaeufige-generalsekretaerin",
+              "slug": "uno-sicherheitsrat-catherine-pollard-vorlaeufige-generalsekretaerin",
+              "title": "Uno: Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌐",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/21/8900bd44-2a17-4b0f-bb53-485744fc7787.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=4000,2250,x0,y209&wmark=nzz",
+              "kurz": "Nach dem Patt bei der Nachfolge von António Guterres soll die Uno-Diplomatin Catherine Pollard aus Guyana die Vereinten Nationen ab Januar für zwei Monate kommissarisch führen.",
+              "summary": "Der Uno-Sicherheitsrat hat sich nach monatelanger Blockade bei der Nachfolge von Generalsekretär António Guterres auf eine Übergangslösung geeinigt. Die langjährige Uno-Diplomatin Catherine Pollard aus Guyana soll die Vereinten Nationen ab Januar 2027 für zwei Monate kommissarisch führen. Die Nominierung muss noch von der Generalversammlung bestätigt werden; mit Pollard würde erstmals eine Frau an der Spitze der Uno stehen.",
+              "gegenstimme": "Die Länder Lateinamerikas und der Karibik, die nach der informellen Rotationsregel an der Reihe sind, wollen ihren Anspruch auf den Posten trotz der Übergangslösung nicht aufgeben. Kritiker sehen im Scheitern der Vetomächte zudem einen weiteren Ansehensverlust für die ohnehin in einer Legitimitätskrise steckende Weltorganisation.",
+              "sources": [
+                {
+                  "name": "NZZ: Uno-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
+                  "url": "https://www.nzz.ch/international/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-ld.10099224"
+                },
+                {
+                  "name": "SRF: Catherine Pollard – UNO-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+                  "url": "https://www.srf.ch/news/international/catherine-pollard-uno-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin"
+                },
+                {
+                  "name": "tagesschau.de: UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+                  "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-beirut-hafenexplosion-2020-haftbefehle-aoun-diab",
+              "slug": "beirut-hafenexplosion-2020-haftbefehle-aoun-diab",
+              "title": "Beirut: Haftbefehle gegen Ex-Präsident Aoun und Ex-Premier Diab wegen Hafenexplosion",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2024/08/beirut-port-1722767320.jpg?resize=1920%2C1440",
+              "kurz": "Mehr als sechs Jahre nach der Hafenexplosion von Beirut hat Untersuchungsrichter Tarek Bitar Haftbefehle gegen frühere Spitzenpolitiker und Sicherheitsbeamte erlassen.",
+              "summary": "Im Verfahren zur Explosion im Hafen von Beirut vom 4. August 2020 hat Untersuchungsrichter Tarek Bitar am Montag Haftbefehle erlassen, darunter laut einer Justizquelle gegen den früheren Präsidenten Michel Aoun und den früheren Premierminister Hassan Diab. Betroffen sind zudem mehrere frühere hohe Militärs und Sicherheitschefs. Bei der Katastrophe durch unsachgemäss gelagertes Ammoniumnitrat starben über 200 Menschen, Tausende wurden verletzt.",
+              "gegenstimme": "Mehrere der Beschuldigten, darunter Aoun, Diab und zwei Parlamentsmitglieder, geniessen Immunität; die Haftbefehle müssen erst vom Kassationsgericht bestätigt werden. Im Libanon wird gerichtliche Kontrolle der Elite oft als politisches Manöver wahrgenommen, und politische Einmischungen haben die Ermittlungen jahrelang verzögert.",
+              "sources": [
+                {
+                  "name": "SRF: Unglück von 2020 – Haftbefehle nach Hafenexplosion in Beirut erlassen",
+                  "url": "https://www.srf.ch/news/international/unglueck-von-2020-haftbefehle-nach-hafenexplosion-in-beirut-erlassen"
+                },
+                {
+                  "name": "Al Jazeera: Arrest warrant issued for Lebanese ex-president in Beirut explosion probe",
+                  "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-irak-drohnenangriff-fahrzeug-drei-iraner-getoetet",
+              "slug": "irak-drohnenangriff-fahrzeug-drei-iraner-getoetet",
+              "title": "Irak: Drohnenangriff auf Fahrzeug tötet drei Iraner – Bagdad spricht von Völkerrechtsbruch",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🎯",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/4b721378-ffb5-4402-bceb-7b2a45c3e986_w1200_r1.778_fpx25.34_fpy52.94.jpg",
+              "kurz": "Bei einem Drohnenangriff auf ein Fahrzeug im Südirak wurden vier Menschen getötet, darunter drei Iraner. Premier Ali al-Zaidi verurteilt den Angriff und ordnet eine Untersuchung an.",
+              "summary": "Im Südirak ist am Montag ein Fahrzeug auf der Strasse zwischen Bagdad und Basra von einer Drohne getroffen worden. Vier Menschen starben, drei davon sollen iranische Staatsbürger gewesen sein. Der irakische Ministerpräsident Ali al-Zaidi sprach von einer eklatanten Verletzung des Völkerrechts und ordnete eine Untersuchung an; laut Axios-Bericht haben die USA iranische Ziele im Irak angegriffen.",
+              "gegenstimme": "Die USA haben den Angriff bisher nicht offiziell bestätigt; eine Anfrage von Fox News an das zuständige Kommando Centcom blieb zunächst unbeantwortet. Die iranfreundliche Miliz Kataib Hisbollah macht den «zionistisch-amerikanischen Feind» verantwortlich und wirft Bagdad vor, die Souveränität des Landes nicht zu schützen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Irak empört über angeblichen US-Angriff auf eigenem Boden",
+                  "url": "https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150"
+                },
+                {
+                  "name": "Fox News: Three Iranians killed in suspected US drone strike on Baghdad-Basra highway",
+                  "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq"
+                },
+                {
+                  "name": "Al Jazeera: Iraq orders probe after drone strike kills four",
+                  "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-libyen-saddam-haftar-neuer-oberbefehlshaber-osten",
+              "slug": "libyen-saddam-haftar-neuer-oberbefehlshaber-osten",
+              "title": "Libyen: Saddam Haftar übernimmt Oberbefehl über die Streitkräfte im Osten",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇱🇾",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b299b633b1a2-1797888867.jpg?resize=1920%2C1440",
+              "kurz": "Das ostlibysche Parlament hat Saddam Haftar auf Vorschlag seines Vaters Khalifa Haftar zum neuen Oberbefehlshaber der Libyschen Nationalarmee ernannt.",
+              "summary": "Saddam Haftar hat seinen Vater Khalifa Haftar als Oberbefehlshaber der Libyschen Nationalarmee (LNA) abgelöst, die den Osten Libyens kontrolliert. Das in Ostlibyen ansässige Repräsentantenhaus ernannte ihn am Montag, nachdem sein Vater ihn vorgeschlagen hatte. Der Machtwechsel festigt die Kontrolle der Familie über den Osten und fällt in eine Phase verstärkter Bemühungen, das seit 2014 gespaltene Land zu vereinen.",
+              "gegenstimme": "Kritiker sehen in der Übergabe vom Vater an den Sohn die Festigung einer Familiendynastie statt eines demokratischen Übergangs. Der Journalist Mirco Keilberth warnt bei SRF, Europa müsse mit dem neuen Machthaber eng zusammenarbeiten, weil dieser Migration als Druckmittel nutzen könne und die Familie eng mit Russland verbunden sei.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Who is Saddam Haftar, eastern Libya’s new military commander?",
+                  "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya"
+                },
+                {
+                  "name": "SRF: Wer ist Saddam Haftar, der neue Machthaber im Osten Libyens?",
+                  "url": "https://www.srf.ch/news/international/nahost/machtwechsel-in-der-familie-wer-ist-saddam-haftar-der-neue-machthaber-im-osten-libyens"
+                },
+                {
+                  "name": "Reuters: Saddam Haftar to take over as Libya’s eastern military chief",
+                  "url": "https://www.reuters.com/world/africa/saddam-haftar-take-over-his-father-libyas-eastern-military-chief-lawmakers-local-2026-12-21/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-us-kongress-death-bets-act-wetten-todesfaelle-kriege",
+              "slug": "us-kongress-death-bets-act-wetten-todesfaelle-kriege",
+              "title": "USA: Kongress verbietet Wetten auf Todesfälle, Kriege und Terrorismus",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🎲",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/805d991d-465c-47d6-aff0-e1071fb74365_w1200_r1.778_fpx46.66_fpy50.jpg",
+              "kurz": "Senat und Repräsentantenhaus haben den «Death Bets Act» verabschiedet, der auf Vorhersage-Plattformen Wetten auf Todesfälle, Militäreinsätze und Terrorismus verbietet.",
+              "summary": "Der US-Kongress hat ein Gesetz beschlossen, das auf registrierten Vorhersage-Plattformen Wetten auf Kriege, den Tod von Personen, Militäreinsätze der US-Streitkräfte und Terrorismus verbietet. Nach dem Senat stimmte am Montag auch das Repräsentantenhaus zu; laut Blick fiel das Votum einstimmig aus. Das Gesetz geht nun an Präsident Donald Trump zur Unterschrift.",
+              "gegenstimme": "Blick wertet das Gesetz als vor allem symbolisch: Kalshi verbietet solche Wetten bereits, und die internationale Plattform von Polymarket bleibt unberührt. Die American Gaming Association hatte sich gegen die Verabschiedung eingesetzt.",
+              "sources": [
+                {
+                  "name": "Spiegel: US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+                  "url": "https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594"
+                },
+                {
+                  "name": "Blick: Die USA verbieten Wetten auf Krieg oder den Tod von Menschen",
+                  "url": "https://www.blick.ch/ausland/die-usa-verbieten-wetten-auf-krieg-oder-den-tod-von-menschen/vc6z165"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-fisa-section-702-senat-verlaengerung-juni-2027",
+              "slug": "fisa-section-702-senat-verlaengerung-juni-2027",
+              "title": "USA: Senat verlängert umstrittene Überwachungsbefugnis FISA Section 702 bis Juni 2027",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕵️",
+              "edition": "morning",
+              "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "kurz": "Der US-Senat hat Section 702 des FISA mit 73 zu 25 Stimmen bis Mitte Juni 2027 verlängert; eine Pflicht zur richterlichen Genehmigung für Abfragen zu US-Bürgern fehlt weiterhin.",
+              "summary": "Der US-Senat hat in einer nächtlichen Abstimmung am frühen Sonntag die umstrittene Überwachungsbefugnis Section 702 des Foreign Intelligence Surveillance Act mit 73 zu 25 Stimmen verlängert. Sie erlaubt es Behörden wie NSA und FBI, die Kommunikation von Ausländern im Ausland ohne richterlichen Beschluss abzufangen. Die Verlängerung gilt nur bis Mitte Juni 2027; Präsident Trump wird die Unterzeichnung erwartet.",
+              "gegenstimme": "Datenschützer kritisieren, dass weder eine richterliche Genehmigungspflicht noch ein Ende der sogenannten Hintertür-Abfragen eingeführt wurde, mit denen Behörden Daten von US-Bürgern durchsuchen. Befürworter halten Section 702 dagegen für unverzichtbar zur Terrorismusbekämpfung und Spionageabwehr.",
+              "sources": [
+                {
+                  "name": "heise online: FISA Section 702 – US-Senat verlängert umstrittenes NSA-Überwachungsgesetz",
+                  "url": "https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html"
+                },
+                {
+                  "name": "The Verge: Congress approves warrantless surveillance — but swears change is coming",
+                  "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-commerzbank-vorstand-orlopp-ruecktrittsangebot-unicredit",
+              "slug": "commerzbank-vorstand-orlopp-ruecktrittsangebot-unicredit",
+              "title": "Commerzbank: Chefin Orlopp und drei Vorstände bieten Rücktritt an – UniCredit verzichtet auf Misstrauensvotum",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🏦",
+              "edition": "morning",
+              "image": "https://images.handelsblatt.com/4oQ9oTirr7CR/cover/2048/1152/0/0/60/59/0.5/0.5/commerzbank-chefin-bettina-orlopp.jpg",
+              "kurz": "Vier Vorstandsmitglieder der Commerzbank, darunter Chefin Bettina Orlopp, haben dem Aufsichtsrat verbindlich Aufhebungsvereinbarungen angeboten; UniCredit zieht sein Misstrauensvotum zurück.",
+              "summary": "Im Übernahmekampf um die Commerzbank haben Vorstandschefin Bettina Orlopp, der stellvertretende Vorstandschef Michael Kotzbauer, Finanzvorstand Carsten Schmitt und Personalvorständin Sabine Mlnarsky dem Aufsichtsrat verbindlich angeboten, Aufhebungsvereinbarungen abzuschliessen. Im Gegenzug nahm UniCredit sein Verlangen zurück, auf der ausserordentlichen Hauptversammlung am 4. Februar über einen Vertrauensentzug für den gesamten Vorstand abstimmen zu lassen. UniCredit kontrolliert knapp 50 Prozent der Commerzbank.",
+              "gegenstimme": "Die Einigung kam laut WELT erst nach Druck von UniCredit zustande, die Anfang Dezember den Vertrauensentzug beantragt hatte. Erwartet wird, dass UniCredit-Chef Andrea Orcel nach der Hauptversammlung seine Strategie mit dem Abbau von etwa 7000 Stellen und einem deutlich kleineren Auslandsnetz umsetzt, was bei Beschäftigten Sorgen auslöst.",
+              "sources": [
+                {
+                  "name": "WELT: Unicredit-Übernahme – Commerzbank-Vorstände bieten Rücktritt an",
+                  "url": "https://www.welt.de/wirtschaft/article6b29ac11369371d2290f117e/unicredit-uebernahme-commerzbank-vorstaende-bieten-ruecktritt-an.html"
+                },
+                {
+                  "name": "Handelsblatt: Vorstandschefin Orlopp und drei Vorstände kündigen Rückzug an",
+                  "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
+                },
+                {
+                  "name": "Commerzbank (Primärquelle): Four Management Board members make binding offers of termination agreements",
+                  "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-anthropic-claude-opus-sonnet-5-6-einschraenkungen-ki-forschung",
+              "slug": "anthropic-claude-opus-sonnet-5-6-einschraenkungen-ki-forschung",
+              "title": "Anthropic: Neue Modelle Claude Opus 5.6 und Sonnet 5.6 mit umstrittenen Einschränkungen für KI-Forschung",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "kurz": "Anthropic hat Claude Opus 5.6 und Sonnet 5.6 veröffentlicht; die Modelle blockieren unter anderem Anfragen zu Cybersecurity, Biologie und, bei Opus 5.6, zum Vortraining von KI-Modellen.",
+              "summary": "Anthropic hat am Montag die Modelle Claude Opus 5.6 und Claude Sonnet 5.6 vorgestellt, die das Unternehmen als leistungsfähiger für Programmierung und professionelle Arbeit beschreibt. Neu sind erweiterte Schutzmechanismen: Beide Modelle markieren die meisten Arbeiten im Bereich Cybersicherheit, fortgeschrittene Biologieforschung und Kryptografie, Opus 5.6 zusätzlich Forschung zum Vortraining von KI-Modellen. Nutzer können bei solchen Anfragen auf ein älteres Modell zurückgestuft werden.",
+              "gegenstimme": "Forschende und Entwickler werfen Anthropic vor, mit den Einschränkungen Konkurrenten gezielt auszubremsen und unabhängige Sicherheitsforschung zu behindern, zumal die internen Modelle des Unternehmens nicht betroffen sind. Anthropic-Mitgründer Sam McCandlish räumt ein, der Ansatz werde unbeliebt sein, hält ihn aber aus Sicherheitsgründen für richtig.",
+              "sources": [
+                {
+                  "name": "The Verge: Anthropic debuts new models with controversial restrictions on AI research",
+                  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+                },
+                {
+                  "name": "ZDNET: Anthropic launches Opus 5.6 and Sonnet 5.6, despite 6-week slowdown",
+                  "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-openai-voyager-gpt-ada-exklusiver-zugang",
+              "slug": "openai-voyager-gpt-ada-exklusiver-zugang",
+              "title": "OpenAI: Programm Voyager gibt ausgewählten Partnern Zugang zu GPT-Ada",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🧠",
+              "edition": "morning",
+              "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+              "kurz": "OpenAI gibt über das neue Programm Voyager ausgewählten Unternehmen und Forschungseinrichtungen Zugang zum unveröffentlichten Spitzenmodell GPT-Ada.",
+              "summary": "OpenAI hat am Montag das Programm Voyager vorgestellt, über das ausgewählte Unternehmen und Forschungseinrichtungen Zugang zu bisher unveröffentlichten KI-Modellen erhalten. Das erste Modell heisst GPT-Ada, benannt nach der Mathematikerin Ada Lovelace. Zu den ersten Partnern gehören AMD, Shopify und Epic Games; eine breite Veröffentlichung ist vorerst nicht geplant.",
+              "gegenstimme": "Der eingeschränkte Zugang zu den leistungsfähigsten Modellen sorgt für Kritik, weil er den Zugang zu Spitzen-KI zu einer Frage des Geldes machen könnte. Zudem hat OpenAI laut TechCrunch offenbar keine unabhängigen Prüfer die Ausrichtung und das Ausweichverhalten des Modells testen lassen.",
+              "sources": [
+                {
+                  "name": "heise online: GPT-Ada – OpenAI macht Spitzen-KI zum exklusiven Geschäft",
+                  "url": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html"
+                },
+                {
+                  "name": "TechCrunch: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+                  "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-shinyhunters-mordauftraege-sicherheitsforscher-prozess-niederlande",
+              "slug": "shinyhunters-mordauftraege-sicherheitsforscher-prozess-niederlande",
+              "title": "ShinyHunters: Niederländischer Angeklagter soll Morde an Sicherheitsforscher in Auftrag gegeben haben",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛡️",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/7/4/7/shutterstock_2000088929-fee6fb021192aaa0.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Die niederländische Staatsanwaltschaft wirft dem mutmasslichen ShinyHunters-Mitglied Pepijn van der S. vor, aus dem Gefängnis zwei Morde in Auftrag gegeben zu haben.",
+              "summary": "Vor einem Gericht in den Niederlanden wirft die Staatsanwaltschaft dem Beschuldigten Pepijn van der S. vor, Geld für zwei Auftragsmorde zugesagt zu haben. Ziel seien ein früheres Mitglied der Hackergruppe ShinyHunters aus Frankreich und der frühere Google-Sicherheitsforscher Austin Larsen gewesen. Die Staatsanwaltschaft beschuldigt ihn zudem, ShinyHunters angeführt zu haben; die Morde wurden nicht ausgeführt.",
+              "gegenstimme": "Für den Angeklagten gilt die Unschuldsvermutung. Er bestreitet, ShinyHunters geführt zu haben, und sagt, er sei nur als eine Art IT-Handwerker für die Gruppe tätig gewesen; die Mordaufträge habe er «nur aus Spass» erteilt und sie seien nie ernst gemeint gewesen.",
+              "sources": [
+                {
+                  "name": "heise online: Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
+                  "url": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html"
+                },
+                {
+                  "name": "Krebs on Security: Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+                  "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+                },
+                {
+                  "name": "Reuters: Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher",
+                  "url": "https://www.reuters.com/legal/government/dutch-prosecutors-say-shinyhunters-hacking-probe-suspect-ordered-murder-google-2026-12-21/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-22-spacex-starship-flug-16-booster-aufgefangen",
+              "slug": "spacex-starship-flug-16-booster-aufgefangen",
+              "title": "SpaceX: Starship-Booster bei 16. Testflug aufgefangen – Rückkehr der Oberstufe steht noch aus",
+              "date": "2026-12-22",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🚀",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/81d633ba-c0aa-44e7-abc1-81f98f17a4a3_w1200_r1.778_fpx55_fpy55.jpg",
+              "kurz": "Beim 16. Testflug von Starship haben die Greifarme am Startturm in Texas die untere Raketenstufe aufgefangen; die Oberstufe soll am Dienstag zurückkehren.",
+              "summary": "SpaceX hat beim 16. Testflug seiner Riesenrakete Starship die untere Raketenstufe, den Booster Super Heavy, nach der Trennung mit den Greifarmen am Startturm in Texas aufgefangen. Der Start war wegen eines Problems beim Betanken um einen Tag verschoben worden. Die unbemannte Oberstufe erreichte planmässig den Orbit und soll am Dienstag zurückkehren und ebenfalls aufgefangen werden.",
+              "gegenstimme": "Eine vollständige Rückgewinnung beider Stufen in einer einzigen Mission ist noch nie gelungen, und beim 15. Testflug im November misslang das Auffangen des Boosters. Ob das Konzept der vollständigen Wiederverwendbarkeit zuverlässig funktioniert, muss sich erst noch zeigen.",
+              "sources": [
+                {
+                  "name": "SRF: SpaceX testet Riesen-Rakete – Greifarm fängt abgetrennten Booster erfolgreich auf",
+                  "url": "https://www.srf.ch/news/international/spacex-testet-riesen-rakete-greifarm-faengt-abgetrennten-booster-erfolgreich-auf"
+                },
+                {
+                  "name": "Spiegel: SpaceX fängt untere Boosterstufe nach Start von Starship-Rakete auf",
+                  "url": "https://www.spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-21",
       "editions": {
