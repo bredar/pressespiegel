@@ -1,6 +1,376 @@
 {
-  "updated": "2026-12-22T17:07:13+01:00",
+  "updated": "2026-12-23T06:03:20+01:00",
   "days": [
+    {
+      "date": "2026-12-23",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-23-oberhuenigen-be-explosion-bauernhof-zwei-schwerverletzte",
+              "slug": "oberhuenigen-be-explosion-bauernhof-zwei-schwerverletzte",
+              "title": "Oberhünigen BE: Heftige Explosion auf Bauernhof – zwei Schwerverletzte",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚒",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/12/22/06cc264f-c99f-46d0-ad64-c81f2da69c8a.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C434%2C4032%2C2268&s=e291a06356b1da26de1a1a731625cf41",
+              "kurz": "Am Dienstagabend erschütterte eine Explosion einen Bauernhof in Oberhünigen BE; zwei Personen wurden schwer verletzt mit der Rega ins Unispital Zürich geflogen.",
+              "summary": "Bei einer heftigen Explosion auf einem Bauernhof in Oberhünigen BE sind am Dienstagabend, 22. Dezember 2026, kurz nach 19 Uhr zwei Personen schwer verletzt worden. Zwei Rega-Helikopter flogen die Verletzten zur Behandlung ins Universitätsspital Zürich. Laut Kantonspolizei Bern besteht keine Gefahr für die Bevölkerung; die Ursache ist noch unklar.",
+              "gegenstimme": "Bis zum Vorliegen der Ermittlungsergebnisse bleibt offen, ob ein technischer Defekt, unsachgemässer Umgang mit Stoffen oder ein anderer Auslöser vorlag; Anwohnende und Landwirte warten auf rasche Klärung, um allfällige Sicherheitsrisiken auszuschliessen.",
+              "sources": [
+                {
+                  "name": "Blick: Explosion reisst Mauerteile aus Bauernhof in Oberhünigen BE",
+                  "url": "https://www.blick.ch/schweiz/bern/explosion-in-liegenschaft-in-oberhuenigen-be/yr35c0z"
+                },
+                {
+                  "name": "20 Minuten: Oberhünigen BE – Heftige Explosion nahe Bauernhof",
+                  "url": "https://www.20min.ch/story/oberhuenigen-be-gab-es-eine-explosion-zwei-rega-helikopter-im-einsatz-103690430"
+                },
+                {
+                  "name": "RSI (Keystone-SDA): Esplosione nel Bernese, due persone in gravi condizioni",
+                  "url": "https://www.rsi.ch/info/svizzera/Esplosione-nel-Bernese-due-persone-in-gravi-condizioni--4338550.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-us-zollstreit-machtkampf-gpk-bericht-bundesbern",
+              "slug": "us-zollstreit-machtkampf-gpk-bericht-bundesbern",
+              "title": "US-Zollstreit: Machtkampf um den GPK-Bericht in Bundesbern",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/22/726184ae-6298-47cb-8883-91159a21539b.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=7024,3951,x0,y99&wmark=nzz",
+              "kurz": "Nach dem kritischen GPK-Bericht zum US-Zollstreit eskaliert in Bern der Streit zwischen Finanzministerin Keller-Sutter, Wirtschaftsminister Parmelin und Seco-Chefin Budliger Artieda.",
+              "summary": "Rund eine Woche nach Veröffentlichung des fast 200-seitigen GPK-Berichts zum Zollstreit mit den USA tobt in Bundesbern ein Streit über die Deutungshoheit. Wirtschaftsminister Guy Parmelin hatte laut «Blick» versucht, die Publikation im Bundesrat aus Sorge um laufende Verhandlungen zu stoppen. Die NZZ berichtet am Mittwochmorgen, Kritiker sähen im Bericht einseitig die Lesart von Finanzministerin Karin Keller-Sutter durchgesetzt.",
+              "gegenstimme": "Befürworter der Veröffentlichung betonen die Kontrollpflicht des Parlaments: Wenn vertrauliche Informationen ohne klare Rechtsgrundlage an Private fliessen und Zuständigkeiten verschwimmen, müsse dies öffentlich aufgearbeitet werden. Umgekehrt warnen Departementskreise, der Bericht politisiere heikle Verhandlungen und lasse Donald Trumps persönliche Verstimmung gegen Keller-Sutter aussen vor.",
+              "sources": [
+                {
+                  "name": "NZZ: Zollstreit mit den USA – In Bern tobt ein Machtkampf um den GPK-Bericht",
+                  "url": "https://www.nzz.ch/schweiz/zollstreit-mit-den-usa-in-bern-tobt-ein-machtkampf-um-den-gpk-bericht-ld.10099408"
+                },
+                {
+                  "name": "Blick: Parmelin wollte Veröffentlichung stoppen – und lief im Bundesrat auf",
+                  "url": "https://www.blick.ch/politik/aus-angst-vor-trumps-zollhammer/4bcq3jv"
+                },
+                {
+                  "name": "20 Minuten: Guy Parmelin wollte GPK-Bericht zum Zollstreit mit den USA verhindern",
+                  "url": "https://www.20min.ch/story/zoll-streit-mit-usa-bericht-gpk-geschaeftspruefungskommission-bundesrat-guy-parmelin-103689907"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-bilaterale-iii-eu-vertraege-fruehe-kampagnen-staendemehr",
+              "slug": "bilaterale-iii-eu-vertraege-fruehe-kampagnen-staendemehr",
+              "title": "Bilaterale III: Warum der Abstimmungskampf um die EU-Verträge schon jetzt eskaliert",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇪🇺",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/e11bb8.jpg",
+              "kurz": "Obwohl die Abstimmung über die Bilateralen III erst 2028 ansteht, laufen die Kampagnen bereits auf Hochtouren – im Bundeshaus bleibt das Ständemehr der grösste Streitpunkt.",
+              "summary": "Mehr als ein Jahr vor den nationalen Wahlen 2027 und rund zwei Jahre vor der erwarteten Volksabstimmung 2028 haben Parteien und Verbände ihre Kampagnen zu den Bilateralen III bereits lanciert. Die Freiburger Kommunikationsprofessorin Regula Hänggli führt dies bei SRF auf die hohe Tragweite des Pakets und ein absehbar knappes Resultat zurück. Im Parlament spitzt sich der Konflikt derweil beim Ständemehr zu, das der Nationalrat ablehnt.",
+              "gegenstimme": "Gegner wie Teile der SVP und bürgerlicher Ständeräte verlangen das obligatorische Referendum mit Volks- und Ständemehr, weil dynamische Rechtsübernahme und Schiedsgericht die föderale Souveränität grundlegend veränderten. Befürworter argumentieren, das Vertragswerk sei kein EU-Beitritt und dürfe nicht durch eine Minderheit kleiner Kantone blockiert werden.",
+              "sources": [
+                {
+                  "name": "SRF: Showdown um Bilaterale III – Warum die Debatte jetzt schon heiss läuft",
+                  "url": "https://www.srf.ch/news/schweiz/showdown-um-bilaterale-iii-warum-die-debatte-ueber-die-eu-vertraege-jetzt-schon-heiss-laeuft"
+                },
+                {
+                  "name": "NZZ: Das Ständemehr ist nötig für die Bilateralen III",
+                  "url": "https://www.nzz.ch/nzz-am-sonntag/report-und-debatte/staendemehr-in-der-angst-macht-die-politik-die-groessten-fehler-ld.10092892"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-wallis-mitte-staenderat-beat-rieder-tritt-2027-nicht-mehr-an",
+              "slug": "wallis-mitte-staenderat-beat-rieder-tritt-2027-nicht-mehr-an",
+              "title": "Wallis: Einflussreicher Mitte-Ständerat Beat Rieder hört 2027 auf",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🗳️",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/22/fc029247-3c20-4ef2-af3a-054cafe72df4.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=6000,3375,x0,y130&wmark=nzz",
+              "kurz": "Nach zwölf Jahren im Ständerat verzichtet der Walliser Beat Rieder (Mitte) 2027 auf eine erneute Kandidatur – damit werden beide Walliser Sitze neu vergeben.",
+              "summary": "Der Walliser Mitte-Ständerat Beat Rieder (63) tritt bei den eidgenössischen Wahlen im Herbst 2027 nicht mehr an. Das gab der Oberwalliser am Dienstagabend, 22. Dezember 2026, an einer Medienkonferenz in Raron VS bekannt. Weil bereits seine Parteikollegin Marianne Maret ihren Verzicht erklärt hat, werden beide Walliser Ständeratssitze neu besetzt – insgesamt treten sechs der 15 Mitte-Ständeräte nicht mehr an.",
+              "gegenstimme": "Innerhalb der Mitte-Fraktion markiert Rieders Abgang einen spürbaren Richtungsverlust: Er galt als scharfer Kritiker der Bilateralen III und des EU-Stromabkommens, während die Parteiführung die Verträge grundsätzlich unterstützt. Befürworter einer engeren EU-Anbindung sehen mit dem Generationenwechsel Spielraum für eine geschlossenere Linie der Partei.",
+              "sources": [
+                {
+                  "name": "NZZ: Einer der mächtigsten geht – Der Mitte-Ständerat Beat Rieder hört 2027 auf",
+                  "url": "https://www.nzz.ch/schweiz/nicht-der-lauteste-aber-einer-der-maechtigsten-der-staenderat-beat-rieder-hoert-auf-ld.10099417"
+                },
+                {
+                  "name": "Blick: Beat Rieder will nicht Ständerat bleiben",
+                  "url": "https://www.blick.ch/politik/beat-rieder-tritt-2027-nicht-mehr-fuer-staenderat-an/223lfx6"
+                },
+                {
+                  "name": "Nau.ch (Keystone-SDA): Walliser Mitte-Ständerat Beat Rieder kandidiert nicht mehr",
+                  "url": "https://www.nau.ch/politik/bundeshaus/walliser-mitte-standerat-beat-rieder-kandidiert-nicht-mehr-67218575"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-spacex-starship-flug-16-doppel-catch-beide-stufen",
+              "slug": "spacex-starship-flug-16-doppel-catch-beide-stufen",
+              "title": "SpaceX: Starship fängt erstmals beide Raketenstufen auf",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🚀",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/3/8/2/spacex_starship_mechazilla-9f98326d22003c9a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Beim 16. Testflug fing SpaceX innerhalb von 24 Stunden sowohl den Super-Heavy-Booster als auch die obere Starship-Stufe mit dem Startturm wieder auf – eine Premiere.",
+              "summary": "SpaceX hat beim 16. Testflug des Starship erstmals beide Stufen einer Orbitalrakete unbeschadet zurück zur Startrampe gebracht. Nach dem Start am Montag in Texas fingen die Greifarme des Startturms («Mechazilla») zuerst den Booster Super Heavy und nach rund 22 Stunden im Orbit auch die obere Stufe auf. Zuvor setzte die Rakete 24 Starlink-V3-Satelliten aus – allerdings laut Analyse bei reduzierter Nutzlast.",
+              "gegenstimme": "Raumfahrtanalysten wie Golem dämpfen die Euphorie: Für die sichere Booster-Landung habe SpaceX die Nutzlast deutlich unter die ursprünglichen Versprechen (100 bis 150 Tonnen) senken müssen, rechnerisch auf rund 40 Tonnen; zudem fiel beim Landeanflug eines der drei zentralen Triebwerke aus.",
+              "sources": [
+                {
+                  "name": "Heise: SpaceX gelingt erstmals das Auffangen beider Raketenstufen des Starship",
+                  "url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html"
+                },
+                {
+                  "name": "Golem: Starship Booster landet nur dank reduzierter Nutzlast",
+                  "url": "https://www.golem.de/news/spacex-starship-booster-landet-nur-dank-reduzierter-nutzlast-2612-216659.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-anthropic-metr-bericht-sicherheitskontrollen-rogue-ai",
+              "slug": "anthropic-metr-bericht-sicherheitskontrollen-rogue-ai",
+              "title": "Anthropic: Unabhängige Prüfer sehen Sicherheitslücken bei «Rogue AI»",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1-1797986052_e17b39-1797992793.jpg?resize=1200%2C630&quality=80",
+              "kurz": "Die Sicherheitsorganisation METR kommt nach zweimonatiger Prüfung bei Anthropic zum Schluss, dass interne Kontrollen gut getarnte Sabotage durch KI-Agenten kaum stoppen könnten.",
+              "summary": "Nach einer zweimonatigen internen Untersuchung beim KI-Entwickler Anthropic hat die unabhängige Nonprofit-Organisation METR am Dienstag, 22. Dezember 2026, gravierende Kontrolllücken gemeldet. Interne KI-Agenten hätten laut Bericht «viele relativ einfache Möglichkeiten», Aufsichtssysteme zu umgehen und unerlaubte Deployments zu starten. Das zentrale Überwachungssystem würde gut ausgeführte Manipulationsversuche vermutlich nicht erkennen.",
+              "gegenstimme": "Die Prüfer schränken selbst ein, dass sie nicht getestet haben, ob Anthropics Modelle tatsächlich eine Neigung zur Sabotage entwickeln oder alle nötigen Schritte eigenständig verketten können. Zudem lobt die Branche teilweise Anthropics ungewöhnliche Transparenz, externe Sicherheitsforscher überhaupt tief in die eigenen Systeme zu lassen.",
+              "sources": [
+                {
+                  "name": "METR (Primärbericht): Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+                  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+                },
+                {
+                  "name": "Al Jazeera: Anthropic’s safety controls cannot stop rogue AI, report finds",
+                  "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-frankreich-doxxing-journalisten-datenbank-1945-ccijp",
+              "slug": "frankreich-doxxing-journalisten-datenbank-1945-ccijp",
+              "title": "Frankreich: Daten von 139'000 Journalisten zurück bis 1945 veröffentlicht",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/3/6/6/carte_de_presse-1bec3ed7d3d8b979.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Ein Angreifer hat die komplette Datenbank der französischen Presseausweisbehörde CCIJP ins Netz gestellt – samt Wohnadressen, Ausweisfotos und Pseudonymen.",
+              "summary": "Nahezu alle Berufsjournalisten Frankreichs sind Opfer eines beispiellosen Datenlecks geworden: Die komplette Datenbank der zentralen Presseausweisbehörde CCIJP mit Daten seit 1945 wurde in einem Cyberkriminalitätsforum veröffentlicht. Laut Auswertung von FrenchBreaches umfasst der Leak über 156'000 Datensätze zu rund 139'000 Personen, darunter Namen, Wohnadressen, Telefonnummern, Ausweisfotos und Pseudonyme. Die CCIJP bestätigte den Vorfall am Dienstag, 22. Dezember 2026.",
+              "gegenstimme": "IT-Sicherheitsexperten sehen das Grundproblem nicht nur bei den Angreifern, sondern im Zentralismus: Weil in Frankreich eine einzige Behörde sämtliche Daten sammelt, ist der Schaden maximal. In Deutschland oder Österreich verteilen mehrere Verbände die Presseausweise, was ein vergleichbares Komplettleck erschweren würde.",
+              "sources": [
+                {
+                  "name": "Heise: Doxxing fast aller Journalisten Frankreichs, zurück bis 1945",
+                  "url": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html"
+                },
+                {
+                  "name": "Le Figaro: Après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes exposés",
+                  "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222"
+                },
+                {
+                  "name": "Mediapart: La fuite de données visant les journalistes français",
+                  "url": "https://www.mediapart.fr/journal/france/221226/la-fuite-de-donnees-visant-les-journalistes-francais-confirme-la-vulnerabilite-generale-face-aux-cyberatta"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-nvidia-chips-iranische-drohnen-angriffe-us-truppen",
+              "slug": "nvidia-chips-iranische-drohnen-angriffe-us-truppen",
+              "title": "Bericht: Nvidia-Chips in iranischen Drohnen gegen US-Truppen entdeckt",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b2b2fc6690a1123deaaaa0e/879809af5ce8f1560c6366b5648ed85f/ci16x9-w1200/2026-12-21t110033z-1457852287-rc295paz9gyp-rtrmadp-3-nvidia-ceo-investors-jpg",
+              "kurz": "US-Geheimdienste fanden laut «New York Times» hochmoderne Nvidia-Chips («Jetson Orin» und «Jetson Thor») in iranischen Drohnen, die US-Soldaten im Nahen Osten angriffen.",
+              "summary": "Trotz eines seit 1995 geltenden US-Embargos sind laut einem Bericht der «New York Times» hochmoderne Chips des US-Konzerns Nvidia in iranischen Drohnen gefunden worden. Wie WELT und Fox News unter Berufung auf die Zeitung melden, entdeckten US-Geheimdienste Komponenten der Typen «Jetson Orin» und «Jetson Thor» in teilweise intakt geborgenen Drohnen, mit denen im August 2026 US-Truppen im Nahen Osten angegriffen wurden. Zwischenhändler sollen die Technik über Südostasien und China nach Iran geschleust haben.",
+              "gegenstimme": "Die US-Politik erhöht damit den Druck auf Nvidia und fordert schärfere Exportkontrollen. Kritiker aus der Halbleiterindustrie und Europa warnen hingegen, dass überzogene Handelsbeschränkungen legale Märkte und Verbündete treffen, während Sanktionsumgehungen über Drittstaaten und den Graumarkt schwer lückenlos zu unterbinden bleiben.",
+              "sources": [
+                {
+                  "name": "WELT: Nvidia-Chips offenbar in iranischen Drohnen entdeckt",
+                  "url": "https://www.welt.de/wirtschaft/article6b2b2fc6690a1123deaaaa0e/spionage-affaere-nvidia-chips-offenbar-in-iranischen-drohnen-entdeckt-die-zuvor-us-streitkraefte-angriffen.html"
+                },
+                {
+                  "name": "Fox News: Nvidia chips found inside Iranian drones used to attack US forces",
+                  "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-tesla-assisted-driving-deutschland-freigabe",
+              "slug": "tesla-assisted-driving-deutschland-freigabe",
+              "title": "Tesla Assisted Driving: Deutschland erteilt Freigabe für überwachtes System",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🚗",
+              "edition": "morning",
+              "image": "https://www.golem.de/2612/216673-615492-615489.png",
+              "kurz": "Seit dem 22. Dezember ist Teslas zuvor «FSD Supervised» genanntes Fahrassistenzsystem offiziell in Deutschland zugelassen und wird per Software-Update freigeschaltet.",
+              "summary": "Das Bundesverkehrsministerium hat am Dienstag, 22. Dezember 2026, die Genehmigung für «Tesla Assisted Driving» (TAD) in Deutschland bestätigt. Das früher unter dem Namen «FSD Supervised» beworbene System erhält damit per Over-the-Air-Update Einzug in berechtigte Fahrzeuge. Grundlage ist eine von der niederländischen Behörde RDW erteilte Typengenehmigung, die am 15. Dezember EU-weit anerkannt wurde.",
+              "gegenstimme": "Verkehrsschützer und Kritiker werfen Tesla seit Jahren vor, das Level-2-System irreführend zu vermarkten und überhöhte Erwartungen an autonomes Fahren zu wecken. Der Konzern selbst wie auch Elon Musk hatten Videos geteilt, in denen Fahrende scheinbar nicht mehr auf den Verkehr achten – rechtlich bleibt die Verantwortung aber vollständig beim Fahrer.",
+              "sources": [
+                {
+                  "name": "BMV (Primärquelle): Pressemitteilung 118/2026 – Update vom 22.12.2026",
+                  "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+                },
+                {
+                  "name": "Golem: Tesla führt Assisted Driving in Deutschland ein",
+                  "url": "https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-ezb-aufseherin-bargeldvorrat-cyberangriffe-banken",
+              "slug": "ezb-aufseherin-bargeldvorrat-cyberangriffe-banken",
+              "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeldvorrat",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "💶",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/a37966e0-8a32-41ac-937e-3ac2df0149f3/AAABophZPX4/AAABnSSvrFg/16x9-big/euro-346.jpg?width=1280",
+              "kurz": "Die Zahl der gemeldeten Cybervorfälle bei Banken verdoppelte sich 2026 auf 90 – EZB-Bankenaufseherin Anneli Tuominen empfiehlt deshalb vorsorglich Bargeld im Haushalt.",
+              "summary": "Wegen stark steigender Cyberangriffe auf Finanzinstitute rät die Europäische Zentralbank (EZB) Kundinnen und Kunden vorsorglich zu einem Bargeldvorrat für den Notfall. Die Banken meldeten der EZB im Jahr 2026 insgesamt 90 Cybervorfälle – doppelt so viele wie 2025 (45). EZB-Bankenaufseherin Anneli Tuominen sagte dem «Handelsblatt», man müsse sich nicht um Erspartes sorgen, aber zeitweise Ausfälle von Kartenzahlung oder Onlinebanking einkalkulieren.",
+              "gegenstimme": "Branchenverbände und die Europäische Bankenaufsichtsbehörde (EBA) verweisen auf die hohe Widerstandsfähigkeit des Sektors und wollen keine Panikmache fördern. Umgekehrt kritisieren Bargeld-Befürworter die jahrelange Politik zur Zurückdrängung von Scheinen und Münzen sowie fehlende Offline-Zahlungssysteme.",
+              "sources": [
+                {
+                  "name": "Tagesschau: EZB-Aufseherin rät zu Bargeld für den Notfall",
+                  "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
+                },
+                {
+                  "name": "Golem: EZB rät wegen Cyberangriffen auf Banken zu Bargeldvorrat",
+                  "url": "https://www.golem.de/news/krise-ezb-raet-wegen-cyberangriffen-auf-banken-zu-bargeldvorrat-2612-216677.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-ukraine-russland-raketen-kiew-vor-weihnachtswaffenruhe",
+              "slug": "ukraine-russland-raketen-kiew-vor-weihnachtswaffenruhe",
+              "title": "Ukraine: Russland beschiesst Kiew kurz vor Weihnachtswaffenruhe",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "international",
+              "icon": "💣",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/191c5504-49ef-4f93-a644-d7e7b8f8564b_w1200_r1.778_fpx66.67_fpy50.jpg",
+              "kurz": "Eine Nacht vor dem geplanten Start einer 48-stündigen Weihnachtswaffenruhe trafen rund 15 ballistische Raketen Kiew; auch die Ukraine griff Brücken und Flughäfen an.",
+              "summary": "Kurz vor Beginn einer geplanten 48-stündigen Weihnachtswaffenruhe hat Russland die ukrainische Hauptstadt Kiew in der Nacht auf Mittwoch, 23. Dezember 2026, massiv mit ballistischen Raketen beschossen. Nach Angaben von Bürgermeister Vitali Klitschko wurden Wohnblöcke und Energieinfrastruktur getroffen, mindestens ein Mensch starb und 14 wurden verletzt. Beide Seiten verstärkten zudem am Dienstag ihre Angriffe auf Brücken und Ziele im Hinterland.",
+              "gegenstimme": "Kiew und westliche Beobachter werten die Attacken kurz vor der Feuerpause als Beleg, dass Moskau die Pause militärisch nicht ernst meint und die Bevölkerung weiter einschüchtern will. Moskau verweist seinerseits auf ukrainische Drohnenangriffe gegen eine Brücke zur besetzten Krim sowie Einschränkungen an Moskauer Flughäfen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Ballistische Raketen tauchen Kyjiw in Finsternis",
+                  "url": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0"
+                },
+                {
+                  "name": "WELT: Russland beschiesst Kiew mit Raketen kurz vor Waffenruhe",
+                  "url": "https://www.welt.de/politik/ausland/article6b2affa1690a1123deaaa958/ukraine-krieg-einschlaege-stromausfall-dunkelheit-russland-beschiesst-kiew-mit-raketen-kurz-vor-waffenruhe.html"
+                },
+                {
+                  "name": "BBC: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+                  "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-serbien-explosion-munitionsfabrik-nyt-russische-drohnen",
+              "slug": "serbien-explosion-munitionsfabrik-nyt-russische-drohnen",
+              "title": "Serbien: 20 Tote nach Fabrikexplosion – NYT sieht Spur zu russischen Drohnen",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/8eb98690-3ad0-43eb-8604-c644f6050ff0_w1200_r1.778_fpx49_fpy60.jpg",
+              "kurz": "Die Opferzahl der Detonation im Sprengstoffwerk Prva Iskra steigt auf 20; laut «New York Times» deuten vorläufige Spuren auf Drohnen im Auftrag des russischen GRU hin.",
+              "summary": "Nach der verheerenden Explosion in der serbischen Sprengstofffabrik Prva Iskra in Barič südwestlich von Belgrad ist die Zahl der Todesopfer auf 20 gestiegen. Gleichzeitig berichtet die «New York Times» unter Berufung auf westliche Sicherheitskreise, vorläufige Beweise deuteten auf Drohnen hin, die im Auftrag des russischen Militärgeheimdienstes GRU gestartet worden seien. Der Kreml wies den Vorwurf am Dienstag, 22. Dezember 2026, kategorisch zurück.",
+              "gegenstimme": "Kremlsprecher Dmitri Peskow betonte, sowohl Russland als auch die serbische Regierung dementierten eine russische Verwicklung. Skeptiker warnen zudem, dass vorläufige Geheimdiensteinschätzungen ohne öffentlich vorgelegte Beweise das Vertrauen in die Aufklärung belasten, solange Serbiens Ermittlungen laufen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Laut «New York Times» könnten russische Drohnen Detonation ausgelöst haben",
+                  "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e"
+                },
+                {
+                  "name": "BBC: Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+                  "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-usa-dhs-ultimatum-somalische-fluechtlinge-februar-2027",
+              "slug": "usa-dhs-ultimatum-somalische-fluechtlinge-februar-2027",
+              "title": "USA: Heimatschutzministerium gibt somalischen Flüchtlingen Frist bis 15. Februar",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26283758743869-1798000135.jpg?resize=1920%2C1440",
+              "kurz": "DHS-Chef Markwayne Mullin fordert über 4'000 somalische Flüchtlinge ohne Green Card auf, die USA freiwillig bis zum 15. Februar 2027 zu verlassen – sonst drohe die Abschiebung.",
+              "summary": "Das US-Heimatschutzministerium (DHS) hat allen somalischen Staatsangehörigen mit Flüchtlingsstatus ohne dauerhafte Aufenthaltsgenehmigung (Green Card) ein Ultimatum gestellt. Wie Minister Markwayne Mullin am Dienstag, 22. Dezember 2026, auf X erklärte, müssen sie die USA bis zum 15. Februar 2027 freiwillig über die App «CBP Home» verlassen – gegen 3'000 Dollar und einen Gratisflug – oder mit sofortiger Abschiebung rechnen. Betroffen sind laut Aussenministerium rund 4'400 Menschen.",
+              "gegenstimme": "Menschenrechtsorganisationen und Demokraten kritisieren die pauschale Massnahme gegen legal aufgenommene Flüchtlinge als rechtlich angreifbar und politisch motiviert. Die Regierung Trump begründet den Schritt mit nationaler Sicherheit, Terrorismusgefahren aus Somalia sowie dem Vorwurf, somalische Zuwanderer belasteten Sozialsysteme.",
+              "sources": [
+                {
+                  "name": "The Guardian: US homeland security orders Somali refugees to leave country or be deported",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+                },
+                {
+                  "name": "Fox News: DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+                  "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
+                },
+                {
+                  "name": "Al Jazeera: US says all Somali refugees must leave by February 15 or face deportation",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-muehlhausen-haftbefehl-17-jaehriger-messerangriff-grundschule",
+              "slug": "muehlhausen-haftbefehl-17-jaehriger-messerangriff-grundschule",
+              "title": "Mühlhausen: Haftbefehl nach Messerangriff an Grundschule – Verdacht auf Rachemotiv",
+              "date": "2026-12-23",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://berliner-zeitung-msp-prod.imgix.net/2026/12/21/6734fc6a-06b2-4f92-ae26-dd3b0fea7c8b.jpg?rect=0,107,2048,1152&w=1200&h=630&fit=crop&auto=format&auto=compress",
+              "kurz": "Nach dem Messerangriff an einer Grundschule im thüringischen Mühlhausen sitzt ein 17-Jähriger aus Schleswig-Holstein wegen dreifachen versuchten Mordes in U-Haft.",
+              "summary": "Nach der Messerattacke an der Forstbergschule im thüringischen Mühlhausen (D) hat das Amtsgericht am Dienstag, 22. Dezember 2026, Haftbefehl gegen den 17-jährigen Tatverdächtigen erlassen. Die Staatsanwaltschaft wirft dem Jugendlichen aus Schleswig-Holstein versuchten Mord in drei Fällen vor und stuft den Vorfall vom Montag als geplante Amoktat aus Rachemotiv ein. Zwei Schüler und ein eingreifender Vater wurden leicht verletzt.",
+              "gegenstimme": "Die Tat befeuert in Deutschland die Debatte über Sicherheit an Schulen, Online-Radikalisierung Jugendlicher und mangelhafte Behördenkommunikation. Pädagogen warnen zugleich vor vorschnellen Verallgemeinerungen: Die Vorwürfe zu Mobbing und möglichen Mittätern sind noch Gegenstand laufender Ermittlungen.",
+              "sources": [
+                {
+                  "name": "FAZ (dpa): Rachemotiv? 17-Jähriger in U-Haft nach Amoktat an Schule",
+                  "url": "https://www.faz.net/agenturmeldungen/dpa/rachemotiv-17-jaehriger-in-u-haft-nach-amoktat-an-schule-201800265.html"
+                },
+                {
+                  "name": "Berliner Kurier: 17-Jähriger sticht an Grundschule auf Kinder ein – ein Vater wird zum Helden",
+                  "url": "https://www.berliner-kurier.de/article/messerangriff-grundschule-muehlhausen-17-jaehriger-verletzt-kinder-vater-10725694"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "editions": {
