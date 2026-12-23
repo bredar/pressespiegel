@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:03:21+01:00",
+  "updated": "2026-12-23T17:08:00+01:00",
   "days": [
     {
       "date": "2026-12-23",
@@ -757,6 +757,359 @@
                 {
                   "name": "Le Monde: La gigafactory de Verkor livre enfin ses premières batteries à Renault",
                   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-23-langnau-rubigen-be-fluchtfahrt-autogarage-festnahmen",
+              "slug": "langnau-rubigen-be-fluchtfahrt-autogarage-festnahmen",
+              "title": "Langnau i. E. / Rubigen BE: Fluchtfahrt nach Einbruch in Autogarage – zwei Festnahmen",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🚨",
+              "edition": "evening",
+              "image": "https://c.nau.ch/i/V41kxa/1360/680/langnau-im-emmental-be.jpg",
+              "kurz": "Nach einem Garageneinbruch in Langnau i. E. durchbrach ein gestohlenes Auto zwei Polizeisperren und verunfallte in Rubigen; zwei Polizisten wurden leicht verletzt.",
+              "summary": "Am frühen Mittwochmorgen (23. Dezember 2026) brachen Unbekannte kurz nach 1:10 Uhr in eine Autogarage an der Hinterdorfstrasse in Langnau im Emmental ein und flohen mit einem gestohlenen Wagen. Nach einer Fluchtfahrt über Zäziwil, Konolfingen und Münsingen stoppte eine Kollision in einer Unterführung in Rubigen das Fahrzeug; zwei Männer wurden angehalten, zwei Kantonspolizisten leicht verletzt.",
+              "gegenstimme": "Die Kantonspolizei Bern veröffentlicht zu laufenden Ermittlungen bewusst keine weiteren Angaben zu Identität, Alter oder Nationalität der Festgenommenen. Kritiker solcher knappen Polizeimeldungen bemängeln mangelnde Transparenz bei Einbruch- und Fluchtdelikten, während Datenschützer und Strafverfolger auf die Unschuldsvermutung und laufende Einvernahmen verweisen.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Medienmitteilung Langnau im Emmental / Rubigen",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html?newsID=66a0eaab-b572-4970-9377-ee7ecc8daa89"
+                },
+                {
+                  "name": "Nau.ch: Gestohlenes Auto durchbricht zwei Strassensperren",
+                  "url": "https://www.nau.ch/ort/langnau-im-emmental/langnau-im-emmental-be-autodieb-durchbricht-zwei-strassensperren-zwei-festnahmen-67218845"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-bundesrat-nato-luftlagedaten-raketenwarnung",
+              "slug": "bundesrat-nato-luftlagedaten-raketenwarnung",
+              "title": "Austausch mit der Nato: Bundesrat will vor anfliegenden Raketen warnen können",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🛡️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/add577.jpg",
+              "kurz": "2027 will der Bundesrat Abkommen mit Nato, USA und Nachbarstaaten über militärische Luftlagedaten abschliessen – im Kriegsfall soll eine Suspendierungsklausel die Neutralität wahren.",
+              "summary": "Der Bundesrat will 2027 Abkommen mit der Nato, den USA sowie den Nachbarstaaten über den Austausch militärischer Luftlagedaten abschliessen. Wie Staatssekretär Markus Mäder am Mittwoch (23. Dezember 2026) gegenüber SRF erklärte, soll die Schweiz so anfliegende Raketen oder andere Luftbedrohungen früher erkennen und die Bevölkerung schneller warnen können.",
+              "gegenstimme": "Neutralitätspolitiker und rechte Kreise warnen davor, dass eine engere Datenanbindung an die Nato die sicherheitspolitische Eigenständigkeit der Schweiz faktisch aushöhle. Umgekehrt fordert die Zürcher SP-Nationalrätin Priska Seiler Graf, noch weiterzugehen und eine gemeinsame Luftverteidigung mit den Nachbarstaaten aufzubauen – da man im Angriffsfall nicht erstmals zusammenarbeiten könne, ohne vorher gemeinsam zu üben.",
+              "sources": [
+                {
+                  "name": "SRF News: Austausch mit der Nato – Bundesrat will vor anfliegenden Raketen warnen können",
+                  "url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen"
+                },
+                {
+                  "name": "Bundesrat / VBS (Primärquelle, 11.02.2026): Austausch von Luftlagedaten mit Partnern stärken",
+                  "url": "https://www.news.admin.ch/de/newnsb/B0daBcVGindOjscUYfPiA"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-corona-grippe-mehrjahreshoch-spitaeler-limit",
+              "slug": "corona-grippe-mehrjahreshoch-spitaeler-limit",
+              "title": "Corona vor Weihnachten auf Mehrjahreshoch – Spitäler teils am Limit",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏥",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/27b3ea.jpg",
+              "kurz": "Das BAG meldet 1517 Covid-19-Fälle in einer Woche – höchster Stand seit Ende 2023. Gleichzeitig steigen die Grippefälle um fast 70 Prozent auf 1226 Meldungen.",
+              "summary": "In der Woche vor Weihnachten wurden dem Bundesamt für Gesundheit (BAG) laut den am 23. Dezember 2026 veröffentlichten Zahlen 1517 Covid-19-Fälle gemeldet – ein Plus von rund vier Prozent zur Vorwoche und der höchste Wert seit der Altjahreswoche 2023. Gleichzeitig sprangen die Grippefälle um fast 69 Prozent von 727 auf 1226 Meldungen, wodurch einzelne Spitäler lokal unter Druck geraten.",
+              "gegenstimme": "Die Weltgesundheitsorganisation (WHO) stuft das zusätzliche Risiko der dominierenden Variante PJ.2.1 für die öffentliche Gesundheit nach bisherigen Daten als gering ein. Kritiker alarmistischer Schlagzeilen verweisen darauf, dass absolute Fallzahlen ohne systematische Breitentests nur bedingt mit früheren Pandemiejahren vergleichbar seien und das Meldeverhalten stark variiert.",
+              "sources": [
+                {
+                  "name": "SRF News: Spitäler teils am Limit – Corona vor Weihnachten auf Mehrjahreshoch",
+                  "url": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch"
+                },
+                {
+                  "name": "Watson: Corona steigt vor Weihnachten auf Mehrjahreshoch und Spitäler am Limit",
+                  "url": "https://www.watson.ch/schweiz/gesundheit/852257291-corona-steigt-vor-weihnachten-auf-mehrjahreshoch-und-spitaeler-am-limit"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-zermatt-bergbahnen-cyberangriff-datenabfluss",
+              "slug": "zermatt-bergbahnen-cyberangriff-datenabfluss",
+              "title": "Cyberangriff auf Zermatt Bergbahnen: Webshop-Kundendaten möglicherweise abgeflossen",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🔒",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/c040627.jpg",
+              "kurz": "Unbekannte griffen den Webshop bzw. das Buchungssystem der Zermatt Bergbahnen an. Namen, Geburtsdaten, Adressen und Telefonnummern könnten betroffen sein.",
+              "summary": "Die Zermatt Bergbahnen haben am 23. Dezember 2026 ihre Kundschaft über einen Cyberangriff auf den Webshop beziehungsweise das Buchungssystem informiert. Laut SRF und dem auf «Pomona» basierenden Bericht von Nau.ch könnten Namen, Geburtsdaten, Wohnadressen, E-Mail-Adressen, Telefonnummern sowie Angaben zu Mitreisenden und Bestelldaten abgeflossen sein.",
+              "gegenstimme": "Die Bergbahnen bestätigen die Warnung als Vorsichtsmassnahme, machen bisher aber keine genauen Angaben zur Zahl der Betroffenen, zum Angriffsweg oder zur Täterschaft. IT-Sicherheitsexperten kritisieren, dass Touristikunternehmen und Zulieferer in der Schweiz Kundendaten oft unzureichend abschirmen und Vorfälle erst spät transparent aufschlüsseln.",
+              "sources": [
+                {
+                  "name": "SRF News: Cyberangriffe und Datenlecks – Hacker greifen Buchungssystem der Zermatt Bergbahnen an",
+                  "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-greifen-buchungssystem-der-zermatt-bergbahnen-an"
+                },
+                {
+                  "name": "Nau.ch: Die Bergbahnen Zermatt sind gehackt worden",
+                  "url": "https://www.nau.ch/news/schweiz/bergbahnen-zermatt-sind-gehackt-worden-67218817"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-dksh-verkauft-maurice-lacroix-saat-saat",
+              "slug": "dksh-verkauft-maurice-lacroix-saat-saat",
+              "title": "Uhrenindustrie: DKSH verkauft Maurice Lacroix für 17 Millionen Franken in die Türkei",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "⌚",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/164bab.jpg",
+              "kurz": "Der Zürcher Konzern DKSH gibt seine jurassische Uhrenmarke Maurice Lacroix an den türkischen Händler Saat&Saat ab. Die Produktion in Saignelégier bleibt erhalten.",
+              "summary": "Der Zürcher Dienstleistungskonzern DKSH verkauft 100 Prozent der Schweizer Uhrenmarke Maurice Lacroix für 17 Millionen Franken an den türkischen Uhrenhändler Saat&Saat. Die gesamte Organisation inklusive Produktionsstandort in Saignelégier (JU) geht mit dem Abschluss, der für Ende des ersten Quartals 2027 erwartet wird, an den neuen Eigentümer über.",
+              "gegenstimme": "Branchenbeobachter sehen im niedrigen Kaufpreis – rund die Hälfte des Jahresumsatzes von etwa 33 Millionen Franken (2025) – ein deutliches Zeichen für die schwierige Lage unabhängiger Mittelklasse-Uhrenmarken zwischen Smartwatch-Konkurrenz und steigenden Frankenkursen. Gewerkschaftliche und regionale Beobachter im Jura dürften genau verfolgen, wie dauerhaft die zugesagte Standortkontinuität in Saignelégier wirklich ist.",
+              "sources": [
+                {
+                  "name": "DKSH (Primärquelle): Sale of Maurice Lacroix to Saat&Saat",
+                  "url": "https://www.dksh.com/global-en/home/media/news/dksh-sharpens-focus-on-core-business-with-the-sale-of-maurice-lacroix-to-saat-saat"
+                },
+                {
+                  "name": "SRF News: DKSH verkauft Uhrenmarke Maurice Lacroix in die Türkei",
+                  "url": "https://www.srf.ch/news/wirtschaft/uhrenindustrie-dksh-verkauft-uhrenmarke-maurice-lacroix-in-die-tuerkei"
+                },
+                {
+                  "name": "RTS: Maurice Lacroix passe en mains turques pour 17 millions",
+                  "url": "https://www.rts.ch/info/economie/2026/article/maurice-lacroix-passe-en-mains-turques-pour-17-millions-29457617.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-klingelnberg-uebernahme-delisting-spuhler-matter",
+              "slug": "klingelnberg-uebernahme-delisting-spuhler-matter",
+              "title": "Klingelnberg soll von der Börse genommen werden – Spuhler und Matter steigen ein",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🏭",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2021/6/23/518ad742-837e-4257-b526-a0b1ea1129cd.jpeg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=2480,1395,x0,y259&wmark=nzz",
+              "kurz": "Ein Bieterkonsortium um die Ankeraktionäre bietet 12,50 Franken je Aktie für den kriselnden Zürcher Maschinenbauer Klingelnberg; laut NZZ beteiligen sich auch Peter Spuhler und Thomas Matter.",
+              "summary": "Ein Bieterkonsortium unter Führung der bisherigen Ankeraktionäre will den Zürcher Maschinenbauer Klingelnberg vollständig übernehmen und von der Schweizer Börse SIX nehmen. Über die Harborium AG veröffentlichte die Gruppe am 23. Dezember 2026 eine Voranmeldung für ein Barangebot von 12,50 Franken je Aktie – 22 Prozent über dem Vortagesschlusskurs.",
+              "gegenstimme": "Bei Rückzügen von der Börse durch dominante Ankeraktionäre – das Konsortium kontrolliert bereits 67,29 Prozent des Kapitals – kritisieren Minderheitsaktionäre regelmässig, dass ein Aufschlag von gut 20 Prozent in einem zyklischen Tiefpunkt der Industrie das langfristige Erholungspotenzial zu günstig abgelte.",
+              "sources": [
+                {
+                  "name": "cash.ch: Klingelnberg soll übernommen und von der Börse genommen werden",
+                  "url": "https://www.cash.ch/news/klingelnberg-soll-ubernommen-und-von-der-borse-genommen-werden-994615"
+                },
+                {
+                  "name": "Reuters via Onvista: Ankeraktionäre wollen Klingelnberg von der Schweizer Börse nehmen",
+                  "url": "https://www.onvista.de/news/2026/12-23-ankeraktionaere-wollen-maschinenbauer-klingelnberg-von-der-schweizer-boerse-nehmen-0-20-26596304"
+                },
+                {
+                  "name": "NZZ: Peter Spuhler steigt bei kriselndem Maschinenbauer ein – mit Thomas Matter",
+                  "url": "https://www.nzz.ch/wirtschaft/peter-spuhler-steigt-bei-einem-kriselndem-maschinenbauer-ein-gemeinsam-mit-svp-parteikollege-thomas-matter-ld.10100355"
+                },
+                {
+                  "name": "Klingelnberg Group (Primärquelle): Public Tender Offer",
+                  "url": "https://klingelnberg.com/en/investors/public-tender-offer"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-finnland-luftwaffe-schiesst-flugobjekt-ab",
+              "slug": "finnland-luftwaffe-schiesst-flugobjekt-ab",
+              "title": "Finnische Luftwaffe schiesst mutmassliche Drohne über Zentralfinnland ab",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "international",
+              "icon": "✈️",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/94b8d99b-e8fc-43d0-85c1-4dd85e278f38/AAABoqMSWao/AAABnSSvrFg/16x9-big/mehrzweckjaeger-finnland-100.jpg?width=1280",
+              "kurz": "Erstmals seit Jahrzehnten schiesst die finnische Luftwaffe ein über die Ostgrenze eingedrungenes Flugobjekt ab. Ob es sich um eine Drohne oder Rakete handelt, ist noch unklar.",
+              "summary": "Kampfjets der finnischen Luftwaffe haben am 23. Dezember 2026 um 11:55 Uhr Ortszeit ein über die Ostgrenze eingedrungenes, «sehr wahrscheinlich» unbemanntes Flugobjekt über Zentralfinnland abgeschossen. Laut Luftwaffenkommandeur Timo Herranen und Verteidigungsminister Antti Häkkänen überquerte das Objekt die Grenze aus Richtung Russland; unklar bleibt bislang, ob es eine Drohne oder eine Rakete war.",
+              "gegenstimme": "Bisher liegt keine unabhängige Bestätigung der Herkunft oder Absicht vor – es könnte sich ebenso um ein fehlgeleitetes oder gestörtes Objekt aus laufenden Kampfhandlungen oder Übungen wie um eine gezielte Luftraumverletzung handeln. Sicherheitsanalysten warnen davor, vor Abschluss der Trümmeranalyse voreilig eine bewusste Eskalation Russlands gegen Nato-Gebiet zu unterstellen.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Finnische Luftwaffe schiesst Flugobjekt ab",
+                  "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+                },
+                {
+                  "name": "Yle News: Finland shoots down probable drone suspected of violating Finnish airspace",
+                  "url": "https://yle.fi/a/74-20263893"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-eu-zahlt-9-milliarden-euro-an-ungarn",
+              "slug": "eu-zahlt-9-milliarden-euro-an-ungarn",
+              "title": "Nach Regierungswechsel: EU zahlt 9,08 Milliarden Euro an Ungarn aus",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "💶",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/7bac3362-ff60-4ec3-9b0c-e2508fa4478b/AAABoqLbUZk/AAABnSSvrFg/16x9-big/magyar-vdl-102.jpg?width=1280",
+              "kurz": "Die EU-Kommission überweist Ungarn 9,08 Milliarden Euro aus dem Wiederaufbaufonds – einen Restbetrag von fast einer Milliarde hält sie wegen offener Auflagen weiter zurück.",
+              "summary": "Die EU-Kommission hat am 23. Dezember 2026 insgesamt 9,08 Milliarden Euro an zuvor eingefrorenen Mitteln aus dem Corona-Wiederaufbaufonds an Ungarn ausgezahlt. Rund 6,4 Milliarden Euro sind Zuschüsse und etwa 2,7 Milliarden Euro Darlehen; fast eine Milliarde der ursprünglich gebilligten zehn Milliarden Euro behält Brüssel jedoch weiterhin zurück.",
+              "gegenstimme": "Während Befürworter die rasche Freigabe als Anerkennung der Antikorruptions- und Rechtsstaatsreformen der neuen Regierung unter Péter Magyar werten, kritisieren strenge EU-Aufpasser und konservative Beobachter, dass politische Kurswechsel nicht vorschnell mit Milliardenzahlungen belohnt werden dürften, solange nicht sämtliche Vorgaben vollständig umgesetzt sind.",
+              "sources": [
+                {
+                  "name": "Tagesschau: EU zahlt neun Milliarden Euro an Ungarn aus",
+                  "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
+                },
+                {
+                  "name": "dpa international: Hungary receives €9.1 billion in withheld EU funds",
+                  "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261223-930-193157"
+                },
+                {
+                  "name": "Europäisches Parlament (Primärquelle, 10.12.2026): No clear risk of serious breach of EU values",
+                  "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333/hungary-meps-no-longer-see-a-clear-risk-of-a-serious-breach-of-eu-values"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-fdp-mitgliederbefragung-brandmauer-afd",
+              "slug": "fdp-mitgliederbefragung-brandmauer-afd",
+              "title": "FDP-Mitgliederbefragung: Deutliche Mehrheit stimmt für Abkehr von der AfD-Brandmauer",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "evening",
+              "image": "https://images.bild.de/6b2bd92ce9cfd9da2668f310/63803fd438d3f6ccb3fce81a20ad5f96-landscape,300f9ed3?w=1280",
+              "kurz": "Laut BILD stimmten 76,34 Prozent der teilnehmenden FDP-Mitglieder für «Rote Linien statt Brandmauern» – bei rund 25 Prozent Beteiligung.",
+              "summary": "Bei der Mitgliederbefragung der deutschen FDP zum Umgang mit der AfD haben laut einem BILD-Bericht vom 23. Dezember 2026 76,34 Prozent der Teilnehmenden für eine rein sachorientierte Abstimmungspraxis gestimmt – auch wenn Mehrheiten erst mit Stimmen vom politischen Rand entstehen. 23,66 Prozent votierten dagegen; die Beteiligung lag bei rund 25 Prozent der knapp 70'000 Mitglieder.",
+              "gegenstimme": "Die Europaabgeordnete Marie-Agnes Strack-Zimmermann hatte öffentlich für ein Nein geworben und lehnt gemeinsame Mehrheiten mit der AfD kategorisch ab. Kritiker innerhalb wie ausserhalb der FDP warnen vor einer Normalisierung der AfD und möglichen Koalitionsverlusten in der politischen Mitte; Apollo News hingegen wertet das Votum als überfälliges Ende einer taktischen Selbstblockade.",
+              "sources": [
+                {
+                  "name": "BILD: FDP-Mitglieder stimmen für Abriss der AfD-Brandmauer",
+                  "url": "https://www.bild.de/politik/inland/kubicki-setzt-sich-durch-fdp-mitglieder-stimmen-fuer-abriss-der-afd-brandmauer-6b2bd92ce9cfd9da2668f310"
+                },
+                {
+                  "name": "FDP (Primärquelle, 07.12.2026): Beschluss zur Einleitung der Mitgliederbefragung",
+                  "url": "https://www.fdp.de/beschluss/beschluss-des-bundesvorstands-einleitung-einer-mitgliederbefragung-0"
+                },
+                {
+                  "name": "Tagesschau (Hintergrund): FDP-Vorstand kippt Brandmauer bei Abstimmungen",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+                },
+                {
+                  "name": "Apollo News (Einordnung, keine unabhängige Quelle): FDP-Basis stimmt für «Rote Linien statt Brandmauern»",
+                  "url": "https://apollo-news.net/rote-linien-statt-brandmauern-fdp-basis-stimmt-fr-zustimmung-zu-afd-antrgen/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-hisbollah-blockiert-strassen-flughafen-beirut",
+              "slug": "hisbollah-blockiert-strassen-flughafen-beirut",
+              "title": "Hisbollah-Anhänger blockieren Strassen und Zugang zum Flughafen Beirut",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🔥",
+              "edition": "evening",
+              "image": "https://ichef.bbci.co.uk/news/1024/branded_news/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+              "kurz": "Mit Barrikaden und brennenden Reifen legen Anhänger der vom Iran unterstützten Hisbollah den Verkehr in Beirut und Zufahrten zum Flughafen lahm – es ist die schwerste Konfrontation mit dem Staat seit fast 20 Jahren.",
+              "summary": "Anhänger der schiitischen Miliz Hisbollah haben am 23. Dezember 2026 zentrale Strassen, Brücken und Autobahnen in Beirut, im Bezirk Matn sowie in der Bekaa-Ebene blockiert und die Zufahrt zum internationalen Flughafen Beirut-Rafic Hariri massiv behindert. Auslöser sind dreiwöchige Proteste gegen Entwaffnungspläne der Regierung und die Überweisung eines Sprengstoff-Schmuggelfalls an das höchste Sicherheitsgericht.",
+              "gegenstimme": "Die Hisbollah behauptet, eine halbe Tonne beschlagnahmten Sprengstoffs sei für den Kampf gegen Israel bestimmt gewesen, und wirft der Regierung eine einseitige Kapitulation unter ausländischem Druck vor. Kritiker und christlich geprägte Stadtteile sehen in den Strassenblockaden sowie dem Abbrennen eines Weihnachtsbaums auf dem Märtyrerplatz eine gezielte Einschüchterung der Gesamtbevölkerung.",
+              "sources": [
+                {
+                  "name": "BBC News: Hezbollah supporters disrupt Beirut airport access as protests intensify",
+                  "url": "https://www.bbc.com/news/articles/cme33zrnk2ero"
+                },
+                {
+                  "name": "Al Jazeera: Hezbollah supporters block many roads in Lebanon’s Beirut",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-ftc-verklagt-roblox-und-ceo-kinderschutz",
+              "slug": "ftc-verklagt-roblox-und-ceo-kinderschutz",
+              "title": "US-Verbraucherschutzbehörde verklagt Roblox und Firmenchef wegen Kinderschutz",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://www.golem.de/2612/216701-615635-615632.jpg",
+              "kurz": "Die FTC klagt gemeinsam mit Pennsylvania und Utah gegen Roblox und CEO David Baszucki – Eltern seien über Sicherheits- und Datenschutzstandards getäuscht worden.",
+              "summary": "Die US-Verbraucherschutzbehörde Federal Trade Commission (FTC) sowie die Bundesstaaten Pennsylvania und Utah haben am 21. Dezember 2026 vor einem Bundesgericht in Utah Klage gegen die Spieleplattform Roblox und CEO David Baszucki persönlich eingereicht. Sie werfen dem Unternehmen vor, Kinder Risiken sexueller Ausbeutung ausgesetzt, Eltern über Sicherheitsfunktionen getäuscht und gegen den Kinderdatenschutz verstossen zu haben.",
+              "gegenstimme": "Roblox weist die Vorwürfe als unwahr zurück und verweist auf seine Zertifizierung durch ein FTC-anerkanntes Datenschutzprogramm für Kinder sowie auf eine seit Januar 2026 flächendeckend eingeführte Altersprüfung für Chats. Kritiker entgegnen, dass eine reine Datenschutz-Zertifizierung kein allgemeiner Sicherheitsnachweis gegen Grooming und Kontaktaufnahmen durch Erwachsene sei.",
+              "sources": [
+                {
+                  "name": "Golem.de: US-Verbraucherschutzbehörde verklagt Roblox und den Firmenchef",
+                  "url": "https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html"
+                },
+                {
+                  "name": "Federal Trade Commission (Primärquelle): FTC, States Sue Roblox",
+                  "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+                },
+                {
+                  "name": "Reuters: FTC sues Roblox, CEO over child safety and privacy",
+                  "url": "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-dsa-datenbank-marktplaetze-agb-labels-vzbv",
+              "slug": "dsa-datenbank-marktplaetze-agb-labels-vzbv",
+              "title": "EU-DSA-Datenbank: Marktplätze deklarieren 99,9 Prozent unsicherer Ware nur als AGB-Verstoss",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "📦",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/7/6/3/shutterstock_2301969301-fe8ac043744bc000.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Eine Auswertung des vzbv von 352 Millionen Meldungen bei Amazon, Temu, eBay, AliExpress und Otto zeigt: Nur 0,1 Prozent gelten offiziell als «illegal» – der Rest läuft als AGB-Verstoss.",
+              "summary": "Laut einer am 23. Dezember 2026 veröffentlichten Auswertung des Bundesverbands der Verbraucherzentralen (vzbv) deklarierten die fünf grössten Online-Marktplätze in Deutschland binnen eines Jahres (November 2025 bis Oktober 2026) 99,9 Prozent von knapp 352 Millionen entfernten unsicheren oder verbotenen Produkten lediglich als AGB-Verstoss. Nur 0,1 Prozent wurden in der EU-DSA-Transparenzdatenbank als «illegaler Inhalt» eingestuft.",
+              "gegenstimme": "Online-Plattformen argumentieren in der Debatte um den Digital Services Act regelmässig, dass interne AGB-Sperren eine schnellere Entfernung riskanter Angebote erlaubten, ohne aufwendige rechtliche Einzelprüfungen abzuwarten. Der vzbv sieht darin jedoch eine systematische Umgehung von Verbraucher- und Informationspflichten.",
+              "sources": [
+                {
+                  "name": "Heise online: DSA-Datenbank – Marktplätze verschleiern illegale Ware mit AGB-Labels",
+                  "url": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html"
+                },
+                {
+                  "name": "Netz Trends: Unsichere Produkte online – vzbv zählt 352 Millionen gelöschte Angebote",
+                  "url": "https://www.netz-trends.de/unsichere-produkte-marktplaetze-dezember-2026/"
+                },
+                {
+                  "name": "vzbv (Hintergrund, 04.05.2026): Gefährliche Produkte trotz EU-Warnung",
+                  "url": "https://www.vzbv.de/pressemitteilungen/gefaehrliche-produkte-werden-trotz-eu-warnung-auf-online-marktplaetzen-verkauft"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-batteriespeicher-europa-verdoppelt-netzkapazitaet",
+              "slug": "batteriespeicher-europa-verdoppelt-netzkapazitaet",
+              "title": "Grossbatteriespeicher: Europa verdoppelt 2026 den Zubau im Stromnetz",
+              "date": "2026-12-23",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🔋",
+              "edition": "evening",
+              "image": "https://www.golem.de/2612/216699-615631-615628.jpg",
+              "kurz": "Weltweit gingen bis November 2026 fast 260 GWh an Grossspeichern ans Netz (+40 %). In der EU hat sich der Zubau gegenüber 2025 verdoppelt, in Deutschland sogar um 140 Prozent gesteigert.",
+              "summary": "Laut Branchenzahlen von Energy Storage News (Informa), über die Golem am 23. Dezember 2026 berichtet, wurden weltweit bis November 2026 fast 260 Gigawattstunden (GWh) an grossen Netz-Batteriespeichern zugebaut – rund 40 Prozent mehr als im Vorjahr. In der EU verdoppelte sich der Zubau gegenüber 2025, während die USA um 20 Prozent und China nur um 5 Prozent zulegten.",
+              "gegenstimme": "Energieökonomen und Netzbetreiber weisen darauf hin, dass Batteriespeicher vor allem kurzfristige Schwankungen über wenige Stunden ausgleichen können und saisonale Dunkelflauten im Winter nicht ersetzen. Kritiker warnen zudem vor anhaltender Abhängigkeit von chinesischer Zellproduktion und teils langwierigen Netzanschlussverfahren in Europa.",
+              "sources": [
+                {
+                  "name": "Golem.de: Batteriespeicher – Europa verdoppelt Speicherkapazität im Stromnetz",
+                  "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html"
+                },
+                {
+                  "name": "Energy-Storage.News (24.11.2026): Global grid-scale BESS deployments up 42%, Europe nearly 200%",
+                  "url": "https://www.energy-storage.news/global-grid-scale-bess-deployments-up-42-in-ytd-europe-nearly-200/"
+                },
+                {
+                  "name": "IWR / ENTSO-E (16.11.2026): Batteriespeicher mehr als verdoppelt",
+                  "url": "https://www.iwr.de/news/europa-erneuerbare-energien-legen-um-134-gw-zu-batteriespeicher-mehr-als-verdoppelt-entso-e-sieht-hohe-versorgungssicherheit-im-winter-news40188"
                 }
               ]
             }
