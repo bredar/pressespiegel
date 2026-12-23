@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:03:20+01:00",
+  "updated": "2026-12-23T12:03:21+01:00",
   "days": [
     {
       "date": "2026-12-23",
@@ -364,6 +364,399 @@
                 {
                   "name": "Berliner Kurier: 17-Jähriger sticht an Grundschule auf Kinder ein – ein Vater wird zum Helden",
                   "url": "https://www.berliner-kurier.de/article/messerangriff-grundschule-muehlhausen-17-jaehriger-verletzt-kinder-vater-10725694"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-23-waadt-erstmals-ohne-budget-2027",
+              "slug": "waadt-erstmals-ohne-budget-2027",
+              "title": "Kanton Waadt startet erstmals ohne Budget ins Jahr 2027",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/75907b.jpg",
+              "kurz": "Nach fast 50 Stunden Debatte lehnte der Waadtländer Grosse Rat das Budget 2027 knapp ab – der Kanton beginnt das neue Jahr erstmals auf Basis des Vorjahresbudgets.",
+              "summary": "Der Grosse Rat des Kantons Waadt hat am Dienstag, 22. Dezember 2026, den Budgetentwurf für 2027 knapp verworfen: 74 Stimmen reichten nicht für das absolute Mehr von 76. Damit startet der drittgrösste Schweizer Kanton zum ersten Mal in seiner Geschichte ohne gültiges Jahresbudget ins neue Jahr und arbeitet ab 1. Januar auf Basis des Budgets 2026 weiter.",
+              "gegenstimme": "Die Kritik am gescheiterten Entwurf kam von zwei entgegengesetzten Seiten: Linken Parteien gingen die Sparmassnahmen bei Gesundheit, Bildung und Sozialem zu weit, während die Grünliberalen die weiterhin hohen Ausgaben und das geplante Millionendefizit beanstandeten. Finanzdirektorin Christelle Luisier sprach von zunehmender politischer Polarisierung.",
+              "sources": [
+                {
+                  "name": "État de Vaud (Primärquelle): Absence de budget de fonctionnement 2027",
+                  "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud"
+                },
+                {
+                  "name": "SRF: Kanton Waadt startet erstmals ohne Budget ins neue Jahr",
+                  "url": "https://www.srf.ch/news/schweiz/gescheiterte-sparplaene-kanton-waadt-startet-erstmals-ohne-budget-ins-neue-jahr"
+                },
+                {
+                  "name": "Nau.ch: Der Kanton Waadt ohne Budget für das Jahr 2027",
+                  "url": "https://www.nau.ch/politik/bundeshaus/der-kanton-waadt-steht-fur-das-jahr-2027-ohne-budget-da-67218564"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-spitex-angehoerigen-pflege-vorwurf-bereicherung",
+              "slug": "spitex-angehoerigen-pflege-vorwurf-bereicherung",
+              "title": "Angehörigen-Pflege: Grösste private Spitex wehrt sich gegen Bereicherungsvorwurf",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🏥",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/c6146a.jpg",
+              "kurz": "Der Kanton Bern streicht ab 2027 Beiträge an private Spitex-Firmen in der Angehörigen-Pflege. Marktführer Pflegewegweiser weist den Vorwurf überhöhter Gewinne zurück.",
+              "summary": "Das grösste private Schweizer Spitex-Unternehmen, Pflegewegweiser mit derzeit 5500 angestellten pflegenden Angehörigen und geschätzten 100 Millionen Franken Jahresumsatz, hat am 22./23. Dezember 2026 den Vorwurf zurückgewiesen, das System auszunutzen. Hintergrund ist die heftige Kritik von Kantonen wie Bern, wo die Zahl privater Spitex-Anbieter innert drei Jahren von 1 auf 31 gestiegen ist.",
+              "gegenstimme": "Befürworter des Modells und der medizinische Leiter von Pflegewegweiser, Andreas Hellmann, argumentieren, dass bezahlte Angehörige Pflegebedürftige länger zu Hause halten, knappe Pflegefachkräfte entlasten und unterm Strich Kosten sparen. Pro eingenommenem Franken blieben laut Hellmann rund 30 Rappen für den Strukturaufbau im Unternehmen und höchstens 5 Rappen als Gewinn.",
+              "sources": [
+                {
+                  "name": "SRF: Spitex-Unternehmen wehrt sich gegen Vorwurf der Bereicherung",
+                  "url": "https://www.srf.ch/news/schweiz/umstrittene-angehoerigen-pflege-spitex-unternehmen-wehrt-sich-gegen-vorwurf-der-bereicherung"
+                },
+                {
+                  "name": "Blick: Das Millionen-Business mit der Angehörigenpflege",
+                  "url": "https://www.blick.ch/politik/das-millionen-business-mit-der-angehoerigenpflege/0lhk7p7"
+                },
+                {
+                  "name": "NZZ: Kürzungen bei Angehörigenpflege – Ein juristischer Kleinkrieg tobt",
+                  "url": "https://www.nzz.ch/schweiz/die-krankenkassen-kuerzen-die-loehne-von-pflegenden-angehoerigen-jetzt-ziehen-pflegebeduerftige-vor-gericht-ld.10032752"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-gewalt-gegen-sanitaet-basel-jeder-60-einsatz",
+              "slug": "gewalt-gegen-sanitaet-basel-jeder-60-einsatz",
+              "title": "Gewalt gegen Sanität: In Basel ist jeder 60. Einsatz betroffen",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🚑",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/e42fe9.jpg",
+              "kurz": "Zahlen aus Basel-Stadt zeigen 266 Aggressionsvorfälle bei 16'700 Rettungseinsätzen – 187-mal rückte die Sanität unter Polizeischutz aus. Der nationale Verband fordert eine Statistik.",
+              "summary": "Bei der Rettung Basel-Stadt kam es zwischen Januar und Mitte August 2026 bei 16'700 Einsätzen zu 266 Aggressionsvorfällen – im Schnitt betrifft Gewalt oder Drohung damit jeden 60. Einsatz (1,65 Prozent). In 187 Fällen konnte die Sanität nur unter Polizeischutz ausrücken, sechs Übergriffe stufte die Regierung als schwere Gewalt ein.",
+              "gegenstimme": "Die Swiss Paramedic Association betont, dass Übergriffe im Verhältnis zur Gesamtzahl aller Einsätze weiterhin eher selten seien und die Gewalt meist von Patientinnen und Patienten in akuten Ausnahme-, Sucht- oder psychischen Krisenzuständen ausgehe. Zudem fehlen bislang landesweite Vergleichsdaten, sodass ein schweizweiter Langzeittrend statistisch nicht abschliessend belegt ist.",
+              "sources": [
+                {
+                  "name": "SRF: Beschimpft, bedroht, geschlagen – Sanität erlebt Gewalt im Einsatz",
+                  "url": "https://www.srf.ch/news/schweiz/gewalt-gegen-sanitaet-beschimpft-bedroht-geschlagen-sanitaet-erlebt-gewalt-im-einsatz"
+                },
+                {
+                  "name": "20 Minuten: Gewalt gegen Sanitäter in Basel – Jeder 60. Einsatz betroffen",
+                  "url": "https://www.20min.ch/story/basel-187-mal-konnte-sanitaet-nur-mit-polizeischutz-ausruecken-103689991"
+                },
+                {
+                  "name": "Nau.ch: Sechs schwere Gewalttaten gegen Basler Rettungspersonal",
+                  "url": "https://www.nau.ch/news/schweiz/sechs-schwere-gewalttaten-gegen-basler-rettungspersonal-dieses-jahr-67204847"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-sachsen-anhalt-afd-justizminister-bueroleiter-straftaeter",
+              "slug": "sachsen-anhalt-afd-justizminister-bueroleiter-straftaeter",
+              "title": "Sachsen-Anhalt: AfD-Justizminister beruft verurteilten Gewalttäter zum Büroleiter",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "midday",
+              "image": "https://images.mdr.de/image/8c2836d1-f2b5-4a0d-9800-9b1ec063f65e/AAABop9iI4g/AAABnSSvrFg/16x9-big/felix-alexander-cassel-100.webp?width=1920",
+              "kurz": "Das Büro von Sachsen-Anhalts neuem AfD-Justizminister Bennet Brämer wird laut MDR, Spiegel und WELT von Felix Alexander Cassel geleitet, der 2024 wegen gefährlicher Körperverletzung verurteilt wurde.",
+              "summary": "Der neue AfD-Justizminister von Sachsen-Anhalt, Bennet Brämer, hat den rechtskräftig verurteilten früheren NRW-Landeschef der Jungen Alternative, Felix Alexander Cassel, als Leiter seines Ministerbüros eingesetzt. Das Landgericht Köln hatte Cassel 2024 wegen gefährlicher Körperverletzung, gefährlichen Eingriffs in den Strassenverkehr und Unfallflucht zu sieben Monaten Freiheitsstrafe auf Bewährung verurteilt.",
+              "gegenstimme": "Das sachsen-anhaltische Justizministerium beruft sich darauf, dass bei der Einstellung als Tarifbeschäftigter – nicht als Beamter – «sämtliche einschlägigen gesetzlichen Vorgaben» eingehalten worden seien. Eine Verurteilung zu sieben Monaten Bewährung schliesst eine Beschäftigung im öffentlichen Dienst rechtlich nicht automatisch aus. Zudem hielt das Kölner Gericht Cassel zugute, vor der Tat provoziert worden zu sein.",
+              "sources": [
+                {
+                  "name": "MDR Sachsen-Anhalt: Verurteilter Ex-JA-Landeschef leitet Justizminister-Büro",
+                  "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel,verurteilter-straftaeter-justizminister-buero-100.html"
+                },
+                {
+                  "name": "WELT: Justizminister Brämer holt verurteilten Gewalttäter ins Ministerium",
+                  "url": "https://www.welt.de/politik/deutschland/article6b2ab6e425b94238ad8390af/afd-minderheitsregierung-sachsen-anhalts-justizminister-braemer-holt-verurteilten-gewalttaeter-als-bueroleiter-ins-ministerium.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-trump-eisenkot-treffen-ergebnisse-iran-hamas-syrien",
+              "slug": "trump-eisenkot-treffen-ergebnisse-iran-hamas-syrien",
+              "title": "Nach Treffen Trump–Eisenkot: Kein sofortiger Iran-Angriff, Rückendeckung gegen Hamas",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🤝",
+              "edition": "midday",
+              "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AFP__20261222__E39P3QW__v1__HighRes__NewIsraeliPmEisenkotToMeetTrump-e1797977929886.jpg",
+              "kurz": "Nach dem ersten Treffen mit Israels neuem Premier Gadi Eisenkot in Mar-a-Lago sagt US-Präsident Trump, es gebe keine unmittelbaren Pläne für weitere Angriffe auf Iran – droht aber der Hamas.",
+              "summary": "Bei ihrem ersten persönlichen Treffen am Dienstag, 22. Dezember 2026, in Mar-a-Lago hat US-Präsident Donald Trump gegenüber Israels neuem Regierungschef Gadi Eisenkot erklärt, es gebe «keine unmittelbaren Pläne» für weitere Militärschläge gegen Iran. Zugleich sicherte er Israel Unterstützung für eine Militäroperation gegen die Hamas zu, falls diese sich nicht entwaffnen lässt, und erwartete einen israelischen Rückzug aus Syrien.",
+              "gegenstimme": "Die Signale aus Florida bleiben widersprüchlich und unverbindlich: Während Eisenkot von einem 18-Monats-Rahmen für die Entwaffnung der Hamas spricht, nannte sein Verteidigungsminister Avigdor Lieberman nur 90 Tage. Die rechtsgerichtete Opposition in Israel kritisierte Eisenkots Besuch, und Al Jazeera verweist darauf, dass ungeklärte Spannungen im Golf sowie die auslaufende Waffenruhe-Grundlage mit Iran fortbestehen.",
+              "sources": [
+                {
+                  "name": "Times of Israel: In first meeting, Trump lauds Eisenkot, says no immediate plan to attack Iran",
+                  "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran/"
+                },
+                {
+                  "name": "Al Jazeera: US backs Israel on Hamas – Key takeaways from Trump-Eisenkot meeting",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+                },
+                {
+                  "name": "BBC News: No immediate plan for further military action in Iran, says Trump",
+                  "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+                },
+                {
+                  "name": "SRF: Trump empfängt Eisenkot – was bedeutet dieses erste Treffen?",
+                  "url": "https://www.srf.ch/news/international/nahost/israel-in-den-usa-trump-empfaengt-eisenkot-was-bedeutet-dieses-erste-treffen"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-serbien-studentenbewegung-nominiert-dejan-soskic",
+              "slug": "serbien-studentenbewegung-nominiert-dejan-soskic",
+              "title": "Serbien: Studentenbewegung nominiert Ex-Notenbankchef Dejan Šoškić",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇷🇸",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/166bfc.jpg",
+              "kurz": "Die siegreiche serbische Studentenliste schlägt den früheren Gouverneur der Nationalbank, Dejan Šoškić (59), als nächsten Ministerpräsidenten vor.",
+              "summary": "Die serbische Studentenbewegung, die bei den Parlamentswahlen im Oktober 2026 mit 140 von 250 Mandaten die absolute Mehrheit gewonnen hat, hat am Mittwoch, 23. Dezember 2026, den früheren Zentralbankgouverneur Dejan Šoškić (59) als Ministerpräsidenten nominiert. Das teilte das Plenum der Bewegung an der Elektrotechnischen Fakultät in Belgrad mit.",
+              "gegenstimme": "Die basisdemokratisch über Vollversammlungen organisierte Bewegung muss nun beweisen, dass sie vom Protestmodus in stabile Regierungsarbeit wechseln kann. Kritiker sehen Risiken durch die heterogene Struktur der Plena und die akute Sicherheitskrise im Land nach der tödlichen Explosion in einer Munitionsfabrik nahe Belgrad mit 20 Toten.",
+              "sources": [
+                {
+                  "name": "SRF: Serbien – Studenten schlagen Ex-Notenbankchef als Regierungschef vor",
+                  "url": "https://www.srf.ch/news/international/serbien-studenten-schlagen-ex-notenbankchef-als-regierungschef-vor"
+                },
+                {
+                  "name": "The Guardian: Serbia’s student movement picks new PM Dejan Šoškić",
+                  "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+                },
+                {
+                  "name": "Tagesschau: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+                  "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-pakistan-luftangriff-afghanistan-opferzahlen",
+              "slug": "pakistan-luftangriff-afghanistan-opferzahlen",
+              "title": "Pakistanischer Luftangriff auf Afghanistan: Widersprüchliche Angaben zu Toten",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "international",
+              "icon": "✈️",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/22/83906edd-1219-4f6c-8d3a-788649187326.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5760,3240,x0,y300&wmark=nzz",
+              "kurz": "Bei nächtlichen Luftangriffen Pakistans in der afghanischen Provinz Paktika starben laut Taliban zwölf Menschen – Islamabad spricht von 19 getöteten Kämpfern.",
+              "summary": "Pakistan hat in der Nacht auf Mittwoch, 23. Dezember 2026, Luftangriffe auf zwei Ziele im Distrikt Barmal der ostafghanischen Provinz Paktika geflogen. Die afghanische Taliban-Regierung meldete mindestens zwölf Tote und 20 Verletzte, überwiegend Frauen und Kinder, während Pakistan von 19 getöteten «Terroristen» samt Kommandeuren sprach. Die UNO-Mission Unama bestätigte mindestens acht getötete Zivilisten.",
+              "gegenstimme": "Islamabad rechtfertigt die Schläge als gezielte Selbstverteidigung gegen grenzüberschreitenden Terrorismus und wirft Kabul vor, Angreifer auf eigenem Boden zu dulden – insbesondere nach dem tödlichen Anschlag auf das Bergbauprojekt Reko Diq. Die Taliban-Regierung weist diese Vorwürfe strikt zurück und spricht von einem schweren Verstoss gegen humanitäres Recht.",
+              "sources": [
+                {
+                  "name": "NZZ: Afghanistan – Mehrere Tote bei pakistanischem Luftangriff",
+                  "url": "https://www.nzz.ch/international/afghanistan-mehrere-tote-bei-pakistanischem-luftangriff-ld.10100198"
+                },
+                {
+                  "name": "Al Jazeera: Pakistan launches deadly air raids on Afghanistan",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-usa-kuba-militaeruebungen-guantanamo-spannungen",
+              "slug": "usa-kuba-militaeruebungen-guantanamo-spannungen",
+              "title": "Spannungen USA–Kuba: US-Militär hält Übungen nahe Guantánamo ab",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "international",
+              "icon": "⚓",
+              "edition": "midday",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/de9013.jpg",
+              "kurz": "Das US-Militär bestätigt Manöver rund um den Stützpunkt Guantánamo auf Kuba. Die Trump-Regierung erhöht zugleich den wirtschaftlichen und rhetorischen Druck auf Havanna.",
+              "summary": "Das zuständige US-Militärkommando Southcom hat am 22./23. Dezember 2026 bestätigt, dass amerikanische Einheiten rund um den Marinestützpunkt Guantánamo im Südosten Kubas Militärübungen abhalten. Trainiert werden laut US-Angaben unter anderem das Abfangen und Kapern von Schiffen, Personenrettung sowie die Evakuierung Verwundeter.",
+              "gegenstimme": "Offiziell spricht das US-Verteidigungsministerium von routinemässigen Trainings zur Einsatzbereitschaft und lehnt Spekulationen über hypothetische Militäroperationen ab. Auch ist das aktuelle Aufgebot laut CBS News spürbar kleiner als beim Aufmarsch vor der Gefangennahme des venezolanischen Ex-Präsidenten Nicolás Maduro Anfang Januar 2026.",
+              "sources": [
+                {
+                  "name": "SRF: Spannungen USA–Kuba – US-Militär führt Übungen bei Kuba durch",
+                  "url": "https://www.srf.ch/news/international/spannungen-usa-kuba-us-militaer-fuehrt-uebungen-bei-kuba-durch"
+                },
+                {
+                  "name": "CBS News: U.S. ramps up military activity near Cuba",
+                  "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
+                },
+                {
+                  "name": "UPI: U.S. Southern Command confirms military exercises near Cuba",
+                  "url": "https://www.upi.com/Top_News/World-News/2026/12/22/latam-cuba-us-military-exercises/3801797972872/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-trump-stiftung-kauf-rotkreuz-gebaeude-washington",
+              "slug": "trump-stiftung-kauf-rotkreuz-gebaeude-washington",
+              "title": "USA: Trump-Stiftung soll historisches Rotkreuz-Gebäude für 25 Millionen Dollar kaufen",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🏛️",
+              "edition": "midday",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+              "kurz": "Die US-Regierung hat den Verkauf des historischen Hauptquartiers des Amerikanischen Roten Kreuzes nahe dem Weissen Haus an Trumps Bibliotheksstiftung bestätigt – unter massivem Kritikfeuer.",
+              "summary": "US-Präsident Donald Trump hat am Dienstag, 22. Dezember 2026, ein Abkommen bestätigt, wonach die Bundesimmobilienbehörde GSA das historische Hauptquartier des Amerikanischen Roten Kreuzes in Washington D.C. an die private Donald J. Trump Presidential Library Foundation verkauft. Laut Berichten liegt der Kaufpreis bei 25 Millionen Dollar – weniger als einem Viertel des geschätzten Werts von 111,8 Millionen Dollar – und erfolgte ohne Ausschreibung.",
+              "gegenstimme": "Die von einem Trump-Vertrauten geführte Behörde GSA erklärt, das Verfahren habe «alle geltenden Gesetze eingehalten». Trump selbst argumentiert, das angrenzende Ensemble solle die Arbeitsfläche des Weissen Hauses erweitern, ohne die historische Bausubstanz des Präsidentensitzes selbst verändern zu müssen.",
+              "sources": [
+                {
+                  "name": "BBC News: Trump confirms deal to sell historic property near White House",
+                  "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
+                },
+                {
+                  "name": "Al Jazeera: US Red Cross decries $25m sale of historic headquarters",
+                  "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
+                },
+                {
+                  "name": "Tagesschau: Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weissen Haus",
+                  "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-china-erwaegt-exportstopps-seltene-erden-us-chipgesetz",
+              "slug": "china-erwaegt-exportstopps-seltene-erden-us-chipgesetz",
+              "title": "Handelskonflikt: China erwägt breitere Exportstopps für Seltene Erden",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🪨",
+              "edition": "midday",
+              "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e8c34557190f420d85b49d9ca1edf47d",
+              "kurz": "Als Reaktion auf das verschärfte US-KI-Chipgesetz prüft Peking laut Insiderberichten neue Exportbeschränkungen bis hin zu einem Verbot für Seltene Erden – auch für Chipmaschinen im Ausland.",
+              "summary": "China prüft nach einem Reuters-Bericht vom Mittwoch, 23. Dezember 2026, umfassende neue Exportbeschränkungen für Seltene Erden bis hin zu einem möglichen generellen Exportverbot. Auslöser ist das vom US-Kongress verabschiedete Exportkontrollgesetz (S.6088), das Verbündete wie die Niederlande und Japan unter Druck setzt, Lieferungen von Chipmaschinen nach China weiter einzuschränken.",
+              "gegenstimme": "Beobachter wie die NZZ warnen umgekehrt, dass auch Washington mit extraterritorialen KI-Chip-Kontrollen zu stark in die wirtschaftliche Souveränität Europas und anderer Drittstaaten eingreife. Zudem könnten drastische chinesische Rohstoffstopps Peking selbst schaden, da der eigene Industrieexport auf globale Wertschöpfungsketten angewiesen bleibt.",
+              "sources": [
+                {
+                  "name": "The Guardian (Reuters): China reportedly considering rare earth export ban",
+                  "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+                },
+                {
+                  "name": "Asia Times: US AI chip bill tightens squeeze as rare earth truce nears end",
+                  "url": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"
+                },
+                {
+                  "name": "NZZ (Kommentar): Exportkontrollen für KI-Chips – Souveränität Europas",
+                  "url": "https://www.nzz.ch/meinung/exportkontrollen-fuer-ki-chips-die-welt-sollte-sich-von-washington-nicht-vorschreiben-lassen-mit-wem-sie-handel-treiben-darf-ld.10099734"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-deutschland-wohnimmobilien-erstmals-seit-zwei-jahren-guenstiger",
+              "slug": "deutschland-wohnimmobilien-erstmals-seit-zwei-jahren-guenstiger",
+              "title": "Deutschland: Wohnimmobilien erstmals seit zwei Jahren wieder günstiger",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🏠",
+              "edition": "midday",
+              "image": "https://images.tagesschau.de/image/f5c7882d-0010-437d-bcfd-1dc02da7f56c/AAABoqI-G00/AAABnSSvrFg/16x9-big/wohnungsbau-366.jpg?width=1280",
+              "kurz": "Im dritten Quartal 2026 sanken die Wohnimmobilienpreise in Deutschland laut Destatis um 0,3 Prozent zum Vorjahr – in den Top-7-Metropolen gaben Häuser sogar um 2,5 Prozent nach.",
+              "summary": "Die Preise für Wohnimmobilien in Deutschland sind im dritten Quartal 2026 erstmals seit zwei Jahren wieder gesunken: Im Schnitt lagen sie 0,3 Prozent unter dem Vorjahresquartal und 0,1 Prozent unter dem Vorquartal. Das teilte das Statistische Bundesamt (Destatis) am Mittwoch, 23. Dezember 2026, auf vorläufiger Basis mit.",
+              "gegenstimme": "Von einer breiten Trendwende für Käufer kann kaum die Rede sein: Der bundesweite Rückgang fällt minimal aus, und abseits der Grossstädte zeigen sich gegenläufige Bewegungen. In dünn besiedelten ländlichen Kreisen verteuerten sich Eigentumswohnungen sogar um 1,6 Prozent gegenüber Vorjahr und Vorquartal.",
+              "sources": [
+                {
+                  "name": "Destatis / Presseportal (Primärquelle): Preise für Wohnimmobilien im 3. Quartal 2026",
+                  "url": "https://www.presseportal.de/pm/32102/6415499"
+                },
+                {
+                  "name": "Tagesschau: Wohnimmobilien erstmals seit zwei Jahren günstiger",
+                  "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-digicert-shop-kreditkarten-skimmer-quickfetch",
+              "slug": "digicert-shop-kreditkarten-skimmer-quickfetch",
+              "title": "Cyberangriff auf DigiCert-Shop: Kreditkarten-Skimmer über Drittdienst eingeschleust",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔒",
+              "edition": "midday",
+              "image": "https://sansec.io/assets/og/quickfetch-supply-chain-attacks.jpg",
+              "kurz": "Sicherheitsforscher von Sansec fanden einen Zahlungskarten-Skimmer im offiziellen DigiCert-Onlineshop. Die Gruppe QuickFetch nutzte dazu eine manipulierte Datei beim Übersetzungsdienst OneLink.",
+              "summary": "Das Sicherheitsforschungsteam von Sansec hat am Dienstag, 22. Dezember 2026, im offiziellen Onlineshop des Zertifikatsanbieters DigiCert einen aktiven Kreditkarten-Skimmer entdeckt. Dahinter steckt laut Analyse die Cyberkriminalitätsgruppe QuickFetch, die ihren Schadcode über eine kompromittierte Einstellungsdatei des Übersetzungsdienstes OneLink (TransPerfect) einschleuste.",
+              "gegenstimme": "Die Attacke betrifft nach derzeitigem Kenntnisstand den Bezahlvorgang des Webshops und nicht die kryptografischen Kernzertifikate von DigiCert selbst. Unklar bleibt bislang, wie viele Kundendaten tatsächlich abgegriffen wurden und auf welchem Weg sich die Angreifer Zugriff auf die OneLink-Konfiguration verschafft haben.",
+              "sources": [
+                {
+                  "name": "Sansec (Primärbericht): QuickFetch supply chain attacks hit DigiCert and Barnes & Noble",
+                  "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+                },
+                {
+                  "name": "Golem.de: Skimmer eingeschleust – Datenklau über offiziellen DigiCert-Shop",
+                  "url": "https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html"
+                },
+                {
+                  "name": "Cybernews: Credit card skimmer hits DigiCert website in supply chain attack",
+                  "url": "https://cybernews.com/security/digicert-credit-card-skimmer-supply-chain-attack/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-nvidia-huang-notfallteam-kein-designierter-nachfolger",
+              "slug": "nvidia-huang-notfallteam-kein-designierter-nachfolger",
+              "title": "Nvidia: Jensen Huang richtet Notfallteam ein – aber keinen designierten Nachfolger",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "midday",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/08/29548df6-42ba-463e-ba0b-d7d14aecb6b7.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=7958,4476,x0,y414&wmark=nzz",
+              "kurz": "Nach seinem kurzen Rücktritt im November 2026 etabliert Nvidia-Chef Jensen Huang eine Notfall-Führungsgruppe. Einen designierten Nachfolger lehnt er weiterhin ab.",
+              "summary": "Nvidia-CEO Jensen Huang hat gemeinsam mit dem Verwaltungsrat ein «interim chief operating team» geschaffen, das im Fall seines kurzfristigen Ausfalls den Betrieb fortführen soll. In einem am 22. Dezember 2026 veröffentlichten Podcast-Interview («No Priors») bestätigte Huang jedoch, dass er weiterhin keinen designierten Nachfolger benennen will.",
+              "gegenstimme": "Governance-Beobachter dürften einwenden, dass ein reines Notfallteam ohne klaren Nachfolgekandidaten das Schlüsselpersonen-Risiko bei Nvidia kaum auflöst – zumal die Rücktrittsepisode vom November 2026 gezeigt hat, wie stark das Unternehmen am Gründer hängt. Huang entgegnet, die Kür einer Einzelperson aus rund 60 Top-Führungskräften würde «59 andere degradieren».",
+              "sources": [
+                {
+                  "name": "Golem.de: Nvidia – Jensen Huang will keinen designierten Nachfolger benennen",
+                  "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html"
+                },
+                {
+                  "name": "NZZ: Nvidia-Affäre – Verzichtet unter Huang weiterhin auf designierten Nachfolger",
+                  "url": "https://www.nzz.ch/wirtschaft/nvidia-affaere-nvidia-fuerchtet-erhebliche-strafen-wegen-taiwan-lieferungen-ld.10058640"
+                },
+                {
+                  "name": "WSJ: Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+                  "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f"
+                },
+                {
+                  "name": "NVIDIA Newsroom (Primärquelle): Board Reinstates Jensen Huang",
+                  "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-23-verkor-batteriefabrik-verzug-renault-lg-polen",
+              "slug": "verkor-batteriefabrik-verzug-renault-lg-polen",
+              "title": "Europas Batteriestrategie: Verkor im Verzug – Renault kauft weiter bei LG",
+              "date": "2026-12-23",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔋",
+              "edition": "midday",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/4/9/3/zwischenablage-20261223-111109-c9e87fb6f84dd6df.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Das französische Batterie-Vorzeigeprojekt Verkor liefert Renault erst Testzellen statt Grossserie. Der Autobauer bleibt vorerst auf Akkus von LG aus Polen angewiesen.",
+              "summary": "Ein Jahr nach der Eröffnung der Batteriezellfabrik von Verkor im nordfranzösischen Dünkirchen (Bourbourg) hat der Hersteller Renault bislang nur erste Musterzellen für Tests geliefert statt der geplanten Grossserie. Renault-Chef François Provost machte seinen Unmut öffentlich Luft («Ich warte auf meine Batterien!»), während der Konzern weiter auf Batterielieferungen von LG Energy Solution aus Polen angewiesen bleibt.",
+              "gegenstimme": "Branchenbeobachter weisen darauf hin, dass der Hochlauf einer Batteriezell-Gigafactory in Europa für alle neuen Anbieter äusserst anspruchsvoll ist und das Scheitern anderer europäischer Projekte bereits gezeigt hat, wie hoch die technischen Hürden sind. Verkor verweist immerhin darauf, dass inzwischen vollständig am Standort gefertigte Zellen produziert werden und die Integrationstests im Renault-Werk Douai angelaufen sind.",
+              "sources": [
+                {
+                  "name": "Heise: Verkor im Verzug – Renault muss weiter Akkus von LG aus Polen kaufen",
+                  "url": "https://www.heise.de/news/Verkor-im-Verzug-Renault-erhaelt-nur-Testakkus-statt-vereinbarter-Grossserie-11570417.html"
+                },
+                {
+                  "name": "electrive.net: Renault-Chef verliert bei Verkor die Geduld",
+                  "url": "https://www.electrive.net/2026/12/22/enault-chef-verliert-geduld-verkor/"
+                },
+                {
+                  "name": "Le Monde: La gigafactory de Verkor livre enfin ses premières batteries à Renault",
+                  "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html"
                 }
               ]
             }
