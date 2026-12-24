@@ -1,6 +1,364 @@
 {
-  "updated": "2026-12-23T17:08:00+01:00",
+  "updated": "2026-12-24T06:05:00+01:00",
   "days": [
+    {
+      "date": "2026-12-24",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-24-rubigen-be-polizist-droht-festgenommenem-nach-verfolgungsjagd",
+              "slug": "rubigen-be-polizist-droht-festgenommenem-nach-verfolgungsjagd",
+              "title": "Rubigen BE: Polizist droht Festgenommenem nach Verfolgungsjagd",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚨",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/12/23/1a77e996-a9bf-4a0d-a897-8d644b9f0a22.png?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C536%2C435&s=493a47b5daa393acf932be01f35896ba",
+              "kurz": "Nach der Verfolgungsjagd von Langnau bis Rubigen kursieren Aufnahmen, auf denen ein Berner Polizist einem Festgenommenen droht. Die Kantonspolizei kündigt eine Nachbesprechung an.",
+              "summary": "Nach der nächtlichen Verfolgungsjagd von Langnau im Emmental bis Rubigen BE vom 23. Dezember 2026 sorgen Anwohneraufnahmen für Kritik: Auf einem Video ist zu hören, wie ein Beamter der Kantonspolizei Bern einen mutmasslichen Einbrecher anschreit und ihm Gewalt androht. Bei der vorangegangenen Fluchtfahrt durchbrach der Fahrer zwei Strassensperren; zwei Polizisten wurden leicht verletzt.",
+              "gegenstimme": "Die Kantonspolizei Bern betont die extreme Anspannung unmittelbar nach einer gefährlichen Fluchtfahrt mit verletzten Kollegen und erklärt, der Ton könne in solchen Momenten schärfer ausfallen. Kritische Anwohner und Beobachter halten dem entgegen, dass auch schweres Fehlverhalten von Verdächtigen weder Gewaltdrohungen noch die von Zeugen geschilderte Suche nach einem Smartphone im privaten Garten rechtfertige.",
+              "sources": [
+                {
+                  "name": "20 Minuten: «Ich stopfe dir die Fresse»: Polizist droht Mann bei Verhaftung",
+                  "url": "https://www.20min.ch/story/rubigen-be-ich-stopfe-dir-die-fresse-polizist-droht-mann-bei-verhaftung-103690715"
+                },
+                {
+                  "name": "Blick: Berner Polizist rastet nach irrer Verfolgungsjagd aus",
+                  "url": "https://www.blick.ch/schweiz/bern/polizist-wird-nach-verfolgungsjagd-im-emmental-laut/nf7dsl9"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-fischereipatente-efj2-cyberangriff-sechs-kantone",
+              "slug": "fischereipatente-efj2-cyberangriff-sechs-kantone",
+              "title": "Cyberangriff auf eFJ2: Keine Fischereipatente in sechs Kantonen – auch Bern betroffen",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🎣",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/ac822b.jpg",
+              "kurz": "Nach einem Cyberangriff vom 11. Dezember auf das gemeinsame System eFJ2 können in Bern und fünf weiteren Kantonen keine Fischereipatente ausgestellt werden. Bern stellt eine Übergangslösung in Aussicht.",
+              "summary": "Wegen eines Cyberangriffs auf das gemeinsame elektronische Fischerei- und Jagdverwaltungssystem eFJ2 ist die Ausstellung von Fischereipatenten in den Kantonen Bern, Solothurn, Schwyz, St. Gallen, Thurgau und Zürich seit dem 11. Dezember 2026 blockiert. Laut SRF-Regionaljournal Bern Freiburg Wallis wollte der Kanton Bern am Donnerstagmorgen, 24. Dezember, eine technische Übergangslösung in Betrieb nehmen.",
+              "gegenstimme": "Fachgeschäfte wie das Fischereigeschäft Wenger in Bolligen BE kritisieren nicht nur die Umsatzeinbussen mitten im Dezember-Hochbetrieb, sondern auch eine ihrer Ansicht nach zu passive Informationspolitik des Kantons. Das Berner Fischereiinspektorat weist den Vorwurf zurück und erklärt, man habe umgehend informiert, doch die Entwicklung einer sicheren Übergangslösung habe Zeit beansprucht.",
+              "sources": [
+                {
+                  "name": "SRF News: Umsatzeinbussen – Keine Fischereipatente wegen Hackerangriff",
+                  "url": "https://www.srf.ch/news/schweiz/auswirkung-hackerangriff-umsatzeinbussen-keine-fischereipatente-wegen-hackerangriff"
+                },
+                {
+                  "name": "Inside IT: Kantone nehmen nach Cyberangriff Fischerei- und Jagdverwaltung vom Netz",
+                  "url": "https://www.inside-it.ch/kantone-nehmen-nach-cyberangriff-fischerei-und-jagdverwaltung-vom-netz-20261215"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-interdiscount-cyberangriff-bestelldaten-abgeflossen",
+              "slug": "interdiscount-cyberangriff-bestelldaten-abgeflossen",
+              "title": "Cyberangriff auf Interdiscount: Unbefugter Zugriff auf Bestelldaten",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔒",
+              "edition": "morning",
+              "image": "https://c.nau.ch/i/ez1D13/1360/680/interdiscount.jpg",
+              "kurz": "Auch die Coop-Tochter Interdiscount wurde Opfer einer Cyberattacke. Unbefugte verschafften sich am Montag Zugriff auf Namen, Adressen und Bestelldaten; Kreditkarten seien nicht betroffen.",
+              "summary": "Der Schweizer Elektronikhändler Interdiscount hat am 23. Dezember 2026 seine Kundschaft über einen Cyberangriff informiert, bei dem sich unbefugte Dritte am 21. Dezember Zugriff auf Bestelldaten verschafften. Betroffen sind laut Angaben gegenüber Keystone-SDA und AWP Informationen auf Lieferscheinen und Garantiedokumenten wie Namen, Adressen, E-Mail-Adressen, Telefonnummern sowie bestellte Artikel und Zahlungsart.",
+              "gegenstimme": "Interdiscount betont, die Lücke umgehend geschlossen zu haben und dass keine Kreditkartennummern, IBANs oder vollständigen Zahlungsdaten betroffen seien. Sicherheitsfachleute warnen allerdings seit Tagen angesichts der Häufung von Vorfällen in der Schweiz vor Phishing-Wellen, da gerade Kombinationen aus Kontakt- und Bestelldaten gezielte Betrugsversuche erleichtern; das Unternehmen nennt zudem bislang keine Zahl der Betroffenen.",
+              "sources": [
+                {
+                  "name": "Nau.ch (Keystone-SDA/AWP): Interdiscount offenbar ebenfalls Opfer von Hackerangriff",
+                  "url": "https://www.nau.ch/news/wirtschaft/interdiscount-offenbar-ebenfalls-opfer-von-hackerangriff-67219094"
+                },
+                {
+                  "name": "Corriere del Ticino (SDA): Interdiscount vittima di un attacco informatico",
+                  "url": "https://www.cdt.ch/news/svizzera/interdiscount-vittima-di-un-attacco-informatico-sottratti-i-dati-degli-ordini-447979"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-ukraine-48-stunden-weihnachtswaffenruhe-in-kraft",
+              "slug": "ukraine-48-stunden-weihnachtswaffenruhe-in-kraft",
+              "title": "Ukraine: 48-stündige Weihnachtswaffenruhe zwischen Moskau und Kiew in Kraft",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕊️",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/719f3785-078e-4736-b09d-5ff839c3c6ce/AAABoqUU6A8/AAABnSSvrFg/16x9-big/ukraine-rotes-kreuz-102.jpg?width=1280",
+              "kurz": "Die unter US-Vermittlung ausgehandelte Weihnachtswaffenruhe zwischen Russland und der Ukraine ist gestartet. Kurz zuvor töteten russische Angriffe noch mehrere Menschen und trafen den IKRK-Sitz in Kiew.",
+              "summary": "Zwischen Russland und der Ukraine gilt ab Heiligabend eine 48-stündige Weihnachtswaffenruhe – die erste von drei vereinbarten Feuerpausen über die Festtage. US-Präsident Donald Trump erklärte in der Nacht auf den 24. Dezember 2026 auf Truth Social, die auf seine Initiative hin vereinbarte Pause sei «jetzt in Kraft»; beide Kriegsparteien warnten sich jedoch unmittelbar vor einem Bruch.",
+              "gegenstimme": "Während Trump die Feuerpause als «Schritt Richtung Frieden» lobt, äussern europäische Vertreter und Kritiker in Kiew Skepsis: EU-Aussenbeauftragte Kaja Kallas verwies auf die anhaltende «Brutalität des Kremls» kurz vor Inkrafttreten und kündigte genaue Beobachtung an. Der Kreml wiederum drohte der Ukraine mit einer «massiven» Reaktion für den Fall eines Verstosses.",
+              "sources": [
+                {
+                  "name": "SRF News: 48 Stunden schweigen die Waffen zwischen Moskau und Kiew",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew"
+                },
+                {
+                  "name": "Tagesschau: Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+                  "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+                },
+                {
+                  "name": "Fox News: Trump says Russia-Ukraine Christmas ceasefire is in effect NOW",
+                  "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-uno-catherine-pollard-kommissarische-generalsekretaerin",
+              "slug": "uno-catherine-pollard-kommissarische-generalsekretaerin",
+              "title": "UNO: Catherine Pollard als erste Frau kommissarisch an der Spitze bestätigt",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌐",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/26d7d266-0e0c-4bf9-ade8-0abb6699bbfe/AAABoqYCKYs/AAABnSSvrFg/16x9-big/pollard-118.jpg?width=1280",
+              "kurz": "Erstmals in der Geschichte der Vereinten Nationen übernimmt eine Frau die Führung: Catherine Pollard leitet die UNO ab dem 1. Januar für zwei Monate übergangsweise.",
+              "summary": "Die UNO-Generalversammlung in New York hat die aus Guyana stammende Diplomatin Catherine Pollard am 23. Dezember 2026 per Akklamation als kommissarische Generalsekretärin bestätigt. Sie tritt ihr Amt am 1. Januar 2027 für zunächst zwei Monate bis zum 28. Februar an und wird damit die erste Frau an der Spitze der Vereinten Nationen.",
+              "gegenstimme": "Die Ernennung gilt zwar als historisches Zeichen, wird von Beobachtern jedoch vor allem als Symptom einer tiefen Blockade im UNO-Sicherheitsrat gewertet: Erstmals in der Geschichte der Organisation konnten sich die Grossmächte nicht rechtzeitig auf einen regulären Nachfolger für António Guterres einigen. Kritiker befürchten, dass eine reine Übergangsverwaltung in akuten Weltkrisen kaum politisches Gewicht entfalten kann.",
+              "sources": [
+                {
+                  "name": "SRF News: Catherine Pollard als Übergangs-Generalsekretärin bestätigt",
+                  "url": "https://www.srf.ch/news/international/kommissarische-uno-leitung-catherine-pollard-als-uebergangs-generalsekretaerin-bestaetigt"
+                },
+                {
+                  "name": "Tagesschau: Pollard als Interims-UN-Generalsekretärin bestätigt",
+                  "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
+                },
+                {
+                  "name": "Fox News: UN appoints first woman to lead global body amid deadlock",
+                  "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-usa-china-verlaengern-zoll-waffenruhe-juli-2027",
+              "slug": "usa-china-verlaengern-zoll-waffenruhe-juli-2027",
+              "title": "USA und China verlängern Zoll-Waffenruhe bis Juli 2027",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "📦",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/1900185c-cf8d-4773-bc22-efe760e1919a/AAABoqVKlHc/AAABnSSvrFg/16x9-big/trump-5502.jpg?width=1280",
+              "kurz": "Washington und Peking verschieben eine neue Eskalation im Handelsstreit um sechs Monate. Die Pause läuft neu bis zum 10. Juli 2027.",
+              "summary": "Die USA und China haben ihre bestehende Waffenruhe im Zoll- und Handelsstreit um sechs Monate bis zum 10. Juli 2027 verlängert. US-Präsident Donald Trump gab die Einigung am 23. Dezember 2026 in einer Rede in Florida bekannt; US-Finanzminister Scott Bessent und der Handelsbeauftragte Jamieson Greer bestätigten den Schritt schriftlich. Die bisherige Frist wäre am 10. Januar ausgelaufen.",
+              "gegenstimme": "Wirtschaftsverbände begrüssen zwar die vorläufige Planungssicherheit, doch Kritiker verweisen auf das ungelöste Grundproblem: Während beide Seiten Zollerhöhungen aufschieben, erwägt Trump laut BBC parallel ein strenges Gesetz zu US-Investitionen und Technologieexporten nach China, und Peking hält sich weiter schärfere Exportkontrollen für Seltene Erden als Druckmittel offen.",
+              "sources": [
+                {
+                  "name": "Tagesschau: USA kündigen weitere Pause im Handelsstreit mit China an",
+                  "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+                },
+                {
+                  "name": "BBC News: US and China agree to extend trade truce by six months",
+                  "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-spacex-starlink-ukraine-tempolimit-teilweise-aufgehoben",
+              "slug": "spacex-starlink-ukraine-tempolimit-teilweise-aufgehoben",
+              "title": "SpaceX hebt Starlink-Tempolimit in der Ukraine teilweise auf",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/0dd5ceaa-7158-42d9-9d85-425fa1de4669_w1200_r1.778_fpx66.65_fpy49.99.jpg",
+              "kurz": "Nach wochenlanger Kritik und Anfragen aus dem US-Kongress erläutert SpaceX seine Starlink-Drosselung in der Ukraine – und hebt sie im unbesetzten Landesteil teilweise auf.",
+              "summary": "SpaceX hat am 23. Dezember 2026 erstmals ausführlich zu seiner Geschwindigkeitsbegrenzung beim Satelliteninternet Starlink in der Ukraine Stellung genommen und das Limit teilweise aufgehoben. Während die Drosselung bei 80 Meilen pro Stunde (rund 129 km/h) in russisch besetzten Gebieten aktiv bleibt, lockert das Unternehmen sie im ukrainisch kontrollierten Teil des Landes.",
+              "gegenstimme": "SpaceX rechtfertigt die Beschränkung damit, eine unbefugte militärische Nutzung von zivilem Starlink für Drohnenangriffe zu verhindern, und verweist auf Absprachen mit der US-Luftwaffe. Kritiker in Kiew sowie US-Abgeordnete werfen dem Konzern jedoch vor, eigenmächtig in einen Verteidigungskrieg einzugreifen und die Grenze zwischen zivilem Starlink und dem staatlichen Militärdienst Starshield zu verwischen.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: SpaceX hebt Tempolimit für Starlink in Ukraine teilweise auf",
+                  "url": "https://www.spiegel.de/politik/spacex-hebt-tempolimit-fuer-starlink-in-ukraine-teilweise-auf-a-bd2b04ac-ad62-40f1-9954-ffb105b353c2"
+                },
+                {
+                  "name": "Ars Technica: Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+                  "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+                },
+                {
+                  "name": "SRF News (Ticker): Starlink-Geschwindigkeitsbegrenzung teilweise aufgehoben",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-tesla-liefert-erstes-lenkradloses-cybercab-an-privatkunden",
+              "slug": "tesla-liefert-erstes-lenkradloses-cybercab-an-privatkunden",
+              "title": "Tesla liefert erstmals lenkradloses Cybercab an Privatkunden aus",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🚗",
+              "edition": "morning",
+              "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C10.737777045019%2C100%2C78.524445909961&w=1200",
+              "kurz": "Ein autonomes Cybercab ohne Lenkrad und Pedale fuhr selbstständig vom Werk zum Haus eines Käufers in Austin. Der Preis liegt bei 29'995 Dollar – mit erheblichen Nutzungsauflagen.",
+              "summary": "Tesla hat am 23. Dezember 2026 erstmals ein autonomes Cybercab ohne Lenkrad und Pedale an einen privaten Kunden ausgeliefert. Der Zweisitzer zum Preis von 29'995 US-Dollar fuhr laut Unternehmensangaben und Videos des Käufers selbstständig von der Gigafactory in Austin, Texas, zum Wohnhaus des Immobilienmaklers und Tesla-Clubgründers Matt Holm.",
+              "gegenstimme": "Befürworter feiern die Übergabe als historischen Meilenstein für autonomes Fahren, Tesla gewinnt damit auch eine öffentliche Wette gegen den YouTuber Marques Brownlee vor Jahresende 2026. Kritiker und Tech-Beobachter weisen jedoch auf massive Einschränkungen hin: Das Fahrzeug funktioniert nur innerhalb des Robotaxi-Gebiets, verlangt ein monatliches Abo von 299 Dollar, darf nicht weiterverkauft und nicht kommerziell genutzt werden – zudem laufen Bundesuntersuchungen zur Sicherheit.",
+              "sources": [
+                {
+                  "name": "The Verge: Tesla delivers first steering-wheel-less Cybercab to private buyer",
+                  "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+                },
+                {
+                  "name": "TechCrunch: Tesla delivers its first Cybercab to a private customer",
+                  "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-vg-duesseldorf-ki-assistenten-keine-behoerdenantraege",
+              "slug": "vg-duesseldorf-ki-assistenten-keine-behoerdenantraege",
+              "title": "VG Düsseldorf: KI-Assistenten dürfen keine Behördenanträge stellen",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/7/9/4/hp_ausschnitt-bb6ba16db9af7888.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, weil ein KI-Agent die Beschwerde im eigenen Namen einreichte und unterzeichnete. Reine Textentwürfe bleiben zulässig.",
+              "summary": "Eigenständig handelnde KI-Assistenten können in Deutschland keine rechtswirksamen Anträge oder Beschwerden bei Behörden einreichen. Mit einem nun bekannt gewordenen Gerichtsbescheid vom 3. Dezember 2026 (Az. 29 K 9445/26) wies das Verwaltungsgericht Düsseldorf die Klage eines Bürgers gegen die Datenschutzbeauftragte NRW als unzulässig ab, weil dessen KI-Agent «Phagiolini Suxxilly» die Korrespondenz eigenständig geführt und unterzeichnet hatte.",
+              "gegenstimme": "Datenschutz- und Rechtsfachleute begrüssen die Klarstellung, dass hoheitliche Verfahren auf nachvollziehbare menschliche Verantwortung angewiesen bleiben. Befürworter von KI-Agenten argumentieren jedoch, dass strenge Formvorgaben Bürger im Umgang mit bürokratischen Verfahren bremsen könnten und dass klare Vollmachtsregeln künftig sinnvoller wären als pauschale Abweisungen.",
+              "sources": [
+                {
+                  "name": "Heise Online: Klage gescheitert – KI-Assistenten dürfen keine Behördenanträge stellen",
+                  "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html"
+                },
+                {
+                  "name": "Justiz NRW (Primärquelle): Pressemitteilung des VG Düsseldorf",
+                  "url": "https://www.justiz.nrw.de/presse/2026-12-14-0"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-frankreich-praesidentschaftswahl-2027-wegen-1-mai-vorgezogen",
+              "slug": "frankreich-praesidentschaftswahl-2027-wegen-1-mai-vorgezogen",
+              "title": "Frankreich zieht Präsidentschaftswahl 2027 wegen des 1. Mai vor",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🗳️",
+              "edition": "morning",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/43cf76.jpg",
+              "kurz": "Der Élysée-Palast verlegt die Präsidentschaftswahl um eine Woche nach vorn: Erster Wahlgang neu am 11. April, Stichwahl am 25. April 2027.",
+              "summary": "Frankreich zieht seine nächste Präsidentschaftswahl um eine Woche vor. Wie der Élysée-Palast am 23. Dezember 2026 nach Konsultationen mit den politischen Kräften mitteilte, findet der erste Wahlgang neu am Sonntag, 11. April 2027, und die Stichwahl am 25. April statt. Zuvor hätte der zweite Wahlgang am 2. Mai – einen Tag nach den traditionellen 1.-Mai-Demonstrationen – stattfinden sollen.",
+              "gegenstimme": "Die Regierung begründet die Verschiebung mit dem Schutz der gesetzlichen Wahlkampfruhe vor der Stichwahl sowie der Sorge vor Ausschreitungen am Tag der Arbeit. Oppositionspolitiker und Kommentatoren bemängeln allerdings, der knappe Zeitplan verändere das politische Taktieren kurz vor dem Ende der Vorbereitungsphase und werfe praktische Fragen bei Stimmabgaben per Vollmacht und Unterstützungsunterschriften auf.",
+              "sources": [
+                {
+                  "name": "Élysée-Palast (Primärquelle): Communiqué de presse",
+                  "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+                },
+                {
+                  "name": "SRF News: Frankreich zieht Präsidentschaftswahl wegen des 1. Mai vor",
+                  "url": "https://www.srf.ch/news/international/sorge-vor-protesten-frankreich-zieht-praesidentschaftswahl-wegen-des-1-mai-vor"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-deutschland-bamf-zieht-spickzettel-migrationsdiskussionen-zurueck",
+              "slug": "deutschland-bamf-zieht-spickzettel-migrationsdiskussionen-zurueck",
+              "title": "Deutschland: BAMF zieht umstrittenen «Spickzettel» für Migrationsdiskussionen zurück",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "📋",
+              "edition": "morning",
+              "image": "https://cdn.prod.www.spiegel.de/images/7bc4aef8-a064-47a5-a6bf-70cace72a046_w1200_r1.778_fpx61.31_fpy49.99.jpg",
+              "kurz": "Nach heftiger Kritik löscht das Bundesamt für Migration und Flüchtlinge einen Instagram-Beitrag mit Sprachtipps fürs Weihnachtsessen. Laut Behörde erfolgte die Veröffentlichung ohne Billigung der Leitung.",
+              "summary": "Das deutsche Bundesamt für Migration und Flüchtlinge (BAMF) hat am 23. Dezember 2026 einen auf Instagram veröffentlichten «Spickzettel» für politische Diskussionen über Migration an Weihnachten zurückgezogen. In dem Beitrag wurde unter Berufung auf die «Neuen deutschen Medienmacher*innen» unter anderem vor den Begriffen «Asylant», «Asylmissbrauch» und sogar «Flüchtlinge» gewarnt. Laut Behördenleitung erfolgte der Post «ohne Kenntnis und Billigung» des Präsidenten.",
+              "gegenstimme": "Die Verfasser hatten erklärt, man wolle respektvolle Gespräche ohne Vorgabe einer «richtigen Meinung» fördern. Politiker insbesondere aus der CSU sowie zahlreiche Bürger und Kommentatoren kritisierten den Beitrag jedoch scharf als staatliche Bevormundung und Verletzung der behördlichen Neutralitätspflicht – zumal die Behörde selbst «Flüchtlinge» im eigenen Namen trägt.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: Bamf zieht «Spickzettel» für Migrationsdiskussionen zurück",
+                  "url": "https://www.spiegel.de/politik/bamf-zieht-spickzettel-fuer-migrationsdiskussionen-zurueck-a-3fcda4d0-0ed8-472c-b20e-b7d7b4dc640e"
+                },
+                {
+                  "name": "WELT: Nach Kritik an Sprachtipps – Bamf distanziert sich von «Spickzettel»",
+                  "url": "https://www.welt.de/politik/deutschland/article6b2c4537a11b8fcd318477f5/bundesamt-fuer-migration-und-fluechtlinge-nach-kritik-an-sprachtipps-bamf-distanziert-sich-von-spickzettel-zu-migrationsdiskussionen.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-deutschland-weniger-feste-grenzkontrollen-ab-januar-2027",
+              "slug": "deutschland-weniger-feste-grenzkontrollen-ab-januar-2027",
+              "title": "Deutschland baut ab Januar 2027 feste Grenzkontrollen ab",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🛂",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/1d960a1d-3d21-49cb-8f05-0cc840c5aa58/AAABoqPJppE/AAABnSSvrFg/16x9-big/grenzuebergang-brandenburg-100.jpg?width=1280",
+              "kurz": "Weniger Stau für Pendler, auch aus der Schweiz: Deutschland setzt ab 1. Januar weniger auf feste Posten und stattdessen auf mobile Fahndung im 30-Kilometer-Streifen.",
+              "summary": "An den deutschen Landgrenzen gibt es ab dem 1. Januar 2027 weniger stationäre Kontrollpunkte und stattdessen mehr mobile Fahndungen. Das bestätigte das Bundesinnenministerium unter Alexander Dobrindt (CSU) am 23. Dezember 2026. Die Zahl der eingesetzten Bundespolizisten bleibt vorerst bei rund 12'000; sie sollen künftig flexibler im Bereich bis 30 Kilometer vor der Grenze operieren.",
+              "gegenstimme": "Die Bundesregierung begründet den Umbau mit gesunkenen Asylbewerberzahlen und will Pendler sowie den Güterverkehr entlasten; Polen begrüsste die Erleichterung umgehend. Kritiker aus dem konservativen Lager bezweifeln hingegen, ob mobile Schleierfahndungen unerlaubte Einreisen ebenso wirksam stoppen wie feste Posten, während Grenzregionen wie Südbaden weiterhin die grundsätzliche Verlängerung der Kontrollen monieren.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
+                  "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
+                },
+                {
+                  "name": "SWR Aktuell: Weniger Grenzkontrollen ab Januar – Das ändert sich für Pendler",
+                  "url": "https://www.swr.de/swraktuell/rheinland-pfalz/grenzkontrollen-ab-januar-2027-mehr-mobil-in-den-grenzregionen-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-us-gericht-stoppt-abschiebung-somalischer-fluechtlinge",
+              "slug": "us-gericht-stoppt-abschiebung-somalischer-fluechtlinge",
+              "title": "US-Gericht stoppt Trump-Regierung bei Abschiebung somalischer Flüchtlinge",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440",
+              "kurz": "Nur einen Tag nach dem DHS-Ultimatum blockiert ein Bundesrichter in Boston die drohende Ausweisung von über 4'400 somalischen Flüchtlingen vorerst bis zum 8. Januar.",
+              "summary": "Ein US-Bundesrichter in Boston hat die geplante Abschiebung von mehr als 4'400 als Flüchtlinge aufgenommenen somalischen Staatsangehörigen am 23. Dezember 2026 vorläufig gestoppt. Richter Myong Joun erliess eine einstweilige Verfügung bis mindestens zum 8. Januar 2027, um eine Verfassungsklage mehrerer Hilfsorganisationen zu prüfen. Zuvor hatte die US-Regierung den Betroffenen eine Ausreisefrist bis zum 15. Februar gesetzt.",
+              "gegenstimme": "Die Trump-Regierung stützt ihren Vorstoss auf eine selten genutzte Klausel des Einwanderungsgesetzes und behauptet über Aussenminister Marco Rubio «ernsthafte nachteilige aussenpolitische Folgen» sowie Terrorgefahren aus Somalia. Bürgerrechtsorganisationen nennen das Vorgehen einen «unbelegten Angriff» auf legal aufgenommene Schutzbedürftige; weder Rubio noch Staatssekretär Dylan Johnson legten bislang Beweise oder Geheimdienstdaten vor.",
+              "sources": [
+                {
+                  "name": "The Guardian: Trump administration blocked from deporting Somali immigrants admitted as refugees",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+                },
+                {
+                  "name": "Al Jazeera: US judge halts Trump administration’s bid to expel Somali refugees",
+                  "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-saudi-arabien-faengt-huthi-rakete-und-drohnen-ab",
+              "slug": "saudi-arabien-faengt-huthi-rakete-und-drohnen-ab",
+              "title": "Saudi-Arabien fängt Huthi-Rakete und Drohnen ab – Angriffe auf Energieanlagen behauptet",
+              "date": "2026-12-24",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🚀",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1920%2C1440",
+              "kurz": "Die saudi-arabische Luftabwehr meldet den Abschuss einer ballistischen Rakete und vier Drohnen aus dem Jemen. Die Huthi-Miliz behauptet Treffer bei Energieanlagen.",
+              "summary": "Die von Saudi-Arabien geführte Militärkoalition hat in der Nacht auf den 24. Dezember 2026 nach eigenen Angaben eine ballistische Rakete über dem Osten des Königreichs sowie zuvor vier Drohnen in Richtung Riad abgefangen. Dabei sei niemand verletzt worden. Die vom Iran unterstützte Huthi-Miliz im Jemen behauptete ihrerseits Angriffe auf drei saudi-arabische Energieanlagen, darunter die Raffinerie in Yanbu am Roten Meer.",
+              "gegenstimme": "Während Riad ausschliesslich erfolgreiche Abschüsse ohne Personenschäden meldet, behauptet Huthi-Sprecher Yahya Saree einen Brand in einer Destillationsanlage in Yanbu sowie Angriffe auf ein Kraftwerk und eine Raffinerie in Riad. Da unabhängige Beobachter keinen Zugang zu den Anlagen haben, werfen Kritiker beiden Seiten selektive Kriegsinformation vor; der Luftkrieg im Jemen selbst trifft zugleich zivile Viertel wie einen Markt in Sanaa.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Saudi forces down missile, drones as Houthis claim hits on energy sites",
+                  "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+                },
+                {
+                  "name": "Saudi Gazette: Coalition intercepts Houthi ballistic missile, four drones",
+                  "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-23",
       "editions": {
