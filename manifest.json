@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:00:00+01:00",
+  "updated": "2026-12-24T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-24",
@@ -725,6 +725,371 @@
                 {
                   "name": "The Decoder: OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
                   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-24-meta-brillen-verkaufsverbot-niederlande",
+              "slug": "meta-brillen-verkaufsverbot-niederlande",
+              "title": "Niederlande verbieten Verkauf von Meta-Brillen",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🕶️",
+              "edition": "evening",
+              "image": "https://www.rechtspraak.nl/binaries/_rts_1763028977283/iii/content/gallery/generiek/gebouwen/rechtbanken/rechtbank-amsterdam/rechtbank-amsterdam-parnassusweg-kunstwerk-love-generosity.jpg",
+              "kurz": "Ein Gericht in Amsterdam stoppt per sofort den Verkauf von Metas Smart Glasses in den Niederlanden. Auch das KI-Training mit Aufnahmen dort lebender Personen wird untersagt.",
+              "summary": "Die Rechtbank Amsterdam hat am 24. Dezember 2026 im Eilverfahren den Verkauf von Metas Kamerabrillen in den Niederlanden verboten. Zudem darf Meta keine Aufnahmen von in den Niederlanden wohnhaften Personen mehr verarbeiten oder für das Training von KI-Modellen nutzen. Bei Verstössen droht ab dem 18. Januar 2027 ein Zwangsgeld von 100'000 Euro pro Tag, höchstens jedoch 10 Millionen Euro.",
+              "gegenstimme": "Meta kündigte Berufung an und erklärt, die Eilentscheidung beruhe auf einer fehlerhaften Einschätzung der Datenschutzvorkehrungen. Die Schutzmechanismen gingen laut Konzern weiter als bei Smartphones und entsprächen der DSGVO. Auch Branchenbeobachter fragen, ob Plattformen generell für den Missbrauch durch einzelne Käufer haftbar gemacht werden können.",
+              "sources": [
+                {
+                  "name": "Rechtbank Amsterdam: Verkoop Meta-bril in Nederland verboden",
+                  "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+                },
+                {
+                  "name": "Heise: Niederlande – Verkaufsverbot für Meta-Brillen",
+                  "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html"
+                },
+                {
+                  "name": "SRF: Streit um Smart Glasses – Gericht nimmt Meta in die Verantwortung",
+                  "url": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung"
+                },
+                {
+                  "name": "BBC: Sale of Meta smart glasses banned in Netherlands",
+                  "url": "https://www.bbc.com/news/articles/cqdrrd642v36o"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-whatsapp-einzelchats-postquantensicher",
+              "slug": "whatsapp-einzelchats-postquantensicher",
+              "title": "WhatsApp startet postquantensichere Verschlüsselung für Einzelchats",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "evening",
+              "image": "https://images.macrumors.com/t/fatOLAKPuPsXdRd44K7MOqusq1A=/2500x/article-new/2026/05/Whatsapp-Feature.jpg",
+              "kurz": "Meta beschleunigt den Wechsel auf quantenresistente Kryptografie. Den Anfang machen Einzelchats in WhatsApp auf Smartphones und im Web; weitere Dienste folgen bis Ende 2027.",
+              "summary": "Meta hat diese Woche mit der schrittweisen Einführung einer hybriden postquantensicheren Ende-zu-Ende-Verschlüsselung für WhatsApp-Einzelchats begonnen. Das Upgrade schützt Nachrichten auf iPhone, Android und im Web vor künftigen Angriffen durch leistungsfähige Quantencomputer. Bis Ende 2027 will der Konzern seine kritischen Dienste und Plattformen vollständig umstellen.",
+              "gegenstimme": "Kryptografie-Fachleute weisen darauf hin, dass praxisreife Quantencomputer zum Brechen heutiger Verschlüsselung bislang nicht belegt sind und Sicherheitslücken im Alltag meist auf den Endgeräten, in Backups oder bei Metadaten liegen. Zudem kritisiert die Datenschutzzene, dass Meta den genauen Zeitplan für Gruppenchats und Cloud-Backups offenlässt.",
+              "sources": [
+                {
+                  "name": "Heise: WhatsApp – Private Chats werden postquantensicher",
+                  "url": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html"
+                },
+                {
+                  "name": "MacRumors: WhatsApp Rolls Out Quantum-Resistant Encryption",
+                  "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-berlin-testfeld-robotaxis-verne",
+              "slug": "berlin-testfeld-robotaxis-verne",
+              "title": "Berlin bereitet Testfeld für autonome Robotaxis vor",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🚕",
+              "edition": "evening",
+              "image": "https://www.golem.de/2612/216712-615703-615700.jpg",
+              "kurz": "Das Unternehmen Verne kartiert erste Strassen in Berlin als Vorbereitung auf Robotaxi-Tests. Ein konkretes Startdatum für den Fahrbetrieb steht noch nicht fest.",
+              "summary": "Das Land Berlin und das Unternehmen Verne haben laut einer Mitteilung vom 23. Dezember 2026 eine Zusammenarbeit für Tests autonomer Fahrzeuge vereinbart. Verne hat in der deutschen Hauptstadt bereits mit der Kartierung erster Strassen begonnen. Wann die ersten Robotaxi-Testfahrten im regulären Stadtverkehr starten, ist bislang offen.",
+              "gegenstimme": "Verkehrspolitische Kritiker und Gewerkschaften aus dem Taxigewerbe mahnen, offene Fragen zu Sicherheit, Haftung, Arbeitsplätzen und der Abstimmung mit dem öffentlichen Verkehr vorab verbindlich zu klären. Auch innerhalb der Debatte um autonome Flotten gilt das dichte Berliner Stadtbild als deutlich anspruchsvoller als bisherige Testgebiete.",
+              "sources": [
+                {
+                  "name": "Golem: Verkehr – Berlin wird Testfeld für Robotaxis",
+                  "url": "https://www.golem.de/news/verkehr-berlin-wird-testfeld-fuer-robotaxis-2612-216712.html"
+                },
+                {
+                  "name": "electrive.com: Verne, Pony.ai and Uber plan robotaxi service in Berlin",
+                  "url": "https://www.electrive.com/2026/12/24/verne-pony-ai-and-uber-plan-robotaxi-service-in-berlin/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-kantone-schraenken-onlinedienste-cybergefahr-ein",
+              "slug": "kantone-schraenken-onlinedienste-cybergefahr-ein",
+              "title": "Mehrere Kantone schränken Onlinedienste über die Festtage ein",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🛡️",
+              "edition": "evening",
+              "image": "https://media.bs.ch/og_image/1b4c7a5f8513e495cde77c735ccbbf6050748bd7/rathaus-backview.png?h=8abcec71&itok=IW7GrtdN",
+              "kurz": "Aus Sorge vor KI-gestützten Cyberangriffen greifen unter anderem Basel-Stadt, Solothurn, Aargau, Baselland und Zürich zu Geoblocking oder vorübergehenden Abschaltungen.",
+              "summary": "Mehrere Schweizer Kantone haben den Zugang zu öffentlichen Online-Diensten über Weihnachten und Neujahr präventiv eingeschränkt. Basel-Stadt sperrt Zugriffe aus dem Ausland vom 22. Dezember 2026 bis am 4. Januar 2027, Solothurn begrenzt elf Dienste auf ausgewählte europäische Länder und Zürich schaltete «eBaugesucheZH» bis 29. Dezember ab. Die Massnahmen stützen sich auf Warnungen vor KI-gestützten Cyberattacken.",
+              "gegenstimme": "IT-Fachleute geben zu bedenken, dass Geoblocking Angriffe kaum aufhält, weil Täter ihre Herkunft leicht über VPN-Server oder kompromittierte Schweizer Rechner verschleiern können. Bürger und Unternehmen kritisieren zudem, dass Abschaltungen wie bei digitalen Baugesuchen Fristen und Abläufe blockieren und im Ausland weilende Schweizerinnen und Schweizer aussperren.",
+              "sources": [
+                {
+                  "name": "Kanton Basel-Stadt: Zugriff auf Online-Dienste aus dem Ausland eingeschränkt",
+                  "url": "https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein"
+                },
+                {
+                  "name": "Watson: Solothurn, Basel, Genf – Kantone schränken Onlinedienste ein",
+                  "url": "https://www.watson.ch/schweiz/digital/464397215-solothurn-basel-genf-kantone-schraenken-onlinedienste-temporaer-ein"
+                },
+                {
+                  "name": "NZZ: Firmen und Behörden hängen Server vom Internet ab",
+                  "url": "https://www.nzz.ch/schweiz/firmen-und-behoerden-haengen-ueber-die-festtage-ihre-server-vom-internet-ab-aus-angst-vor-ki-getriebenen-cyberangriffen-ld.10098550"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-klingelnberg-spuhler-matter-uebernahmeangebot",
+              "slug": "klingelnberg-spuhler-matter-uebernahmeangebot",
+              "title": "Spuhler und Matter steigen bei Krisen-Maschinenbauer Klingelnberg ein",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "🏭",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2021/6/23/518ad742-837e-4257-b526-a0b1ea1129cd.jpeg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=2480,1395,x0,y259&wmark=nzz",
+              "kurz": "Gemeinsam mit den bisherigen Ankeraktionären legen Peter Spuhler, Thomas Matter und Philipp Buhofer ein Kaufangebot für Klingelnberg vor. Der Konzern soll von der SIX dekotiert werden.",
+              "summary": "Ein Bieterkonsortium um die bisherigen Ankeraktionäre sowie die neuen Investoren Peter Spuhler, Thomas Matter und Philipp Buhofer hat am 23. Dezember 2026 ein öffentliches Kaufangebot für die Zürcher Klingelnberg AG angekündigt. Geboten werden 12.50 Franken je Aktie in bar, ein Aufschlag von 22 Prozent gegenüber dem vorherigen Kursniveau. Ziel ist der Rückzug des Maschinenbauers von der Schweizer Börse SIX.",
+              "gegenstimme": "Minderheitsaktionäre, die zu deutlich höheren Kursen seit dem Börsengang eingestiegen sind, kritisieren den Barpreis von 12.50 Franken potenziell als tief, da er die zyklische Schwäche der Autoindustrie ausnütze. Befürworter argumentieren, ohne kapitalstarke industrielle Ankeraktionäre drohe dem Traditionsbetrieb ein zäher Substanzverlust am Kapitalmarkt.",
+              "sources": [
+                {
+                  "name": "NZZ: Peter Spuhler steigt bei Klingelnberg ein",
+                  "url": "https://www.nzz.ch/wirtschaft/peter-spuhler-steigt-bei-einem-kriselndem-maschinenbauer-ein-gemeinsam-mit-svp-parteikollege-thomas-matter-ld.10100355"
+                },
+                {
+                  "name": "Blick: Spuhler und Matter übernehmen Anteile an Klingelnberg",
+                  "url": "https://www.blick.ch/wirtschaft/invest/spuhler-und-matter-uebernehmen-anteile-an-krisenfirma-klingelnberg/pvgcg2r"
+                },
+                {
+                  "name": "Niederer Kraft Frey: Public tender offer for Klingelnberg",
+                  "url": "https://www.nkf.ch/news/deals-cases/public-tender-offer-for-klingelnberg-by-consortium-led-by-anchor-shareholders/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-dksh-verkauft-maurice-lacroix-tuerkei",
+              "slug": "dksh-verkauft-maurice-lacroix-tuerkei",
+              "title": "DKSH verkauft Schweizer Uhrenmarke Maurice Lacroix in die Türkei",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "wirtschaft",
+              "icon": "⌚",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/12/c7f43a07-2909-4430-93df-ec8803b9280a.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=2048,1152,x0,y161&wmark=nzz",
+              "kurz": "Nach elf Jahren Suche trennt sich DKSH von Maurice Lacroix. Käufer ist der türkische Uhrenhändler Saat&Saat, der 17 Millionen Franken zahlt und den Standort Saignelégier übernimmt.",
+              "summary": "Der Zürcher Handelskonzern DKSH verkauft die jurassische Uhrenmarke Maurice Lacroix vollständig an den Istanbuler Uhrenhändler Saat&Saat. Der Kaufpreis beträgt 17 Millionen Franken, etwas mehr als die Hälfte des Jahresumsatzes 2025 von rund 33 Millionen Franken. Die Produktionsstätte in Saignelégier JU und die gesamte Organisation werden laut Vereinbarung mitübertragen.",
+              "gegenstimme": "Branchenkenner und die NZZ werten den tiefen Preis als deutliches Warnsignal für die mittelpreisige Schweizer Uhrenindustrie, die zwischen starkem Franken, US-Zöllen und schwacher Nachfrage unter Druck steht. DKSH betont hingegen, ein spezialisierter Uhreneigentümer biete der Marke bessere langfristige Perspektiven als ein Handelskonzern.",
+              "sources": [
+                {
+                  "name": "DKSH: Sale of Maurice Lacroix to Saat&Saat",
+                  "url": "https://www.dksh.com/global-en/home/media/news/dksh-sharpens-focus-on-core-business-with-the-sale-of-maurice-lacroix-to-saat-saat"
+                },
+                {
+                  "name": "NZZ: Maurice Lacroix wird für 17 Millionen in die Türkei verkauft",
+                  "url": "https://www.nzz.ch/wirtschaft/schlechtes-signal-fuer-die-schweizer-uhrenindustrie-maurice-lacroix-wird-fuer-17-millionen-in-die-tuerkei-verkauft-ld.10100649"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-oberhuenigen-be-gemeinde-sammelt-nach-bauernhaus-explosion",
+              "slug": "oberhuenigen-be-gemeinde-sammelt-nach-bauernhaus-explosion",
+              "title": "Oberhünigen BE: Gemeinde sammelt nach Explosion für obdachloses Ehepaar",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🚒",
+              "edition": "evening",
+              "image": "https://image.20min.ch/2026/12/23/eacfb350-f2ef-4e55-bedb-fc7de4c2976a.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C437%2C4032%2C2268&s=9cb7fcc427aa023f8f23aeb210c25d71",
+              "kurz": "Nach der schweren Explosion in einem Bauernhaus in Oberhünigen BE richtet die Gemeinde ein Spendenkonto für die Eigentümer ein. Zwei Mieterinnen liegen schwer verletzt im Spital.",
+              "summary": "Nach der Explosion in einem Bauernhaus in Oberhünigen BE vom Abend des 22. Dezember 2026 hat die Gemeinde ein Spendenkonto für das betroffene Besitzerehepaar eingerichtet. Bei dem Vorfall wurden zwei Mieterinnen schwer verletzt und mit Rega-Helikoptern ins Spital geflogen. Das Gebäude ist nicht mehr bewohnbar; die Ursache der Explosion wird weiterhin untersucht.",
+              "gegenstimme": "Die rasche Spendenaktion der Gemeinde zeigt grosse Solidarität im Dorf. Gleichzeitig werfen Anwohner und Leser in lokalen Debatten Fragen zur Tierhaltung von rund 15 Hunden im Gebäude sowie zu offenen Sicherheits- und Versicherungsfragen auf, solange die polizeiliche Brand- und Explosionsursache ungeklärt ist.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Oberhünigen – Zwei Schwerverletzte bei Explosion",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html?newsID=46910954-9c6f-41bf-9719-e84d6adcabb3"
+                },
+                {
+                  "name": "20 Minuten: Gemeinde richtet nach Explosion Spendenkonto ein",
+                  "url": "https://www.20min.ch/story/oberhuenigen-be-explosion-macht-ehepaar-obdachlos-jetzt-sammelt-das-dorf-103691228"
+                },
+                {
+                  "name": "Der Bund: Bern-Übersicht (Spendenaufruf Oberhünigen)",
+                  "url": "https://www.derbund.ch/bern"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-altdorf-ur-tunesier-beisst-polizisten-illegaler-aufenthalt",
+              "slug": "altdorf-ur-tunesier-beisst-polizisten-illegaler-aufenthalt",
+              "title": "Altdorf UR: Tunesier (48) beisst Polizisten bei Kontrolle",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🚔",
+              "edition": "evening",
+              "image": "https://www.bote.ch/storage/image/7/9/9/7/2257997_default_1FNiQ3_hbdpTb.jpg",
+              "kurz": "Ein stark alkoholisierter 48-jähriger Tunesier ohne gültigen Aufenthaltsstatus biss im Kantonsspital Uri einen Polizisten. Ein Portal verwechselte dabei Atemalkohol mit Promille.",
+              "summary": "Ein 48-jähriger tunesischer Staatsangehöriger hat am Abend des 23. Dezember 2026 im Kantonsspital Uri einen Polizisten gebissen, als seine Handschellen zur Prüfung der Haftfähigkeit kurz geöffnet wurden. Die Kantonspolizei Uri hatte den Mann zuvor aus einem Zug in Altdorf genommen; ein Atemalkoholtest ergab 1,71 mg/l (entspricht 3,42 Promille). Laut Polizei hielt sich der Mann illegal in der Schweiz auf.",
+              "gegenstimme": "Die Polizei betont, dass Handschellen bei medizinischen Abklärungen aus Sicherheits- und Behandlungsgründen kurzzeitig geöffnet werden müssen. Kritiker der Asyl- und Rückführungspraxis sehen in Fällen von illegalem Aufenthalt und Gewalt gegen Beamte ein Vollzugsdefizit; andere warnen vor Pauschalurteilen aufgrund von Einzelfällen.",
+              "sources": [
+                {
+                  "name": "Blick: Tunesier (48) beisst Polizisten bei Personenkontrolle in Altdorf UR",
+                  "url": "https://www.blick.ch/schweiz/zentralschweiz/uri/altdorf-ur-mann-48-beisst-polizisten-bei-personenkontrolle/2pte0h6"
+                },
+                {
+                  "name": "Bote der Urschweiz: Mit 3,4 Promille – Mann beisst Polizisten bei Kontrolle",
+                  "url": "https://www.bote.ch/nachrichten/zentralschweiz/altdorf-betrunkener-mann-beisst-polizisten-bei-kontrolle-art-1738839"
+                },
+                {
+                  "name": "RSI: Altdorf, morde un agente di polizia dopo il fermo",
+                  "url": "https://www.rsi.ch/info/svizzera/Altdorf-morde-un-agente-di-polizia-dopo-il-fermo--4342816.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-un-kinderrechtsausschuss-stoppt-flughafenverfahren-muenchen",
+              "slug": "un-kinderrechtsausschuss-stoppt-flughafenverfahren-muenchen",
+              "title": "UN-Ausschuss fordert Entlassung vierjähriger Syrerin vom Flughafen München",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b2d3c0a5a25007e0a36a768/5998067ed3a2df343ab2b52042beef5b-master/ci16x9-w1200/bundespolizei",
+              "kurz": "Nach rund fünf Wochen im Transitbereich sollen eine vierjährige Syrerin und ihre Mutter laut Eilentscheidung aus Genf freikommen und nicht nach Syrien abgeschoben werden.",
+              "summary": "Der UN-Ausschuss für die Rechte des Kindes in Genf hat Deutschland per Eilentscheidung aufgefordert, eine seit Mitte November am Flughafen München festgehaltene vierjährige Syrerin und ihre Mutter sofort zu entlassen. Ihre Abschiebung nach Syrien muss vorläufig ausgesetzt und die Zusammenführung mit dem in Deutschland lebenden Vater ermöglicht werden. Die Entscheidung gilt bis zum Abschluss einer anhängigen Beschwerde.",
+              "gegenstimme": "Hilfsorganisationen wie Pro Asyl begrüssen das Einschreiten als längst überfällige Durchsetzung des Kindeswohls im Flughafenverfahren. Vertreter einer strengeren Migrationspolitik kritisieren hingegen wiederholt, dass internationale Ausschüsse nationales Grenz- und Aufenthaltsrecht faktisch aushebeln und das Instrument des Flughafenverfahrens entwerten.",
+              "sources": [
+                {
+                  "name": "WELT: UN-Ausschuss – Mutter soll Flughafen München verlassen dürfen",
+                  "url": "https://www.welt.de/regionales/bayern/article6b2d3c0a5a25007e0a36a768/un-ausschuss-mutter-soll-flughafen-muenchen-verlassen-duerfen.html"
+                },
+                {
+                  "name": "taz: Vierjährige im Grenzverfahren – UN zwingt Deutschland zur Einhaltung der Kinderrechte",
+                  "url": "https://taz.de/Vierjaehrige-im-Grenzverfahren/!6240941/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-muehlhausen-amoktat-hinweise-rechtsextreme-gesinnung",
+              "slug": "muehlhausen-amoktat-hinweise-rechtsextreme-gesinnung",
+              "title": "Amoktat in Mühlhausen: Staatsanwaltschaft sieht rechtsextreme Sympathien",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🔎",
+              "edition": "evening",
+              "image": "https://images.mdr.de/image/eddb10f3-4ad3-4539-b37d-7f992b09d561/AAABop5w6ls/AAABnSSvrFg/16x9-big/muehlhausen-gewalttaeter-haftrichter-100.webp?width=1920",
+              "kurz": "Nach dem Messerangriff an einer Thüringer Schule mit drei Verletzten meldet die Staatsanwaltschaft Hinweise auf eine rechtsextreme Gesinnung des 17-Jährigen. Als Motiv gilt bisher Rache.",
+              "summary": "Bei den Ermittlungen zur Messerattacke an einer Schule in Mühlhausen (Thüringen) mit drei Verletzten gibt es Hinweise darauf, dass der 17-jährige Tatverdächtige Sympathien für rechtsextreme Ideologie hegt. Das bestätigte Oberstaatsanwalt Benedikt Ballhausen am 23. Dezember 2026. Als Haupttatmotiv vermuten die Ermittler bisher jedoch eher Rache; gegen den Jugendlichen aus Schleswig-Holstein wird wegen versuchten Mordes ermittelt.",
+              "gegenstimme": "Während Sicherheitsbeobachter und Politiker eine konsequente Aufklärung möglicher politisch motivierter Radikalisierung im Jugendalter verlangen, warnen Juristen und Teile der Öffentlichkeit davor, die Tat voreilig als politisch gesteuerten Anschlag einzustufen, solange die Ermittler ein persönliches Rachemotiv in den Vordergrund stellen.",
+              "sources": [
+                {
+                  "name": "MDR: Amoktat von Mühlhausen – Hinweise auf rechtsextreme Gesinnung",
+                  "url": "https://www.mdr.de/nachrichten/thueringen/nord-thueringen/unstrut-hainich/hinweise-auf-rechtsextreme-gesinnung-des-tatverdaechtigen,amoktat-muehlhausen-100.html"
+                },
+                {
+                  "name": "WELT: Sympathien für rechtsextreme Ideologie – Was über Mühlhausen bekannt ist",
+                  "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2d1336a11b8fcd31847fb0/thueringen-sympathien-fuer-rechtsextreme-ideologie-was-ueber-die-amoktat-in-muehlhausen-bekannt-ist.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-nvidia-chips-in-iranischen-angriffsdrohnen-entdeckt",
+              "slug": "nvidia-chips-in-iranischen-angriffsdrohnen-entdeckt",
+              "title": "US-Chips von Nvidia in iranischen Angriffsdrohnen entdeckt",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "international",
+              "icon": "💻",
+              "edition": "evening",
+              "image": "https://www.golem.de/2612/216713-615719-615716.jpg",
+              "kurz": "In abgefangenen iranischen Drohnen im Nahen Osten wurden Nvidias KI-Module Jetson Orin und Thor gefunden. Sie gelangten offenbar über China und Südostasien trotz Embargo in den Iran.",
+              "summary": "US-Geheimdienste haben laut einem Bericht der «New York Times» KI-Chips des US-Konzerns Nvidia in abgefangenen iranischen Drohnen entdeckt, von denen einige gegen amerikanische Streitkräfte eingesetzt wurden. Gefunden wurden die Modelle Jetson Orin (2022) und Jetson Thor (2025). Vermittlernetzwerke sollen die Prozessoren trotz des seit 1995 geltenden US-Embargos über China und Südostasien in den Iran umgeleitet haben.",
+              "gegenstimme": "Chip-Hersteller und exportkritische Ökonomen wenden ein, dass handelsübliche Dual-Use-Module für Robotik sich kaum lückenlos über globale Lieferketten verfolgen lassen und übermässige Beschränkungen vor allem westliche Anbieter bremsen könnten. Sicherheitsexperten fordern hingegen schärfere Kontrollen von Zwischenhändlern und Drittstaaten.",
+              "sources": [
+                {
+                  "name": "Sydney Morning Herald (NYT): US chips are powering drones targeting US forces",
+                  "url": "https://www.smh.com.au/world/middle-east/us-chips-are-powering-the-drones-targeting-american-forces-20261224-p61oow.html"
+                },
+                {
+                  "name": "Golem: Nvidia Jetson – US-Chips in iranischen Drohnen entdeckt",
+                  "url": "https://www.golem.de/news/nvidia-jetson-us-chips-in-iranischen-drohnen-entdeckt-2612-216713.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-finnische-luftwaffe-schiesst-flugobjekt-ostgrenze-ab",
+              "slug": "finnische-luftwaffe-schiesst-flugobjekt-ostgrenze-ab",
+              "title": "Finnische Luftwaffe schiesst mutmasslich aus Russland stammendes Flugobjekt ab",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "international",
+              "icon": "✈️",
+              "edition": "evening",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c55d2314e-1798067666.jpg?resize=1920%2C1440",
+              "kurz": "Erstmals seit dem Zweiten Weltkrieg feuerte Finnland auf ein feindliches Ziel über eigenem Boden. Ob es sich um eine Drohne oder eine Rakete handelte, ist noch unklar.",
+              "summary": "Kampfjets der finnischen Luftwaffe haben am 23. Dezember 2026 um 11.55 Uhr Ortszeit ein unbemanntes Flugobjekt über Zentralfinnland abgeschossen. Das Objekt war zuvor über die Ostgrenze eingedrungen und über mehr als 30 Minuten verfolgt worden. Laut Luftwaffenchef Timo Herranen handelte es sich vermutlich um den ersten Abschuss eines Ziels im finnischen Luftraum seit dem Zweiten Weltkrieg.",
+              "gegenstimme": "Finnische Politiker wie Präsident Alexander Stubb werten den Abschuss als Beweis für die hohe Einsatzbereitschaft des NATO-Mitglieds. Kritische Sicherheitsbeobachter und vorsichtige Diplomaten warnen jedoch davor, ohne gesicherte Trümmeranalyse von einem gezielten russischen Angriff statt von einer fehlgeleiteten Drohne oder einem Unfall auszugehen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Finland shoots down flying object, probes airspace violation",
+                  "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+                },
+                {
+                  "name": "Tagesschau: Finnische Luftwaffe schiesst Flugobjekt ab",
+                  "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-damaskus-autobombe-tote-mezzeh",
+              "slug": "damaskus-autobombe-tote-mezzeh",
+              "title": "Damaskus: Drei Tote und sieben Verletzte bei Explosion in Taxi",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "evening",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-7.22.54-AM-1798125844.jpeg?resize=1200%2C630",
+              "kurz": "Im Diplomatenviertel Mezzeh in Damaskus explodiert ein Fahrzeug nahe einem Kontrollpunkt. Die syrischen Behörden sprechen von mindestens drei Toten und ermitteln zur Ursache.",
+              "summary": "Bei einer Explosion in einem Taxi im Stadtteil Mezzeh im Südwesten von Damaskus sind am 24. Dezember 2026 mindestens drei Menschen getötet und sieben weitere verletzt worden. Dies teilte das syrische Gesundheitsministerium laut Staatsmedien mit. Sicherheitskräfte sperrten den Bereich am al-Huda-Platz ab und nahmen Ermittlungen auf.",
+              "gegenstimme": "Die neuen syrischen Sicherheitskräfte betonen rasches Eingreifen und laufende Ermittlungen. Kritische Beobachter der Lage nach dem Sturz von Baschar al-Assad verweisen darauf, dass wiederholte Anschläge mitten in der Hauptstadt die fragilen Sicherheitsstrukturen des Landes offenlegen – und auch ausländische Vertretungen sowie religiöse Minderheiten beunruhigen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Three killed, seven injured in car explosion in Damascus",
+                  "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+                },
+                {
+                  "name": "Arab News (AFP): Syria says three killed in Damascus car blast",
+                  "url": "https://www.arabnews.com/middle-east/syria-says-three-killed-in-damascus-car-blast-3017669"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-24-tuerkei-neues-verfahren-gegen-ekrem-imamoglu",
+              "slug": "tuerkei-neues-verfahren-gegen-ekrem-imamoglu",
+              "title": "Türkei: Staatsanwaltschaft fordert in neuem Prozess sieben Jahre Haft für Imamoglu",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🏛️",
+              "edition": "evening",
+              "image": "https://www.srf.ch/static/cms/images/branded_srf_news/78bb86d.jpg",
+              "kurz": "Gegen den inhaftierten Erdogan-Rivalen Ekrem Imamoglu beginnt am Freitag ein weiteres Strafverfahren. Die Anklage lautet auf unerlaubte Weitergabe von Daten des Hochschulrats.",
+              "summary": "Die türkische Staatsanwaltschaft fordert in einem weiteren Strafverfahren bis zu sieben Jahre Haft für den inhaftierten ehemaligen Istanbuler Bürgermeister Ekrem Imamoglu. Vorgeworfen wird ihm die rechtswidrige Weitergabe personenbezogener Daten von Mitgliedern des türkischen Hochschulrats (YÖK). Der Prozess beginnt am Freitag, 25. Dezember 2026, in einem Hochsicherheitsgefängnis westlich von Istanbul.",
+              "gegenstimme": "Imamoglu und die Opposition werfen Präsident Recep Tayyip Erdogan vor, die Justiz gezielt zur Ausschaltung seines stärksten Rivalen vor der Präsidentschaftswahl 2028 zu instrumentalisieren. Die Regierung weist den Vorwurf zurück und betont die Unabhängigkeit der türkischen Gerichte.",
+              "sources": [
+                {
+                  "name": "dpa International: Ex-Istanbul mayor Imamoglu faces up to 7 years in latest case",
+                  "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261224-930-197298/"
+                },
+                {
+                  "name": "SRF: Verfahren gegen Imamoglu – Ihm drohen bis zu sieben Jahre Haft",
+                  "url": "https://www.srf.ch/news/international/erdogan-rivale-verfahren-gegen-imamoglu-ihm-drohen-bis-zu-sieben-jahre-haft"
                 }
               ]
             }
