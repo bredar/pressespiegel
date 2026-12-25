@@ -1,6 +1,380 @@
 {
-  "updated": "2026-12-24T17:00:00+01:00",
+  "updated": "2026-12-25T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-25-gstaad-be-frau-und-kleinkind-bei-unfall-schwer-verletzt",
+              "slug": "gstaad-be-frau-und-kleinkind-bei-unfall-schwer-verletzt",
+              "title": "Gstaad BE: Frau und Kleinkind bei Unfall auf Spielplatz schwer verletzt",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚑",
+              "edition": "morning",
+              "image": "https://c.nau.ch/i/mVLzaW/1360/680/nach-der-erstversorgung-vor-ort-wurden-die-frau-und-das-kleinkind-schwer-verletzt-mit-einem-helikopter-der-rega-und-einem-helikopter-von-air-glaciers-ins-spital-geflogen-archivbild.jpg",
+              "kurz": "Am Nachmittag des 24. Dezember fuhr eine Lenkerin in Gstaad von einem Parkplatz auf einen angrenzenden Spielplatz. Eine Frau und ein Kleinkind wurden schwer verletzt.",
+              "summary": "Bei einem Verkehrsunfall auf einem Spielplatz in Gstaad BE sind am Donnerstag, 24. Dezember 2026, gegen 15.45 Uhr eine Frau und ein Kleinkind schwer verletzt worden. Nach Angaben der Kantonspolizei Bern hatte eine Autofahrerin auf dem Parkplatz des Eisbahnareals angehalten und fuhr anschliessend aus noch ungeklärten Gründen auf den angrenzenden Spielplatz. Beide Opfer gerieten unter das Fahrzeug und wurden mit zwei Helikoptern in Spitäler geflogen.",
+              "gegenstimme": "Bis zum Abschluss der polizeilichen Ermittlungen ist unklar, ob ein medizinisches Problem, ein Fahrfehler oder ein technischer Defekt die Ursache war. Vorverurteilungen der Lenkerin oder vorschnelle Forderungen nach baulichen Massnahmen am Eisbahnareal sind daher verfrüht.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Medienmitteilungen (24.12.2026)",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html"
+                },
+                {
+                  "name": "Swissinfo (Keystone-SDA): Autofahrerin verletzt Frau und Kleinkind in Gstaad BE schwer",
+                  "url": "https://www.swissinfo.ch/ger/autofahrerin-verletzt-frau-und-kleinkind-in-gstaad-be-schwer/92595209"
+                },
+                {
+                  "name": "BärnerBär (Keystone-SDA Regional): Unfall in Gstaad BE",
+                  "url": "https://baernerbaer.ch/news/schweiz/autofahrerin-verletzt-frau-und-kleinkind-in-gstaad-be-schwer-67219246"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-jungfreisinnige-zusammenhaltsoffensive-steuerrabatt-franzoesisch",
+              "slug": "jungfreisinnige-zusammenhaltsoffensive-steuerrabatt-franzoesisch",
+              "title": "Jungfreisinnige fordern Steuerrabatt für B2-Kenntnisse in zweiter Landessprache",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇨🇭",
+              "edition": "morning",
+              "image": "https://c.nau.ch/i/Ww1OMJ/1360/680/teaser.jpg",
+              "kurz": "Mit einer «Zusammenhaltsoffensive» reagieren die Jungfreisinnigen auf die Untervertretung der Romandie im Bundesrat – unter anderem mit einem Prozent Einkommenssteuer-Rabatt.",
+              "summary": "Die Jungfreisinnigen Schweiz haben am 24. Dezember 2026 eine «Zusammenhaltsoffensive» mit vier Vorschlägen zur Stärkung der Mehrsprachigkeit lanciert. Kernpunkt ist ein «Sprachprozent»: Wer eine zusätzliche Landessprache auf Niveau B2 nachweist, soll während fünf Jahren ein Prozent weniger Einkommenssteuern zahlen. Anlass ist die Bundesratswahl vom 9. Dezember, nach der die Romandie erstmals seit 1969 nur noch mit einem Sitz in der Landesregierung vertreten ist.",
+              "gegenstimme": "Kritiker sehen in einem Steuerrabatt für Sprachkenntnisse eine ungerechtfertigte Bevorzugung gut ausgebildeter und mobiler Personen zulasten von Menschen mit geringerem Bildungsstand oder ohne Zugang zu teuren Sprachkursen. Zudem wirft ein Teil der politischen Gegnerschaft der Jungpartei vor, die Romandie-Debatte für eigene Profilierung gegen die SVP zu nutzen.",
+              "sources": [
+                {
+                  "name": "Jungfreisinnige Schweiz: Medienmitteilung «Suisse, on t’aime»",
+                  "url": "https://jungfreisinnige.ch/suisse-on-taime-jungfreisinnige-fordern-eine-zusammenhaltsoffensive-gegen-die-geringschaetzung-der-romandie/"
+                },
+                {
+                  "name": "20 Minuten: Kampf gegen Röstigraben – weniger Steuern für Französisch",
+                  "url": "https://www.20min.ch/story/kampf-gegen-roestigraben-wer-franzoesisch-beherrscht-soll-weniger-steuern-zahlen-103691374"
+                },
+                {
+                  "name": "Nau.ch: Wer Französisch kann, soll weniger Steuern zahlen",
+                  "url": "https://www.nau.ch/news/schweiz/wer-franzosisch-kann-soll-weniger-steuern-zahlen-67219117"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-schweiz-weihnachtsgeschaeft-2026-verhalten-endspurt",
+              "slug": "schweiz-weihnachtsgeschaeft-2026-verhalten-endspurt",
+              "title": "Schweizer Weihnachtsgeschäft 2026: Verhalten, aber starker Endspurt",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🛍️",
+              "edition": "morning",
+              "image": "https://img-msp-prod.nzz.ch/2026/11/17/11165d26-0ec8-49d1-bea7-3f5fb7e98988.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=3387,1905,x33,y7&wmark=nzz",
+              "kurz": "Bis zum vierten Advent lagen die Nonfood-Ausgaben gut vier Prozent unter dem Vorjahr; in Bern und Zürich sorgten erst die letzten Tage vor Heiligabend für vollere Läden.",
+              "summary": "Das Schweizer Weihnachtsgeschäft 2026 ist insgesamt verhalten verlaufen, obwohl Last-Minute-Einkäufe an Heiligabend für Betrieb in Einkaufszentren und Innenstädten sorgten. Laut einer NZZ-Auswertung von «Monitoring Consumption Switzerland» lagen die bargeldlosen Ausgaben vom Black Friday bis zum vierten Advent im Nonfood-Handel gut 4 Prozent unter dem Vorjahr (stationär minus 4,9 Prozent), während Lebensmittel um 2,3 Prozent zulegten. Das Berner Warenhaus Loeb meldete nach einem zähen Start kurz vor dem Fest deutlich mehr Andrang.",
+              "gegenstimme": "Ein Teil der Detailhändler wertet den späten Ansturm nicht als generelle Konsumschwäche, sondern als Verschiebung der Ausgaben auf Rabattaktionen und das gesamte Jahr. Zudem erfassen Kartendaten weder Barzahlungen noch Rechnungs- und Gutscheinkäufe vollständig, weshalb die reale Umsatzentwicklung etwas freundlicher ausfallen könnte.",
+              "sources": [
+                {
+                  "name": "SRF: Verhaltenes Weihnachtsgeschäft trotz Last-Minute-Einkäufen",
+                  "url": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen"
+                },
+                {
+                  "name": "NZZ: Späte Bescherung für den Detailhandel",
+                  "url": "https://www.nzz.ch/wirtschaft/spaete-bescherung-fuer-den-detailhandel-erst-kurz-vor-weihnachten-stuermen-die-schweizer-die-laeden-ld.10098444"
+                },
+                {
+                  "name": "Nau.ch (Keystone-SDA/AWP): Schweizer Weihnachtsgeschäft läuft bislang schleppend",
+                  "url": "https://www.nau.ch/news/wirtschaft/schweizer-weihnachtsgeschaft-lauft-bislang-schleppend-67218507"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-trump-ki-chips-exportkontrolle-china-gegenmassnahmen",
+              "slug": "trump-ki-chips-exportkontrolle-china-gegenmassnahmen",
+              "title": "Trump will Gesetz zu KI-Chip-Exporten unterzeichnen – China droht",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b2da77da11b8fcd31848431/d8e6a94dc667b9b9fbbb8722e8aa8e57-master/ci16x9-w1200/apdpa-b360ca002e044712877ddca6a0f5e63e-jpg",
+              "kurz": "Der US-Präsident kündigt die Unterzeichnung strengerer Exportregeln für KI-Chips nach China an, betont aber seinen Ermessensspielraum. Peking warnt vor Vergeltung.",
+              "summary": "US-Präsident Donald Trump hat am Donnerstag, 24. Dezember 2026, angekündigt, ein vom Kongress einstimmig verabschiedetes Gesetz zur Verschärfung der Exportkontrollen für hochmoderne KI-Chips nach China zu unterzeichnen. Gleichzeitig betonte Trump, das Gesetz räume dem Präsidenten bei der Umsetzung viel Ermessensspielraum ein. Die chinesische Botschaft in Washington forderte einen Stopp des Vorstosses und drohte mit «entschlossenen Gegenmassnahmen».",
+              "gegenstimme": "Neben Peking äussern auch europäische Verbündete und Branchenvertreter Kritik: Vor allem der sogenannte Match Act könnte Zulieferer wie den niederländischen Chipmaschinenbauer ASML treffen. Trump selbst hatte laut US-Medien zuvor gezögert und gewarnt, zu strenge Regeln könnten der amerikanischen Halbleiterindustrie schaden.",
+              "sources": [
+                {
+                  "name": "AP News: Trump says he will sign bill limiting China's access to advanced chips",
+                  "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+                },
+                {
+                  "name": "WELT: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmassnahmen",
+                  "url": "https://www.welt.de/politik/ausland/article6b2da77da11b8fcd31848431/nach-nvidia-skandal-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-kanada-bargeld-ansturm-warnung-cyberangriff",
+              "slug": "kanada-bargeld-ansturm-warnung-cyberangriff",
+              "title": "Kanada: Ansturm auf Bargeld nach Cyberangriffs-Warnung der Regierung",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💵",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+              "kurz": "Nachdem Premierminister Carney Haushalten zu etwas Bargeld für den Notfall geraten hatte, melden kanadische Banken eine ungewöhnlich hohe Nachfrage und teils Engpässe.",
+              "summary": "In Kanada hat eine Regierungs-Warnung vor möglichen Cyberangriffen auf Finanzsysteme zu einem deutlichen Anstieg der Bargeldabhebungen geführt. Die Bank of Canada bestätigte am Donnerstag eine Nachfrage, die über das übliche Feiertagsniveau hinausgeht, versicherte aber, über genügend Banknoten zu verfügen. Zuvor hatte Premierminister Mark Carney Bürgerinnen und Bürgern empfohlen, einen «bescheidenen Betrag» an Bargeld bereitzuhalten; das Finanzministerium präzisierte dies auf den Bedarf für 72 Stunden.",
+              "gegenstimme": "Kritiker werfen der Regierung vor, mit unscharfen Warnungen kurz vor Weihnachten Verunsicherung und unnötige Engpässe bei Bankfilialen provoziert zu haben. Finanzinstitute betonen, dass die Zahlungsnetze stabil liefen und Vorsorge nicht mit Panikabhebungen verwechselt werden dürfe.",
+              "sources": [
+                {
+                  "name": "BBC News: Demand for cash jumps in Canada after cyber-attack warning",
+                  "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+                },
+                {
+                  "name": "The Globe and Mail (Canadian Press): Bank of Canada says there’s enough cash to go around",
+                  "url": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-increase-cyberattack-warning/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-iss-ausseneinsatz-heiligabend-kuehlpumpe-stecker",
+              "slug": "iss-ausseneinsatz-heiligabend-kuehlpumpe-stecker",
+              "title": "ISS: Ausseneinsatz an Heiligabend wegen klemmendem Stecker unterbrochen",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+              "kurz": "Zwei Astronauten konnten bei einem Dringlichkeits-Ausseneinsatz an der ISS eine Ammoniakleitung einer defekten Kühlpumpe nicht lösen. Die Reparatur wird am Samstag fortgesetzt.",
+              "summary": "Ein dringender Ausseneinsatz an der Internationalen Raumstation ISS zum Austausch einer ausgefallenen Kühlpumpe ist an Heiligabend, 24. Dezember 2026, ins Stocken geraten. Der NASA-Astronaut Anil Menon und der kanadische Astronaut Joshua Kutryk konnten während des 6 Stunden und 20 Minuten dauernden Einsatzes nur zwei von vier Ammoniak-Schnellkupplungen lösen, bevor eine Klemme klemmte. Nach rund vier Stunden entschied die Flugleitung, den Ausbau der defekten Pumpe auf einen zweiten Ausseneinsatz am Samstag zu verschieben.",
+              "gegenstimme": "Raumfahrtexperten betonen, dass der Abbruch des Reparaturversuchs ein normaler Sicherheitsvorgang sei und keine akute Gefahr für die Besatzung bedeute. Kritischer wird gesehen, dass die mehr als 25 Jahre alte Station zunehmend häufiger aufwendige Reparaturen an äusseren Kühlsystemen benötigt.",
+              "sources": [
+                {
+                  "name": "NASA: Astronauts Complete First Spacewalk for Thermal Repairs",
+                  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+                },
+                {
+                  "name": "BBC News: Christmas Eve spacewalk disrupted by 'finicky' connector",
+                  "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"
+                },
+                {
+                  "name": "Spaceflight Now: Stuck coolant line connector throws wrench into spacewalk timeline",
+                  "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-imperial-brands-altria-japan-tobacco-uebernahmeangebot",
+              "slug": "imperial-brands-altria-japan-tobacco-uebernahmeangebot",
+              "title": "Tabak-Megadeal: Imperial Brands tendiert zu 30-Milliarden-Pfund-Übernahme",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "💼",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+              "kurz": "Der Verwaltungsrat von Imperial Brands (Gauloises, Davidoff) stellt sich hinter ein fünftes Übernahmeangebot von Altria und Japan Tobacco über 40 Pfund je Aktie.",
+              "summary": "In der globalen Tabakindustrie bahnt sich ein Grossdeal an: Der britische Konzern Imperial Brands – Mutter von Marken wie Gauloises, Davidoff und Blu Vapes – hat am 24. Dezember 2026 erklärt, er sei geneigt, ein Übernahmeangebot von Altria (Marlboro USA) und Japan Tobacco anzunehmen. Das fünfte und laut Bietern endgültige Barangebot beläuft sich auf 40 Pfund je Aktie, was einem Volumen von rund 30 Milliarden Pfund (etwa 36 Milliarden Euro) entspricht. Eine endgültige Entscheidung soll bis zum 15. Januar 2027 fallen.",
+              "gegenstimme": "Wettbewerbshüter in Grossbritannien, der EU und weiteren Märkten dürften den Zusammenschluss der weltweiten Nummer zwei (Altria) und Nummer fünf (Imperial) mit einem weiteren Branchenriesen kritisch prüfen. In Grossbritannien nährt die Übernahme zudem Sorgen über den anhaltenden Ausverkauf grosser Konzerne von der Londoner Börse.",
+              "sources": [
+                {
+                  "name": "DER SPIEGEL: Marlboro-Konzern will Gauloises-Mutter kaufen",
+                  "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46"
+                },
+                {
+                  "name": "BBC News: Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+                  "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-vae-investoren-ausstieg-trump-krypto-projekt",
+              "slug": "vae-investoren-ausstieg-trump-krypto-projekt",
+              "title": "VAE-Investoren ziehen sich komplett aus Krypto-Projekt der Trump-Familie zurück",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🏦",
+              "edition": "morning",
+              "image": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
+              "kurz": "Investoren im Umfeld von VAE-Sicherheitsberater Scheich Tahnoon geben offenbar nicht nur ihre Beteiligung an World Liberty Financial, sondern auch an der geplanten Krypto-Bank auf.",
+              "summary": "Investoren aus den Vereinigten Arabischen Emiraten (VAE) mit Verbindungen zu Sicherheitsberater Scheich Tahnoon bin Zayed Al Nahyan haben sich laut übereinstimmenden US-Medienberichten vollständig aus dem Krypto-Projekt der Familie von US-Präsident Donald Trump zurückgezogen. Nach der am Mittwoch bekannt gewordenen Abgabe eines 49-Prozent-Anteils an World Liberty Financial enthüllte CNBC am 24. Dezember 2026, dass auch ein separater 49-Prozent-Anteil an der Holding einer geplanten Krypto-Bank abgestossen wurde. Der Schritt erfolgt weniger als zwei Wochen bevor die Demokraten im US-Kongress Vorladungsrechte erhalten.",
+              "gegenstimme": "Befürworter und Verteidiger der Familie Trump betonen, dass die Übertragung der Anteile an eine gemeinnützige Stiftung Interessenkonflikte ausräume und vor einem möglichen Untersuchungsausschuss Transparenz schaffe. Kritiker halten dagegen, dass ein Rückzug kurz vor Beginn demokratischer Kongress-Ermittlungen den ursprünglichen Vorwurf unzulässiger Verflechtungen zwischen ausländischer Staatsnähe und dem Weissen Haus nicht entkräfte.",
+              "sources": [
+                {
+                  "name": "CNBC: UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank",
+                  "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+                },
+                {
+                  "name": "The Guardian: Top UAE official offloads 49% stake in World Liberty Financial",
+                  "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial"
+                },
+                {
+                  "name": "Fox News: UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+                  "url": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-belgien-uebergibt-ukraine-zehn-f16-kampfflugzeuge",
+              "slug": "belgien-uebergibt-ukraine-zehn-f16-kampfflugzeuge",
+              "title": "Belgien überträgt Ukraine zehn F-16 – vier davon als Ersatzteilspender",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "international",
+              "icon": "✈️",
+              "edition": "morning",
+              "image": "https://static-content.rtbf.be/article/image/1920x1080/3/c/9/fbb88918b659962b290fc1774a03c74a.jpg",
+              "kurz": "Brüssel hat das Eigentum an den ersten zehn F-16-Kampfflugzeugen offiziell an Kiew übergeben. Allerdings sind nur sechs Maschinen flugbereit; die Einsatzauflage von 2024 bleibt unerwähnt.",
+              "summary": "Belgien hat am Donnerstag, 24. Dezember 2026, offiziell das Eigentum an zehn F-16-Kampfflugzeugen auf die Ukraine übertragen. Wie das Kabinett des belgischen Verteidigungsministers Theo Francken mitteilte, entscheidet Kiew ab sofort selbst über Einsatz und Stationierung der ersten belgischen Maschinen aus dem bilateralen Sicherheitsabkommen. Laut der belgischen Nachrichtenagentur Belga (zitiert von RTBF) sind jedoch nur sechs Jets flugbereit, während vier zur Ersatzteilgewinnung zerlegt werden.",
+              "gegenstimme": "Befürworter betonen, die Lieferung stärke die ukrainische Luftabwehr und signalisiere verlässliche europäische Unterstützung auch während laufender Verhandlungen über eine Feuerpause. Kritiker sehen in der Übergabe mitten in der Weihnachtswaffenruhe ein widersprüchliches Signal, das Moskau als Eskalation werten könnte, und verweisen auf das hohe Alter der Maschinen.",
+              "sources": [
+                {
+                  "name": "SRF: Belgien übergibt der Ukraine zehn F-16-Kampfflugzeuge",
+                  "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-belgien-uebergibt-der-ukraine-zehn-f-16-kampfflugzeuge"
+                },
+                {
+                  "name": "RTBF (Belga): La Belgique a transféré dix F-16 à l’Ukraine",
+                  "url": "https://www.rtbf.be/article/guerre-en-ukraine-la-belgique-a-transfere-dix-f-16-a-l-ukraine-11834599"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-trump-kuba-druck-militaereinsatz-guantanamo",
+              "slug": "trump-kuba-druck-militaereinsatz-guantanamo",
+              "title": "Trump erhöht Druck auf Kuba und schliesst Militäreinsatz nicht aus",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🌎",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b2dcf435a25007e0a36aa6c/b4fab59a237c608920c8d3a5eed29262-master/ci16x9-w1200/1798159333155-2311580276-jpg",
+              "kurz": "An Heiligabend drohte Trump Havanna mit offenen Konsequenzen; zugleich verlegen die USA laut AP zusätzliches Personal nach Guantánamo Bay.",
+              "summary": "US-Präsident Donald Trump hat am 24. Dezember 2026 den Druck auf die kommunistische Regierung in Kuba verschärft und einen möglichen Militäreinsatz nicht ausgeschlossen. In Bemerkungen gegenüber Journalisten sowie im Gespräch mit NBC News sagte Trump, man werde in den «kommenden Wochen» entscheiden, ob militärisches Eingreifen nötig sei; Aussenminister Marco Rubio führe derzeit Gespräche mit Havanna. Zugleich berichtete AP unter Berufung auf US-Beamte, das Pentagon plane die Verlegung zusätzlicher Truppen und Ressourcen an den Marinestützpunkt Guantánamo Bay.",
+              "gegenstimme": "Kuba wirft Washington seit Jahrzehnten eine völkerrechtswidrige Blockade vor und sieht sich durch die jüngsten Drohungen in einer akuten Bedrohungslage; auch lateinamerikanische Nachbarstaaten warnen vor den humanitären und regionalen Folgen eines US-Militäreinsatzes. US-Regierungsvertreter verweisen hingegen darauf, dass die Truppenverlegung nach Guantánamo eine Routineübung sei und nicht zwingend auf eine bevorstehende Operation hindeute.",
+              "sources": [
+                {
+                  "name": "WELT: Trump erhöht Druck auf Kuba und schliesst Militäreinsatz nicht aus",
+                  "url": "https://www.welt.de/politik/ausland/article6b2dcf435a25007e0a36aa6c/kuba-krise-werden-sehen-was-passiert-trump-erhoeht-den-druck-und-schliesst-militaereinsatz-nicht-aus.html"
+                },
+                {
+                  "name": "AP News: US plans to send more military personnel to Guantanamo Bay base",
+                  "url": "https://apnews.com/article/cuba-guantanamo-bay-rubio-trump-havana-b6bccd3040fc57fa1ccf8023ee34b009"
+                },
+                {
+                  "name": "Fox News: Trump weighs in on Iran, Cuba during Christmas Eve remarks",
+                  "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-irak-explosionen-kataib-hisbollah-ursache-umstritten",
+              "slug": "irak-explosionen-kataib-hisbollah-ursache-umstritten",
+              "title": "Irak: Explosionen an Fahrzeugen von Kataib Hisbollah – Ursache umstritten",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "international",
+              "icon": "💥",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d712a2169-1798140202.jpg?resize=1920%2C1440",
+              "kurz": "In der früheren Milizen-Hochburg Jurf al-Sakhar explodierten zwei Fahrzeuge der iranisch unterstützten Kataib Hisbollah. Sicherheitskreise sprechen von Toten und einem Luftangriff – Bagdad widerspricht.",
+              "summary": "Im Irak sind am Donnerstag, 24. Dezember 2026, in der Region Jurf al-Sakhar südwestlich von Bagdad zwei Fahrzeuge der vom Iran unterstützten Miliz Kataib Hisbollah explodiert. Während Reuters unter Berufung auf Sicherheitskreise von fünf Toten und AFP von einem Luftangriff berichteten, dementierte der Sprecher der irakischen Sicherheits-Medienzelle gegenüber Al Jazeera sowohl Opfer als auch einen Luftschlag. Die staatliche Nachrichtenagentur INA brachte den Vorfall mit einer Ölpipeline in Verbindung.",
+              "gegenstimme": "Die widersprüchlichen Angaben spiegeln den Machtkampf um die staatliche Kontrolle im Irak wider: Bagdad versucht, einen offenen Konflikt auf eigenem Boden zu dämpfen und seine Autorität über die schiitischen Milizen zu demonstrieren, während Milizenkreise einen erneuten gezielten Angriff von aussen nahezulegen scheinen. Ohne unabhängige Inspektion vor Ort bleibt jede einseitige Schuldzuweisung spekulativ.",
+              "sources": [
+                {
+                  "name": "Al Jazeera (mit Reuters/AFP): Explosions rock former Kataib Hezbollah stronghold in Iraq",
+                  "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+                },
+                {
+                  "name": "Times of Israel (AP): A strike in Iraq hits cars belonging to Iran-backed Kataeb Hezbollah",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/a-strike-in-iraq-hits-cars-belonging-to-iran-backed-kataeb-hezbollah/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-beirut-verbrannter-weihnachtsbaum-ersetzt-hisbollah",
+              "slug": "beirut-verbrannter-weihnachtsbaum-ersetzt-hisbollah",
+              "title": "Beirut ersetzt angezündeten Weihnachtsbaum nach Hisbollah-Protesten",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🎄",
+              "edition": "morning",
+              "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/beruit-christmas-tree-repair.jpg",
+              "kurz": "Einen Tag nachdem ein grosser Weihnachtsbaum im Zentrum Beiruts während Protesten von Hisbollah-Anhängern brannte, stellte die Stadt einen Ersatz auf. Die Miliz pausiert ihre Strassenblockaden über Weihnachten.",
+              "summary": "Arbeiter der Stadt Beirut haben am Donnerstag, 24. Dezember 2026, auf dem zentralen Märtyrerplatz einen neuen Weihnachtsbaum aufgestellt, nachdem der vorherige Baum am frühen Mittwoch während Protesten von Hisbollah-Anhängern angezündet worden war. Die vom Iran unterstützte Miliz kündigte zugleich eine zweitägige Pause ihrer Strassenblockaden über Weihnachten an, wies aber die Verantwortung für die Brandstiftung zurück. Libanons Premierminister Nawaf Salam verurteilte die Ausschreitungen scharf und kündigte ein härteres Durchgreifen gegen Randalierer an.",
+              "gegenstimme": "Das von der Hisbollah nahestehende Organisationskomitee der Proteste bestreitet jegliche konfessionelle Absicht und behauptet, der Baum habe bereits gebrannt, als Demonstranten eingetroffen seien und versucht hätten, ihn zu löschen. Christliche Politiker und Regierungskreise werten den Vorfall hingegen als gezielte Provokation im Machtkampf um die Entwaffnung der Miliz.",
+              "sources": [
+                {
+                  "name": "Fox News: Beirut replaces burned Christmas tree as Hezbollah pauses protests",
+                  "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
+                },
+                {
+                  "name": "The Jerusalem Post: Hezbollah supporters burn Christmas tree in Beirut",
+                  "url": "https://www.jpost.com/middle-east/article-919109"
+                },
+                {
+                  "name": "The Straits Times: Christmas tree in Beirut square torched as Hezbollah supporters block roads",
+                  "url": "https://www.straitstimes.com/world/middle-east/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-dr-kongo-kinshasa-ueberschwemmungen-115-tote",
+              "slug": "dr-kongo-kinshasa-ueberschwemmungen-115-tote",
+              "title": "DR Kongo: Mindestens 115 Tote nach schweren Überschwemmungen in Kinshasa",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌊",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1280",
+              "kurz": "Tagelange Regenfälle haben in der Millionenstadt Kinshasa mindestens 115 Menschen getötet und über 5600 Haushalte getroffen. Behörden warnen vor Cholera.",
+              "summary": "Nach tagelangen Starkregenfällen und Erdrutschen sind in Kinshasa, der Hauptstadt der Demokratischen Republik Kongo, mindestens 115 Menschen ums Leben gekommen. Nach Angaben des Gesundheitsministeriums und von Provinzgouverneur Daniel Bumba ereigneten sich 81 der Todesfälle allein zwischen Mittwoch und Donnerstag; zwölf Personen gelten noch als vermisst. Mehr als 5600 Haushalte sind betroffen, zudem wurden mindestens zehn Gesundheitseinrichtungen beschädigt.",
+              "gegenstimme": "Während die Behörden auf aussergewöhnliche Regenmengen verweisen, kritisieren Stadtplaner und Anwohner seit Jahren die chronisch mangelhafte Entwässerung, unkontrollierte Bautätigkeit an Hängen und fehlende Hochwasserschutzinvestitionen in der rasch wachsenden Metropole. Reine Katastrophenhilfe ohne langfristige Infrastrukturpolitik gilt vielen Beobachtern als unzureichend.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Viele Tote nach schweren Regenfällen in Kinshasa",
+                  "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+                },
+                {
+                  "name": "Al Jazeera (mit AP/Reuters): Floods kill at least 115 in DR Congo’s capital",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-25-libyen-flughafen-tripolis-wiedereroeffnung-nach-12-jahren",
+              "slug": "libyen-flughafen-tripolis-wiedereroeffnung-nach-12-jahren",
+              "title": "Libyen öffnet internationalen Flughafen Tripolis nach zwölf Jahren wieder",
+              "date": "2026-12-25",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🛫",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2db8f87ee8-1798158584.jpg?resize=1920%2C1440",
+              "kurz": "Regierungschef Dbeibah hat am 24. Dezember das neue Terminal 1 des im Bürgerkrieg zerstörten Hauptstadtflughafens eingeweiht. Zugleich startet der Bau von Terminal 2.",
+              "summary": "Libyen hat am Donnerstag, 24. Dezember 2026 – zum 75. Unabhängigkeitstag des Landes –, den internationalen Flughafen Tripolis nach mehr als zwölf Jahren Schliessung wiedereröffnet. Regierungschef Abdul Hamid Dbeibah weihte das neue Terminal 1 mit einer Jahreskapazität von sechs Millionen Passagieren, 37 Check-in-Schaltern und sieben Fluggastbrücken ein. Zugleich gab er den Startschuss für ein zweites Terminal in einer libysch-katarisch-türkischen Investitionspartnerschaft, das die Gesamtkapazität auf 20 Millionen Fluggäste steigern soll.",
+              "gegenstimme": "Beobachter bezweifeln, dass ein einzelnes Prestigeprojekt die tiefe politische Spaltung zwischen der international anerkannten Regierung im Westen und den rivalisierenden Machtzentren im Osten überwindet. Zudem werfen Kritiker der milliardenschweren Zusammenarbeit mit der Türkei und Katar fehlende Transparenz bei Auftragsvergaben vor.",
+              "sources": [
+                {
+                  "name": "Al Jazeera (mit Reuters): Libya reopens Tripoli International Airport after 12 years",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+                },
+                {
+                  "name": "TRT World: Libya reopens Tripoli International Airport after more than 12 years",
+                  "url": "https://www.trtworld.com/article/81cd106a5b98"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-24",
       "editions": {
