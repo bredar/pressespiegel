@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:00:00+01:00",
+  "updated": "2026-12-26T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-26",
@@ -761,6 +761,395 @@
                 {
                   "name": "Al Jazeera (AFP/Reuters): At least 17 dead in Ecuador after El Nino-linked floods and landslides",
                   "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-26-zug-wasserleitungsbruch-feldstrasse-ueberflutung",
+              "slug": "zug-wasserleitungsbruch-feldstrasse-ueberflutung",
+              "title": "Zug: Wasserleitungsbruch überflutet Feldstrasse – Haushalte ohne Wasser",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "💧",
+              "edition": "evening",
+              "image": "https://image.20min.ch/2026/12/26/a5361fe8-6a79-4ef3-9211-7e962b3c3a2c.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C2048%2C1536&s=e830a6fd6b3acb8c7228c68011a4ff9b",
+              "kurz": "Ein Wasserleitungsbruch hat am Samstagnachmittag weite Teile der Feldstrasse in der Stadt Zug überflutet; Polizei, Feuerwehr und Wasserversorgung stehen im Einsatz.",
+              "summary": "Am Samstagnachmittag, 26. Dezember 2026, hat ein Wasserleitungsbruch im Bereich der Feldstrasse in der Stadt Zug weite Teile des Quartiers überflutet. Wasser drang in ein Wohnhaus und eine Garage ein, zudem blieb ein Linienbus stecken. Mehrere Haushalte waren vorübergehend ohne Trinkwasser.",
+              "gegenstimme": "Zum genauen Schadensausmass und zur Ursache des Rohrbruchs – etwa Alter der Leitung oder Bodenbewegungen – lagen am späten Nachmittag noch keine Angaben vor. Anwohner stellten gegenüber Medien infrage, wie rasch Entwarnung und Ersatzversorgung gewährleistet werden können.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Zug: Feldstrasse überflutet – Feuerwehr und Polizei im Einsatz",
+                  "url": "https://www.20min.ch/story/feuerwehr-im-einsatz-es-wird-einfach-immer-mehr-zuger-quartier-steht-unter-wasser-103691945"
+                },
+                {
+                  "name": "Blick: Wasserleitungsbruch in Zug: Feldstrasse unter Wasser",
+                  "url": "https://www.blick.ch/schweiz/zentralschweiz/zug/wasserleitungsbruch-in-zug-feldstrasse-unter-wasser/f8n16kn"
+                },
+                {
+                  "name": "Zuger Polizei (X): Mitteilung zum Wasserleitungsbruch Feldstrasse",
+                  "url": "https://x.com/ZugerPolizei/status/2136832962293342415"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-neuhausen-adventskranz-brand-reiheneinfamilienhaus",
+              "slug": "neuhausen-adventskranz-brand-reiheneinfamilienhaus",
+              "title": "Neuhausen SH: Unbeaufsichtigte Kerze löst Brand an Reiheneinfamilienhaus aus",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🔥",
+              "edition": "evening",
+              "image": "https://www.watson.ch/imgdb2/1f7f/1200x675/filters:focal(497x367:619x489)/568779932800691",
+              "kurz": "In Neuhausen am Rheinfall hat am Samstagmorgen eine unbeaufsichtigte Kerze eine Gartenterrasse und ein Reiheneinfamilienhaus in Brand gesetzt.",
+              "summary": "Am Samstagmorgen, 26. Dezember 2026, kurz vor 11 Uhr brach in Neuhausen am Rheinfall (SH) ein Brand auf einer Gartenterrasse aus und griff auf ein Reiheneinfamilienhaus über. Ursache war laut Schaffhauser Polizei nach ersten Erkenntnissen eine unbeaufsichtigte Kerze auf einem Gartentisch aus Plastik. An der Fassade entstand erheblicher Sachschaden, verletzt wurde niemand.",
+              "gegenstimme": "Die Ermittlungen zur Brandursache sind laut Polizei noch als erste Erkenntnisse eingestuft. Eine exakte Schadenssumme wurde bislang nicht beziffert, und zur Frage möglicher Versicherungs- oder Brandschutzaspekte äusserten sich die Behörden nicht.",
+              "sources": [
+                {
+                  "name": "Watson (Keystone-SDA): Brand in Neuhausen am Rheinfall wegen Kerze",
+                  "url": "https://www.watson.ch/schweiz/polizeirapport/562127151-brand-in-neuhausen-am-rheinfall-wegen-kerze"
+                },
+                {
+                  "name": "SWI swissinfo.ch (Keystone-SDA): Kerze führt zum Brand auf Gartenterrasse in Neuhausen SH",
+                  "url": "https://www.swissinfo.ch/ger/kerze-f%C3%BChrt-zum-brand-auf-gartenterrasse-in-neuhausen-sh/92598155"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-berlin-islamistischer-gefaehrder-nach-sieben-tagen-entlassen",
+              "slug": "berlin-islamistischer-gefaehrder-nach-sieben-tagen-entlassen",
+              "title": "Berlin: Islamistischer Gefährder nach sieben Tagen Gewahrsam entlassen",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "evening",
+              "image": "https://cdn.prod.www.spiegel.de/images/ac3afba6-254d-4541-92b8-70e61bb88517_w1200_r1.778_fpx55_fpy50.jpg",
+              "kurz": "Ein vorsorglich festgenommener islamistischer Gefährder in Berlin ist nach Ablauf der gesetzlichen Höchstdauer von sieben Tagen wieder frei – und trägt erneut eine Fussfessel.",
+              "summary": "Die Berliner Polizei hat in der Nacht auf Samstag, 26. Dezember 2026, einen 23-jährigen islamistischen Gefährder nach Ablauf der maximal sieben Tage dauernden Präventivhaft entlassen. Der deutsche Staatsbürger war in der Nacht zum 19. Dezember festgenommen worden, nachdem er gegen ein Verbot zum Betreten von Weihnachtsmärkten verstossen hatte. Auf richterlichen Beschluss wird er nun weiterhin mit einer elektronischen Fussfessel überwacht.",
+              "gegenstimme": "Sicherheitspolitiker und Kritiker bemängeln, dass die auf sieben Tage begrenzte Unterbindungsgewahrsam-Frist in Berlin zu kurz sei, um Personen mit schwerstem Gefahrenpotenzial über die gesamte Weihnachtszeit abzusichern. Bürgerrechtler hingegen warnen vor einer Ausweitung präventiver Freiheitsentzüge ohne konkreten Tatnachweis.",
+              "sources": [
+                {
+                  "name": "DER SPIEGEL: Islamistischer Gefährder nach sieben Tagen entlassen",
+                  "url": "https://www.spiegel.de/panorama/berlin-islamistischer-gefaehrder-nach-sieben-tagen-entlassen-a-44e15e13-9160-44b9-a85f-530d2c9de40e"
+                },
+                {
+                  "name": "WELT: Islamistischer Gefährder in Berlin wieder frei – Weitere Überwachung mit Fussfessel",
+                  "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2fa7db63317b0431e5ae5d/unterbindungsgewahrsam-islamistischer-gefaehrder-in-berlin-wieder-frei-weitere-ueberwachung-mit-fussfessel.html"
+                },
+                {
+                  "name": "Apollo News (Einordnung/Inspirationsquelle): Islamistischer Gefährder wieder auf freiem Fuss",
+                  "url": "https://apollo-news.net/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-afd-mailverteiler-datenleck-cleverreach",
+              "slug": "afd-mailverteiler-datenleck-cleverreach",
+              "title": "AfD-Mailverteiler nach Sicherheitslücke bei CleverReach möglicherweise betroffen",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "📧",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b2fd49563317b0431e5b05f/71a85d75680a8c61e6f9bc8f812981a9-master/ci16x9-w1200/dpa-com-261226-935-1830506-jpg",
+              "kurz": "Über eine Sicherheitslücke beim Newsletter-Dienst CleverReach könnten Unbekannte Empfängerlisten der AfD-Bundestagsfraktion eingesehen haben; das Unternehmen bestätigte den Angriff.",
+              "summary": "Die AfD-Bundestagsfraktion hat am Samstag, 26. Dezember 2026, Journalisten und weitere Empfänger ihrer Pressemitteilungen und Newsletter vor einem möglichen Datenleck gewarnt. Ursache sei eine Sicherheitslücke beim externen Dienstleister CleverReach, über den Unbefugte sich in der Nacht auf den 22. Dezember vorübergehend Zugriff auf Teile der Systeme verschafft hatten. Betroffen könnten unter anderem E-Mail-Adressen, Stammdaten, Passwort-Hashes sowie in Einzelfällen Empfängerlisten sein.",
+              "gegenstimme": "Datenschutzbeobachter kritisieren, dass externe SaaS-Newsletter-Dienste für politische Fraktionen und Journalistenkontakte ein attraktives Angriffsziel darstellen. Gleichzeitig ist offen, wie viele Organisationen ausser der AfD betroffen sind und ob tatsächlich Daten exfiltriert wurden.",
+              "sources": [
+                {
+                  "name": "WELT: AfD-Mailverteiler möglicherweise von Datenleck betroffen",
+                  "url": "https://www.welt.de/politik/deutschland/article6b2fd49563317b0431e5b05f/sicherheitsvorfall-afd-mailverteiler-moeglicherweise-von-datenleck-betroffen-fraktion-warnt-ihre-kontakte.html"
+                },
+                {
+                  "name": "CleverReach Support (Primärquelle): Important Information About a Security Incident",
+                  "url": "https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident"
+                },
+                {
+                  "name": "poppress (dts Nachrichtenagentur): CleverReach meldet Zugriff auf Systeme",
+                  "url": "https://www.poppress.de/de/cleverreach-meldet-zugriff-auf-systeme-und-moegliche-datenzugriffe-53793/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-weihnachten-kirchenvorfaelle-grossenhain-meppen",
+              "slug": "weihnachten-kirchenvorfaelle-grossenhain-meppen",
+              "title": "Weihnachtsgottesdienste in Deutschland: Eierwürfe in Sachsen und beschädigte Krippe in Meppen",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "⛪",
+              "edition": "evening",
+              "image": "https://polizei.news/wp-content/uploads/2026/12/Innen_Marienkirche_Grossenhain-scaled.jpg",
+              "kurz": "An Heiligabend und am ersten Weihnachtstag kam es in Kirchen in Grossenhain (Sachsen) und Meppen (Niedersachsen) zu Störungen und Sachbeschädigungen; die Polizei ermittelt in beiden Fällen.",
+              "summary": "Über die Weihnachtstage meldeten deutsche Polizeibehörden mehrere Vorfälle in Kirchen. An Heiligabend, 24. Dezember 2026, warfen Unbekannte während eines Krippenspiels in der Marienkirche im sächsischen Grossenhain Eier auf mitwirkende Kinder; ein Junge wurde am Bein getroffen, die Polizei ermittelt gegen einen 41-jährigen Deutschen. Am 25. Dezember beschädigten zudem bislang unbekannte Täter mehrere Krippenfiguren in der St.-Vinzentius-Kirche in Meppen und verursachten mehrere Tausend Euro Schaden.",
+              "gegenstimme": "Während konservative Medien eine Häufung von Angriffen auf christliche Symbole und Gottesdienste beklagen und eine zu geringe Aufmerksamkeit grosser Leitmedien kritisieren, weisen Polizei und Kirchen vorerst darauf hin, dass zwischen den Taten kein Zusammenhang bekannt ist und die jeweiligen Motive noch ungeklärt sind.",
+              "sources": [
+                {
+                  "name": "Polizeiinspektion Emsland/Grafschaft Bentheim (Presseportal, Primärquelle): Meppen – Krippenfiguren beschädigt",
+                  "url": "https://www.presseportal.de/blaulicht/pm/104234/6416361"
+                },
+                {
+                  "name": "WELT: Sachsen: Eierwurf beim Krippenspiel – Mann stört Gottesdienst und attackiert Kinder",
+                  "url": "https://www.welt.de/vermischtes/article6b2e9d71a11b8fcd31848e6d/sachsen-eierwurf-beim-krippenspiel-mann-stoert-gottesdienst-und-attackiert-kinder-in-kirche.html"
+                },
+                {
+                  "name": "Polizei.news: Kinder beim Krippenspiel mit Eiern beworfen – Polizei ermittelt gegen 41-Jährigen",
+                  "url": "https://polizei.news/2026/12/26/kinder-beim-krippenspiel-mit-eiern-beworfen-polizei-ermittelt-gegen-41-jaehrigen/"
+                },
+                {
+                  "name": "Polizei Sachsen (X, Primärquelle): Einsatz Marienkirche Grossenhain",
+                  "url": "https://x.com/PolizeiSachsen/status/2136590277716431328"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-berlin-rigaer-94-strom-abgestellt",
+              "slug": "berlin-rigaer-94-strom-abgestellt",
+              "title": "Rigaer Strasse 94 in Berlin: Eigentümer lässt in 24 Wohnungen den Strom abstellen",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "⚡",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b2f948fa11b8fcd31849658/57ce0775c7787061154f7eabf7b87678/ci16x9-w1200/dpa-com-261223-936-181978-jpg",
+              "kurz": "Am ersten Weihnachtstag liess die britische Eigentümergesellschaft im teilbesetzten Haus Rigaer Strasse 94 in Berlin in 24 von 30 Wohnungen ohne regulären Mietvertrag den Strom abschalten.",
+              "summary": "Am Morgen des ersten Weihnachtstags, 25. Dezember 2026, hat die Eigentümergesellschaft des teilbesetzten Hauses Rigaer Strasse 94 in Berlin-Friedrichshain in 24 von 30 Wohnungen den Strom abstellen lassen. Nach Angaben des Anwalts Markus Bernau gibt es für diese Einheiten keine regulären Mietverträge, weshalb die Gesellschaft die Stromkosten nicht länger tragen wolle. Für einen pflegebedürftigen Bewohner wurde eine Ausnahme gemacht.",
+              "gegenstimme": "Die Pfarrerin der evangelischen Kirchengemeinde Samariter-Auferstehung besuchte das Haus und kritisierte die Abschaltung an Weihnachten als unhaltbaren Zustand. Bewohner und linke Unterstützer beklagen fehlenden Wohnraumschutz und sprechen von Schikane durch einen britischen Investor.",
+              "sources": [
+                {
+                  "name": "WELT: Besetzte Rigaer Strasse 94 – Eigentümer lässt in 24 von 30 Wohnungen den Strom abstellen",
+                  "url": "https://www.welt.de/vermischtes/article6b2f948fa11b8fcd31849658/berlin-besetzte-rigaer-strasse-94-eigentuemer-laesst-in-24-von-30-wohnungen-den-strom-abstellen.html"
+                },
+                {
+                  "name": "Berliner Zeitung: Eigentümer lässt Weihnachten Strom in 24 Wohnungen abstellen",
+                  "url": "https://www.berliner-zeitung.de/article/rigaer-strasse-94-in-berlin-eigentuemer-laesst-an-weihnachten-strom-in-24-wohnungen-abstellen-10735650"
+                },
+                {
+                  "name": "taz (Einordnung/Inspirationsquelle): Rigaer Strasse 94: Einrichten im Ausnahmezustand",
+                  "url": "https://taz.de/Rigaer-Strasse-94/!6240229/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-finnland-luftwaffenchef-feuerbefehl-rakete-details",
+              "slug": "finnland-luftwaffenchef-feuerbefehl-rakete-details",
+              "title": "Finnland: Luftwaffenchef enthüllt Ablauf des Abschusses – neue Luftraumverletzung untersucht",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇫🇮",
+              "edition": "evening",
+              "image": "https://image.20min.ch/2026/12/26/5dc0bbce-d082-4b1b-afc5-63a4b54ba3e4.png?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C65%2C448%2C252&s=845a33b492c95d5a64d869a785c883d1",
+              "kurz": "Finnlands Luftwaffenchef Timo Herranen nennt erstmals genaue Uhrzeiten zum Abschuss einer mutmasslich russischen Rakete mit Kurs auf ein Munitionsdepot – offenbar der erste Abschuss seit dem Zweiten Weltkrieg.",
+              "summary": "Am Samstag, 26. Dezember 2026, wurden erstmals genaue Details zum Abschuss eines vermutlich russischen Marschflugkörpers über Finnland am 23. Dezember bekannt. Luftwaffenchef Timo Herranen gab laut finnischem Rundfunk um 11:43 Uhr den Feuerbefehl, nachdem das Objekt vom Ladogasee kommend auf ein Munitionsdepot bei Haapajärvi zusteuerte; um 11:53 Uhr schoss ein F/A-18-Pilot es ohne Sichtkontakt ab. Gleichzeitig untersucht Helsinki weiter die erneute Luftraumverletzung durch ein russisches Militärflugzeug am Freitagabend nahe Porvoo.",
+              "gegenstimme": "Moskau weist bislang jede Verantwortung für beide Vorfälle zurück beziehungsweise äusserte sich nicht bestätigend. Sicherheitsexperten halten neben einer gezielten Provokation oder Testung der Nato-Luftabwehr im Fall des Marschflugkörpers weiterhin auch eine technische Fehlfunktion oder Kursabweichung für möglich.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Finnlands Luftwaffen-Chef: «Um 11.43 Uhr gab ich den Feuerbefehl»",
+                  "url": "https://www.20min.ch/story/russische-rakete-finnlands-luftwaffen-chef-um-1143-uhr-gab-ich-den-feuerbefehl-103691950"
+                },
+                {
+                  "name": "SRF News: Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
+                  "url": "https://www.srf.ch/news/international/vorfaelle-in-nato-staat-irrtum-oder-angriff-russland-verletzt-erneut-finnischen-luftraum"
+                },
+                {
+                  "name": "BBC News: Finland accuses Russia of new airspace violation",
+                  "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-usa-kuba-rubio-mahnt-zur-vorsicht",
+              "slug": "usa-kuba-rubio-mahnt-zur-vorsicht",
+              "title": "Kuba-Konflikt: Marco Rubio mahnt nach Invasionsplänen zur Vorsicht",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "evening",
+              "image": "https://img-msp-prod.nzz.ch/2026/12/26/e3c216df-c45e-4287-87b4-064d5b812b8d.jpg?width=1066&height=600&fit=bounds&quality=75&auto=webp&crop=1066,600,x0,y0&wmark=nzz",
+              "kurz": "Obwohl US-Aussenminister Marco Rubio militärische Pläne gegen Kuba vorantrieb, gehört er laut Wall Street Journal inzwischen zu den Beratern um Donald Trump, die vor den Folgen warnen.",
+              "summary": "Nach der Sichtung eines US-Kriegsschiffs vor Kuba und der Verlegung von bis zu 19 US-Tankflugzeugen nach Florida berichtet die NZZ am Samstag, 26. Dezember 2026, unter Berufung auf das «Wall Street Journal» über einen Kurswechsel im Weissen Haus: Aussenminister Marco Rubio stehe inzwischen an der Spitze einer Beratergruppe, die vor einem Militärschlag warnt. Er befürchte, die USA müssten im Konfliktfall für die Grundversorgung der Insel aufkommen.",
+              "gegenstimme": "Kubanische Exilanten in Miami sowie Hardliner im Umfeld des US-Botschafters Mike Hammer drängen weiter auf entschlossenes Vorgehen gegen Havanna. Analysten wie Daniel DePetris (Defense Priorities) kritisieren dagegen fehlende Geheimdienstbeweise für eine unmittelbare militärische Bedrohung durch Kuba.",
+              "sources": [
+                {
+                  "name": "NZZ: Mögliche Militäroperation gegen Kuba: Marco Rubio mahnt zur Vorsicht",
+                  "url": "https://www.nzz.ch/international/moegliche-militaeroperation-gegen-kuba-marco-rubio-hat-erst-plaene-vorbereitet-jetzt-mahnt-er-zur-vorsicht-ld.10101785"
+                },
+                {
+                  "name": "Al Jazeera: As the US threatens Cuba, what are the possible scenarios?",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios"
+                },
+                {
+                  "name": "The Guardian: Miami's Cuban exiles pin hopes on Marco Rubio",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+                },
+                {
+                  "name": "Fox News: US Navy warship spotted off Cuba on Christmas Eve",
+                  "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-irak-kataib-hisbollah-droht-us-botschaft-bagdad",
+              "slug": "irak-kataib-hisbollah-droht-us-botschaft-bagdad",
+              "title": "Irak: Pro-iranische Miliz Kataib Hisbollah droht US-Botschaft in Bagdad",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇮🇶",
+              "edition": "evening",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
+              "kurz": "Die mit Iran verbündete Miliz Kataib Hisbollah warnt Anwohner davor, sich nahe der US-Botschaft in Bagdad aufzuhalten; das irakische Innenministerium verschärft die Sicherheitsvorkehrungen.",
+              "summary": "Am Samstag, 26. Dezember 2026, verschärfte der Irak die Sicherheitsmassnahmen in ganz Bagdad, nachdem die pro-iranische Miliz Kataib Hisbollah Anwohner aufgefordert hatte, das Gebiet um die US-Botschaft zu meiden. Zudem drohte die von den USA als Terrororganisation eingestufte Gruppe Geschäftspartnern von Ministerpräsident Ali al-Saidi. Das irakische Verteidigungsministerium kündigte an, jeder Bedrohung der Sicherheit entschlossen entgegenzutreten.",
+              "gegenstimme": "Die irakische Regierung versucht, ihre Souveränität gegenüber pro-iranischen Milizen durchzusetzen, während Kritiker bezweifeln, dass die Sicherheitskräfte zu einer dauerhaften Entwaffnung der schwer bewaffneten Kataib Hisbollah fähig sind. Die Miliz selbst sieht die Drohungen als Reaktion auf US-Militäroperationen und den Druck Bagdads.",
+              "sources": [
+                {
+                  "name": "DER SPIEGEL: Proiranische Miliz droht mit Angriff auf US-Botschaft in Bagdad",
+                  "url": "https://www.spiegel.de/ausland/pro-iranische-miliz-droht-mit-angriff-auf-us-botschaft-in-bagdad-a-f32393e3-4aae-495c-aa49-3b105c12b147"
+                },
+                {
+                  "name": "Al Jazeera (mit Reuters): Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+                },
+                {
+                  "name": "NZZ Live-Ticker: Iran-Krieg – Aktuelle Entwicklungen (26.12.2026)",
+                  "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-libanon-hisbollah-blockiert-flughafenstrasse-beirut",
+              "slug": "libanon-hisbollah-blockiert-flughafenstrasse-beirut",
+              "title": "Libanon: Hisbollah-Anhänger blockieren Flughafenstrasse von Beirut erneut",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇱🇧",
+              "edition": "evening",
+              "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26360449710119.jpg",
+              "kurz": "Nach einer kurzen Weihnachtspause haben Hisbollah-Anhänger am Samstag alle Zufahrtsstrassen zum internationalen Flughafen von Beirut mit brennenden Reifen und Schutthaufen blockiert.",
+              "summary": "Am Samstag, 26. Dezember 2026, haben Anhänger der von Iran unterstützten Hisbollah sämtliche Zufahrtsstrassen zum internationalen Flughafen von Beirut blockiert und damit ihre mehrwöchigen Proteste gegen die libanesische Regierung wieder aufgenommen. Demonstranten zündeten Reifen an und stellten mit Schutt beladene Lastwagen quer auf die Fahrbahnen. Auslöser des Konflikts ist die Entscheidung der Regierung, den Fund einer halben Tonne Hisbollah-Sprengstoff vor ein Sondergericht für nationale Sicherheit zu bringen.",
+              "gegenstimme": "Die Hisbollah stellt das Vorgehen der Regierung gegen ihre Waffenbestände als existenzielle Bedrohung und politische Kampagne dar. Die Staatsführung wiederum sieht sich durch die Strassenblockaden in ihrer Souveränität und wirtschaftlichen Erholung erpresst; Zehntausende Reisende und Anwohner tragen die Folgen.",
+              "sources": [
+                {
+                  "name": "The Times of Israel (AFP): Hezbollah supporters block Beirut airport as anti-government protests resume",
+                  "url": "https://www.timesofisrael.com/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/"
+                },
+                {
+                  "name": "Al Jazeera: Hezbollah supporters block Beirut airport road as protests resume",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-brasilien-brand-altersheim-porto-belo-14-tote",
+              "slug": "brasilien-brand-altersheim-porto-belo-14-tote",
+              "title": "Brasilien: Mindestens 14 Tote bei Brand in Altersheim an Weihnachten",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇧🇷",
+              "edition": "evening",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+              "kurz": "Bei einem Brand im Altersheim «Lírio do Campo» in Porto Belo (Südbrasilien) sind mindestens 14 Bewohner ums Leben gekommen und acht weitere verletzt worden.",
+              "summary": "Bei einem schweren Brand in einem Altersheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 ältere Bewohner ums Leben gekommen und acht weitere Menschen verletzt worden. Das Feuer brach laut Behörden am Freitagabend, 25. Dezember 2026, in der Einrichtung «Lírio do Campo» in der Küstenstadt Porto Belo aus. Die Feuerwehr brachte den Brand am Samstag unter Kontrolle, während weiter nach möglichen Vermissten gesucht wurde.",
+              "gegenstimme": "Offizielle Angaben zur Brandursache und zu den Brandschutzstandards des Heims fehlen noch. Angesichts der hohen Opferzahl in einem Gebäude für mobilitätseingeschränkte Bewohner dürften sich die Untersuchungen insbesondere auf Fluchtwege, Meldeanlagen und frühere Kontrollen richten.",
+              "sources": [
+                {
+                  "name": "BBC News: At least 14 elderly people killed in retirement home fire in Brazil",
+                  "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+                },
+                {
+                  "name": "The Guardian: At least 14 die in retirement home fire in Brazil",
+                  "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-yotpo-datenleck-ikea-schweiz-723000-kunden",
+              "slug": "yotpo-datenleck-ikea-schweiz-723000-kunden",
+              "title": "Yotpo-Datenabfluss betrifft Millionen Onlinekunden – darunter 723'000 bei IKEA Schweiz",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/2/4/7/online-shopping-c832fccd7df72cbe.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Ein Sicherheitsvorfall beim E-Commerce-Dienstleister Yotpo zieht weite Kreise: Über 60 Händler weltweit sind betroffen, allein bei IKEA in der Schweiz sind es rund 723'000 Kunden.",
+              "summary": "Hinter den zahlreichen Datenleck-Warnungen von Online-Shops rund um Weihnachten steckt ein zentraler Angriff auf den E-Commerce-Dienstleister Yotpo, wie «Heise» am Samstag, 26. Dezember 2026, zusammenfasst. Weltweit sind Millionen Kunden von mehr als 60 Händlern betroffen – darunter IKEA, Flaconi, Patagonia, Casio und der Liverpool FC. Allein bei IKEA Schweiz betrifft der Abfluss nach Keystone-SDA-Angaben rund 723'000 Kunden.",
+              "gegenstimme": "Datenschützer bemängeln, dass viele Kunden erst durch Dritte erfahren, wie weitreichend Händler Bestelldaten an externe Bewertungs- und Marketingplattformen wie Yotpo weitergeben. Unklar bleibt zudem, ob sämtliche betroffenen Shops ihre Kunden bereits transparent und vollständig informiert haben.",
+              "sources": [
+                {
+                  "name": "heise online: Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+                  "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
+                },
+                {
+                  "name": "Yotpo (Primärquelle): Notice of Security Incident",
+                  "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+                },
+                {
+                  "name": "SWI swissinfo.ch (Keystone-SDA): IKEA data breach affects 723,000 Swiss customers",
+                  "url": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198"
+                },
+                {
+                  "name": "The Guardian: What is Yotpo?",
+                  "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-nordkorea-hacker-nutzten-ki-chatbots-kryptoraub",
+              "slug": "nordkorea-hacker-nutzten-ki-chatbots-kryptoraub",
+              "title": "Nordkorea: Hacker nutzten ChatGPT, Claude, Gemini und Grok für 400-Mio.-Kryptoraub",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "image": "https://media.thenextweb.com/2026/10/laptop-keyboard-blue-light-dark-closeup.jpg",
+              "kurz": "Laut einer WSJ-Recherche nutzten nordkoreanische Hacker der FBI-Operation «FaceStealer» vier führende US-KI-Chatbots fast entlang der gesamten Angriffskette.",
+              "summary": "Nordkoreanische Hacker haben laut einer Recherche des «Wall Street Journal» (WSJ), über die am Samstag, 26. Dezember 2026, international berichtet wurde, Google Gemini, ChatGPT, Claude und Grok bei einer globalen Kryptodiebstahl-Serie eingesetzt. Das FBI ordnet die «FaceStealer» genannte Kampagne dem Raub von über 400 Millionen US-Dollar in Kryptowährungen zu. Die Auswertung eigener Server der Täter zeigt laut WSJ Dateien von mehr als 1400 Opfern.",
+              "gegenstimme": "IT-Sicherheitsforscher betonen, dass die Chatbots manche Anfragen durchaus ablehnten und andere nordkoreanische Gruppen wie Kimsuky ohnehin offene KI-Modelle lokal betreiben. Kritiker der KI-Anbieter fordern dennoch schärfere Missbrauchskontrollen gegen staatlich gesteuerte Akteure und gezielteres Konto-Monitoring.",
+              "sources": [
+                {
+                  "name": "The Next Web: North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+                  "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+                },
+                {
+                  "name": "Chosun Ilbo: North Korean Hackers Use Fake Video Calls to Steal Faces",
+                  "url": "https://www.chosun.com/english/world-en/2026/12/26/3DU47O24XJHAHNHM3JMKYZYT2I/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-ruby-4-1-veroeffentlicht-zjit-ractor",
+              "slug": "ruby-4-1-veroeffentlicht-zjit-ractor",
+              "title": "Programmiersprache Ruby 4.1 veröffentlicht: schnelleres Parallelrechnen mit Ractors und ZJIT",
+              "date": "2026-12-26",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "💎",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/2/2/6/ruby-ix-46c548bacf8b166f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Mit Ruby 4.1.0 gilt der neue JIT-Compiler ZJIT als produktionsreif; zudem sinkt der Speicherverbrauch und parallele Ractors werden massiv beschleunigt.",
+              "summary": "Das Ruby-Projekt hat mit Version 4.1.0 das traditionelle Weihnachtsrelease der Programmiersprache veröffentlicht, wie «Heise» am Samstag, 26. Dezember 2026, meldete. Zu den wichtigsten Neuerungen zählen eine eigene Garbage-Collection pro Ractor für deutlich schnelleres Parallelrechnen, ein als produktionsreif eingestufter JIT-Compiler ZJIT sowie Post-Quanten-Kryptografie in OpenSSL und RubyGems. Zudem gibt es neu offizielle Windows-Binaries samt YJIT-Unterstützung.",
+              "gegenstimme": "Auf realitätsnahen Benchmarks liegt ZJIT laut dem Ruby-Team im Durchschnitt weiterhin rund 3 Prozent hinter dem etablierten YJIT zurück, weshalb Anwender vor einem Wechsel selbst testen sollten. Die hohen Geschwindigkeitsgewinne mit 16 Ractors basieren zudem auf einem synthetischen JSON-Parsing-Test.",
+              "sources": [
+                {
+                  "name": "heise online: Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+                  "url": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html"
+                },
+                {
+                  "name": "ruby-lang.org (Primärquelle): Ruby 4.1.0 Released",
+                  "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
                 }
               ]
             }
