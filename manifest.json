@@ -1,6 +1,420 @@
 {
-  "updated": "2026-12-25T17:00:00+01:00",
+  "updated": "2026-12-26T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-26",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-26-bosco-gurin-skilifte-geschlossen-pistenraupe-ohne-erlaubnis",
+              "slug": "bosco-gurin-skilifte-geschlossen-pistenraupe-ohne-erlaubnis",
+              "title": "Bosco Gurin: Skilifte nach unerlaubter Pistenraupen-Fahrt bis auf Weiteres geschlossen",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇨🇭",
+              "edition": "morning",
+              "image": "https://image.20min.ch/2026/12/26/ebf5809c-e7f8-4c7e-b210-3831a1170f49.png?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1210%2C626&s=4e259026cd099bebee3f35bc8c19e82c",
+              "kurz": "Das Tessiner Skigebiet Bosco Gurin lässt seine Lifte ab Samstag geschlossen, nachdem eine fremde Pistenraupe ohne Erlaubnis über präparierte Pisten gefahren war.",
+              "summary": "Die Bergbahnen im Tessiner Skigebiet Bosco Gurin lassen alle Liftanlagen ab Samstag, 26. Dezember 2026, bis auf Weiteres geschlossen. Auslöser war laut Betriebsleitung eine fremde Pistenraupe, die am Nachmittag des 25. Dezember ohne Bewilligung über frisch präparierte Pisten fuhr und die Sicherheit von Skifahrern und Personal beeinträchtigte. Die Wintersaison hatte erst zwei Tage zuvor, am 24. Dezember, begonnen.",
+              "gegenstimme": "Die Schliessung mitten in den Weihnachtsferien trifft Gäste und lokale Betriebe hart. Unabhängige Aussagen der Gemeinde, der Bürgergemeinde (Patriziato) oder der Wandervereinigung UTOE lagen zunächst noch nicht vor, sodass die Vorgeschichte bisher allein aus Sicht des Liftbetreibers bekannt ist.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Bosco Gurin: Skilifte bleiben nach Pistenraupen-Fahrt ohne Erlaubnis zu",
+                  "url": "https://www.20min.ch/story/tessin-skilifte-in-bosco-gurin-bleiben-geschlossen-103691824"
+                },
+                {
+                  "name": "Ticinonline: Bosco Gurin, impianti chiusi a Santo Stefano e fino a nuovo avviso",
+                  "url": "https://www.tio.ch/ticino/attualita/1970468/bosco-gurin-impianti-chiusi-a-santo-stefano-e-fino-a-nuovo-avviso-motivi-di-sicurezza"
+                },
+                {
+                  "name": "Bosco Gurin (Betreiber): Liftanlagen",
+                  "url": "https://www.bosco-gurin.ch/de/liftanlagen"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-st-moritzersee-eisunfall-polizei-warnt-oberengadin",
+              "slug": "st-moritzersee-eisunfall-polizei-warnt-oberengadin",
+              "title": "St. Moritzersee: Mehrere Personen brechen ins Eis ein – Polizei warnt",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🇨🇭",
+              "edition": "morning",
+              "image": "https://c.nau.ch/i/zolwdp/1360/680/st-moritz-gr.jpg",
+              "kurz": "Auf dem St. Moritzersee sind am Weihnachtstag mehrere Mitglieder einer Gruppe aus Italien ins dünne Eis eingebrochen. Einige wurden leicht verletzt.",
+              "summary": "Am Freitag, 25. Dezember 2026, kurz vor 13:50 Uhr sind auf dem St. Moritzersee (GR) mehrere Personen einer rund zehnköpfigen Gruppe aus Italien ins Eis eingebrochen. Alle Betroffenen konnten wieder an Land gebracht werden; einige erlitten leichte Verletzungen und wurden ins Spital Samedan gebracht. Die Kantonspolizei Graubünden warnte anschliessend ausdrücklich vor dem Betreten der noch dünnen Eisflächen im Oberengadin.",
+              "gegenstimme": "Die Oberengadiner Seen sind im Winter ein bekannter Anziehungspunkt für Einheimische und Touristen. Dass trotz der Gefährlichkeit offenbar eine ganze Besuchergruppe aufs dünne Eis gelangte, wirft die Frage auf, ob Warnhinweise vor Ort für Gäste aus dem Ausland klar genug sichtbar sind.",
+              "sources": [
+                {
+                  "name": "Blick: Nach Eisunfall in St. Moritz: Polizei mit eindeutigem Appell",
+                  "url": "https://www.blick.ch/schweiz/graubuenden/nach-eisunfall-in-st-moritz-polizei-mit-eindeutigem-appell/n8vdhpn"
+                },
+                {
+                  "name": "Nau.ch (Kantonspolizei Graubünden): Mehrere Personen brechen auf St. Moritzersee ins Eis ein",
+                  "url": "https://www.nau.ch/ort/chur/st-moritz-gr-mehrere-personen-brechen-auf-st-moritzersee-ins-eis-ein-67219348"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-tirol-schneechaos-lawinengefahr-foehn-schweiz",
+              "slug": "tirol-schneechaos-lawinengefahr-foehn-schweiz",
+              "title": "Schneechaos in Tirol: Orte zeitweise abgeschnitten – Föhnwärme in der Schweiz",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇦🇹",
+              "edition": "morning",
+              "image": "https://ibs.orf.at/tir?image=https%3A%2F%2Foekastatic.orf.at%2Fmims%2F2026%2F52%2F71%2Fcrops%2Fw%3D1200%2Ch%3D627%2Cq%3D75%2F3295076_master_1279871_707ba61f-d735-4875-a81d-6ae76a0d8673.jpg%3Fs%3Dc65cf2885d98df3b75d60289d0addd6722f6d726",
+              "kurz": "Über ein Meter Neuschnee und Lawinengefahr haben in Tirol Strassen gesperrt und Prägraten abgeschnitten. Gleichzeitig sorgt Föhn in Teilen der Schweiz für frühlingshafte Temperaturen.",
+              "summary": "Starke Schneefälle von über einem Meter Neuschnee und spontane Lawinenabgänge haben am 25. Dezember 2026 im österreichischen Bundesland Tirol zu zahlreichen Strassensperrungen geführt. Die Osttiroler Gemeinde Prägraten am Grossvenediger war auch am Abend über den Strassenweg nicht erreichbar, Ortsteile von Sölden waren vorübergehend abgeschnitten. Während die Ostalpen im Schnee versanken, meldete die Schweiz örtlich milde bis frühlingshafte Temperaturen.",
+              "gegenstimme": "Für den Wintertourismus in Österreich ist der reichliche Neuschnee trotz der Sperrungen ein willkommener Saisonimpuls. Wetterdienste betonen zudem, dass die Schneefälle lokal stark variieren und die Situation in Sölden dank Lawinensprengungen und Räumarbeiten bereits am Nachmittag teilweise entschärft werden konnte.",
+              "sources": [
+                {
+                  "name": "tagesschau.de: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+                  "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
+                },
+                {
+                  "name": "tirol.ORF.at: Prägraten in Osttirol noch abgeschnitten",
+                  "url": "https://tirol.orf.at/stories/3385070/"
+                },
+                {
+                  "name": "Blick: Unsere Nachbarn versinken im Schnee – bei uns ist es bis 22 Grad warm",
+                  "url": "https://www.blick.ch/schweiz/ein-meter-neuschnee-schneechaos-und-lawinengefahr-in-tirol/c5cqyl0"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-ukraine-kiew-raketenangriff-nach-weihnachtswaffenruhe",
+              "slug": "ukraine-kiew-raketenangriff-nach-weihnachtswaffenruhe",
+              "title": "Russland greift Kiew nach Ende der Weihnachts-Waffenruhe mit Raketen an",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+              "kurz": "Rund eine Stunde nach Ablauf der 48-stündigen Feuerpause trafen russische ballistische Raketen Kiew. Mindestens elf Menschen wurden verletzt, weite Teile der Stadt sind ohne Wasser.",
+              "summary": "Kurz nach dem offiziellen Ende der 48-stündigen Weihnachts-Waffenruhe am Freitag, 25. Dezember 2026, um 22:01 Uhr MEZ (23:01 Uhr Ortszeit) hat Russland die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. Nach Angaben lokaler Behörden wurden mindestens elf Menschen verletzt. Bürgermeister Vitali Klitschko teilte mit, eine Infrastruktureinrichtung sei getroffen worden, wodurch das gesamte Ostufer des Dnipro sowie Teile des Westufers ohne Wasser seien.",
+              "gegenstimme": "Beide Kriegsparteien werfen sich gegenseitig vor, bereits während der Feuerpause Verstösse begangen zu haben. Russland behauptet, die Ukraine habe die Waffenruhe über 3000 Mal vor allem mit Drohnen gebrochen, während Kiew mindestens zwei Tote durch russische Angriffe in der Region Donezk meldete.",
+              "sources": [
+                {
+                  "name": "BBC News: Russia strikes leave much of Kyiv without water after Christmas ceasefire ends",
+                  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+                },
+                {
+                  "name": "Al Jazeera (AFP/Reuters): Russian missile attack hits Kyiv after Christmas truce ends",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+                },
+                {
+                  "name": "DER SPIEGEL: Explosionen in Kyjiw – kurz nach Ende der Weihnachts-Waffenruhe",
+                  "url": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862"
+                },
+                {
+                  "name": "tagesschau.de: Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+                  "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-finnland-meldet-erneute-russische-luftraumverletzung",
+              "slug": "finnland-meldet-erneute-russische-luftraumverletzung",
+              "title": "Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇫🇮",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1280",
+              "kurz": "Zwei Tage nach dem Abschuss einer vermutlich russischen Kh-101-Rakete soll am Freitagabend ein russisches Militärflugzeug den finnischen Luftraum bei Porvoo verletzt haben.",
+              "summary": "Nur zwei Tage nach dem Abschuss eines vermutlich russischen Marschflugkörpers über Zentralfinnland hat Helsinki am Freitagabend, 25. Dezember 2026, eine erneute Verletzung seines Luftraums gemeldet. Ein russisches Militärflugzeug soll über dem Finnischen Meerbusen vor der südfinnischen Stadt Porvoo in finnisches Hoheitsgebiet eingedrungen sein, erklärte Verteidigungsminister Antti Häkkänen. Der Nato-Staat leitete umgehend eine Untersuchung ein.",
+              "gegenstimme": "Beide Vorfälle sind rechtlich und technisch noch nicht abschliessend aufgeklärt. Finnlands Präsident Alexander Stubb betonte selbst zum Raketenvorfall vom Mittwoch, es gebe bisher keinen Hinweis auf einen gezielten Angriff auf sein Land; auch im Fall von Porvoo spricht das Verteidigungsministerium ausdrücklich von einer «mutmasslichen» Luftraumverletzung.",
+              "sources": [
+                {
+                  "name": "tagesschau.de: Nach Raketenabschuss meldet Finnland Luftraumverletzung durch Russland",
+                  "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+                },
+                {
+                  "name": "FAZ Liveblog: Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung",
+                  "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-finnland-meldet-nach-raketenabschuss-erneute-russische-luftraumverletzung-faz-110683325.html"
+                },
+                {
+                  "name": "Reuters: Finland reports new airspace violation",
+                  "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/"
+                },
+                {
+                  "name": "Bloomberg: Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-berlin-islamistische-gefaehrderin-fussfessel-weihnachtsmarkt",
+              "slug": "berlin-islamistische-gefaehrderin-fussfessel-weihnachtsmarkt",
+              "title": "Berlin: Islamistische Gefährderin trotz Fussfessel nahe Weihnachtsmarkt kontrolliert",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b2ed0bd5a25007e0a36b6c1/38a658314a3f001ae0895b5f1d233d68-master/ci16x9-w1200/640682509-jpg",
+              "kurz": "Am ersten Weihnachtsfeiertag schlug die Fussfessel einer islamistischen Gefährderin in einem Kino nahe dem Potsdamer Platz an. Medien berichten unterschiedlich über Festnahme und Wortwahl.",
+              "summary": "Am Freitag, 25. Dezember 2026, hat die Berliner Polizei nach einem Alarm einer elektronischen Fussfessel eine Frau in einem Kino zwei bis drei Gehminuten vom Weihnachtsmarkt am Potsdamer Platz kontrolliert. Laut einem Polizeisprecher gegenüber dem «Tagesspiegel» handelt es sich um eine von drei als islamistische Gefährder eingestuften Personen in Berlin mit Aufenthaltsverbot für Weihnachtsmärkte. Nach aktuellem Kenntnisstand bestand laut Polizei keine akute Gefahr.",
+              "gegenstimme": "Die Polizei betont, dass sich die Frau nicht innerhalb der eigentlichen Sperrzone, sondern in einem angrenzenden Kino aufgehalten habe und zunächst keine unmittelbare Bedrohung vorlag. Kritiker der Sicherheitsbehörden fragen hingegen, wie wirksam elektronische Fussfesseln sind, wenn überwachte Gefährder dennoch so nahe an belebte Weihnachtsmärkte gelangen können.",
+              "sources": [
+                {
+                  "name": "WELT: Islamistische Gefährderin in unmittelbarer Nähe von Weihnachtsmarkt festgenommen",
+                  "url": "https://www.welt.de/politik/deutschland/article6b2ed0bd5a25007e0a36b6c1/berlin-islamistische-gefaehrderin-in-unmittelbarer-naehe-von-weihnachtsmarkt-festgenommen.html"
+                },
+                {
+                  "name": "Tagesspiegel (dpa): Fußfessel schlägt Alarm – Polizei überprüft Gefährderin",
+                  "url": "https://www.tagesspiegel.de/berlin/dpa-berlin-fussfessel-schlagt-alarm--polizei-uberpruft-gefahrderin-16452884.html"
+                },
+                {
+                  "name": "B.Z. Berlin: Fußfessel schlägt Alarm: Islamistin trotz Verbots nahe Berliner Weihnachtsmarkt",
+                  "url": "https://www.bz-berlin.de/berlin/berlin-islamistische-gefaehrderin-nahe-weihnachtsmarkt-am-potsdamer-platz-festgenommen-6b2ec698a11b8fcd31849040"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-russland-putin-dekret-286000-wehrpflichtige-2027",
+              "slug": "russland-putin-dekret-286000-wehrpflichtige-2027",
+              "title": "Putin ordnet Einberufung von 286'000 Wehrpflichtigen für 2027 an",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇷🇺",
+              "edition": "morning",
+              "image": "https://meduza.io/imgly/share/1798207734/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+              "kurz": "Per Dekret erhöht der Kreml die Zahl der regulären Wehrpflichtigen 2027 auf 286'000 Männer – fast zehn Prozent mehr als 2026 und erstmals das ganze Jahr über.",
+              "summary": "Russlands Präsident Wladimir Putin hat am Freitag, 25. Dezember 2026, ein Dekret zur Einberufung von 286'000 Männern im Alter von 18 bis 30 Jahren für den regulären Wehrdienst im Jahr 2027 unterzeichnet. Gegenüber 2026 (261'000) entspricht das einem Anstieg um rund 9,6 Prozent. Die Einberufungen laufen gemäss einem 2025 verabschiedeten Gesetz erstmals durchgehend vom 1. Januar bis zum 31. Dezember.",
+              "gegenstimme": "Offiziell betont der Kreml, dass reguläre Wehrpflichtige nicht an der Front in der Ukraine eingesetzt werden, sondern zur Ausbildung und Grenz- sowie Landesverteidigung dienen. Westliche und unabhängige russische Beobachter verweisen jedoch darauf, dass Wehrpflichtige wiederholt zur Unterzeichnung von Zeitverträgen gedrängt werden und höhere Zahlen regulärer Rekruten Berufssoldaten für die Front freimachen.",
+              "sources": [
+                {
+                  "name": "Meduza (mit Verweis auf Rechtsinformationsportal): Putin signs decree to draft 286,000 Russians for 2027",
+                  "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+                },
+                {
+                  "name": "Fox News: Putin orders massive military draft for 2027",
+                  "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+                },
+                {
+                  "name": "TVP World: Putin raises Russia’s military draft target by nearly 10% for 2027",
+                  "url": "https://tvpworld.com/97227256/putin-orders-conscription-of-286000-russian-men-in-2027"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-iran-revolutionsgarden-drohen-us-ki-infrastruktur-golf",
+              "slug": "iran-revolutionsgarden-drohen-us-ki-infrastruktur-golf",
+              "title": "Irans Revolutionsgarden drohen mit Angriffen auf US-KI-Infrastruktur im Golf",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇷",
+              "edition": "morning",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
+              "kurz": "Ein Sprecher der iranischen Revolutionsgarden warnte die USA vor neuen Luftschlägen: Im Kriegsfall wolle Teheran US-nahe KI-Rechenzentren in der Golfregion «in Asche legen».",
+              "summary": "Die iranischen Revolutionsgarden (IRGC) haben den USA am Freitag, 25. Dezember 2026, bei einer Wiederaufnahme militärischer Angriffe Vergeltung gegen US-nahe KI-Infrastruktur im Nahen Osten angedroht. In einer an die US-Öffentlichkeit gerichteten Erklärung sagte IRGC-Sprecher General Hossein Mohebbi, erneute Luftschläge würden US-Investitionen in Künstliche Intelligenz in der Region «in Asche legen». Konkrete Anlagen oder Standorte nannte er nicht.",
+              "gegenstimme": "Militäranalysten werten derartige Drohungen oft als rhetorische Abschreckung, da Teheran die Folgen eines direkten Angriffs auf Rechenzentren in verbündeten Golfstaaten kaum kontrollieren könnte. Zudem würde ein Schlag gegen zivile Technologie-Infrastruktur auch arabische Staaten wie die Vereinigten Arabischen Emirate oder Saudi-Arabien treffen, die ihrerseits Milliardensummen in den Aufbau regionaler KI-Hubs investieren.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Iran threatens US AI infrastructure if war resumes",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+                },
+                {
+                  "name": "Fox News: Iran’s IRGC threatens to burn US AI infrastructure if strikes resume",
+                  "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+                },
+                {
+                  "name": "TRT World: Iran threatens to target US regional AI hubs if war restarts",
+                  "url": "https://www.trtworld.com/article/8cf2f3b5e616"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-israel-eisenkot-trifft-netanyahu-regelmaessige-briefings",
+              "slug": "israel-eisenkot-trifft-netanyahu-regelmaessige-briefings",
+              "title": "Israel: Regierungschef Eisenkot trifft Netanyahu und kündigt regelmässige Briefings an",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://static-cdn.toi-media.com/www/images/toi-ln-1200.png",
+              "kurz": "Nach seiner US-Reise informierte Israels neuer Premier Gadi Eisenkot Oppositionsführer Benjamin Netanyahu. Er will die gesetzlich vorgeschriebenen monatlichen Updates wieder einführen.",
+              "summary": "Israels Ministerpräsident Gadi Eisenkot ist am Freitag, 25. Dezember 2026, mit dem neuen Oppositionsführer Benjamin Netanyahu zusammengetroffen, um ihn über seine Gespräche mit US-Präsident Donald Trump zu informieren. Eisenkot kündigte an, die Praxis regelmässiger Sicherheits- und Lagebriefings zwischen Regierungschef und Oppositionsführung wiederherzustellen. Netanyahu war am 10. Dezember aus dem Amt ausgeschieden.",
+              "gegenstimme": "Beobachter in Israel weisen darauf hin, dass das Gesetz solche Gespräche zwar ohnehin mindestens einmal im Monat vorschreibt, es aber offenbleibt, wie tragfähig die neue Zusammenarbeit bei tiefgreifenden innenpolitischen Konflikten ist. Zudem gab Eisenkot bewusst keine Inhalte preis, sodass Kritiker und Öffentlichkeit die Substanz des Treffens kaum überprüfen können.",
+              "sources": [
+                {
+                  "name": "The Times of Israel: Eisenkot pledges to bring back regular updates with opposition head",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-pledges-to-bring-back-regular-updates-with-opposition-head-after-meeting-netanyahu/"
+                },
+                {
+                  "name": "Al Jazeera: Eisenkot to restore regular briefings for opposition head Netanyahu",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu"
+                },
+                {
+                  "name": "DER SPIEGEL: Gadi Eisenkot trifft Benjamin Netanyahu – regelmäßige Gespräche angekündigt",
+                  "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-trifft-benjamin-netanyahu-regelmaessige-gespraeche-angekuendigt-a-e6bd215a-0859-4a75-83ca-55e0abac0c8c"
+                },
+                {
+                  "name": "The Jerusalem Post: Gadi Eisenkot to hold talks on violence, incitement after Israel protests",
+                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919361"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-kuba-luftschutzuebungen-trinidad-stuft-beziehungen-herab",
+              "slug": "kuba-luftschutzuebungen-trinidad-stuft-beziehungen-herab",
+              "title": "Kuba übt für möglichen US-Schlag – Trinidad und Tobago zieht Diplomaten ab",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "morning",
+              "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26359689156091-1024x683.jpg",
+              "kurz": "Angesichts wachsender Furcht vor einem US-Militärschlag hält Kuba landesweite Luftschutzübungen ab. Trinidad und Tobago zieht diplomatisches Personal aus Havanna ab.",
+              "summary": "Die Spannungen rund um Kuba spitzen sich weiter zu: Nach Berichten von «Wall Street Journal» und Fox News führt Havanna landesweite Militär- und Luftschutzübungen durch, bei denen auch Schulkinder in Deckung gehen üben. Gleichzeitig gab der Karibikstaat Trinidad und Tobago am Donnerstagabend bekannt, seine diplomatischen Beziehungen zu Kuba mit sofortiger Wirkung herabzustufen und Personal aus Havanna abzuziehen.",
+              "gegenstimme": "Kuba wirft Trinidad und Tobago vor, sich dem Druck Washingtons zu beugen; auch in Port-of-Spain fordern Opposition und Medien Erklärungen für den abrupten Bruch. Beobachter merken zudem an, dass die kubanische Regierung militärische Übungen regelmässig zu innenpolitischer Mobilisierung nutzt und ein unmittelbarer US-Angriff bislang nicht angekündigt wurde.",
+              "sources": [
+                {
+                  "name": "PBS News / AP: Trinidad and Tobago pulls diplomats from Cuba",
+                  "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+                },
+                {
+                  "name": "Bloomberg: Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba"
+                },
+                {
+                  "name": "Wall Street Journal: Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+                  "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346"
+                },
+                {
+                  "name": "Fox News: Cuba braces for possible US military strike with air-raid drills, school exercises",
+                  "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-chile-kupfermine-los-bronces-geschlossen-umweltschaeden",
+              "slug": "chile-kupfermine-los-bronces-geschlossen-umweltschaeden",
+              "title": "Chile verlängert Schliessung von Kupfermine Los Bronces – Ermittlungen gegen Vorstand",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🇨🇱",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/0218edf3-e4bd-4829-8957-0c80f2a571b3/AAABoq_iZhQ/AAABnSSvrFg/16x9-big/chile-kupfermine-102.jpg?width=1280",
+              "kurz": "Nach wiederholten giftigen Lecks in den Fluss Mapocho bleibt die chilenische Kupfermine Los Bronces mindestens drei weitere Wochen zu. Gegen Anglo-American-Manager wird ermittelt.",
+              "summary": "Die vom britischen Bergbaukonzern Anglo American betriebene chilenische Kupfermine Los Bronces bleibt nach wiederholten giftigen Einleitungen für mindestens drei weitere Wochen geschlossen. Nach Behördenangaben haben mehrere Lecks in den vergangenen Wochen den Fluss Mapocho – ein wichtiges Gewässer für die Wasserversorgung im Grossraum Santiago – mit Schwermetallen verunreinigt. Die chilenische Staatsanwaltschaft ermittelt gegen Führungskräfte des Konzerns.",
+              "gegenstimme": "Chile fördert rund ein Viertel des weltweiten Kupfers, das unter anderem für Stromnetze und Elektromobilität benötigt wird. Ein längerer Produktionsstopp in einer der grössten Minen des Landes droht daher die ohnehin angespannte globale Versorgung zu belasten und Arbeitsplätze sowie Steuereinnahmen in der Region zu treffen.",
+              "sources": [
+                {
+                  "name": "AP News: Anglo American’s Los Bronces mine shut for 3 more weeks as toxic waste crisis mounts",
+                  "url": "https://apnews.com/article/chile-mining-spill-copper-anglo-american-3e7432521bd95854c6e4364622437917"
+                },
+                {
+                  "name": "tagesschau.de: Schwermetalle vergiften Fluss – Chile schließt Kupfermine wegen Umweltzerstörung",
+                  "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
+                },
+                {
+                  "name": "Reuters: Chile files criminal complaint against Anglo American executives",
+                  "url": "https://www.reuters.com/world/chile-files-criminal-complaint-against-anglo-american-environmental-damage-2026-12-22/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-us-cyberstrategie-pentagon-privatfirmen-cyberoperationen",
+              "slug": "us-cyberstrategie-pentagon-privatfirmen-cyberoperationen",
+              "title": "Neue US-Cyberstrategie: Pentagon bindet Privatfirmen enger in Cyberoperationen ein",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🇺🇸",
+              "edition": "morning",
+              "image": "https://www.golem.de/2612/216731-615815-615812.jpg",
+              "kurz": "Das US-Verteidigungsministerium will offensive Cyberoperationen beschleunigen und über «Cyber Effects as a Service» private Firmen und KI direkt einbeziehen.",
+              "summary": "Das US-Verteidigungsministerium hat am 24. Dezember 2026 eine neue Cyberstrategie vorgestellt, die stärker auf offensive Operationen, Künstliche Intelligenz und die direkte Einbindung privater Auftragsfirmen setzt. Unter dem Schlagwort «Cyber Effects as a Service» sollen Unternehmen künftig nicht nur Werkzeuge liefern, sondern aktiv an militärischen Cyberoperationen mitwirken. Gleichzeitig will das Pentagon Genehmigungsverfahren abbauen, um digitale Fähigkeiten schneller einsetzen zu können.",
+              "gegenstimme": "Sicherheits- und Rechtsexperten bemängeln, dass offenbleibt, wie schnellere offensive Einsätze wirksam kontrolliert und Kollateralschäden an ziviler Infrastruktur verhindert werden können. Die stärkere Auslagerung an Privatfirmen verwischt zudem die Grenze zwischen staatlichen Militäraktionen und kommerziellen Anbietern, was das Eskalationsrisiko im Cyberraum erhöht.",
+              "sources": [
+                {
+                  "name": "US Department of Defense (Primärquelle): 2026 Cyber Strategy Unclassified Summary (PDF)",
+                  "url": "https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF"
+                },
+                {
+                  "name": "Bloomberg: Pentagon Unveils Cyber Strategy to Boost Private-Sector Partnerships and AI Use",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties"
+                },
+                {
+                  "name": "Golem.de: US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg",
+                  "url": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-deutschland-eu-us-polizeidatenpakt-dobrindt-verhandlungen",
+              "slug": "deutschland-eu-us-polizeidatenpakt-dobrindt-verhandlungen",
+              "title": "«Grenzpartnerschaft»: Deutschland bereitet Verhandlungen über US-Zugriff auf Polizeidaten vor",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🇩🇪",
+              "edition": "morning",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/1/8/6/shutterstock_2684868329-c751ee59f8924c8c.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Nach dem EU-US-Rahmenabkommen zu Biometriedaten bereitet Bundesinnenminister Dobrindt bilaterale Gespräche über den US-Zugriff auf deutsche Polizeidatenbanken vor.",
+              "summary": "Bundesinnenminister Alexander Dobrindt (CSU) bereitet bilaterale Verhandlungen mit den USA darüber vor, auf welche deutschen Polizeidatenbanken US-Behörden künftig zugreifen dürfen. Grundlage ist ein Rahmenabkommen für eine «Enhanced Border Security Partnership» (EBSP), das EU-Innenkommissar Magnus Brunner am 18. Dezember 2026 am Rande eines G7-Treffens in Paris unterzeichnete. Laut «netzpolitik.org» will die Bundesregierung das Abkommen bereits vor einem Parlamentsbeschluss anwenden.",
+              "gegenstimme": "Datenschützer und Bürgerrechtsorganisationen warnen vor einer transatlantischen Rasterfahndung und politisch motivierten Abfragen – etwa im Zusammenhang mit Asylsuchenden oder regierungskritischen Reisenden. Kritisiert wird auch das Fehlen einer vorangehenden parlamentarischen Debatte über die Reichweite der Datenweitergabe.",
+              "sources": [
+                {
+                  "name": "heise online: Rasterfahndung über den Atlantik: Kritik am EU-US-Datenpakt wächst",
+                  "url": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html"
+                },
+                {
+                  "name": "netzpolitik.org: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+                  "url": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-26-kfc-japan-datenklau-17-45-millionen-kunden",
+              "slug": "kfc-japan-datenklau-17-45-millionen-kunden",
+              "title": "Datenklau bei KFC Japan: Bis zu 17,45 Millionen App-Nutzer potenziell betroffen",
+              "date": "2026-12-26",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔒",
+              "edition": "morning",
+              "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
+              "kurz": "Hacker drangen bei einem externen Analyse-Dienstleister von KFC Japan ein und griffen Daten ab. Bis zu 17,45 Millionen App-Kunden könnten betroffen sein.",
+              "summary": "Bei KFC Japan sind nach einem Hackerangriff auf einen externen Cloud-Datenanalysedienst möglicherweise personenbezogene Daten von bis zu 17,45 Millionen App-Nutzern abgeflossen. Der unbefugte Zugriff wurde laut Unternehmensangaben am 18. Dezember 2026 entdeckt und am Folgetag gemeldet; öffentlich warnte die Fast-Food-Kette am 24. Dezember. Die genaue Zahl der tatsächlich betroffenen Kunden steht noch nicht fest.",
+              "gegenstimme": "Die Zahl von 17,45 Millionen entspricht der gesamten Nutzerbasis der KFC-App in Japan und nicht zwingend dem tatsächlichen Umfang des Datenabflusses. Fachleute betonen jedoch, dass Angriffe auf Drittanbieter-Clouds inzwischen zu den grössten Schwachstellen moderner Kunden-Apps gehören und selbst begrenzte Kontakt- oder Metadaten gezieltes Phishing erleichtern.",
+              "sources": [
+                {
+                  "name": "KFC Japan (Primärquelle): Sicherheitsmitteilung",
+                  "url": "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP"
+                },
+                {
+                  "name": "BleepingComputer: KFC Japan warns of data breach affecting up to 17.45 million customers",
+                  "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+                },
+                {
+                  "name": "heise online: Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
+                  "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html"
+                },
+                {
+                  "name": "Nikkei: 日本KFC、アプリ会員の個人情報など流出の疑い",
+                  "url": "https://www.nikkei.com/article/DGXZQOUC239TC0T21C26A2000000/"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-25",
       "editions": {
