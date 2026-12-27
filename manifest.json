@@ -1,6 +1,380 @@
 {
-  "updated": "2026-12-26T17:00:00+01:00",
+  "updated": "2026-12-27T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-27-ju-air-absturz-2018-verfahren-eingestellt",
+              "slug": "ju-air-absturz-2018-verfahren-eingestellt",
+              "title": "Ju-Air-Absturz 2018: Bundesanwaltschaft stellt Verfahren ein – Beschwerde hängig",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "✈️",
+              "edition": "morning",
+              "image": "https://media.20min.ch/6/image/2023/12/21/7bb4ca0d-e5c9-4594-9bdd-e560453df04f.jpeg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C928%2C592&s=bd35dcb3b89fceacb91ab76a69588493",
+              "kurz": "Acht Jahre nach dem Ju-52-Absturz mit 20 Toten bei Flims GR hat die Bundesanwaltschaft ihr Strafverfahren eingestellt – eine Verfahrenspartei zog den Entscheid jedoch weiter.",
+              "summary": "Wie «Blick» am Sonntagmorgen, 27. Dezember 2026, öffentlich machte, hat die Bundesanwaltschaft (BA) das Strafverfahren zum Absturz der Ju-52 («Tante Ju») vom 4. August 2018 bereits am 20. Mai 2026 eingestellt. Die Verfügung ist jedoch noch nicht rechtskräftig, weil eine Verfahrenspartei beim Bundesstrafgericht Beschwerde eingelegt hat. Bei dem Unglück nahe Flims GR waren alle 20 Menschen an Bord gestorben.",
+              "gegenstimme": "Angehörige wie Christina Bieli, die Schwester und Schwager verlor, reagieren mit Unverständnis und Wut darauf, dass die von den Unfallermittlern festgestellten Mängel bisher strafrechtlich folgenlos bleiben. Juristisch gilt jedoch, dass die direkten Absturzursachen bei den verstorbenen Piloten lagen und ein strafbares Verschulden weiterer Personen zweifelsfrei nachgewiesen werden müsste.",
+              "sources": [
+                {
+                  "name": "Blick: Tante-Ju-Absturz 2018 – Verfahren eingestellt",
+                  "url": "https://www.blick.ch/schweiz/tante-ju-absturz-2018-20-tote-und-niemand-muss-vor-gericht/bxp0fh4"
+                },
+                {
+                  "name": "20 Minuten: Absturz der Tante Ju – Verfahren eingestellt",
+                  "url": "https://www.20min.ch/story/absturz-tante-ju-52-mit-20-toten-august-2018-bundesanwaltschaft-verfahren-eingestellt-103692125"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-keller-messahli-obergericht-berufung",
+              "slug": "keller-messahli-obergericht-berufung",
+              "title": "Islamkritikerin Saïda Keller-Messahli muss erneut vor Zürcher Obergericht",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "⚖️",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/59c14731cc2ee26db3f464e1c78c880aae907c96-92358296.jpg?ver=2aa4e3dc&fit=1200,900",
+              "kurz": "Nach dem erstinstanzlichen Freispruch Mitte November ziehen die muslimischen Verbände Uvam und Vioz den Verleumdungsprozess gegen Saïda Keller-Messahli weiter.",
+              "summary": "Der Rechtsstreit um die Islamkritikerin Saïda Keller-Messahli (69) geht in die nächste Instanz: Laut einem Bericht des «SonntagsBlick» vom 26./27. Dezember 2026 haben sowohl die waadtländische Uvam als auch die Zürcher Vioz Berufung gegen den Freispruch vom 10. November 2026 angemeldet. Auslöser waren Aussagen von 2024, wonach Islamverbände von der Muslimbruderschaft unterwandert seien.",
+              "gegenstimme": "Vioz-Präsident Muris Begovic betont, die Vorwürfe wögen schwer und beschädigten das über Jahrzehnte aufgebaute Vertrauen bei Behörden und Gesellschaft; das Gericht müsse sie inhaltlich klären. Keller-Messahli spricht ihrerseits von gekränkten Verbandsvertretern und erklärt, sie habe dem Gericht genügend Belege für Verbindungen zur Muslimbruderschaft vorgelegt.",
+              "sources": [
+                {
+                  "name": "Blick (SonntagsBlick): Keller-Messahli muss vor Obergericht",
+                  "url": "https://www.blick.ch/schweiz/islamkritikerin-saida-keller-messahli-muss-vor-obergericht/kkrtxmg"
+                },
+                {
+                  "name": "SWI swissinfo.ch (Keystone-SDA): Freispruch vom 10. November 2026",
+                  "url": "https://www.swissinfo.ch/ger/z%c3%bcrcher-gericht-spricht-islamkritikerin-keller-messahli-frei/92358309"
+                },
+                {
+                  "name": "NZZ: Bericht zum erstinstanzlichen Prozess",
+                  "url": "https://www.nzz.ch/zuerich/die-bekannteste-islamkritikerin-der-schweiz-wurde-erneut-vor-gericht-gezerrt-sie-sagt-es-ist-wichtig-dass-man-die-wahrheit-sagen-kann-ld.10059603"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-evionnaz-lawinenunglueck-skitourengaenger-tot",
+              "slug": "evionnaz-lawinenunglueck-skitourengaenger-tot",
+              "title": "Lawinenunglück in Evionnaz VS: 33-jähriger Schweizer Skitourengänger stirbt",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏔️",
+              "edition": "morning",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/0b4af5d1f8273eaf2d07d168733e49440cdcae13-92599421.jpg?ver=fae6ca3b&fit=1200,900",
+              "kurz": "In einer Rinne oberhalb von Salanfe bei Evionnaz VS wurden zwei Skitourengänger von einer Lawine erfasst. Ein 33-Jähriger kam ums Leben, ein 18-Jähriger befreite sich selbst.",
+              "summary": "Bei einem Lawinenunglück im Gebiet von Salanfe bei Evionnaz im Kanton Wallis ist ein 33-jähriger Schweizer Skitourengänger ums Leben gekommen. Wie die Walliser Kantonspolizei am Samstag, 26. Dezember 2026, mitteilte, ereignete sich das Unglück bereits am Freitagnachmittag kurz nach 15 Uhr. Sein 18-jähriger Begleiter, ebenfalls Schweizer, konnte sich selbst befreien und wurde verletzt ins Spital gebracht.",
+              "gegenstimme": "Die Polizei hat zum genauen Hergang noch keine Ursache genannt. Alpine Rettungsdienste und Lawinenexperten verweisen allgemein darauf, dass nach frischem Schneefall und starken Winden in steilen Rinnen selbst bei mässiger Warnstufe lokale Schneebrettgefahr herrscht – eine pauschale Bewertung des Verhaltens der beiden Tourengänger verbietet sich jedoch ohne Abschluss der Untersuchung.",
+              "sources": [
+                {
+                  "name": "SWI swissinfo.ch (Keystone-SDA): Lawine tötet Skitourengeher in Evionnaz",
+                  "url": "https://www.swissinfo.ch/ger/lawine-t%c3%b6tet-skitourengeher-in-evionnaz-im-wallis/92599434"
+                },
+                {
+                  "name": "Nau.ch (Kantonspolizei Wallis): 33-Jähriger stirbt bei Lawinenunglück",
+                  "url": "https://www.nau.ch/news/schweiz/skitourenganger-33-stirbt-bei-lawinenungluck-67219480"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-osze-vorsitz-einigung-cassis-georgien",
+              "slug": "osze-vorsitz-einigung-cassis-georgien",
+              "title": "OSZE-Vorsitz 2027 bis 2030: Einigung unter Schweizer Vorsitz – Georgien gibt Blockade auf",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🕊️",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1280",
+              "kurz": "Kurz vor Jahresende haben sich die 57 OSZE-Staaten auf die Vorsitzländer der nächsten vier Jahre verständigt. Bundesrat Ignazio Cassis sprach von einem «grossen Schritt».",
+              "summary": "Der Ständige Rat der OSZE hat am Samstagabend, 26. Dezember 2026, ein Kompromisspaket für die kommenden vier Vorsitzjahre verabschiedet: Norwegen (2027), Aserbaidschan (2028), Österreich (2029) und Armenien (2030) sollen die Organisation nacheinander von der Schweiz übernehmen. Der amtierende Vorsitzende, Bundesrat Ignazio Cassis, teilte den Entscheid auf X mit. Georgien gab seinen bisherigen Widerstand gegen die Lösung auf.",
+              "gegenstimme": "Kritiker bezweifeln, dass ein geretteter Vorsitz die strukturelle Lähmung der OSZE überwindet: Da alle Entscheidungen Einstimmigkeit erfordern, bleibt die Organisation von geopolitischen Blockaden insbesondere zwischen Russland und westlichen Staaten abhängig. Zudem stösst der geplante Vorsitz Aserbaidschans im Jahr 2028 bei Menschenrechtsorganisationen und Teilen Europas traditionell auf Vorbehalte.",
+              "sources": [
+                {
+                  "name": "SRF News: Einigung auf OSZE-Vorsitz-Lösung",
+                  "url": "https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf"
+                },
+                {
+                  "name": "Tagesschau: Einigung auf OSZE-Vorsitz in letzter Minute",
+                  "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html"
+                },
+                {
+                  "name": "AP News: OSCE council agrees on next four chairs",
+                  "url": "https://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-coinbase-hack-86-millionen-firmengelder",
+              "slug": "coinbase-hack-86-millionen-firmengelder",
+              "title": "Coinbase-Hack: Angreifer erbeuten laut On-Chain-Daten rund 86 Mio. Dollar Firmengelder",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg",
+              "kurz": "Die Kryptobörse Coinbase bestätigt einen Angriff über eine Einzahlungs-Sicherheitslücke. Während das Unternehmen von einem «kleinen Betrag» spricht, deuten Blockchain-Daten auf über 86 Mio. Dollar hin.",
+              "summary": "Über Weihnachten haben Hacker eine Sicherheitslücke in der Einzahlungsabwicklung der US-Kryptobörse Coinbase ausgenutzt und Unternehmensgelder gestohlen. Coinbase-Sicherheitschef Jeff Lunglhofer bestätigte den Vorfall am 26. Dezember 2026 und sprach von «einem kleinen Betrag» eigener Firmengelder; Kundenguthaben seien nicht betroffen. Laut unabhängigen On-Chain-Analysen von «The Block» und Blockchain-Ermittlern flossen jedoch über 43 Wallets rund 86,4 Mio. US-Dollar ab.",
+              "gegenstimme": "Die deutliche Diskrepanz zwischen der Beschwichtigung durch den Konzern («kleiner Betrag») und den errechneten Verlusten wirft Fragen nach Transparenz gegenüber Aktionären auf: 86,4 Mio. Dollar übertreffen den gesamten operativen Quartalsgewinn von Coinbase im Vorquartal (61,7 Mio. Dollar). Befürworter der Plattform halten zugute, dass das Kerngeschäft und Kundengelder offenbar unversehrt blieben und die Lücke rasch geschlossen wurde.",
+              "sources": [
+                {
+                  "name": "The Block: Coinbase loses $86 million to Christmas Day hack",
+                  "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+                },
+                {
+                  "name": "BleepingComputer: Coinbase confirms Christmas Day exploit",
+                  "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+                },
+                {
+                  "name": "SRF News: Hacker erbeuten Firmengelder bei Coinbase",
+                  "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-microsoft-ki-cyberangriff-30-dollar-finanzfirmen",
+              "slug": "microsoft-ki-cyberangriff-30-dollar-finanzfirmen",
+              "title": "Microsoft-Analyse: Hacker griff 25 Finanzziele mit KI-Agenten für rund 30 Dollar an",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png",
+              "kurz": "Offen zugängliche Server von Cyberkriminellen gewähren Microsoft einen seltenen Einblick in autonome KI-Angriffe – inklusive extrem tiefer Modellkosten von etwa 30 Dollar in fünf Tagen.",
+              "summary": "Laut einer am 23. Dezember veröffentlichten und am Wochenende breit diskutierten Untersuchung von Microsoft Security Research nutzte ein Angreifer KI-Agenten über fünf Tage hinweg für Attacken auf 25 Webadressen von Finanzinstituten weltweit. Die geschätzten reinen KI-Modellkosten lagen bei lediglich rund 30 US-Dollar für fast 1,6 Milliarden verarbeitete Tokens. Microsoft fand die Protokolle auf hunderten schlecht abgesicherten Servern der Täter selbst.",
+              "gegenstimme": "Die publikumswirksame Zahl von «30 Dollar» deckt laut Microsoft ausschliesslich die Inferenzkosten der KI-Modelle ab; Ausgaben für Server, Infrastruktur und die menschliche Steuerung fehlen. Zudem legt der Bericht nahe, dass sich die autonomen Agenten teils noch ungeschickt verhalten und ihre Betreiber nicht automatisch erfolgreich in die Zielsysteme eindringen konnten.",
+              "sources": [
+                {
+                  "name": "Microsoft Security Blog: Behind the prompts (Primärquelle)",
+                  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+                },
+                {
+                  "name": "tech-ish.com: A hacker spent just $30 on AI to attack financial firms",
+                  "url": "https://tech-ish.com/2026/12/26/microsoft-hacker-ai-attack-30-dollars/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-libanon-israel-toetet-hisbollah-stabschef-flughafen-gesperrt",
+              "slug": "libanon-israel-toetet-hisbollah-stabschef-flughafen-gesperrt",
+              "title": "Israel tötet Hisbollah-Stabschef nahe Beirut – Flughafen stellt alle Flüge ein",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇱🇧",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorSdhmQ/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1280",
+              "kurz": "Erstmals seit Monaten hat Israel wieder nahe Beirut angegriffen und den Stabschef der Hisbollah getötet. Zugleich legt ein Protest der Miliz den gesamten Flugverkehr der Hauptstadt lahm.",
+              "summary": "Bei einem israelischen Luftangriff südlich von Beirut ist am Samstag, 26. Dezember 2026, der Stabschef der proiranischen Miliz Hisbollah, Bilal Abu Issa, getötet worden; die Hisbollah bestätigte seinen Tod am Sonntag. Es ist der erste Angriff im Grossraum Beirut seit Monaten und der bedeutendste Schlag gegen die Miliz unter dem neuen israelischen Regierungschef Gadi Eisenkot. Parallel dazu sperrten die Behörden den internationalen Flughafen von Beirut wegen massiver Hisbollah-Strassenblockaden bis Montagmittag für sämtliche Flüge.",
+              "gegenstimme": "Israel begründet den Schlag als präventive Massnahme gegen eine «unmittelbare Bedrohung», da Abu Issa den militärischen Wiederaufbau der Miliz vorangetrieben habe. Libanon und Kritiker warnen hingegen, der Angriff gefährde die seit Juni geltende fragile Waffenruhe und eskaliere eine ohnehin explosive Lage im Land, während Israel weiter Teile des Südlibanon besetzt hält.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Israel greift erstmals wieder nahe Beirut an",
+                  "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+                },
+                {
+                  "name": "Al Jazeera: Targeted Israeli strike kills Hezbollah chief of staff",
+                  "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+                },
+                {
+                  "name": "BBC News: Hezbollah top military commander targeted",
+                  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+                },
+                {
+                  "name": "BBC News: Beirut suspends all flights",
+                  "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-israel-proteste-ausschreitungen-tel-aviv-eisenkot-netanjahu",
+              "slug": "israel-proteste-ausschreitungen-tel-aviv-eisenkot-netanjahu",
+              "title": "Israel: Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zu Sturz der Regierung auf",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇱",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1280",
+              "kurz": "Am dritten Samstag in Folge kam es bei Protesten von Anhängern Ex-Premiers Netanjahu gegen die Regierung Eisenkot zu Gewalt. 31 Polizisten wurden verletzt, 29 Personen festgenommen.",
+              "summary": "Bei Demonstrationen mehrerer Tausend Regierungsgegner in Tel Aviv ist es am Samstagabend, 26. Dezember 2026, den dritten Samstag in Folge zu schweren Ausschreitungen gekommen. Laut Polizei wurden mindestens 31 Beamte verletzt und 29 Verdächtige festgenommen; rund 2'000 Polizisten standen im Einsatz. In einer Videoansprache kündigte Oppositionsführer Benjamin Netanjahu an, die Proteste würden bis zum Sturz der Minderheitsregierung von Gadi Eisenkot weitergehen.",
+              "gegenstimme": "Die Berichterstattung setzt unterschiedliche Schwerpunkte: Während konservative Stimmen und WELT Netanjahus gleichzeitigen Aufruf zum Gewaltverzicht und die Kritik an einem angeblichen linken «tiefen Staat» hervorheben, betonen Tagesschau und israelische Medien antiarabische Parolen wie «Mögen eure Dörfer brennen». Eisenkot wirft seinem Vorgänger vor, mit Hetze gezielt Gewalt anzuheizen.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Neue Proteste gegen Regierung in Israel",
+                  "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+                },
+                {
+                  "name": "WELT: Schwere Ausschreitungen in Tel Aviv",
+                  "url": "https://www.welt.de/politik/ausland/article6b3040a65a25007e0a36c6df/israel-schwere-ausschreitungen-in-tel-aviv-netanjahu-ruft-zum-sturz-der-regierung-auf.html"
+                },
+                {
+                  "name": "SRF News: Ausschreitungen bei Protesten gegen Regierung Eisenkot",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-ausschreitungen-bei-protesten-gegen-regierung-eisenkot"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-polen-russische-drohne-luftraum-abgestuerzt",
+              "slug": "polen-russische-drohne-luftraum-abgestuerzt",
+              "title": "Russische Drohne dringt in polnischen Luftraum ein und stürzt nahe Grenze ab",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🛸",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b3031225a25007e0a36c652/c87b8d88e0a4dede23477b979afeaad1-master/ci16x9-w1200/dpa-com-261226-935-1830681-jpg",
+              "kurz": "Am Samstagabend ist eine russische Drohne in den Luftraum des Nato-Staats Polen eingedrungen und rund 13 Kilometer südlich von Hrubieszów niedergegangen. Warschau vermutet eine unbeabsichtigte Ablenkung.",
+              "summary": "Eine russische Drohne hat am Samstagabend, 26. Dezember 2026, um 19.24 Uhr den Luftraum Polens verletzt und ist unbewohnt rund 13 Kilometer südlich der Grenzstadt Hrubieszów abgestürzt. Verteidigungsminister Władysław Kosiniak-Kamysz bestätigte in der Nacht den Fund von Trümmern. Nach ersten Erkenntnissen des polnischen Militärs erfolgte das Eindringen höchstwahrscheinlich unbeabsichtigt infolge ukrainischer elektronischer Störmassnahmen.",
+              "gegenstimme": "Die vorsichtige Einstufung Warschaus als «unabsichtlich» vermeidet eine unmittelbare Nato-Eskalation. Sicherheitsexperten warnen jedoch, dass selbst abgelenkte Kampf- oder Aufklärungsdrohnen im Nato-Gebiet ein erhebliches Risiko für die Zivilbevölkerung darstellen und die zunehmende Häufung von Grenzzwischenfällen – etwa jüngst auch in Finnland – die Glaubwürdigkeit der östlichen Luftverteidigung auf die Probe stellt.",
+              "sources": [
+                {
+                  "name": "WELT: Russische Drohne gerät in polnischen Luftraum",
+                  "url": "https://www.welt.de/politik/ausland/article6b3031225a25007e0a36c652/ukraine-krieg-alarm-an-der-ostgrenze-russische-drohne-geraet-in-polnischen-luftraum.html"
+                },
+                {
+                  "name": "DER SPIEGEL: Russische Drohne verletzt polnischen Luftraum",
+                  "url": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-serbien-praesidentschaftswahl-nach-vucic-ruecktritt",
+              "slug": "serbien-praesidentschaftswahl-nach-vucic-ruecktritt",
+              "title": "Serbien wählt heute nach Vučić-Rücktritt einen neuen Präsidenten",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🗳️",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/85c579ca-38fa-47bd-9396-cfd1afe56da4/AAABorTcQKw/AAABnSSvrFg/16x9-big/serbien-wahl-124.jpg?width=1280",
+              "kurz": "Nach dem Parlamentssieg der Studentischen Liste bestimmen über 6,4 Millionen Serbinnen und Serben heute einen Nachfolger für Aleksandar Vučić. Der Chemieprofessor Radomir Saičić gilt als klarer Favorit.",
+              "summary": "In Serbien sind am heutigen Sonntag, 27. Dezember 2026, mehr als 6,4 Millionen Wahlberechtigte zur vorgezogenen Präsidentschaftswahl aufgerufen. Im kleinsten Kandidatenfeld seit fast 25 Jahren treten nur drei Bewerber an; klarer Favorit ist der von der Studentischen Liste unterstützte Belgrader Chemieprofessor Radomir Saičić (65). Die bisherige Regierungspartei SNS des abgetretenen Präsidenten Aleksandar Vučić boykottiert die Wahl.",
+              "gegenstimme": "Während Befürworter der Bewegung auf Rechtsstaatlichkeit, freie Medien und eine verfassungskonforme Begrenzung des Präsidentenamtes hoffen, bleibt die aussenpolitische Ausrichtung zwiespältig: Die Studentische Liste strebt eine raschere EU-Annäherung an, lehnt aber eine Anerkennung des Kosovo weiter ab und will an der Partnerschaft mit Russland festhalten.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Serbien wählt nach Rücktritt von Vučić neuen Präsidenten",
+                  "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+                },
+                {
+                  "name": "Al Jazeera: Serbia heads to presidential polls",
+                  "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-kuba-usa-tankflugzeuge-florida-havanna",
+              "slug": "kuba-usa-tankflugzeuge-florida-havanna",
+              "title": "Kuba-Spannungen: US-Armee verlegt fast 20 Tankflugzeuge nach Florida",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b3022b0a11b8fcd31849f34/e249bcbc2a699af156284dcfb70c8dd4-master/ci16x9-w1200/622212967-jpg",
+              "kurz": "Flugdaten zeigen die Verlegung von bis zu 19 US-Tankflugzeugen nach Florida – nur rund 145 Kilometer von Kuba entfernt. Präsident Miguel Díaz-Canel schliesst eine «Kapitulation» aus.",
+              "summary": "Laut Flugdaten-Analysen hat die US-Luftwaffe am 25. und 26. Dezember 2026 fast 20 Luftbetankungsflugzeuge aus dem gesamten Land auf Stützpunkte in Florida verlegt. Die Maschinen landeten in Tampa und Jacksonville, während internationale Flüge nach Miami laut Luftfahrtbehörde FAA wegen nicht näher bezeichneter «Sonderoperationen» umgeleitet wurden. Kubas Präsident Miguel Díaz-Canel erklärte daraufhin, es werde «weder eine Kapitulation noch Überraschungen geben».",
+              "gegenstimme": "Das Pentagon verweigert aus Gründen der operativen Sicherheit jede Bestätigung eines Zusammenhangs mit Kuba; teils ist in Medienberichten lediglich von Manövern oder Übungen die Rede. Kritiker eines möglichen Militäreinsatzes verweisen darauf, dass Sanktionen und eine US-Ölblockade Kuba bereits wirtschaftlich strangulieren und eine Intervention eine regionale Eskalation auslösen könnte.",
+              "sources": [
+                {
+                  "name": "WELT: US-Armee verlegt fast 20 Tankflugzeuge nach Florida",
+                  "url": "https://www.welt.de/politik/ausland/article6b3022b0a11b8fcd31849f34/flugdaten-in-unmittelbare-naehe-zu-kuba-us-armee-verlegt-fast-20-tankflugzeuge-nach-florida.html"
+                },
+                {
+                  "name": "Newsweek: Air Force Tankers Descend on Florida",
+                  "url": "https://www.newsweek.com/air-force-tankers-descend-florida-cuba-tensions-12874844"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-nigeria-40-tote-gedraenge-weihnachtsspenden",
+              "slug": "nigeria-40-tote-gedraenge-weihnachtsspenden",
+              "title": "Nigeria: Rund 40 Tote bei Gedränge um Weihnachts-Lebensmittelspenden",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇳🇬",
+              "edition": "morning",
+              "image": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1280",
+              "kurz": "An beiden Weihnachtstagen starben in Nigeria bei zwei separaten Massenanstürmen auf Lebensmittelspenden rund 40 Menschen. Es ist eine tragische Wiederholung früherer Jahre.",
+              "summary": "Bei zwei getrennten Gedrängen um kostenlose Lebensmittelspenden sind an den Weihnachtstagen 2026 in Nigeria rund 40 Menschen ums Leben gekommen. Am zweiten Weihnachtstag wurden in der nördlichen Stadt Bauchi laut dem Gouverneur des Bundesstaates etwa 20 Frauen zu Tode getrampelt. Bereits am 25. Dezember waren bei einem ähnlichen Vorfall in Calabar im Südosten des Landes 19 Menschen gestorben.",
+              "gegenstimme": "Die wiederkehrenden Tragödien werden oft allein als organisatorisches Versagen von Behörden und Spendern gewertet. Ökonomen und lokale Stimmen halten jedoch entgegen, dass die tiefere Ursache in der schweren wirtschaftlichen Not und den extremen Einkommensunterschieden in Afrikas bevölkerungsreichstem Land liegt – blosse Verbote privater Ausgaben würden den Hunger nicht lindern.",
+              "sources": [
+                {
+                  "name": "SRF News: Dutzende Tote bei Gedränge um Essensspenden",
+                  "url": "https://www.srf.ch/news/international/ausgabe-von-weihnachtsspenden-nigeria-dutzende-tote-bei-gedraenge-um-essensspenden"
+                },
+                {
+                  "name": "Tagesschau: Etwa 40 Tote bei Ansturm auf Lebensmittelspenden",
+                  "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-dresden-toedliche-schuesse-doenerimbiss-festnahme",
+              "slug": "dresden-toedliche-schuesse-doenerimbiss-festnahme",
+              "title": "Dresden: Tödliche Schüsse vor Dönerimbiss – 35-jähriger Tatverdächtiger festgenommen",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🚨",
+              "edition": "morning",
+              "image": "https://media.tag24.de/1200x800/w/4/w45vfzd9eep2f4jyd4cwufgber7bpsyz.jpg",
+              "kurz": "Am Abend des zweiten Weihnachtstags ist bei einem Streit vor einem Imbiss in Dresden-Johannstadt ein 38-jähriger türkischer Staatsbürger erschossen worden. Die Polizei nahm einen 35-Jährigen fest.",
+              "summary": "Bei einer Schiesserei vor einem Dönerimbiss am Bönischplatz im Dresdner Stadtteil Johannstadt ist am Samstag, 26. Dezember 2026, gegen 18.30 Uhr ein 38-jähriger türkischer Staatsbürger tödlich verletzt worden. Ein weiterer Mann erlitt schwere Verletzungen und wird stationär im Spital behandelt. Die Polizei nahm noch am Tatort einen 35-jährigen türkischen Staatsbürger vorläufig fest und stellte die mutmassliche Tatwaffe sicher.",
+              "gegenstimme": "Während einzelne Kommentare in sozialen Netzwerken sofort über Bandenkriminalität oder Milieu-Hintergründe spekulieren, betonen Staatsanwaltschaft und Kriminalpolizei, dass die Hintergründe des Streits noch vollständig Gegenstand der laufenden Ermittlungen sind. Voreilige Zuschreibungen wären auf der aktuellen Faktenlage unbelegt.",
+              "sources": [
+                {
+                  "name": "Polizeidirektion Dresden (Primärquelle Nr. 642|26)",
+                  "url": "https://www.medienservice.sachsen.de/medien/news/1102151"
+                },
+                {
+                  "name": "WELT: Schüsse vor Dönerladen – ein Mann tot",
+                  "url": "https://www.welt.de/vermischtes/article6b3028155a25007e0a36c5bc/dresden-schuesse-vor-doenerladen-ein-mann-tot.html"
+                },
+                {
+                  "name": "TAG24: Tödliche Schüsse vor Dresdner Döner-Imbiss",
+                  "url": "https://www.tag24.de/dresden/crime/toedliche-schuesse-vor-dresdner-doener-imbiss-mann-38-stirbt-im-krankenhaus-3560128"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-deutsche-bahn-bundesnetzagentur-baustellen-chaos",
+              "slug": "deutsche-bahn-bundesnetzagentur-baustellen-chaos",
+              "title": "Bundesnetzagentur rügt Deutsche Bahn: «Hier herrscht Chaos» bei Baustellen",
+              "date": "2026-12-27",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🚆",
+              "edition": "morning",
+              "image": "https://images.welt.de/6b306d355a25007e0a36c748/bd05d42587ce03957a67517eef90c3c2/ci16x9-w1200/dpa-com-261213-935-1804796-jpg",
+              "kurz": "Nur 17 Prozent der Fernverkehrs-Baustellen kündigt die Bahn rechtzeitig an. Die Bundesnetzagentur verpflichtet den Staatskonzern nun zu Entschädigungen an betroffene Bahnunternehmen.",
+              "summary": "Der Präsident der deutschen Bundesnetzagentur, Klaus Müller, hat die Deutsche Bahn (DB) scharf für ihr Baustellen-Management kritisiert und von «Chaos» gesprochen. Wie aus einem Interview mit der «Rheinischen Post» vom 27. Dezember 2026 hervorgeht, kündigte die DB im Fernverkehr zuletzt nur 17 Prozent der Baustellen rechtzeitig an. Die Regulierungsbehörde hat den Konzern deshalb zu Entschädigungszahlungen an betroffene Wettbewerber verpflichtet.",
+              "gegenstimme": "Die Kritik trifft den Staatskonzern mitten im Versuch, einen jahrzehntelangen Investitionsstau durch Rekordbauprogramme abzubauen – auch die Netzagentur räumt ein, dass umfangreiches Bauen grundsätzlich gewünscht ist. Dennoch halten Branchenvertreter entgegen, dass mangelnde IT-Planung und verspätete Fahrpläne Güter- wie Personenverkehr unnötig lahmlegen.",
+              "sources": [
+                {
+                  "name": "WELT: Bundesnetzagentur kritisiert Deutsche Bahn",
+                  "url": "https://www.welt.de/wirtschaft/article6b306d355a25007e0a36c748/zugverkehr-hier-herrscht-chaos-bundesnetzagentur-kritisiert-deutsche-bahn-fuer-baustellen-management.html"
+                },
+                {
+                  "name": "RP Online (Rheinische Post): Netzagentur verpflichtet Bahn zu Entschädigung",
+                  "url": "https://rp-online.de/wirtschaft/netzagentur-verpflichtet-bahn-zu-entschaedigung-klaus-mueller-chaos-herrscht_aid-160609611"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-26",
       "editions": {
