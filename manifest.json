@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:00:00+01:00",
+  "updated": "2026-12-27T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-27",
@@ -725,6 +725,234 @@
                 {
                   "name": "SRF: Verlass dich nicht auf Dr. ChatGPT (2025)",
                   "url": "https://www.srf.ch/news/schweiz/nationaler-giftnotruf-verlass-dich-nicht-auf-dr-chatgpt"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-27-koeniz-moegliche-hiv-ansteckung-sextreffen-zeugenaufruf",
+              "slug": "koeniz-moegliche-hiv-ansteckung-sextreffen-zeugenaufruf",
+              "title": "Köniz: Polizei sucht Teilnehmer eines Sextreffens wegen möglicher HIV-Ansteckung",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🚔",
+              "edition": "evening",
+              "kurz": "Nach einem privaten Sextreffen in Köniz-Liebefeld sucht die Kantonspolizei Bern einen Teilnehmer, der sich mit HIV angesteckt haben könnte.",
+              "summary": "Am Freitagabend, 25. Dezember 2026, trafen sich in einer Privatwohnung im Könizer Ortsteil Liebefeld mehrere Personen, die sich über die Dating-App «Romeo» verabredet hatten, zu einvernehmlichen sexuellen Handlungen. Danach stellte sich heraus, dass eine anwesende Person HIV-positiv ist; laut Kantonspolizei Bern und Regionaler Staatsanwaltschaft Bern-Mittelland ist nicht auszuschliessen, dass sich ein Teilnehmer angesteckt hat. Die Behörden rufen die möglicherweise betroffene Person auf, sofort ärztliche Hilfe zu suchen, und bitten um Hinweise unter 031 303 25 31.",
+              "gegenstimme": "Die öffentliche Nennung von App, Quartier und Datum kann Beteiligte blossstellen und eine ohnehin oft stigmatisierte Gruppe ins Gerede bringen. Die Behörden halten dem entgegen, dass die Teilnehmer keine Kontaktdaten ausgetauscht haben und ein öffentlicher Aufruf der einzige Weg ist, die betroffene Person rechtzeitig für eine Notfallbehandlung zu erreichen.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Köniz/Zeugenaufruf – Ansteckungsgefahr nach privatem Sextreffen",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html"
+                },
+                {
+                  "name": "Der Bund: Polizei warnt nach Sextreffen in Köniz vor möglicher Ansteckung",
+                  "url": "https://www.derbund.ch/koeniz-polizei-sucht-nach-sextreffen-moeglichen-hiv-fall-540814779239"
+                },
+                {
+                  "name": "20 Minuten: Köniz BE – Mögliche HIV-Ansteckung nach privatem Treffen",
+                  "url": "https://www.20min.ch/story/koeniz-be-moegliche-hiv-ansteckung-nach-privatem-treffen-zeugen-gesucht-103692254"
+                },
+                {
+                  "name": "Blick: Ansteckungsgefahr nach privatem Sextreffen in Köniz",
+                  "url": "https://www.blick.ch/schweiz/bern/ansteckungsgefahr-nach-privatem-sextreffen-in-koeniz-be/5j6xcl3"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-gstaad-bijouterie-mit-gestohlenem-auto-gerammt",
+              "slug": "gstaad-bijouterie-mit-gestohlenem-auto-gerammt",
+              "title": "Gstaad: Drei Unbekannte rammen Bijouterie mit gestohlenem Auto",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "💎",
+              "edition": "evening",
+              "kurz": "In Gstaad haben drei Personen frühmorgens das Schaufenster einer Bijouterie mit einem gestohlenen Auto gerammt. Sie flüchteten offenbar ohne Beute.",
+              "summary": "Am Sonntag, 27. Dezember 2026, um 05.25 Uhr ging bei der Kantonspolizei Bern die Meldung über einen Einbruchsversuch in eine Bijouterie in Gstaad ein. Laut ersten Erkenntnissen rammten drei Personen das Schaufenster mit dem Heck eines Autos, das sich als gestohlen herausstellte, und flüchteten zuerst zu Fuss und dann mit einem weiteren Fahrzeug. Gestohlen wurde nach aktuellem Stand nichts; die Polizei sucht Zeugen.",
+              "gegenstimme": "Dass die Täter ohne Beute blieben, spricht für eine wirksame Sicherung des Geschäfts; zugleich entkamen sie trotz Fahndung unerkannt in einem zweiten Fahrzeug, was auf eine geplante Tat mit Fluchtvorbereitung hindeutet. Ob eine organisierte Bande dahintersteckt, wie bei solchen «Ram-Raids» oft vermutet wird, sagt die Polizei nicht; das bleibt Spekulation.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Gstaad/Zeugenaufruf – Versuchter Einbruchdiebstahl in Bijouterie",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html"
+                },
+                {
+                  "name": "Der Bund: Drei Täter rammen Bijouterie mit gestohlenem Auto",
+                  "url": "https://www.derbund.ch/gstaad-drei-taeter-rammen-bijouterie-mit-gestohlenem-auto-305781752160"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-meiringen-verletzter-autofahrer-erst-am-morgen-gefunden",
+              "slug": "meiringen-verletzter-autofahrer-erst-am-morgen-gefunden",
+              "title": "Meiringen: Verunfallter Autofahrer erst am Morgen nach dem Unfall gefunden",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🚑",
+              "edition": "evening",
+              "kurz": "Ein Autofahrer stürzte am Samstagabend an der Brünigstrasse eine Böschung hinunter. Eine Polizeipatrouille entdeckte ihn erst am Sonntagmorgen.",
+              "summary": "Ein Autofahrer ist am Samstagabend, 26. Dezember 2026, auf der Brünigstrasse in Richtung Meiringen in einer Linkskurve von der Strasse abgekommen und mehrere Meter eine Böschung hinuntergestürzt. Gefunden wurde der verletzte Mann erst am Sonntagmorgen kurz vor 8.20 Uhr von einer Patrouille der Kantonspolizei Bern zwischen Eichezüün und Wartnollen. Die Rega flog ihn ins Spital.",
+              "gegenstimme": "Der Fall zeigt, wie lange ein Unfall abseits der Fahrbahn unbemerkt bleiben kann, selbst an einer viel befahrenen Passstrasse. Ob im Auto ein automatisches Notrufsystem (eCall) vorhanden war und auslöste, ist nicht bekannt; aus einem Einzelfall lässt sich keine Aussage über die Sicherheit der Strecke ableiten.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Meiringen – Mann nach Verkehrsunfall verletzt aufgefunden",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html"
+                },
+                {
+                  "name": "Der Bund: Autofahrer stürzt über Böschung und wird verletzt",
+                  "url": "https://www.derbund.ch/meiringen-autofahrer-stuerzt-ueber-boeschung-und-wird-verletzt-426608668377"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-fdp-romandie-kritisiert-parteispitze-staendemehr-eu-vertraege",
+              "slug": "fdp-romandie-kritisiert-parteispitze-staendemehr-eu-vertraege",
+              "title": "EU-Verträge: Westschweizer FDP-Sektionen kritisieren Parteispitze wegen Ständemehr",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "evening",
+              "kurz": "Sechs FDP-Kantonalpräsidien aus der Romandie werfen der Parteileitung vor, beim Ständemehr für die Bilateralen III gegen den Willen der Delegierten gestimmt zu haben.",
+              "summary": "Die Präsidentinnen und Präsidenten der FDP Waadt, Neuenburg, Genf, Wallis, Freiburg und Jura haben dem Co-Präsidium Susanne Vincenz-Stauffacher und Benjamin Mühlemann in einem Brief vorgeworfen, den Willen der Basis zu missachten. Anlass: Bei der Abstimmung im Nationalrat vom 16. Dezember stimmten acht von zehn Mitgliedern der Parteileitung für ein Ständemehr bei den EU-Verträgen, obwohl die Delegierten mit 232 zu 189 Stimmen das einfache Volksmehr unterstützt hatten. Publik machten den Brief «SonntagsZeitung» und «Le Matin Dimanche».",
+              "gegenstimme": "Co-Präsidentin Vincenz-Stauffacher hält fest, in der FDP dürfe man «nicht immer in allem einig» sein, Meinungsvielfalt gehöre zur DNA der Partei; die Unterstützung für die Bilateralen III bleibe. Befürworter eines Ständemehrs, im Ständerat bisher in der Mehrheit, verweisen auf die staatspolitische Tragweite des Vertragspakets; aus ihrer Sicht ist ein Abweichen von einer knappen Delegiertenposition bei einer Verfassungsfrage legitim.",
+              "sources": [
+                {
+                  "name": "Der Bund: Westschweizer Sektionen üben scharfe Kritik an der FDP-Spitze",
+                  "url": "https://www.derbund.ch/bilaterale-iii-fdp-westschweiz-kritisiert-parteileitung-657489587394"
+                },
+                {
+                  "name": "Le Temps: Majorité simple ou double majorité? Remous au PLR",
+                  "url": "https://www.letemps.ch/suisse/majorite-simple-ou-double-majorite-les-modalites-du-vote-pour-les-bilaterales-iii-creent-des-remous-au-plr"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-ukraine-meldet-ersten-fp7-raketentreffer-in-russland",
+              "slug": "ukraine-meldet-ersten-fp7-raketentreffer-in-russland",
+              "title": "Selenski meldet ersten Treffer einer ukrainischen ballistischen Rakete in Russland",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🚀",
+              "edition": "evening",
+              "kurz": "Die Ukraine hat laut Selenski erstmals mit der selbst entwickelten ballistischen Rakete FP-7 ein Ziel in Russland getroffen, eine Rüstungsfabrik im Gebiet Brjansk.",
+              "summary": "Präsident Wolodimir Selenski hat am 27. Dezember 2026 den ersten Treffer einer in der Ukraine entwickelten taktischen ballistischen Rakete vom Typ FP-7 auf russischem Staatsgebiet gemeldet. Getroffen worden sei das Werk Elektrodetal im Gebiet Brjansk, die Teile für russische Iskander- und Kinschal-Raketen herstelle; eingesetzt worden seien kombiniert Raketen der Typen FP-5, Neptun, Sapsan und FP-7. Unabhängig überprüfbar ist das nicht, Russland hat den Treffer nicht bestätigt.",
+              "gegenstimme": "Kiew hat ein offensichtliches Interesse, Erfolge eigener Waffen hervorzuheben, auch gegenüber westlichen Geldgebern; unabhängige Belege wie Satellitenbilder lagen zunächst nicht vor. Umgekehrt greift Russland seit Jahren mit Iskander- und Kinschal-Raketen ukrainische Städte an; aus ukrainischer Sicht ist ein Schlag gegen deren Zulieferer legitime Selbstverteidigung.",
+              "sources": [
+                {
+                  "name": "Spiegel: Selenskyj meldet Treffer mit neuer Rakete in Russland",
+                  "url": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca"
+                },
+                {
+                  "name": "t-online/dpa: Neue ballistische Rakete FP-7 trifft Ziel in Russland",
+                  "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101593882/ukraine-neue-ballistische-rakete-fp-7-trifft-ziel-in-russland.html"
+                },
+                {
+                  "name": "The Independent: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+                  "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-libanon-israel-angriffe-bekaa-nabi-chit-aoun-kritik",
+              "slug": "libanon-israel-angriffe-bekaa-nabi-chit-aoun-kritik",
+              "title": "Libanon: Israel bombardiert Bekaa-Ebene – Präsident Aoun spricht von «gefährlicher Eskalation»",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🇱🇧",
+              "edition": "evening",
+              "kurz": "Einen Tag nach der Tötung des Hisbollah-Generalstabschefs fliegt Israel Angriffe in der Bekaa-Ebene, erstmals seit Monaten nach einer Evakuierungswarnung.",
+              "summary": "Einen Tag nach der Tötung des Hisbollah-Generalstabschefs hat Israel am Sonntag, 27. Dezember 2026, eine Serie von Luftangriffen in der östlichen Bekaa-Ebene geflogen; in Nabi Chit wurde ein Gebäude zerstört, nachdem die Armee erstmals seit September eine Evakuierungswarnung veröffentlicht hatte. Israel spricht von «Hisbollah-Einrichtungen», Präsident Joseph Aoun von einer «gefährlichen Eskalation» und einer Verletzung der libanesischen Souveränität. Auch im Süden meldete die staatliche Agentur NNA Beschuss und Luftangriffe, etwa in Zibqin und Arnoun.",
+              "gegenstimme": "Israel begründet die Angriffe mit Infrastruktur der Hisbollah, einer vom Iran unterstützten Miliz, und hat vorab per X zur Räumung des markierten Gebäudes aufgerufen, um zivile Opfer zu vermeiden. Al Jazeera betont dagegen, dass erstmals seit Längerem ein Ort selbst statt unbewohnter Höhenzüge getroffen wurde, und dass Israel keine Belege für die Nutzung des Gebäudes vorgelegt hat.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+                  "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+                },
+                {
+                  "name": "Arab News (Reuters/AFP): Lebanon’s President Aoun condemns Israeli strikes",
+                  "url": "https://www.arabnews.com/middle-east/lebanons-president-aoun-condemns-israeli-strikes-that-targeted-hezbollah-3017897"
+                },
+                {
+                  "name": "SRF: Libanesischer Präsident kritisiert jüngste israelische Angriffe",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-libanesischer-praesident-kritisiert-juengste-israelische-angriffe"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-kamerun-gedraenge-vor-tiakola-konzert-21-tote",
+              "slug": "kamerun-gedraenge-vor-tiakola-konzert-21-tote",
+              "title": "Kamerun: Mindestens 21 Tote bei Gedränge vor Rap-Konzert in Yaoundé",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🕯️",
+              "edition": "evening",
+              "kurz": "Vor einem Konzert des Rappers Tiakola im Militärstadion von Yaoundé sind bei einem Gedränge am Eingang mindestens 21 Menschen gestorben, 31 wurden verletzt.",
+              "summary": "Bei einem Gedränge am Eingang des Militärstadions Ngoa-Ekelle in Kameruns Hauptstadt Yaoundé sind am Samstagabend, 26. Dezember 2026, vor einem Konzert des Rappers Tiakola mindestens 21 Menschen gestorben und 31 verletzt worden. Die Veranstalter hatten mit rund 15 000 Besuchern gerechnet, gekommen waren offenbar deutlich mehr. Laut BBC sind die meisten Todesopfer junge Frauen.",
+              "gegenstimme": "Das Büro des Premierministers betont, keine der Verletzungen sei lebensgefährlich, einige Verletzte seien bereits entlassen; ein Gerichtsmediziner in Yaoundé befürchtet dagegen, dass die Zahl der Toten noch steigt. Offen ist, ob Veranstalter und Behörden den Einlass bei einem absehbar überfüllten Anlass ausreichend organisiert hatten, oder ob, wie Augenzeugen schildern, vor allem missachtete Anweisungen zur Katastrophe führten.",
+              "sources": [
+                {
+                  "name": "NZZ: Mindestens 21 Menschen sterben bei einem Gedränge vor einem Rap-Konzert in Kamerun",
+                  "url": "https://www.nzz.ch/panorama/mindestens-21-menschen-sterben-bei-einem-gedraenge-vor-einem-rap-konzert-in-kamerun-ld.10102169"
+                },
+                {
+                  "name": "BBC: More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+                  "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-vodafone-cyberangriff-kundendaten-25000-betroffene",
+              "slug": "vodafone-cyberangriff-kundendaten-25000-betroffene",
+              "title": "Cyberangriff auf Vodafone: Daten von bis zu 25 000 britischen Kunden betroffen",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "evening",
+              "kurz": "Vodafone bestätigt einen Cyberangriff vom 22. Dezember. Laut dem Konzern wurde auf «begrenzte Informationen» von weniger als 25 000 Kunden zugegriffen.",
+              "summary": "Der britische Mobilfunkkonzern Vodafone hat am 27. Dezember 2026 bestätigt, dass Unbekannte am 22. Dezember unbefugt auf «begrenzte Teile» seiner digitalen Umgebung zugegriffen und «begrenzte Informationen» über Kunden eingesehen haben. Betroffen sind laut Vodafone weniger als 25 000 Kundinnen und Kunden, die per E-Mail informiert wurden. Die betroffenen Systeme wurden sofort vom Netz genommen, Telefonie und Datendienste seien nicht beeinträchtigt.",
+              "gegenstimme": "Gemessen an rund 30 Millionen Kunden in Grossbritannien ist der Kreis der Betroffenen klein, und Vodafone hat die Systeme nach eigenen Angaben sofort isoliert. Allerdings beruhen alle Angaben allein auf dem Unternehmen, und zwischen Angriff und Kundeninformation lagen fünf Tage; welche Daten genau abgeflossen sind, sagt Vodafone nicht.",
+              "sources": [
+                {
+                  "name": "The Guardian: Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+                  "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+                },
+                {
+                  "name": "The Independent: Vodafone announces cyber attack affecting up to 25,000 customers",
+                  "url": "https://www.independent.co.uk/tech/vodafone-data-breach-cyber-attack-hack-b3108830.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-27-adesso-cyberangriff-jira-confluence-mobile-solutions",
+              "slug": "adesso-cyberangriff-jira-confluence-mobile-solutions",
+              "title": "IT-Dienstleister Adesso meldet Cyberangriff auf Jira und Confluence",
+              "date": "2026-12-27",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🛡️",
+              "edition": "evening",
+              "kurz": "Der Dortmunder IT-Dienstleister Adesso hat nach einem Cyberangriff Jira, Confluence und ein eigenes Werkzeug abgeschaltet. Ob Daten abflossen, ist offen.",
+              "summary": "Der Dortmunder IT-Dienstleister Adesso SE hat am 21. Dezember 2026 einen Cyberangriff auf Anwendungen seines Geschäftsbereichs Mobile Solutions entdeckt und am 24. Dezember darüber informiert. Betroffen sind die bei einem externen Dienstleister betriebenen Atlassian-Werkzeuge Jira und Confluence sowie die hauseigene Anwendung Aurum, mit der Projektumgebungen eingerichtet und Zugriffsrechte verwaltet werden. Ob und welche Daten abgeflossen sind, wird noch untersucht.",
+              "gegenstimme": "Adesso betont, die internen Systeme und Projektinstanzen anderer Geschäftsbereiche seien nicht betroffen und liefen normal. Projektwerkzeuge wie Jira und Confluence enthalten aber oft Kundenanforderungen, Dokumentation und teils Zugangsdaten; für Kunden kann der Vorfall daher heikler sein, als die Formulierung «interne Systeme nicht betroffen» nahelegt.",
+              "sources": [
+                {
+                  "name": "Golem: Jira und Confluence – Cyberangriff auf Adesso",
+                  "url": "https://www.golem.de/news/jira-und-confluence-cyberangriff-auf-adesso-2612-216747.html"
+                },
+                {
+                  "name": "ChannelPartner: Adesso an Heiligabend angegriffen",
+                  "url": "https://www.channelpartner.de/article/4265276/adesso-an-heiligabend-angegriffen.html"
                 }
               ]
             }
