@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:00:00+01:00",
+  "updated": "2026-12-28T17:00:00+01:00",
   "days": [
     {
       "date": "2026-12-28",
@@ -645,6 +645,346 @@
                 {
                   "name": "40C3-Fahrplan: Securing Future Railway Radio – What we can learn from GSM-R",
                   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/speaker/HVW8SPY/"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:00",
+          "articles": [
+            {
+              "id": "2026-12-28-kuba-angriff-schweizer-parteien-fordern-konsequenzen",
+              "slug": "kuba-angriff-schweizer-parteien-fordern-konsequenzen",
+              "title": "Kuba-Angriff: Schweizer Parteien fordern Konsequenzen – Trump stellt Havanna eine kurze Gesprächsfrist",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🏛️",
+              "edition": "evening",
+              "image": "https://image.20min.ch/2026/12/28/7a2a8761-5e5c-4ef4-a82e-efbbd732ebf3.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C6000%2C4000&s=0a5d7954c596fbeaa3c05fb69f16d66b",
+              "kurz": "SP und EVP verlangen nach dem US-Angriff auf Kuba Konsequenzen, auch die SVP hält ihn für kaum zu rechtfertigen. Trump bietet Havanna Gespräche an – aber nur kurz.",
+              "summary": "Nach dem US-Luftangriff auf den Hafen von Havanna verlangt SP-Aussenpolitiker Fabian Molina, dass der Bundesrat die US-Botschafterin einbestellt und die militärische Zusammenarbeit mit den USA einstellt; EVP-Nationalrat Nik Gugger will Konsequenzen «ohne Tabus» diskutieren. US-Präsident Donald Trump sagte am Montag, 28. Dezember 2026, an einer Medienkonferenz in Mar-a-Lago, man sei bereit, «für kurze Zeit» mit Kuba zu reden, danach werde man handeln; Hinweise auf einen konkret geplanten kubanischen Angriff habe man nicht gehabt. Auch die deutsche Bundesregierung sieht bislang keine ausreichende völkerrechtliche Rechtfertigung.",
+              "gegenstimme": "SVP-Aussenpolitiker Roland Rino Büchel nennt Kuba ein «Unterdrückungsregime», hält den Angriff zwar völkerrechtlich für kaum zu rechtfertigen, lehnt aber Strafmassnahmen etwa im Sport ab; FDP-Nationalrat Hans-Peter Portmann glaubt wegen der Macht des Dollars nicht an Konsequenzen für die USA. In Deutschland äussern Unionspolitiker laut WELT Verständnis für die Sicherheitsbedenken Washingtons. Die US-Regierung argumentiert, Kubas Arsenal an Drohnen und Raketen sei eine «direkte Bedrohung» gewesen, die früher oder später zu einem Angriff geführt hätte.",
+              "sources": [
+                {
+                  "name": "20 Minuten: «Ohne Tabus» – Schweizer Politik fordert Konsequenzen für USA",
+                  "url": "https://www.20min.ch/story/us-angriff-auf-kuba-sp-will-us-botschafterin-einbestellen-lassen-103692796"
+                },
+                {
+                  "name": "SRF: Trump – «Offensivwaffen» in Kuba vollständig zerstört (Ticker)",
+                  "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-offensivwaffen-in-kuba-vollstaendig-zerstoert"
+                },
+                {
+                  "name": "CNBC: Trump says Cuba posed direct threat to our homeland",
+                  "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+                },
+                {
+                  "name": "WELT: Bundesregierung zweifelt an Rechtmässigkeit des US-Angriffs auf Kuba",
+                  "url": "https://www.welt.de/politik/ausland/article6b323019c4219ced89dc76d1/kuba-bundesregierung-zweifelt-an-rechtmaessigkeit-des-us-angriffs-kritik-von-spd-bsw-und-gruenen.html"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Finanzmärkte reagieren gelassen auf US-Angriff auf Kuba",
+                  "url": "https://www.swissinfo.ch/ger/finanzm%c3%a4rkte-reagieren-gelassen-auf-us-angriff-auf-kuba/92603933"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-lausanne-cyberangriff-stadtverwaltung",
+              "slug": "lausanne-cyberangriff-stadtverwaltung",
+              "title": "Lausanne: Cyberangriff legt Website und Velostationen der Stadt lahm",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🛡️",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3851ffc15840b5a5d1b784e3011d3e6373722102-92606570.jpg?ver=e24b189d&fit=1200,900",
+              "kurz": "Die Stadt Lausanne ist Opfer eines Cyberangriffs geworden. Die Hackergruppe WASP beansprucht den Angriff und droht mit der Veröffentlichung von Daten.",
+              "summary": "Die IT-Abteilung der Stadt Lausanne hat am Sonntag, 27. Dezember 2026, einen Cyberangriff festgestellt, wie die Stadt am Montag mitteilte. Die Website lausanne.ch war am Montag nicht erreichbar, zudem lassen sich sämtliche städtischen Velobox-Veloabstellanlagen nicht mehr öffnen. Die Stadtregierung hat einen Krisenstab eingesetzt, der mit der kantonalen Cyber-Einsatzgruppe und externen Fachleuten die Folgen analysiert.",
+              "gegenstimme": "Die Stadt hält sich mit Angaben zurück: Ihre Mitteilung nennt weder Täter noch allfällig abgeflossene Daten, und eine Sprecherin wollte sich laut «20 minutes» zunächst nicht einmal auf die Hypothese eines Cyberangriffs festlegen. Ob die Hackergruppe tatsächlich Daten besitzt oder mit der Drohung nur Druck aufbauen will, ist offen.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: IT der Stadt Lausanne Opfer eines Cyberangriffs",
+                  "url": "https://www.swissinfo.ch/ger/it-der-stadt-lausanne-opfer-eines-cyberangriffs/92606583"
+                },
+                {
+                  "name": "20 minutes: Le site de la Ville de Lausanne est inaccessible",
+                  "url": "https://www.20min.ch/fr/story/cyberattaque-le-site-de-la-ville-de-lausanne-est-inaccessible-103692762"
+                },
+                {
+                  "name": "watson.ch: Des hackers piratent et menacent Lausanne",
+                  "url": "https://www.watson.ch/fr/suisse/vaud/526093714-le-site-de-la-ville-de-lausanne-pirate-par-des-hackers"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-thun-kampfwahl-regierungsstatthalteramt",
+              "slug": "thun-kampfwahl-regierungsstatthalteramt",
+              "title": "Thun: Kampfwahl ums Regierungsstatthalteramt – Amstutz fordert Stettler heraus",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "regional",
+              "icon": "🗳️",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/f09d43e75aedc4a9965ed33d242f70ab89a2d69a-92605719.jpg?ver=807d5201&fit=1200,900",
+              "kurz": "Im Verwaltungskreis Thun treten am 28. Februar zwei Parteilose zur Wahl ums Regierungsstatthalteramt an: Madeleine Amstutz und Manuel Stettler.",
+              "summary": "Im Verwaltungskreis Thun kommt es am 28. Februar 2027 zu einer Kampfwahl um das Regierungsstatthalteramt. Die frühere SVP-Grossrätin Madeleine Amstutz (47, heute parteilos) gab ihre Kandidatur am Montag, 28. Dezember 2026, bekannt; der ebenfalls parteilose Jurist Manuel Stettler (40) wird von SVP, FDP, Mitte und EDU unterstützt. Weitere Kandidaturen gibt es laut Kanton Bern nach Ablauf der Anmeldefrist nicht.",
+              "gegenstimme": "Amstutz' Unterstützungskomitee verweist auf ihre Erfahrung: zwölf Jahre im Grossen Rat, acht Jahre als Gemeindepräsidentin von Sigriswil und als Wirtschaftsprüferin der kantonalen Finanzkontrolle auch Prüfungen von Statthalterämtern. Stettlers Unterstützer heben hervor, dass er das Amt bereits als stellvertretender Regierungsstatthalter im Nachbarkreis Frutigen-Niedersimmental kennt.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Amstutz und Stettler kämpfen um Thuner Statthalteramt",
+                  "url": "https://www.swissinfo.ch/ger/amstutz-und-stettler-k%c3%a4mpfen-um-thuner-statthalteramt/92605732"
+                },
+                {
+                  "name": "BärnerBär/Nau: Thuner Statthalteramt wird in Kampfwahl besetzt",
+                  "url": "https://baernerbaer.ch/politik/regional/thuner-statthalteramt-wird-in-kampfwahl-besetzt-67219790"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-vogelgrippe-kontrollgebiete-zentralschweiz",
+              "slug": "vogelgrippe-kontrollgebiete-zentralschweiz",
+              "title": "Vogelgrippe: Strengere Regeln ab dem ersten Huhn an Zentralschweizer Seen",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🐔",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/aa7efd12029f4184a19b5e9c56118a48321a98d7-92604252.jpg?ver=e852d688&fit=1200,900",
+              "kurz": "Ab 31. Dezember gelten an mehreren Zentralschweizer Gewässern Kontrollgebiete: Schutzvorschriften schon ab einem einzigen Huhn, einer Gans oder einem Laufvogel.",
+              "summary": "Wegen einer Häufung von Vogelgrippe-Fällen hat das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) per 31. Dezember 2026 innerhalb der bestehenden Beobachtungsgebiete Kontrollgebiete verordnet, wie der Kanton Luzern am Montag mitteilte. In diesen ein Kilometer breiten Uferstreifen gelten Schutz- und Hygienevorschriften schon für Halterinnen und Halter eines einzigen Huhns, einer Gans oder eines Laufvogels. Betroffen sind unter anderem Vierwaldstätter-, Zuger-, Baldegger-, Hallwiler- und Sempachersee sowie die Reuss ab Luzern.",
+              "gegenstimme": "Für Hobbyhalter mit wenigen Tieren bedeuten die Regeln spürbaren Aufwand, weil der Auslauf auf geschlossene Aussenbereiche beschränkt werden muss. Der Kanton Luzern betont zugleich, dass Poulet und Eier weiterhin bedenkenlos gegessen werden können; die Massnahmen dienen dem Schutz der Geflügelbestände, nicht der Abwehr einer Gefahr für Konsumenten.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: In der Zentralschweiz gelten wegen Vogelgrippe neue Vorschriften",
+                  "url": "https://www.swissinfo.ch/ger/in-der-zentralschweiz-gelten-wegen-vogelgrippe-neue-vorschriften/92604265"
+                },
+                {
+                  "name": "20 Minuten: Vogelgrippe – Strengere Regeln ab einem Huhn im Kontrollgebiet",
+                  "url": "https://www.20min.ch/story/vogelgrippe-strengere-regeln-ab-einem-huhn-im-kontrollgebiet-103692549"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-graubuenden-brandschutzkontrollen-maengel",
+              "slug": "graubuenden-brandschutzkontrollen-maengel",
+              "title": "Graubünden: Bei 37 Prozent der Brandschutzkontrollen Mängel festgestellt",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🔥",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/23009250496ea6d116d7d865100d281d1ad60dd5-92603796.jpg?ver=9b1f0609&fit=1200,900",
+              "kurz": "Die Gebäudeversicherung Graubünden hat 2026 rund 5000 Brandschutzkontrollen durchgeführt – bei gut einem Drittel gab es Beanstandungen.",
+              "summary": "Die Gebäudeversicherung Graubünden (GVG) hat 2026 rund 5000 Brandschutzkontrollen durchgeführt und bei rund 37 Prozent Mängel festgestellt. Am häufigsten waren verstellte oder blockierte Fluchtwege, fehlende oder unsichtbare Fluchtwegkennzeichnungen, fehlende Löschgeräte und zu hohe Personenbelegungen. Generelle Benutzungsverbote mussten laut GVG-Direktor Marc Handlery keine verfügt werden.",
+              "gegenstimme": "Handlery relativiert die Quote: Sie liege am unteren Rand des üblichen Rahmens, und es würden auch Kleinigkeiten gezählt, die sofort behoben werden könnten. Kritisch bleibt, dass nach der Brandkatastrophe von Crans-Montana insgesamt nicht mehr kontrolliert wurde als im Vorjahr und Kontrollen laut SRF in der Regel ein bis drei Wochen im Voraus schriftlich angekündigt werden.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: Bei 37 Prozent der Bündner Brandschutzkontrollen gibt es Mängel",
+                  "url": "https://www.swissinfo.ch/ger/bei-37-prozent-der-b%c3%bcndner-brandschutzkontrollen-gibt-es-m%c3%a4ngel/92603809"
+                },
+                {
+                  "name": "SRF: Viele Mängel bei Brandschutzkontrollen in Graubünden",
+                  "url": "https://www.srf.ch/news/schweiz/unterschaetztes-risiko-viele-maengel-bei-brandschutzkontrollen-in-graubuenden"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-silvester-feuerwerk-noch-erlaubt-chur-verbot",
+              "slug": "silvester-feuerwerk-noch-erlaubt-chur-verbot",
+              "title": "Silvester: Feuerwerk trotz angenommener Initiative noch erlaubt – Chur verbietet Knaller schon jetzt",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "schweiz",
+              "icon": "🎆",
+              "edition": "evening",
+              "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/e8ec7cfbd3f5bf4c1253c2af5d50552813185686-92605206.jpg?ver=f37fc1d8&fit=1200,900",
+              "kurz": "Das an der Urne beschlossene Feuerwerksverbot gilt noch nicht. In Chur sind laute Feuerwerkskörper an Silvester aber erstmals verboten.",
+              "summary": "Obwohl Volk und Stände am 29. November 2026 die Initiative «Für eine Einschränkung von Feuerwerk» angenommen haben, ist privates Feuerwerk an Silvester 2026 und am 1. August 2027 noch erlaubt; für die Umsetzung hat Bundesbern laut der Schweizerischen Koordinationsstelle für Feuerwerk (SKF) zwei Jahre Zeit. In der Stadt Chur gilt dagegen erstmals ein kommunales Verbot von Raketen, Knallkörpern und Luftfeuerwerk; erlaubt bleibt geräuscharmes Bodenfeuerwerk wie Vulkane und Fontänen.",
+              "gegenstimme": "Die Initiative stammt von Tierschutzorganisationen und wurde von SP, Grünen, GLP und EVP unterstützt; SVP, FDP, Mitte, EDU und der Gewerbeverband lehnten sie ab. Wie strikt das Verbot wird, ist offen: Laut dem verabschiedeten Gesetzesentwurf sollen Kantone laute Feuerwerkskörper für Veranstaltungen von überregionaler Bedeutung weiterhin zulassen können.",
+              "sources": [
+                {
+                  "name": "swissinfo/Keystone-SDA: An Silvester ist dieses Jahr Feuerwerk noch erlaubt",
+                  "url": "https://www.swissinfo.ch/ger/an-silvester-ist-dieses-jahr-feuerwerk-noch-erlaubt/92605219"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Silvester in Chur erstmals ohne lärmendes Feuerwerk",
+                  "url": "https://www.swissinfo.ch/ger/silvester-in-chur-erstmals-ohne-l%c3%a4rmendes-feuerwerk/92606707"
+                },
+                {
+                  "name": "Swissvotes: Volksinitiative «Für eine Einschränkung von Feuerwerk»",
+                  "url": "https://swissvotes.ch/vote/691.00"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-meta-muse-abmahnung-verbraucherzentrale",
+              "slug": "meta-muse-abmahnung-verbraucherzentrale",
+              "title": "Meta-KI-Agent Muse: Verbraucherschützer mahnen Meta ab",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/6/0/8/shutterstock_2848616525-58ffe81f1e41ebc2.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Die Verbraucherzentrale Niedersachsen hat Meta wegen der Nutzungsbedingungen seines KI-Agenten Muse abgemahnt. Muse ist seit Dezember auch in der Schweizer Whatsapp verfügbar.",
+              "summary": "Die Verbraucherzentrale Niedersachsen hat Meta an dessen EU-Sitz in Irland wegen der Nutzungsbedingungen des KI-Agenten Muse und eines fehlenden Impressums abgemahnt. Die Bedingungen enthielten zahlreiche Klauseln, die Nutzer unangemessen benachteiligten, vor allem beim Datenschutz und bei der Transparenz. Muse erledigt Aufgaben selbstständig und kann Konten, Nachrichten und Adressbücher verknüpfen; in der Schweiz steht er Whatsapp-Nutzern laut SRF seit dem 7. Dezember zur Verfügung.",
+              "gegenstimme": "Eine Stellungnahme von Meta zur Abmahnung enthielten die gelesenen Berichte nicht. Eine Abmahnung ist noch kein Urteil: Ob die Klauseln rechtswidrig sind, müsste im Streitfall ein Gericht entscheiden. Zudem stützt sich das Verfahren auf deutsches und EU-Recht und ist für die Schweiz nicht direkt verbindlich.",
+              "sources": [
+                {
+                  "name": "heise online: Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+                  "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"
+                },
+                {
+                  "name": "SRF: Muse – Was steckt hinter der neuen KI-Funktion auf Whatsapp?",
+                  "url": "https://www.srf.ch/news/gesellschaft/muse-der-ki-agent-was-steckt-hinter-der-neuen-ki-funktion-auf-whatsapp"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-40c3-gruppenchats-manipulierbar",
+              "slug": "40c3-gruppenchats-manipulierbar",
+              "title": "40C3: Gruppenchats in Whatsapp, Signal und Threema lassen sich manipulieren",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "tech",
+              "icon": "💬",
+              "edition": "evening",
+              "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/3/7/3/Gegenhuber-Judmayer-9ee622f6eb947243.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+              "kurz": "Ein Gruppenmitglied mit umgebauter App kann einzelnen Teilnehmern andere Nachrichten zeigen als dem Rest – auch beim Schweizer Messenger Threema.",
+              "summary": "Forscher der Universität Wien, der IT:U Linz und von SBA Research haben am Chaos Communication Congress (40C3) in Hamburg gezeigt, dass ein Gruppenmitglied mit manipulierter App einzelnen Teilnehmern andere Inhalte schicken, jemanden auslassen oder Umfragen verfälschen kann. Betroffen sind laut den Forschern Whatsapp, Signal, iMessage und das Schweizer Threema. Die Verschlüsselung selbst wurde nicht geknackt; Aussenstehende können weiterhin nicht mitlesen.",
+              "gegenstimme": "Für einen Angriff braucht es ein Gruppenmitglied oder ein übernommenes Konto und derzeit noch Programmierkenntnisse; für Familienchats sehen auch die Forscher kaum Gefahr. Die Anbieter wissen laut ZDF seit Monaten vom Problem, heise spricht von ernüchternden Reaktionen der Hersteller; deren eigene Begründungen enthielten die gelesenen Berichte nicht im Detail.",
+              "sources": [
+                {
+                  "name": "heise online: 40C3 – Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+                  "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html"
+                },
+                {
+                  "name": "ZDFheute: Forscher zeigen Lücke bei Gruppenchats",
+                  "url": "https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-fico-bei-putin-eu-braucht-russland",
+              "slug": "fico-bei-putin-eu-braucht-russland",
+              "title": "Fico bei Putin: «Die EU braucht Russland»",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "🤝",
+              "edition": "evening",
+              "image": "https://images.tagesschau.de/image/e983b819-bb9d-4a73-93d9-4a006c2701ce/AAABorylIRg/AAABnSSvrFg/16x9-big/fico-putin-108.jpg?width=1280",
+              "kurz": "Der slowakische Regierungschef Robert Fico hat Wladimir Putin im Kreml getroffen und dabei die EU-Sanktionen gegen Russland kritisiert.",
+              "summary": "Der slowakische Ministerpräsident Robert Fico ist am Montag, 28. Dezember 2026, erneut mit Kremlchef Wladimir Putin in Moskau zusammengetroffen. «Die EU braucht die Russische Föderation, und die Russische Föderation braucht die EU», sagte Fico zu Beginn der Gespräche; er wolle «normale, freundschaftliche» Beziehungen und lehne einen neuen «Eisernen Vorhang» ab. Zugleich kritisierte er die EU-Sanktionen und den Beschluss, russische Gasimporte bis Ende 2027 zu beenden.",
+              "gegenstimme": "Oppositionsführer Michal Šimečka (Progressive Slowakei) kritisierte die Reise erneut; frühere Moskau-Besuche Ficos hatten in der Slowakei Massenproteste ausgelöst. Die Ukraine fordert, keine russische Energie mehr zu kaufen, weil diese den Krieg mitfinanziere. Fico hält die EU-Beschlüsse für falsch; die Slowakei ist stark von russischer Energie abhängig.",
+              "sources": [
+                {
+                  "name": "tagesschau: Fico wirbt in Moskau für Nähe zu Russland",
+                  "url": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html"
+                },
+                {
+                  "name": "Euronews: Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+                  "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+                },
+                {
+                  "name": "WELT: «Die EU braucht Russland» – Fico setzt bei Putin auf Wiederannäherung",
+                  "url": "https://www.welt.de/politik/ausland/article6b3243d3d4ca574e749cc17b/ukraine-krieg-die-eu-braucht-russland-slowakischer-ministerpraesident-fico-setzt-bei-putin-auf-wiederannaeherung.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-russland-will-an-neujahrs-waffenruhe-festhalten",
+              "slug": "russland-will-an-neujahrs-waffenruhe-festhalten",
+              "title": "Ukraine-Krieg: Russland will an der Neujahrs-Waffenruhe festhalten",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🕊️",
+              "edition": "evening",
+              "image": "https://images.welt.de/6b31c1835a25007e0a36da3a/2e0783584c659d27f740e6decbb9154f-master/ci16x9-w1200/dpa-com-261228-935-1832550-jpg",
+              "kurz": "Trotz gegenseitiger Vorwürfe von Tausenden Verstössen bereitet sich Russland laut Kreml auf die nächste Feuerpause am 31. Dezember und 1. Januar vor.",
+              "summary": "Russland wirft der Ukraine Verstösse gegen die zweitägige Weihnachts-Waffenruhe vor, will aber an der nächsten Feuerpause zum Jahreswechsel festhalten. «Wir bereiten uns nun auf die nächste vor», sagte Kremlsprecher Dmitri Peskow der Staatsagentur Tass. Von den USA vermittelt sind noch zwei Feuerpausen geplant: am 31. Dezember und 1. Januar sowie zum orthodoxen Weihnachtsfest am 6. und 7. Januar.",
+              "gegenstimme": "Die Bilanzen der Kriegsparteien widersprechen sich stark: Das russische Verteidigungsministerium meldet 3556 ukrainische Verstösse, der ukrainische Generalstab 7383 russische, teils mit Opfern. Laut Ukrainska Pravda wurde nur eine Stunde nach Ende der Weihnachtspause in vielen Regionen Raketenalarm ausgelöst, in Kiew wurden Infrastruktur und ein Wohnhaus getroffen.",
+              "sources": [
+                {
+                  "name": "WELT/dpa: Russland will offenbar an Waffenruhe zu Neujahr festhalten",
+                  "url": "https://www.welt.de/politik/ausland/article6b31c1835a25007e0a36da3a/ukraine-krieg-russland-will-offenbar-an-waffenruhe-zu-neujahr-festhalten.html"
+                },
+                {
+                  "name": "Ukrainska Pravda: Kremlin assesses Christmas ceasefire as it prepares for New Year truce",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069666/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-iran-hormus-tanker-minen-keine-verhandlungen",
+              "slug": "iran-hormus-tanker-minen-keine-verhandlungen",
+              "title": "Iran: Drei weitere Tanker vor Hormus auf Minen gelaufen – Teheran stellt Bedingungen für Gespräche",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "international",
+              "icon": "⚓",
+              "edition": "evening",
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26342427100972-1797152246.jpg?resize=1920%2C1440",
+              "kurz": "Iran meldet drei brennende Tanker nach Minentreffern in der Strasse von Hormus und will ohne Aufhebung der US-Sanktionen nicht verhandeln.",
+              "summary": "Laut iranischen Angaben sind in der Strasse von Hormus drei weitere Tanker auf Seeminen gelaufen und in Brand geraten. Teheran macht die Aufhebung der US-Sanktionen und der US-Seeblockade zur Bedingung für Verhandlungen mit Washington. US-Präsident Donald Trump erklärte laut Al Jazeera, die USA hätten die «totale Kontrolle» über die Meerenge.",
+              "gegenstimme": "Die Angaben zu den Minentreffern stammen allein von iranischer Seite; Reedereien, Flaggenstaaten und Besatzungen kamen in den gelesenen Berichten nicht zu Wort, und unabhängige Angaben zu Schäden oder Verletzten fehlen. Trumps Behauptung der «totalen Kontrolle» steht im Kontrast zu den fortgesetzten Zwischenfällen; Al Jazeera verweist zudem auf wachsende humanitäre und ökologische Schäden für Anrainer wie Oman.",
+              "sources": [
+                {
+                  "name": "SRF: Iran will ohne Aufhebung der US-Sanktionen keine Verhandlungen (Ticker)",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-iran-will-ohne-aufhebung-der-us-sanktionen-keine-verhandlungen"
+                },
+                {
+                  "name": "Al Jazeera: Iran war live – Trump boasts US in total control of Hormuz",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-gaza-gesundheitsministerium-75000-tote",
+              "slug": "gaza-gesundheitsministerium-75000-tote",
+              "title": "Gaza: Hamas-geführtes Gesundheitsministerium meldet 75'000 Tote",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "international",
+              "icon": "🕯️",
+              "edition": "evening",
+              "kurz": "Das Gesundheitsministerium in Gaza zählt seit Kriegsbeginn 75'000 Tote. Seit der Waffenruhe vom Oktober 2025 seien 1850 Menschen getötet worden.",
+              "summary": "Das Gesundheitsministerium im Gazastreifen, das zur Hamas-geführten Verwaltung gehört, hat am Montag, 28. Dezember 2026, die Zahl der seit Kriegsbeginn getöteten Palästinenser mit 75'000 angegeben. Seit Beginn der Waffenruhe im Oktober 2025 seien 1850 Menschen getötet worden, seit dem Amtsantritt der israelischen Regierung von Gadi Eisenkot am 10. Dezember 84. Das Ministerium unterscheidet nicht zwischen Zivilisten und Kämpfern; nach eigenen Angaben ist rund die Hälfte der Toten Frauen und Kinder.",
+              "gegenstimme": "Israel sagt, es ziele auf Hamas und andere Militante, die eine Bedrohung darstellten, und reagiere auf Verletzungen der Waffenruhe; seit deren Beginn wurden fünf israelische Soldaten getötet. Weil die Zahlen von einer Hamas-Behörde stammen und Kämpfer nicht ausweisen, bleiben sie politisch umstritten, auch wenn UNO-Stellen und unabhängige Fachleute die Erfassung laut AP als grundsätzlich verlässlich einstufen.",
+              "sources": [
+                {
+                  "name": "AP (via Britannica): Palestinian death toll from the Israel-Hamas war has reached 75,000",
+                  "url": "https://www.britannica.com/news/253202/caae1c4f5e21e59d72c222e2c4868425"
+                },
+                {
+                  "name": "SRF: Krieg im Nahen Osten (Ticker) – Gesundheitsministerium: 75000 palästinensische Tote",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-iran-will-ohne-aufhebung-der-us-sanktionen-keine-verhandlungen"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-28-muenchen-syrerin-nach-damaskus-zurueckgewiesen",
+              "slug": "muenchen-syrerin-nach-damaskus-zurueckgewiesen",
+              "title": "München: Syrerin und Tochter nach sechs Wochen im Transit nach Damaskus zurückgewiesen",
+              "date": "2026-12-28",
+              "time": "17:00",
+              "category": "politik",
+              "icon": "✈️",
+              "edition": "evening",
+              "image": "https://www.tagesspiegel.de/images/16453710/alternates/BASE_16_9_W1400/1798301124000/bundespolizei.jpeg",
+              "kurz": "Eine Syrerin und ihre vierjährige Tochter sind trotz UN-Intervention nach Syrien zurückgebracht worden. Laut Gericht gibt es Hinweise, dass die Pässe absichtlich vernichtet wurden.",
+              "summary": "Eine syrische Mutter und ihre vierjährige Tochter, die seit dem 14. November im Transitbereich des Münchner Flughafens festsassen, sind am Samstag, 26. Dezember 2026, per Linienflug nach Damaskus zurückgebracht worden; das deutsche Bundesinnenministerium bestätigte die Zurückweisung. Die beiden hatten ohne gültige Papiere die Einreise zum in Deutschland lebenden Ehemann verlangt und Asyl beantragt, was abgelehnt wurde. Das Verwaltungsgericht München hatte «keine ernstlichen Zweifel» an der Rechtmässigkeit der Einreiseverweigerung.",
+              "gegenstimme": "Pro Asyl spricht von einem «Akt der Unmenschlichkeit» und einem Völkerrechtsbruch und fordert die Rückholung; Bundestagsabgeordnete von SPD, Grünen und Linken kritisierten die Zurückweisung, und der UN-Kinderrechtsausschuss hatte an Heiligabend verlangt, den Rücktransport auszusetzen. Die richterliche Begründung zeichnet laut WELT allerdings ein völlig anderes Bild als jenes, das die Unterstützer verbreiteten.",
+              "sources": [
+                {
+                  "name": "Tagesspiegel/dpa: Mutter und Tochter nach Wochen am Flughafen zurück in Syrien",
+                  "url": "https://www.tagesspiegel.de/politik/dpa-flughafen-transit-in-munchen-mutter-und-tochter-vom-airport-wohl-wieder-zuruck-in-syrien-16453258.html"
+                },
+                {
+                  "name": "WELT: «Mehrfach Spülung betätigt» – Wie die Syrerin vom Münchner Flughafen ihren Pass vernichten wollte",
+                  "url": "https://www.welt.de/politik/deutschland/plus6b320d7fd4ca574e749cbad6/abschiebung-nach-damaskus-mehrfach-spuelung-betaetigt-wie-die-syrerin-vom-muenchner-flughafen-ihren-pass-vernichten-wollte.html"
                 }
               ]
             }
