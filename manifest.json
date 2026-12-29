@@ -1,6 +1,270 @@
 {
-  "updated": "2026-12-28T17:00:00+01:00",
+  "updated": "2026-12-29T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-29-kuba-bricht-diplomatische-beziehungen-zu-usa-ab",
+              "slug": "kuba-bricht-diplomatische-beziehungen-zu-usa-ab",
+              "title": "Kuba bricht die diplomatischen Beziehungen zu den USA ab – UN-Sicherheitsrat tagt",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "morning",
+              "kurz": "Nach dem US-Angriff auf Havanna kappt Kuba die Beziehungen zu Washington und stoppt Abschiebeflüge. China und Russland erwirken eine Sondersitzung des UN-Sicherheitsrats.",
+              "summary": "Kubas Aussenminister Bruno Rodríguez hat am Montag den Abbruch der diplomatischen Beziehungen zu den USA erklärt; Kuba will US-Diplomaten ausweisen und keine Abschiebeflüge mit kubanischen Staatsangehörigen mehr annehmen. Auslöser ist der US-Luftschlag auf eine Werft der Streitkräfte in Havanna, bei dem laut Präsident Miguel Díaz-Canel eine Person verletzt wurde. Auf Antrag Chinas und Russlands tagt der UN-Sicherheitsrat am Dienstag in einer Sondersitzung.",
+              "gegenstimme": "Präsident Trump bezeichnet Kuba als «Basis ausländischer Mächte» und sagt, der Schlag habe ein Drohnen- und Raketenprogramm getroffen; die US-Regierung droht mit weiteren Angriffen. Die US-Demokraten verlangen dagegen Belege für eine unmittelbare Bedrohung und wollen Aussenminister Marco Rubio vor dem Senat befragen. Kuba selbst bestreitet jede Bedrohung der USA, hält aber am Recht auf Verteidigungswaffen fest.",
+              "sources": [
+                {
+                  "name": "Politico: Cuba suspends diplomatic relations with the US",
+                  "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+                },
+                {
+                  "name": "Al Jazeera: Cuba cuts diplomatic ties with US after attack",
+                  "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+                },
+                {
+                  "name": "WELT: UN-Sicherheitsrat tagt zu Kuba (Liveticker)",
+                  "url": "https://www.welt.de/politik/ausland/article6b3218065a25007e0a36deae/kuba-trump-nennt-kuba-basis-auslaendischer-maechte-china-und-russland-berufen-un-sicherheitsrat-ein.html"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Strassenproteste in Genf, Basel, Bern",
+                  "url": "https://www.swissinfo.ch/ger/strassenproteste-in-genf%2c-basel%2c-bern-gegen-us-luftangriff-auf-kuba/92607397"
+                },
+                {
+                  "name": "Blick: Proteste gegen US-Angriff auf Kuba in Bern",
+                  "url": "https://www.blick.ch/schweiz/bern/proteste-gegen-us-angriff-auf-kuba-in-bern/drqtbw1"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-hormus-us-zerstoert-iranische-seedrohne-teheran-weist-brief-zurueck",
+              "slug": "hormus-us-zerstoert-iranische-seedrohne-teheran-weist-brief-zurueck",
+              "title": "Hormus: US-Militär zerstört iranische Seedrohne – Teheran nennt US-Gesprächsangebot Propaganda",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇷",
+              "edition": "morning",
+              "kurz": "Ein US-Flugzeug hat laut Centcom eine minenlegende Seedrohne der Revolutionsgarden zerstört. Iran weist einen durchgesickerten Gesprächsbrief von Vance und Bessent zurück.",
+              "summary": "Das US-Zentralkommando Centcom hat am Montag nach eigenen Angaben eine Seedrohne der iranischen Revolutionsgarden zerstört, die in der Strasse von Hormus Minen legen sollte; ein US-Flugzeug traf das unbemannte Boot mit Präzisionsmunition. Gleichzeitig wies die iranische Führung einen an US-Medien durchgesickerten Brief von Vizepräsident JD Vance und Finanzminister Scott Bessent zurück, der direkte Gespräche anbietet. Teheran sprach von Propaganda, die einen weiteren Angriff auf Iran vorbereiten solle.",
+              "gegenstimme": "Die US-Regierung sagt, das Gesprächsangebot solle eine Eskalation verhindern, und stellt die Drohnenschläge als Schutz der Handelsschifffahrt dar. Iran sieht im Brief dagegen nur vorgetäuschte Verhandlungsbereitschaft, weil er keine Zusagen zu Sanktionen und Ölblockade enthält, und verweist auf den US-Angriff auf Kuba als Beleg für Missachtung des Völkerrechts. Eine iranische Darstellung zur zerstörten Drohne liegt nicht vor.",
+              "sources": [
+                {
+                  "name": "Fox News: US forces take out Iranian sea drone",
+                  "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"
+                },
+                {
+                  "name": "Centcom auf X (Primärquelle)",
+                  "url": "https://x.com/CENTCOM/status/2137692876062515306"
+                },
+                {
+                  "name": "The Guardian: Iran dismisses leaked US talks proposal",
+                  "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-putin-raeumt-technischen-fehler-bei-rakete-ueber-finnland-ein",
+              "slug": "putin-raeumt-technischen-fehler-bei-rakete-ueber-finnland-ein",
+              "title": "Putin räumt ein: Über Finnland abgeschossener Marschflugkörper war russisch",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇫🇮",
+              "edition": "morning",
+              "kurz": "Im Telefonat mit Finnlands Präsident Stubb spricht Putin von einer «technischen Störung» der Ch-101-Rakete und bestätigt eine weitere Luftraumverletzung.",
+              "summary": "Kremlchef Wladimir Putin hat im Telefonat mit dem finnischen Präsidenten Alexander Stubb eingeräumt, dass der vergangene Woche über Finnland abgeschossene Marschflugkörper eine russische Ch-101 war. Die Rakete sei wegen einer «technischen Störung» von ihrer Flugbahn abgewichen, der Vorfall sei unbeabsichtigt. Putin bestätigte zudem, dass ein Frachtflugzeug vom Typ An-124 den finnischen Luftraum drei Minuten lang verletzt habe.",
+              "gegenstimme": "Der deutsche Ex-General Roland Kather spricht in der WELT mit Blick auf die erneute Luftraumverletzung von einer «klaren Provokation» gegenüber dem Nato-Staat. Russland betont dagegen, es sei sich der Verantwortung bewusst und werde den Fall genau untersuchen. Ob die Erklärung mit der technischen Störung zutrifft, kann von aussen niemand überprüfen.",
+              "sources": [
+                {
+                  "name": "tagesschau: Putin spricht von «technischer Störung»",
+                  "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+                },
+                {
+                  "name": "WELT: Putin räumt «technischen Fehler» bei russischer Rakete ein",
+                  "url": "https://www.welt.de/politik/ausland/article6b32895dd4ca574e749cc8bd/russland-putin-telefoniert-mit-finnlands-praesident-stubb-und-raeumt-technischen-fehler-bei-russischer-rakete-ein.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-datasport-hackerangriff-ueber-eine-million-datensaetze",
+              "slug": "datasport-hackerangriff-ueber-eine-million-datensaetze",
+              "title": "Hackerangriff auf Datasport: Daten von über einer Million Sportlern kopiert",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "kurz": "Unbekannte haben beim Zeitmessungs- und Anmeldedienst Datasport rund 100'000 Anmeldungen und die Datenbank myDS mit über einer Million Einträgen kopiert.",
+              "summary": "Unbekannte sind am Montagmorgen in die Systeme des Schweizer Sportdienstleisters Datasport eingedrungen und haben Daten kopiert. Betroffen sind rund 100'000 Online-Anmeldungen für Wettkämpfe und die Sportlerdatenbank myDS mit über einer Million Einträgen, in einzelnen Fällen auch IBAN-Nummern. Kreditkarten- und Zugangsdaten sind laut der Firma nicht betroffen.",
+              "gegenstimme": "Datasport betont, den Angriff gestoppt und die Lücke sofort geschlossen zu haben. Kritisch ist, dass es trotz der nach dem Angriff vom Januar 2024 umgesetzten Massnahmen erneut zu einem Datenabfluss kam – das räumt die Firma selbst ein. Ein Teil der myDS-Angaben (Name, Jahrgang, Wohnort, Resultate) war ohnehin öffentlich; heikel sind vor allem die nicht öffentlichen Kontaktdaten und die IBAN-Nummern.",
+              "sources": [
+                {
+                  "name": "Datasport: Cyberangriff auf Datasport (Primärquelle)",
+                  "url": "https://datasport.com/de/cyberangriff"
+                },
+                {
+                  "name": "swissinfo/Keystone-SDA: Hacker stehlen über eine Million Daten bei Datasport",
+                  "url": "https://www.swissinfo.ch/ger/hacker-stehlen-%c3%bcber-eine-million-daten-bei-datasport/92608016"
+                },
+                {
+                  "name": "SRF: Cyberangriffe und Datenlecks (Ticker)",
+                  "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-stehlen-ueber-eine-million-daten-bei-datasport"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-koeniz-hiv-strafverfahren-nach-sextreffen",
+              "slug": "koeniz-hiv-strafverfahren-nach-sextreffen",
+              "title": "Köniz: Nach Sextreffen mit möglichem HIV-Risiko läuft ein Strafverfahren",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Die Berner Staatsanwaltschaft ermittelt wegen Verdachts auf fahrlässige Körperverletzung. Der gesuchte Teilnehmer hat sich bisher nicht gemeldet.",
+              "summary": "Nach einem privaten Sextreffen am 25. Dezember in Köniz-Liebefeld hat die Berner Staatsanwaltschaft ein Strafverfahren wegen Verdachts auf fahrlässige Körperverletzung eröffnet, wie die Kantonspolizei Keystone-SDA bestätigte. Eine der beteiligten Personen ist HIV-positiv. Der Teilnehmer, der sich angesteckt haben könnte, hat sich laut Polizei bis Montag nicht gemeldet.",
+              "gegenstimme": "Der Positivrat Schweiz, die Interessenvertretung von Menschen mit HIV, kritisiert die fehlende medizinische Einordnung des Aufrufs: Menschen unter wirksamer Therapie mit nicht nachweisbarer Viruslast könnten das Virus beim Sex nicht übertragen. Co-Präsident Alex Schneider fragt, ob Fachpersonen beigezogen und Therapiestatus, Viruslast und Art der Kontakte berücksichtigt wurden. Die Polizei sagt, das Vorgehen sei sorgfältig geprüft worden.",
+              "sources": [
+                {
+                  "name": "Nau.ch/Keystone-SDA: Strafverfahren nach privatem Sextreffen in Köniz BE",
+                  "url": "https://www.nau.ch/politik/bundeshaus/strafverfahren-nach-privatem-sextreffen-in-koniz-be-67219804"
+                },
+                {
+                  "name": "Der Bund: Staatsanwaltschaft ermittelt wegen möglicher HIV-Ansteckung (Übersicht Bern)",
+                  "url": "https://www.derbund.ch/bern"
+                },
+                {
+                  "name": "20 Minuten: HIV-Risiko nach Sextreffen in Köniz – warum die Zeit drängt",
+                  "url": "https://www.20min.ch/story/medizinische-hilfe-hiv-risiko-nach-sextreffen-in-koeniz-warum-die-zeit-draengt-103692261"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-sudan-erklaert-aethiopien-zum-aggressorstaat",
+              "slug": "sudan-erklaert-aethiopien-zum-aggressorstaat",
+              "title": "Sudan erklärt Äthiopien zum «Aggressorstaat» – Tausende fliehen aus dem Grenzgebiet",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇸🇩",
+              "edition": "morning",
+              "kurz": "Khartum ruft seinen Botschafter aus Addis Abeba zurück und wirft Äthiopien Unterstützung der RSF vor. UN-Chef Guterres warnt vor einem regionalen Krieg.",
+              "summary": "Sudan hat seinen Botschafter aus Äthiopien zurückgerufen und das Nachbarland zum «Aggressorstaat» erklärt, weil es die paramilitärische RSF unterstütze und Angriffe von seinem Gebiet aus zulasse. Im Grenzbundesstaat Gadarif flohen laut der UN-Migrationsorganisation IOM innert zwei Tagen weitere 3550 Menschen. UN-Generalsekretär António Guterres äusserte «grosse Sorge» und warnte vor verheerenden Folgen, falls die Feindseligkeiten nicht enden.",
+              "gegenstimme": "Äthiopien weist die Vorwürfe zurück. Sudan sagt, es habe Belege, hat diese aber bisher nicht öffentlich vorgelegt; auch zur Lage an der Front widersprechen sich die Kriegsparteien. Unabhängige Beobachter haben vor Ort kaum Zugang.",
+              "sources": [
+                {
+                  "name": "BBC: Sudan accuses Ethiopia of backing paramilitary RSF",
+                  "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo"
+                },
+                {
+                  "name": "Al Jazeera: Thousands flee Sudan border fighting as Ethiopia tensions rise",
+                  "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-nigeria-zamfara-mindestens-21-tote-bei-ueberfall",
+              "slug": "nigeria-zamfara-mindestens-21-tote-bei-ueberfall",
+              "title": "Nigeria: Bewaffnete töten in Zamfara mindestens 21 Dorfbewohner",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇳🇬",
+              "edition": "morning",
+              "kurz": "Angreifer auf Motorrädern überfielen im Nordwesten Nigerias ein Dorf während einer Feier. Fünf Stunden dauerte der Angriff, bis Soldaten eingriffen.",
+              "summary": "Bewaffnete haben am Sonntag im Dorf Tungar Sakke im nordwestnigerianischen Bundesstaat Zamfara mindestens 21 Menschen getötet. Laut Bewohnern schossen die Angreifer während einer Namensgebungsfeier wahllos um sich, drei Menschen verbrannten in einem Haus. Der Angriff dauerte laut einem Bewohner fünf Stunden, bis Soldaten eingriffen.",
+              "gegenstimme": "Nigerias Vizepräsident versprach an einer Wahlkampfveranstaltung, die Sicherheit wiederherzustellen; Bewohner schildern dagegen, dass Militär erst nach Stunden eintraf. Al Jazeera ordnet den Bericht thematisch unter «Boko Haram» ein, obwohl Augenzeugen und Behörden von kriminellen Banden sprechen – eine dschihadistische Täterschaft ist nicht belegt.",
+              "sources": [
+                {
+                  "name": "Al Jazeera (AFP/AP): Gunmen kill at least 21 in Nigeria's northwest",
+                  "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+                },
+                {
+                  "name": "Reuters via ThePrint: Gunmen kill at least 18 in Nigeria village",
+                  "url": "https://theprint.in/world/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say/3138809/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-thailand-gericht-suspendiert-25-senatoren",
+              "slug": "thailand-gericht-suspendiert-25-senatoren",
+              "title": "Thailand: Oberstes Gericht suspendiert 25 Senatoren wegen Wahlmanipulation",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "🇹🇭",
+              "edition": "morning",
+              "kurz": "Die Senatoren sollen die Senatswahl 2024 abgesprochen haben. Die Vorwürfe reichen bis ins Umfeld der Regierungspartei Bhumjaithai.",
+              "summary": "Thailands Oberster Gerichtshof hat am Montag 25 amtierende Senatoren suspendiert, denen Absprachen zur Manipulation der Senatswahl 2024 vorgeworfen werden. Das Gericht nahm eine Klage der Wahlkommission gegen insgesamt 77 Personen an. Bis zum Urteil dürfen die Senatoren weder abstimmen noch an Sitzungen teilnehmen.",
+              "gegenstimme": "Premierminister Anutin Charnvirakul, der in einer früheren Untersuchung belastet wurde, bestreitet jede Beteiligung; für alle 77 Beschuldigten gilt die Unschuldsvermutung. Die Vorwürfe gehen auf Beschwerden unterlegener Kandidaten zurück, die Stimmenkauf und Manipulationen geltend machten.",
+              "sources": [
+                {
+                  "name": "Bangkok Post (Reuters): Supreme Court suspends 25 senators",
+                  "url": "https://www.bangkokpost.com/thailand/politics/3379371/supreme-court-suspends-25-senators-in-votemanipulation-case"
+                },
+                {
+                  "name": "Al Jazeera: Thailand's Supreme Court suspends 25 senators",
+                  "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-40c3-starlink-terminal-gehackt",
+              "slug": "40c3-starlink-terminal-gehackt",
+              "title": "40C3: Wiener Studenten knacken Starlink-Terminals aus der Ferne",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "kurz": "Am Chaos Communication Congress zeigten zwei TU-Wien-Studenten den ersten vollständigen Fernzugriff auf eine Starlink-Schüssel. SpaceX zahlte 100'000 Dollar.",
+              "summary": "Zwei Studenten der TU Wien, Georg Felber und Johannes Berndorfer, haben am 40. Chaos Communication Congress in Hamburg den ersten vollständigen Fernzugriff auf ein Starlink-Nutzerterminal vorgeführt. Über eine Kette mehrerer Schwachstellen erlangten sie Root-Rechte und konnten beliebigen Code ausführen. SpaceX zahlte ihnen laut Golem eine Prämie von 100'000 Dollar.",
+              "gegenstimme": "SpaceX hat die Forscher belohnt und die erste Lücke laut Golem nach einem Tag geschlossen – ein Hinweis auf funktionierende Meldeprozesse. Offen bleibt, wie lange Terminals verwundbar waren und ob staatliche Angreifer ähnliche Lücken bereits kennen. Der Angriff erforderte zudem eine aufwendige, mehrstufige Kette und ist kein Werkzeug für jedermann.",
+              "sources": [
+                {
+                  "name": "heise: Root-Zugriff auf Starlink – Hacker knacken Satellitenschüssel",
+                  "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html"
+                },
+                {
+                  "name": "Golem: Starlink-Terminals gehackt – Wiener Studenten kassieren 100'000 Dollar",
+                  "url": "https://www.golem.de/news/starlink-terminals-gehackt-wiener-studenten-kassieren-100-000-us-dollar-praemie-2612-216783.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-mistral-bestaetigt-angriff-auf-vibe-sandboxes",
+              "slug": "mistral-bestaetigt-angriff-auf-vibe-sandboxes",
+              "title": "Mistral AI bestätigt Einbruch in Sandboxes seines KI-Assistenten Vibe",
+              "date": "2026-12-29",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "kurz": "Ein Angreifer griff Anfang November auf Arbeitsumgebungen von Vibe zu. Mistral informierte erst an Heiligabend und rät, Schlüssel und Passwörter zu ersetzen.",
+              "summary": "Das französische KI-Unternehmen Mistral AI hat einen Einbruch in seine Cloud-Infrastruktur bestätigt: Ein unbekannter Angreifer verschaffte sich Zugriff auf eine begrenzte Zahl von Sandboxes seines KI-Assistenten Vibe, die am 3. und 4. November erstellt wurden. Mistral informierte Betroffene erst an Heiligabend per E-Mail und rät, dort gespeicherte Zugangsdaten und Schlüssel zu widerrufen oder zu ersetzen.",
+              "gegenstimme": "Mistral betont, nur während des Angriffs aktive Umgebungen seien erreichbar gewesen, ältere und spätere Daten seien nicht kompromittiert. Kritisch ist die Frist von rund sieben Wochen bis zur Information der Kunden. Zudem zeigt der Fall ein Grundproblem: Nutzer legen in Arbeitsumgebungen von KI-Agenten oft Passwörter und API-Schlüssel ab.",
+              "sources": [
+                {
+                  "name": "heise: Unbefugter Zugriff auf Mistral-Sandboxes",
+                  "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html"
+                },
+                {
+                  "name": "BleepingComputer: Mistral AI discloses breach, asks users to rotate credentials",
+                  "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-28",
       "editions": {
