@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:00:00+01:00",
+  "updated": "2026-12-29T12:00:00+01:00",
   "days": [
     {
       "date": "2026-12-29",
@@ -258,6 +258,341 @@
                 {
                   "name": "BleepingComputer: Mistral AI discloses breach, asks users to rotate credentials",
                   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-29-grossbritannien-unterstuetzt-us-angriff-auf-kuba-nicht",
+              "slug": "grossbritannien-unterstuetzt-us-angriff-auf-kuba-nicht",
+              "title": "Grossbritannien unterstützt US-Angriff auf Kuba nicht",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "midday",
+              "kurz": "Der britische Aussenminister Ed Miliband sagt, London habe keine Belege gesehen, die den US-Angriff auf Kuba völkerrechtlich rechtfertigen würden.",
+              "summary": "Grossbritannien verweigert dem US-Militärschlag gegen Kuba die Unterstützung. Aussenminister Ed Miliband erklärte am Dienstag, seine Regierung habe keine Beweise gesehen, welche die Aktion nach Völkerrecht rechtfertigen würden.",
+              "gegenstimme": "Donald Trump begründet den Angriff damit, kubanische Drohnen und Raketen seien eine Bedrohung für die USA gewesen; laut ihm wurden alle Offensivwaffen zerstört. Einige Labour-Abgeordnete wiederum finden Milibands Kritik zu schwach, weil er die USA nicht ausdrücklich eines Völkerrechtsbruchs bezichtigte.",
+              "sources": [
+                {
+                  "name": "The Guardian: UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+                  "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+                },
+                {
+                  "name": "BBC: UK can't support the US strikes on Cuba (Liveticker)",
+                  "url": "https://www.bbc.co.uk/news/live/c3y0xv8jlpgwt"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-leverkusen-hauseinsturz-weiterhin-sechs-vermisste",
+              "slug": "leverkusen-hauseinsturz-weiterhin-sechs-vermisste",
+              "title": "Leverkusen: Suche nach sechs Vermissten in den Trümmern geht weiter",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🚒",
+              "edition": "midday",
+              "kurz": "Einen Tag nach dem Einsturz eines Mehrfamilienhauses in Leverkusen sind zwei Tote geborgen; die Feuerwehr vermutet noch sechs Menschen unter den Trümmern.",
+              "summary": "In Leverkusen suchen die Rettungskräfte weiter nach Vermissten. Nach dem Einsturz des Wohnhauses am Montag wurden zwei Tote geborgen. Inzwischen geht die Feuerwehr noch von sechs Personen unter den Trümmern aus; die Ursache ist weiterhin unbekannt.",
+              "gegenstimme": "Der nordrhein-westfälische Innenminister Herbert Reul vermutet, die Explosion sei von oben ausgegangen, bezeichnete dies aber selbst als reine Spekulation. Die Polizei hat eine Ursache bislang nicht festgestellt und ermittelt in alle Richtungen.",
+              "sources": [
+                {
+                  "name": "SRF: Wohnhaus in Leverkusen eingestürzt – sechs Personen vermisst",
+                  "url": "https://www.srf.ch/news/international/nordrhein-westfalen-wohnhaus-in-leverkusen-eingestuerzt-sechs-personen-vermisst"
+                },
+                {
+                  "name": "Tagesschau/WDR: Liveblog – Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
+                  "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+                },
+                {
+                  "name": "Spiegel: Hauseinsturz in Leverkusen – in den Trümmern sollen sich noch sechs Vermisste befinden",
+                  "url": "https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-landi-cyberangriff-webshop-e-mail-adressen",
+              "slug": "landi-cyberangriff-webshop-e-mail-adressen",
+              "title": "Cyberangriff auf Landi: Unbefugte greifen E-Mail-Adressen von Kunden ab",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "midday",
+              "kurz": "Nach einem Cyberangriff auf den Landi-Webshop informiert der Detailhändler seine Kundschaft; Passwörter und Zahlungsdaten seien laut Firma nicht betroffen.",
+              "summary": "Unbekannte haben sich Zugang zum Onlineshop von Landi verschafft und E-Mail-Adressen von Kundinnen und Kunden abgegriffen. Landi informiert die Kundschaft per E-Mail und warnt vor gefälschten Nachrichten.",
+              "gegenstimme": "Landi erklärt, den Zugriff unterbunden und die Sicherheitslücke geschlossen zu haben; Hinweise auf einen Missbrauch gebe es bisher nicht. Offen bleibt jedoch, wie viele Personen betroffen sind und wie lange der Zugriff dauerte.",
+              "sources": [
+                {
+                  "name": "SRF: Sicherheitsvorfall bei Landi – Hacker gelangen an Kundendaten",
+                  "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-sicherheitsvorfall-bei-landi-hacker-gelangen-an-kundendaten"
+                },
+                {
+                  "name": "Watson/Keystone-SDA: Nach Cyberattacke auf Landi – Unbefugte greifen auf Daten zu",
+                  "url": "https://www.watson.ch/schweiz/datenschutz/189187392-nach-cyberattacke-auf-landi-unbefugte-greifen-auf-daten-zu"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-volg-nimmt-onlineshop-vorsorglich-vom-netz",
+              "slug": "volg-nimmt-onlineshop-vorsorglich-vom-netz",
+              "title": "Volg nimmt wegen Cyberbedrohung Onlineshop vom Netz",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🛒",
+              "edition": "midday",
+              "kurz": "Volg hat seinen Onlineshop vorsorglich abgeschaltet; bestehende Bestellungen werden weiterhin ausgeliefert, im neuen Jahr soll der Shop zurückkehren.",
+              "summary": "Der Detailhändler Volg hat seinen Onlineshop wegen der angespannten Cyberbedrohungslage vorübergehend vom Netz genommen. Laut Volg handelt es sich um eine rein vorsorgliche Massnahme zum Schutz der Kundschaft.",
+              "gegenstimme": "Volg bezeichnet die Abschaltung als Vorsorge und meldet selbst keinen erfolgreichen Angriff. Für die Kundschaft bedeutet sie dennoch, dass über die Feiertage keine neuen Bestellungen über den Shop möglich sind.",
+              "sources": [
+                {
+                  "name": "Volg Shop: Mitteilung zur vorübergehenden Abschaltung (Primärquelle)",
+                  "url": "https://www.volgshop.ch/"
+                },
+                {
+                  "name": "Watson/AWP-SDA: Volg nimmt Onlineshop aus Sicherheitsgründen vom Netz",
+                  "url": "https://www.watson.ch/schweiz/digital/165889648-volg-nimmt-onlineshop-aus-sicherheitsgruenden-vom-netz"
+                },
+                {
+                  "name": "20 Minuten: Volg – Website wegen Cyberbedrohung vorübergehend offline genommen",
+                  "url": "https://www.20min.ch/story/cyberbedrohungslage-volg-website-wegen-angriffswelle-praeventiv-offline-genommen-103693387"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-aargau-neue-regeln-fuer-blitzer-ab-2027",
+              "slug": "aargau-neue-regeln-fuer-blitzer-ab-2027",
+              "title": "Aargau: Ab 2027 gelten strengere Regeln für Blitzer",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🚗",
+              "edition": "midday",
+              "kurz": "Im Aargau dürfen semistationäre Blitzer ab 1. Januar nur noch 72 Stunden am selben Ort messen; fest installierte Anlagen brauchen eine Bewilligung der Regierung.",
+              "summary": "Im Kanton Aargau treten am 1. Januar 2027 die neuen Blitzerregeln in Kraft. Fest installierte Anlagen brauchen künftig eine Bewilligung des Regierungsrats, und semistationäre Geräte dürfen höchstens 72 Stunden am selben Standort eingesetzt werden.",
+              "gegenstimme": "Die Stimmbevölkerung hatte die Initiative «Blitzerabzocke stoppen!» im März 2026 angenommen. Ausnahmen bleiben möglich, wenn an einem Ort ein erhebliches Sicherheitsproblem besteht und andere Massnahmen fehlen. Die Polizei betont, sie werde die neuen Vorgaben einhalten.",
+              "sources": [
+                {
+                  "name": "SRF: Mobile Blitzer im Aargau – Nur noch 72 Stunden am selben Ort",
+                  "url": "https://www.srf.ch/news/schweiz/blitzer-im-aargau-nach-drei-tagen-wird-den-aargauer-blitzern-der-stecker-gezogen"
+                },
+                {
+                  "name": "Kanton Aargau: Bulletin zur Regierungsratssitzung (Primärquelle)",
+                  "url": "https://www.ag.ch/de/medien/medienmitteilungen?mm=bulletin-zur-regierungsratssitzung-2e3fc8c4-eefa-47c9-bbd0-d8061109ef23_de"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-hormus-katarischer-gastanker-getroffen",
+              "slug": "hormus-katarischer-gastanker-getroffen",
+              "title": "Katarischer Gastanker in der Strasse von Hormus getroffen",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🚢",
+              "edition": "midday",
+              "kurz": "Der Flüssiggastanker «Bu Samra» wurde von mehreren nicht identifizierten Objekten getroffen und beschädigt; die Besatzung blieb unverletzt.",
+              "summary": "Der katarische Flüssiggastanker «Bu Samra» ist am Montag beim Durchfahren der Strasse von Hormus von mehreren nicht identifizierten Objekten getroffen worden. Laut der Reederei Nakilat wurde das Schiff beschädigt, niemand an Bord wurde verletzt.",
+              "gegenstimme": "Nakilat nennt keinen Verantwortlichen. Beim früheren Vorfall mit dem Tanker «Al Shamal» hatte Katar den Iran beschuldigt und bei der UNO gegen das Vorgehen protestiert.",
+              "sources": [
+                {
+                  "name": "Nakilat: «Bu Samra» – vessel incident in the Strait of Hormuz (Primärquelle)",
+                  "url": "https://www.nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/"
+                },
+                {
+                  "name": "Al Jazeera: Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+                  "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-nigeria-owerri-flugzeugabsturz-vier-tote",
+              "slug": "nigeria-owerri-flugzeugabsturz-vier-tote",
+              "title": "Flugzeugabsturz in Nigeria: Vier Besatzungsmitglieder tot",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "✈️",
+              "edition": "midday",
+              "kurz": "Beim Landeanflug auf Owerri ist eine Maschine von XEJet abgestürzt; vier der fünf Besatzungsmitglieder starben, die Kopilotin überlebte.",
+              "summary": "Im Südosten Nigerias ist am Montagabend ein Flugzeug der Airline XEJet kurz vor der Landung in Owerri abgestürzt. An Bord befanden sich nur fünf Besatzungsmitglieder. Vier von ihnen kamen ums Leben, darunter der ukrainische Pilot.",
+              "gegenstimme": "Die Behörden und die Fluggesellschaft rufen dazu auf, nicht über die Absturzursache zu spekulieren. Erste Meldungen gingen noch von einem Todesopfer und drei Vermissten aus.",
+              "sources": [
+                {
+                  "name": "BBC: Owerri plane crash – Ukrainian pilot among four killed near Nigerian airport",
+                  "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo"
+                },
+                {
+                  "name": "Nigerianisches Luftfahrtministerium: Erste Mitteilung zum Absturz bei Owerri (Primärquelle)",
+                  "url": "https://statehouse.gov.ng/press-release-by-the-federal-ministry-of-aviation-and-aerospace-development/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-manipur-hinterhalt-sieben-naga-getoetet",
+              "slug": "manipur-hinterhalt-sieben-naga-getoetet",
+              "title": "Manipur: Sieben Angehörige der Naga bei Hinterhalt getötet",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇮🇳",
+              "edition": "midday",
+              "kurz": "Im nordostindischen Bundesstaat Manipur haben Bewaffnete sieben Angehörige der Naga-Minderheit getötet und zwei verletzt; die Täter sind nicht gesichert.",
+              "summary": "Im indischen Bundesstaat Manipur haben bewaffnete Angreifer am Montag im Distrikt Kamjong sieben Angehörige der Naga getötet und zwei weitere Personen verletzt. Der Angriff verschärft die seit Jahren anhaltenden ethnischen Konflikte in der Region.",
+              "gegenstimme": "Die Naga-Organisation Tangkhul Naga Long macht bewaffnete Kuki-Gruppen verantwortlich. Die Polizei sprach lediglich von bewaffneten Tätern. Zuvor waren an zwei Tagen im Dezember Angehörige der Kuki-Zo getötet worden, wofür Kuki-Zo-Gruppen eine bewaffnete Naga-Organisation verantwortlich machten.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Seven killed as ethnic violence flares in India’s Manipur",
+                  "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur"
+                },
+                {
+                  "name": "The Hindu: Seven Nagas gunned down in Manipur’s Kamjong district",
+                  "url": "https://www.thehindu.com/news/national/manipur/nagas-gunned-down-in-manipur-kamjong-district/article71866301.ece"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-hangzhou-auto-faehrt-in-fussgaenger",
+              "slug": "hangzhou-auto-faehrt-in-fussgaenger",
+              "title": "Hangzhou: Auto fährt in eine Gruppe von Fussgängern",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇨🇳",
+              "edition": "midday",
+              "kurz": "In der chinesischen Stadt Hangzhou hat ein Autofahrer mehrere Fussgänger verletzt, zwei davon schwer; der 25-jährige Fahrer wurde festgenommen.",
+              "summary": "In Hangzhou im Osten Chinas ist am Montag ein Auto an einem belebten Fussgängerstreifen in eine Menschenmenge gefahren. Mehrere Personen wurden verletzt, zwei davon schwer. Die Polizei nahm den 25-jährigen Fahrer in Gewahrsam.",
+              "gegenstimme": "Die Polizei bezeichnet den Vorfall als Verkehrsunfall. Ein Verletzter berichtete dagegen, die Fussgänger hätten bei Grün die Strasse überquert. Ob der Fahrer absichtlich handelte, ist unklar.",
+              "sources": [
+                {
+                  "name": "Watson: Auto fährt in Hangzhou in Menschenmenge",
+                  "url": "https://www.watson.ch/international/china/623330217-china-auto-faehrt-in-hangzhou-in-menschenmenge"
+                },
+                {
+                  "name": "The Straits Times/AFP: China police say multiple people injured after car ploughs through pedestrian crossing",
+                  "url": "https://www.straitstimes.com/asia/east-asia/china-police-say-multiple-people-injured-after-car-ploughs-through-pedestrian-crossing"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-bsw-nominiert-kujat-fuer-bundespraesidentenamt",
+              "slug": "bsw-nominiert-kujat-fuer-bundespraesidentenamt",
+              "title": "BSW nominiert Ex-General Kujat für das Amt des Bundespräsidenten",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "midday",
+              "kurz": "Das Bündnis Sahra Wagenknecht schickt den früheren Generalinspekteur Harald Kujat ins Rennen um die deutsche Präsidentschaft; als Favoritin gilt Ilse Aigner.",
+              "summary": "Das Bündnis Sahra Wagenknecht (BSW) nominiert den 84-jährigen früheren Generalinspekteur der Bundeswehr, Harald Kujat, für die Wahl des deutschen Bundespräsidenten am 30. Januar. Das BSW stellt nur sieben der 1260 Mitglieder der Bundesversammlung.",
+              "gegenstimme": "Sahra Wagenknecht wünscht sich einen «Friedenspräsidenten», der den Dialog mit Moskau wieder aufnimmt. Kritiker sehen Kujats Äusserungen zu Russland kritisch: Er lehnte Waffenlieferungen an die Ukraine und westliche Sanktionen ab und gehörte dem Aufsichtsrat eines von Russland finanzierten Thinktanks an.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Wahl des Bundespräsidenten – BSW schickt Ex-General Kujat ins Rennen",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+                },
+                {
+                  "name": "Spiegel: BSW schlägt Ex-General Kujat für das Bundespräsidentenamt vor",
+                  "url": "https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-extremwetter-2026-klimawandel-wwa-bericht",
+              "slug": "extremwetter-2026-klimawandel-wwa-bericht",
+              "title": "Klimabericht: 2026 brachte Hitze und Extremwetter im Rekordjahr",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🌡️",
+              "edition": "midday",
+              "kurz": "Laut World Weather Attribution trug der Klimawandel bei den meisten untersuchten Extremwetterereignissen 2026 zur Häufigkeit oder Heftigkeit bei; der November war erstmals über 2 Grad wärmer als vor der Industrialisierung.",
+              "summary": "Der Klimawandel hat 2026 die meisten der untersuchten Extremwetterereignisse verstärkt oder wahrscheinlicher gemacht. Das geht aus dem Jahresbericht von World Weather Attribution hervor. Der November lag weltweit erstmals mehr als 2 Grad Celsius über dem vorindustriellen Niveau.",
+              "gegenstimme": "El Niño trug zur Wärme und zu Dürren bei, erklärt laut den Forschenden aber nur einen Teil. Zudem hängen die Schäden auch von menschlichen Entscheiden ab, etwa vom Bauen in gefährdeten Gebieten oder von Abholzung.",
+              "sources": [
+                {
+                  "name": "World Weather Attribution: Living on a shifting baseline (Primärquelle)",
+                  "url": "https://www.worldweatherattribution.org/living-on-a-shifting-baseline-extremes-el-nino-and-the-humanitarian-cost-of-severe-weather-in-2026/"
+                },
+                {
+                  "name": "Al Jazeera: Climate change linked to 19 of 24 extreme weather events in 2026",
+                  "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-freiburg-mann-stirbt-nach-rauchentwicklung",
+              "slug": "freiburg-mann-stirbt-nach-rauchentwicklung",
+              "title": "Freiburg: Mann stirbt nach starker Rauchentwicklung in Wohnhaus",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🚒",
+              "edition": "midday",
+              "kurz": "In der Nacht auf Dienstag ist in einem Mehrfamilienhaus in Freiburg ein Mann gestorben; rund ein Dutzend Bewohner mussten das Haus vorübergehend verlassen.",
+              "summary": "In einem Mehrfamilienhaus in Freiburg ist in der Nacht auf Dienstag ein Mann ums Leben gekommen. Einsatzkräfte bargen ihn bewusstlos aus einer stark verrauchten Wohnung. Trotz Reanimation starb er noch vor Ort.",
+              "gegenstimme": "Die Ursache der Rauchentwicklung ist noch ungeklärt. Die Behörden haben bislang weder einen Unfall noch ein Fremdverschulden genannt.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Freiburg – Rauch in Wohnhaus: Mann stirbt in Wohnung",
+                  "url": "https://www.20min.ch/story/freiburg-rauch-in-wohnhaus-mann-stirbt-in-wohnung-103693339"
+                },
+                {
+                  "name": "Kantonspolizei Freiburg: Mitteilung, veröffentlicht auf Polizei.news (Primärquelle)",
+                  "url": "https://polizei.news/2026/12/29/starke-rauchentwicklung-im-mehrfamilienhaus-ein-toter-und-rund-zwoelf-evakuierte/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-thayngen-zoll-stellt-350-parfuems-sicher",
+              "slug": "thayngen-zoll-stellt-350-parfuems-sicher",
+              "title": "Thayngen: Zoll stellt 350 Parfüms als mutmassliches Diebesgut sicher",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🛃",
+              "edition": "midday",
+              "kurz": "Bei einer Ausreisekontrolle in Thayngen SH hat der Zoll 350 Parfüms, Kleider und Zahnbürstenaufsätze sichergestellt, für welche die vier Insassen keine Kaufbelege hatten.",
+              "summary": "Das Bundesamt für Zoll und Grenzsicherheit hat bei der Ausreise am Grenzübergang Thayngen im Kanton Schaffhausen 350 Parfüms, 104 Zahnbürstenaufsätze und 29 neue Kleidungsstücke sichergestellt. Es geht von mutmasslichem Diebesgut aus.",
+              "gegenstimme": "Ein Diebstahl ist bislang nicht nachgewiesen: Die Waren wurden vorläufig sichergestellt, weil die Insassen keine Kaufbelege vorlegen konnten.",
+              "sources": [
+                {
+                  "name": "20 Minuten: 350 Parfüms in drei Koffern – Zoll stoppt Auto in Thayngen SH",
+                  "url": "https://www.20min.ch/story/thayngen-sh-4-maenner-wollten-350-parfuems-zahnbuersten-und-kleider-schmuggeln-103693298"
+                },
+                {
+                  "name": "Bundesamt für Zoll und Grenzsicherheit: Mitteilung, veröffentlicht auf Polizei.news (Primärquelle)",
+                  "url": "https://polizei.news/2026/12/29/350-parfuems-in-drei-koffern-zoll-stoppt-vier-rumaenen-mit-mutmasslichem-diebesgut/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-29-denner-meldet-besseren-umsatztrend",
+              "slug": "denner-meldet-besseren-umsatztrend",
+              "title": "Denner sieht nach Umbau ersten Aufwärtstrend beim Umsatz",
+              "date": "2026-12-29",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🛍️",
+              "edition": "midday",
+              "kurz": "Denner meldet für das vierte Quartal 2026 einen verbesserten Umsatztrend, nennt aber keine konkreten Umsatzzahlen.",
+              "summary": "Beim Discounter Denner hat sich der Umsatztrend im vierten Quartal 2026 verbessert. Die Migros-Tochter führt dies auf ihre Neuausrichtung unter CEO Michel Gruber zurück, der Ende April die Führung übernahm.",
+              "gegenstimme": "Denner bewertet die ersten Massnahmen als wirksam. Da das Unternehmen keine konkreten Umsatzzahlen veröffentlichte, lässt sich das Ausmass der Verbesserung nicht überprüfen.",
+              "sources": [
+                {
+                  "name": "Swissinfo/Keystone-SDA: Denner meldet verbesserten Umsatztrend im vierten Quartal",
+                  "url": "https://www.swissinfo.ch/ger/denner-meldet-verbesserten-umsatztrend-im-vierten-quartal/92608962"
+                },
+                {
+                  "name": "Denner: Denner 2026 – Ein Jahr im Zeichen der Transformation (Primärquelle)",
+                  "url": "https://www.presseportal.ch/de/pm/100008085/100944381"
                 }
               ]
             }
