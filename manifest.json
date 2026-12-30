@@ -1,6 +1,323 @@
 {
-  "updated": "2026-12-29T17:00:00+01:00",
+  "updated": "2026-12-30T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-30",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-30-bern-erneute-pro-kuba-demo-us-botschaft-abgeriegelt",
+              "slug": "bern-erneute-pro-kuba-demo-us-botschaft-abgeriegelt",
+              "title": "Bern: Erneute Pro-Kuba-Demo, Polizei riegelt US-Botschaft ab",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🪧",
+              "edition": "morning",
+              "kurz": "Rund 200 Personen zogen am Dienstagabend durch Bern Richtung US-Botschaft, an der Spitze Vermummte. Die Polizei riegelte die Botschaft ab.",
+              "summary": "Rund 200 Personen haben am Dienstagabend in Bern gegen den US-Angriff auf Kuba demonstriert. Der Zug zog vom Bahnhofplatz durch die Innenstadt Richtung US-Botschaft, welche die Polizei mit Fahrzeugen und Schutzausrüstung abriegelte. Auch in Lausanne gab es eine Kundgebung; laut SRF blieben beide friedlich.",
+              "gegenstimme": "Die Organisatoren, darunter die Vereinigung Schweiz-Cuba, sehen im US-Angriff Imperialismus und fordern ein Ende der «Aggressionen» gegen Kuba. Nicht thematisiert wurde, dass Kuba ein Einparteienstaat ist, der eigene Proteste wie jene vom Juli 2021 unterdrückt hat; an der Spitze des Zugs marschierten zudem Vermummte.",
+              "sources": [
+                {
+                  "name": "Blick: Bern – 200 Menschen demonstrieren gegen US-Politik zu Kuba",
+                  "url": "https://www.blick.ch/schweiz/bern/bern-200-menschen-demonstrieren-gegen-us-politik-zu-kuba/4pp59jd"
+                },
+                {
+                  "name": "SRF: Konflikt zwischen USA und Kuba (Kundgebungen in Bern und Lausanne)",
+                  "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-hunderte-demonstrieren-in-lausanne-und-bern-gegen-us-angriff"
+                },
+                {
+                  "name": "Watson: Kuba-Demo in der Schweiz – Polizei riegelt US-Botschaft in Bern ab",
+                  "url": "https://www.watson.ch/schweiz/international/384321214-kuba-demo-in-der-schweiz-polizei-riegelt-us-botschaft-in-bern-ab"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-koeniz-hiv-aufruf-ohne-kantonsaerztlichen-dienst",
+              "slug": "koeniz-hiv-aufruf-ohne-kantonsaerztlichen-dienst",
+              "title": "Köniz: HIV-Aufruf der Polizei erfolgte ohne Kantonsärztlichen Dienst",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🩺",
+              "edition": "morning",
+              "kurz": "Die Kantonspolizei Bern hat vor ihrem öffentlichen Aufruf nach einem Sextreffen in Köniz den Kantonsärztlichen Dienst nicht beigezogen.",
+              "summary": "Die Kantonspolizei Bern hat vor ihrem öffentlichen Zeugenaufruf nach einem privaten Sextreffen in Köniz den Kantonsärztlichen Dienst nicht konsultiert. Das bestätigte die bernische Gesundheitsdirektion gegenüber Keystone-SDA. Die Aids-Hilfe Schweiz und der Positivrat Schweiz kritisieren den Aufruf.",
+              "gegenstimme": "Staatsanwaltschaft und Polizei verweisen darauf, dass es sich um ein Offizialdelikt handelt und sie von Amtes wegen handeln mussten; der Aufruf sollte der nicht identifizierten Person eine rechtzeitige Notfallbehandlung ermöglichen. Fachstellen halten dagegen, ein solcher Aufruf hätte medizinisch begleitet werden müssen.",
+              "sources": [
+                {
+                  "name": "SRF: Kritik an Berner Behörden nach HIV-Zeugenaufruf",
+                  "url": "https://www.srf.ch/news/schweiz/anonymes-sextreffen-kritik-an-berner-behoerden-nach-hiv-zeugenaufruf"
+                },
+                {
+                  "name": "Watson/Keystone-SDA: HIV-Aufruf erfolgte ohne Beizug von Kantonsärztlichem Dienst",
+                  "url": "https://www.watson.ch/schweiz/gesundheit/659461599-hiv-aufruf-erfolgte-ohne-beizug-von-kantonsaerztlichem-dienst-bern"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-silvester-kaltfront-sturmboeen-schnee-schweiz",
+              "slug": "silvester-kaltfront-sturmboeen-schnee-schweiz",
+              "title": "Silvester: Kaltfront bringt Sturmböen und Schnee bis in tiefe Lagen",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🌬️",
+              "edition": "morning",
+              "kurz": "Zum Jahreswechsel zieht eine Kaltfront über die Schweiz: Schnee bis 600 Meter, Böen um 100 km/h auf den Gipfeln und mögliche Einschränkungen in Skigebieten.",
+              "summary": "Zum Jahreswechsel zieht eine Kaltfront über die Schweiz. Die Schneefallgrenze sinkt an Silvester auf 600 bis 800 Meter, auf Berggipfeln werden laut Blick Böen um 100 km/h erwartet, im Flachland bis 70 km/h. Von Donnerstag bis Samstag sind in Skigebieten Einschränkungen möglich.",
+              "gegenstimme": "Ein stürmischer Jahreswechsel ist im Winter nicht aussergewöhnlich, und Prognosen über mehrere Tage sind unsicher. Ob es zu grösseren Einschränkungen kommt, hängt von Zugbahn und Stärke des Tiefs ab.",
+              "sources": [
+                {
+                  "name": "20 Minuten: «Mit Pauken und Trompeten» – an Silvester schlägt das Wetter um",
+                  "url": "https://www.20min.ch/story/wetter-schweiz-mit-pauken-und-trompeten-an-silvester-schlaegt-das-wetter-um-103693327"
+                },
+                {
+                  "name": "Blick: Wintereinbruch in den Alpen – bis zu zwei Meter Neuschnee",
+                  "url": "https://www.blick.ch/ausland/wintereinbruch-in-den-alpen-bis-zu-zwei-meter-neuschnee/hg4mqgf"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-bacs-warnt-vor-gefaelschten-rechnungs-links",
+              "slug": "bacs-warnt-vor-gefaelschten-rechnungs-links",
+              "title": "Bund warnt vor gefälschten Rechnungen mit Download-Links",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "morning",
+              "kurz": "Das Bundesamt für Cybersicherheit meldet vermehrt gefälschte Rechnungen, deren Download-Links Passwort-Diebe installieren oder auf falsche Login-Seiten führen.",
+              "summary": "Das Bundesamt für Cybersicherheit (BACS) meldet vermehrt gefälschte Rechnungen per E-Mail, die zum Herunterladen einer Datei über einen Link auffordern. Dahinter steckt oft Schadsoftware, die gespeicherte Passwörter ausliest, oder eine gefälschte Microsoft-365-Anmeldeseite.",
+              "gegenstimme": "Das BACS nennt keine Fallzahlen, es bleibt also unklar, wie stark die Masche zugenommen hat. Zudem richtet sich die Warnung vor allem an Empfängerinnen und Empfänger; die Rolle der Dienste, über welche die Schadlinks verbreitet werden, bleibt aussen vor.",
+              "sources": [
+                {
+                  "name": "BACS: Wochenrückblick – gefälschte Rechnungen mit Download-Links",
+                  "url": "https://www.bacs.admin.ch/de/26w52-de"
+                },
+                {
+                  "name": "Watson/Keystone-SDA: Bund warnt vor Schadsoftware über Rechnungs-Links",
+                  "url": "https://www.watson.ch/schweiz/digital/534270110-bund-warnt-cyberkriminelle-verbreiten-schadsoftware-ueber-rechnungs-links"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-kuba-uno-sicherheitsrat-usa-isoliert",
+              "slug": "kuba-uno-sicherheitsrat-usa-isoliert",
+              "title": "Kuba-Angriff: USA im UNO-Sicherheitsrat weitgehend isoliert",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇳",
+              "edition": "morning",
+              "kurz": "An der Dringlichkeitssitzung des UNO-Sicherheitsrats kritisierten neben Russland und China auch Frankreich und Grossbritannien den US-Angriff auf Kuba.",
+              "summary": "Der UNO-Sicherheitsrat hat am Dienstag in einer Dringlichkeitssitzung über den US-Militärschlag gegen Kuba beraten. Ausser den USA äusserten alle ständigen Mitglieder – Russland, China, Frankreich und Grossbritannien – Kritik oder Vorbehalte. UNO-Generalsekretär António Guterres nannte den Angriff einen «Bruch des Völkerrechts».",
+              "gegenstimme": "Die USA sehen sich im Recht: UNO-Botschafter Mike Waltz sagte, Trump habe das Land vor einer «wachsenden offensiven militärischen Bedrohung» geschützt, Kuba horte gefährliche Technologie. Umgekehrt führt Russland, das nun den Völkerrechtsbruch anprangert, selbst seit 2022 einen Angriffskrieg gegen die Ukraine.",
+              "sources": [
+                {
+                  "name": "The Guardian: US isolated as UN security council members condemn attack on Cuba",
+                  "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+                },
+                {
+                  "name": "Tagesschau: UN-Sicherheitsrat zu Kuba – Mahnungen, Kritik und Rechtfertigungen",
+                  "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-kuba-rubio-telefoniert-mit-castro-enkel",
+              "slug": "kuba-rubio-telefoniert-mit-castro-enkel",
+              "title": "Kuba: Rubio verhandelt mit Castro-Enkel und droht mit weiteren Schlägen",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "morning",
+              "kurz": "US-Aussenminister Marco Rubio hat mit dem Enkel von Raúl Castro telefoniert. Trump sagt, die Gespräche liefen täglich, die Geduld der USA sei aber nicht unbegrenzt.",
+              "summary": "US-Aussenminister Marco Rubio hat am 28. Dezember mit Raúl Guillermo Rodríguez Castro telefoniert, dem Enkel des früheren kubanischen Präsidenten Raúl Castro. Laut USA Today sagte Rubio, die USA wollten weiterhin eine Einigung, drohte aber mit weiteren Militäraktionen, falls es keine Fortschritte gebe. Präsident Trump sagte am Dienstag, Rubio spreche «täglich, stündlich» mit Havanna.",
+              "gegenstimme": "Aus kubanischer Sicht finden die Gespräche unter militärischem Zwang statt; Havanna hat die diplomatischen Beziehungen zu den USA abgebrochen. Die Darstellung der Gespräche stammt bisher fast nur von US-Seite, eine kubanische Version liegt in den konsultierten Quellen nicht vor.",
+              "sources": [
+                {
+                  "name": "USA Today: Rubio tells Castro's grandson US wants deal, warns of more strikes",
+                  "url": "https://www.usatoday.com/story/news/world/2026/12/29/rubio-raul-castro-grandson-deal-warning/93415908007/"
+                },
+                {
+                  "name": "SRF: Donald Trump – Geduld der USA sei nicht unbegrenzt",
+                  "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-hunderte-demonstrieren-in-lausanne-und-bern-gegen-us-angriff"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-polymarket-verdaechtige-wetten-vor-kuba-angriff",
+              "slug": "polymarket-verdaechtige-wetten-vor-kuba-angriff",
+              "title": "Kuba-Angriff: Verdächtige Wetten auf Polymarket kurz vor den Schlägen",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🎲",
+              "edition": "morning",
+              "kurz": "61 neue Polymarket-Konten setzten kurz vor dem US-Angriff auf Kuba gezielt auf einen Militärschlag. Analysten sprechen von möglichem Insiderhandel.",
+              "summary": "61 neu eröffnete Konten auf der Wettplattform Polymarket haben laut der Analysefirma BetInt kurz vor dem US-Angriff auf Kuba rund 17'000 Dollar auf einen solchen Schlag gesetzt. Ihnen winkten Gewinne von rund 143'000 Dollar. Ein Konto setzte 1127 Dollar rund 70 Minuten vor Trumps Ankündigung.",
+              "gegenstimme": "Neue Konten und gezielte Wetten beweisen keinen Insiderhandel: Vor dem Angriff gab es öffentliche Anzeichen einer Eskalation, etwa Kriegsschiffe vor Kuba und Drohungen Trumps, auf die auch gewöhnliche Spekulanten setzen konnten. Befürworter von Prognosemärkten argumentieren, solche Märkte bündelten gerade verstreute Informationen.",
+              "sources": [
+                {
+                  "name": "The Guardian: Dozens of Polymarket accounts placed bets on US strike on Cuba",
+                  "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+                },
+                {
+                  "name": "Benzinga: 61 New Polymarket Accounts Bet on US Striking Cuba",
+                  "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64469669/should-be-investigated-61-new-polymarket-accounts-bet-on-us-striking-cuba-right-before-trumps-announcement-one-trader-turned-1127-into-nearly-10000"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-nordkorea-kim-verurteilt-kuba-angriff-atomaufruestung",
+              "slug": "nordkorea-kim-verurteilt-kuba-angriff-atomaufruestung",
+              "title": "Kim Jong Un verurteilt Kuba-Angriff und kündigt atomare Aufrüstung an",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇰🇵",
+              "edition": "morning",
+              "kurz": "Nordkoreas Machthaber nennt den US-Angriff auf Kuba «tyrannisch» und will sein Atomarsenal ausbauen – hegt aber weiter «gute Gefühle» für Trump.",
+              "summary": "Nordkoreas Machthaber Kim Jong Un hat den US-Militärschlag gegen Kuba in einer Rede vor der Obersten Volksversammlung als «tyrannisch und empörend» verurteilt. Er kündigte an, das Atomwaffenarsenal weiter auszubauen; laut 20 Minuten sollen im Januar 2027 zwei neue Interkontinentalraketen-Einheiten einsatzbereit sein. Zugleich sagte er, er hege weiterhin «gute Gefühle» für Donald Trump.",
+              "gegenstimme": "Kims Äusserungen stammen aus der Staatsagentur KCNA und dienen auch der Propaganda. Nordkorea rüstet seit Jahren unabhängig von US-Einsätzen atomar auf und verstösst damit gegen Resolutionen des UNO-Sicherheitsrats; der Kuba-Angriff liefert vor allem eine neue Begründung.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: Kim Jong Un verurteilt US-Angriff auf Kuba",
+                  "url": "https://www.spiegel.de/ausland/kim-jong-un-verurteilt-us-angriff-auf-kuba-und-spricht-ueber-gute-gefuehle-fuer-donald-trump-a-f0e0813e-2251-4ffd-a609-f2caae7c944f"
+                },
+                {
+                  "name": "20 Minuten: Kim will atomar aufrüsten und sein Land beschützen",
+                  "url": "https://www.20min.ch/story/militaerschlag-gegen-kuba-kim-will-atomar-aufruesten-und-sein-land-beschuetzen-103693960"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-ukraine-angriffe-auf-kiew-vor-neujahrswaffenruhe",
+              "slug": "ukraine-angriffe-auf-kiew-vor-neujahrswaffenruhe",
+              "title": "Russische Angriffe auf Kiew kurz vor der Neujahrs-Waffenruhe",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "kurz": "In der Nacht auf Mittwoch griff Russland Kiew und weitere Städte an. Selenskyj hatte vor einem Grossangriff vor der 48-stündigen Waffenruhe gewarnt.",
+              "summary": "In der Nacht auf Mittwoch hat Russland laut ukrainischen Angaben Kiew und andere Städte mit Raketen und Drohnen angegriffen. In Browary bei Kiew wurde ein Mensch getötet, in Kiew wurden drei Personen verletzt. Präsident Selenskyj hatte zuvor gewarnt, Russland halte rund 70 Raketen für einen Grossangriff vor der Waffenruhe bereit.",
+              "gegenstimme": "Russland stellt seine Angriffe in der Regel als Schläge gegen militärische Ziele und Energieinfrastruktur dar; eine russische Stellungnahme zu dieser Nacht lag in den konsultierten Quellen nicht vor. Selenskyjs Zahl von rund 70 Raketen stützt sich auf eigene Geheimdienstangaben, die nicht unabhängig überprüfbar sind.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Russland greift Kiew vor Feuerpause an",
+                  "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+                },
+                {
+                  "name": "Al Jazeera: Zelenskyy warns Russia planning significant New Year's Eve missile attack",
+                  "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-huthi-angriffe-saudi-arabien-haefen-raeumen",
+              "slug": "huthi-angriffe-saudi-arabien-haefen-raeumen",
+              "title": "Huthi melden Angriffe auf saudische Energieanlagen und drohen Häfen",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🛢️",
+              "edition": "morning",
+              "kurz": "Die jemenitischen Huthi wollen Energieanlagen und einen Flughafen in Saudi-Arabien angegriffen haben und fordern die Räumung aller saudischen Häfen am Roten Meer.",
+              "summary": "Die jemenitischen Huthi haben am Dienstagabend nach eigenen Angaben Energieanlagen in Nadschran und Dschasan, eine Aramco-Pumpstation östlich von Yanbu und den Flughafen Abha in Saudi-Arabien angegriffen. Zugleich riefen sie zur sofortigen Räumung aller saudischen Häfen am Roten Meer auf. Saudi-Arabien bestätigte die Angriffe zunächst nicht.",
+              "gegenstimme": "Die Huthi stellen die Angriffe als Vergeltung für Luftschläge der saudisch geführten Koalition auf Ölanlagen im Jemen dar. Die Koalition sagt ihrerseits, sie habe Werkstätten für ballistische Raketen und Drohnen getroffen. Unabhängige Angaben zu Schäden oder Opfern auf beiden Seiten fehlen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+                  "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+                },
+                {
+                  "name": "Jerusalem Post: Yemen's Houthis call for evacuation of all Saudi Red Sea ports",
+                  "url": "https://www.jpost.com/middle-east/article-919755"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-cottbus-gedenktafel-synagoge-gestohlen",
+              "slug": "cottbus-gedenktafel-synagoge-gestohlen",
+              "title": "Cottbus: Gedenktafel für zerstörte Synagoge gestohlen",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "✡️",
+              "edition": "morning",
+              "kurz": "In Cottbus haben Unbekannte die Gedenktafel am Standort der 1938 zerstörten Synagoge gestohlen. Der Staatsschutz ermittelt.",
+              "summary": "Unbekannte haben in Cottbus eine Gedenktafel am Standort der früheren Synagoge gestohlen, die in der Pogromnacht 1938 zerstört worden war. Die rund zwei Meter lange Tafel verschwand vermutlich über die Weihnachtsfeiertage. Der Staatsschutz ermittelt.",
+              "gegenstimme": "Politik und mehrere Medien ordnen die Tat als Angriff auf die Erinnerungskultur beziehungsweise als Antisemitismus ein. Die Ermittler haben bisher weder Täter noch Motiv genannt.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Gedenktafel für frühere Synagoge in Cottbus gestohlen",
+                  "url": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html"
+                },
+                {
+                  "name": "Der Spiegel: Gedenktafel an Synagoge in Cottbus verschwunden",
+                  "url": "https://www.spiegel.de/panorama/justiz/antisemitismus-in-brandenburg-gedenktafel-an-synagoge-in-cottbus-verschwunden-a-244312ec-f8aa-49cf-a1c2-593aa565294c"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-spanien-ngo-zaehlt-ueber-5700-tote-migranten",
+              "slug": "spanien-ngo-zaehlt-ueber-5700-tote-migranten",
+              "title": "Spanien: NGO zählt über 5700 tote Migranten im Jahr 2026",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌊",
+              "edition": "morning",
+              "kurz": "Laut Caminando Fronteras starben 2026 mindestens 5735 Menschen auf dem Weg nach Spanien, die meisten auf der Atlantikroute zu den Kanaren.",
+              "summary": "Die spanische Organisation Caminando Fronteras hat bis zum 15. Dezember 5735 Todesfälle von Migranten auf dem Weg nach Spanien dokumentiert. Die meisten starben auf der Atlantikroute zu den Kanarischen Inseln, rund 2700 davon nach Abfahrten aus Gambia. Von Januar bis November erreichten laut Spiegel rund 30'000 Menschen die Kanaren.",
+              "gegenstimme": "Die Zahlen stammen von einer Organisation, die sich für Migranten einsetzt, und sind nicht amtlich bestätigt. Befürworter einer strikteren Politik, wie sie die künftige Regierung mit Unterstützung von Vox anstrebt, argumentieren, erst konsequente Grenzkontrollen und Abkommen mit Herkunftsländern würden die gefährlichen Überfahrten verringern.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Over 5,700 people died trying to reach Spain this year, aid group says",
+                  "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+                },
+                {
+                  "name": "Der Spiegel: 2026 mehr als 5700 Migranten auf dem Weg nach Spanien gestorben",
+                  "url": "https://www.spiegel.de/ausland/spanien-2026-mehr-als-5700-migranten-auf-dem-weg-in-das-eu-land-gestorben-a-5dc80fc4-1016-4471-b96b-8cd5ee857ed9"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-anthropic-entfernt-umber-finch-aus-claude-desktop",
+              "slug": "anthropic-entfernt-umber-finch-aus-claude-desktop",
+              "title": "Anthropic entfernt verdeckte Datensammlung aus Claude Desktop",
+              "date": "2026-12-30",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🕵️",
+              "edition": "morning",
+              "kurz": "Ein verstecktes Modul in Claude Desktop sammelte über hundert Geräte- und Nutzungsdaten. Nach Protesten hat Anthropic es entfernt.",
+              "summary": "Anthropic hat ein Modul namens «Umber Finch» aus seiner Desktop-App Claude entfernt, nachdem ein Nutzer auf X dokumentiert hatte, dass es ohne Hinweis über hundert Daten zu Hardware, System und Nutzerverhalten abfragte. Laut heise gehörte dazu etwa die Zahl der Tastaturanschläge und Mausaktionen der letzten fünf Sekunden. Anthropic spricht von einem Test gegen den verbotenen Weiterverkauf von Konten.",
+              "gegenstimme": "Anthropic begründet das Modul mit Missbrauchsbekämpfung: KI-Firmen stehen unter Druck, den Zugang zu leistungsfähigen Modellen zu kontrollieren und den Handel mit Konten zu unterbinden. Chatinhalte seien laut einem Anthropic-Vertreter nicht mitgelesen worden.",
+              "sources": [
+                {
+                  "name": "heise: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+                  "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
+                },
+                {
+                  "name": "Axios: Claude users erupt over Anthropic's hidden tracking tool",
+                  "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+                },
+                {
+                  "name": "SiliconANGLE: Anthropic removes Claude Desktop module that collected user device data",
+                  "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-29",
       "editions": {
