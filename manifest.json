@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:00:00+01:00",
+  "updated": "2026-12-30T12:00:00+01:00",
   "days": [
     {
       "date": "2026-12-30",
@@ -311,6 +311,295 @@
                 {
                   "name": "SiliconANGLE: Anthropic removes Claude Desktop module that collected user device data",
                   "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:00",
+          "articles": [
+            {
+              "id": "2026-12-30-mobiliar-cyberangriff-700000-kunden-betroffen",
+              "slug": "mobiliar-cyberangriff-700000-kunden-betroffen",
+              "title": "Mobiliar: Cyberangriff betrifft knapp 700'000 Kundinnen und Kunden",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🔓",
+              "edition": "midday",
+              "kurz": "Beim Cyberangriff auf die Mobiliar hatten die Angreifer Zugriff auf Daten von knapp 700'000 Kunden – weit mehr als die anfangs genannten 10'000.",
+              "summary": "Die Mobiliar hat am Mittwoch erstmals Details zum Cyberangriff von Anfang Dezember bekanntgegeben: Unbekannte haben sich Zugang zu Daten von knapp 700'000 Kundinnen und Kunden verschafft. Einsehbar waren Namen, Kundennummern und E-Mail-Adressen, in einigen Fällen auch Vertrags- und Schadendokumente; Passwörter waren laut Mobiliar nicht betroffen.",
+              "gegenstimme": "Kritisch ist die Kommunikation: Die Mobiliar sprach anfangs von «mehr als 10'000» Betroffenen und nannte die viel höhere Zahl erst auf Medienanfrage. Die Versicherung betont dagegen, Passwörter seien nicht betroffen und alle Betroffenen würden direkt informiert; ob Daten tatsächlich missbraucht werden, ist offen.",
+              "sources": [
+                {
+                  "name": "watson: Cyberangriff gegen Mobiliar schlimmer als befürchtet",
+                  "url": "https://www.watson.ch/schweiz/digital/786504144-cyberangriff-gegen-mobiliar-schlimmer-als-befuerchtet-700-000-kunden-betroffen"
+                },
+                {
+                  "name": "SRF: Datenleck bei Mobiliar betrifft deutlich mehr Kunden",
+                  "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-mobiliar-betrifft-deutlich-mehr-kunden"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-alois-huber-tritt-als-sbv-vizepraesident-zurueck",
+              "slug": "alois-huber-tritt-als-sbv-vizepraesident-zurueck",
+              "title": "Schuldenaffäre: Alois Huber tritt als Vize des Bauernverbands zurück",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🚜",
+              "edition": "midday",
+              "kurz": "Der Aargauer SVP-Nationalrat Alois Huber gibt per Ende Jahr das Vizepräsidium des Schweizer Bauernverbands ab. Im Nationalrat will er bleiben.",
+              "summary": "Alois Huber tritt per 31. Dezember 2026 als Vizepräsident und Vorstandsmitglied des Schweizer Bauernverbands (SBV) zurück. Er begründet dies mit der belastenden Medienberichterstattung über seine Schulden; gegen ihn waren Betreibungen über knapp 1,5 Millionen Franken eingeleitet worden. Sein Nationalratsmandat will er bis zum Ende der Amtszeit behalten.",
+              "gegenstimme": "Huber selbst sieht den Grund in der Medienberichterstattung, die ihn und seine Familie stark belastet habe; der SBV dankt ihm ohne jede Kritik für sein Engagement. Die eigene Kantonalpartei hält dagegen auch den Verbleib im Nationalrat für nicht tragbar und hatte seinen Rücktritt per Ende Wintersession gefordert.",
+              "sources": [
+                {
+                  "name": "Schweizer Bauernverband: Alois Huber tritt aus SBV-Gremien zurück",
+                  "url": "https://www.sbv-usp.ch/de/alois-huber-tritt-aus-sbv-gremien-zurueck"
+                },
+                {
+                  "name": "SRF: SVP-Nationalrat Alois Huber tritt aus Bauernverband zurück",
+                  "url": "https://www.srf.ch/news/schweiz/wegen-verschuldung-unter-druck-svp-nationalrat-alois-huber-tritt-aus-bauernverband-zurueck"
+                },
+                {
+                  "name": "Berner Zeitung: Alois Huber tritt als Vize beim Bauernverband zurück",
+                  "url": "https://www.bernerzeitung.ch/alois-huber-tritt-als-vize-beim-bauernverband-zurueck-902261054969"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-julius-baer-beendet-madoff-rechtsstreit",
+              "slug": "julius-baer-beendet-madoff-rechtsstreit",
+              "title": "Julius Bär beendet Madoff-Rechtsstreit mit Vergleich",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "🏦",
+              "edition": "midday",
+              "kurz": "Julius Bär hat die seit 2010 laufenden Madoff-Verfahren mit einem gerichtlich genehmigten Vergleich beigelegt. Kunden müssen laut Bericht bis zu 35 Prozent zurückzahlen.",
+              "summary": "Die Privatbank Julius Bär hat die Madoff/Fairfield-Verfahren mit einem von einem New Yorker Gericht genehmigten Vergleich abgeschlossen, wie sie am Dienstag bestätigte. Laut dem Portal «Inside Paradeplatz» müssen betroffene Kunden bis zu 35 Prozent der seit Jahren blockierten Gelder an den Konkursverwalter der Fairfield-Fonds zurückzahlen und die Hälfte der Verfahrenskosten tragen.",
+              "gegenstimme": "Für die Kunden ist der Vergleich nur ein Teilerfolg: Sie erhalten den grösseren Teil ihrer Gelder zurück, verlieren aber bis zu gut einen Drittel plus Kostenanteile, obwohl sie selbst Anleger im Madoff-Umfeld waren. Der Konkursverwalter wiederum verlangte die Rückzahlung, weil die Gelder über die Fairfield-Fonds aus dem Betrugssystem stammten; aus dieser Sicht ist der Vergleich ein Kompromiss.",
+              "sources": [
+                {
+                  "name": "Börsen-Zeitung/AWP: Julius Bär legt Madoff-Verfahren bei",
+                  "url": "https://www.boersen-zeitung.de/ticker/julius-baer-legt-seit-jahren-laufende-madoff-verfahren-bei-2"
+                },
+                {
+                  "name": "Swissinfo: Julius Bär brings Madoff proceedings to a close",
+                  "url": "https://www.swissinfo.ch/eng/finance-banking/julius-b%c3%a4r-brings-legal-proceedings-relating-to-the-madoff-case-to-a-close/92611068"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-schneisingen-rechenzentrum-scheitert-am-grundwasser",
+              "slug": "schneisingen-rechenzentrum-scheitert-am-grundwasser",
+              "title": "Aargau: Rechenzentrum in Schneisingen scheitert am Grundwasser",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "schweiz",
+              "icon": "🖥️",
+              "edition": "midday",
+              "kurz": "Schneisingen AG lehnt das Baugesuch der US-Firma Stack Infrastructure für ein grosses Rechenzentrum ab – wegen des Grundwasserschutzes.",
+              "summary": "Der Gemeinderat von Schneisingen AG hat das Baugesuch der US-Firma Stack Infrastructure für ein Rechenzentrum abgewiesen. Der Kanton Aargau verweigerte die nötige Ausnahmebewilligung, vor allem zum Schutz des Grundwasservorkommens. Geplant war ein 18 Meter hohes Gebäude mit der Grundfläche von zwei Fussballfeldern.",
+              "gegenstimme": "Für die Gemeinde fällt ein grosses Projekt auf einem lange brachliegenden Industrieareal weg, und der Bedarf an Rechenkapazität für Cloud und KI wächst. Anderswo scheitern solche Grossbauten am Widerstand der Bevölkerung; hier gab laut SRF nicht Politik, sondern der Gewässerschutz den Ausschlag – das Projekt wurde also nicht grundsätzlich abgelehnt.",
+              "sources": [
+                {
+                  "name": "SRF: Rechencenter im Aargau scheitert am Grundwasser",
+                  "url": "https://www.srf.ch/news/schweiz/wasserschutz-verunmoeglicht-bau-aargauer-rechencenter-von-der-natur-gebodigt"
+                },
+                {
+                  "name": "Berner Zeitung: Gemeinde stoppt geplantes Rechenzentrum",
+                  "url": "https://www.bernerzeitung.ch/schneisingen-gemeinde-stoppt-geplantes-rechenzentrum-701244292056"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-tanken-in-deutschland-ab-neujahr-teurer",
+              "slug": "tanken-in-deutschland-ab-neujahr-teurer",
+              "title": "Tanktourismus: Treibstoff in Deutschland wird ab Neujahr deutlich teurer",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "wirtschaft",
+              "icon": "⛽",
+              "edition": "midday",
+              "kurz": "Mit dem Ende des deutschen Tankrabatts dürfte der Liter ab 1. Januar um bis zu 27 Rappen teurer werden. Der Tanktourismus aus der Schweiz verliert an Reiz.",
+              "summary": "In Deutschland läuft zum Jahreswechsel der Tankrabatt, eine befristete Senkung der Energiesteuer, aus; zudem muss Treibstoff mehr Biokraftstoff enthalten. Laut «20 Minuten» könnte der Liter dadurch um rund 27 Rappen teurer werden. Derzeit ist Bleifrei laut TCS in Deutschland im Schnitt nur 3 Rappen, Diesel 22 Rappen günstiger als in der Schweiz.",
+              "gegenstimme": "Ob der Preissprung so hoch ausfällt, ist offen: Ab 6. Januar soll in Deutschland ein Spritpreisdeckel greifen, und die Preise sind zuletzt gesunken. Für Schweizer Tankstellen im Grenzgebiet dürfte das Ende des Preisvorteils eher eine Entlastung sein.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Preisschock ab 2027 – Deutschlands Tankrabatt läuft aus",
+                  "url": "https://www.20min.ch/story/preisschock-ab-2027-deutschlands-tankrabatt-laeuft-aus-lohnt-sich-ein-umweg-noch-103694012"
+                },
+                {
+                  "name": "NDR: Neue Regeln an der Zapfsäule",
+                  "url": "https://www.ndr.de/nachrichten/info/neue-regeln-an-der-zapfsaeule-viele-tanken-vor-dem-jahreswechsel,tanken-328.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-tuerkei-bringt-s400-ausser-landes",
+              "slug": "tuerkei-bringt-s400-ausser-landes",
+              "title": "Türkei bringt russische S-400 ausser Landes – Weg zum F-35 soll frei werden",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🛡️",
+              "edition": "midday",
+              "kurz": "Ankara meldet, die russischen S-400-Luftabwehrsysteme hätten die Türkei verlassen. Ziel ist die Rückkehr ins F-35-Programm der USA.",
+              "summary": "Das türkische Verteidigungsministerium hat am Mittwoch mitgeteilt, die russischen S-400-Systeme hätten das Land verlassen; ein Schreiben dazu sei an US-Verteidigungsminister Pete Hegseth gegangen. Damit will Ankara das Haupthindernis für den Kauf von F-35-Kampfjets aus den USA beseitigen. Weitere Informationen sollen am Donnerstag folgen.",
+              "gegenstimme": "Ob Washington die Angaben akzeptiert, ist offen: Das US-Gesetz knüpft das F-35-Verbot an den Besitz der S-400, und unabhängige Belege für den Abtransport oder einen Käufer fehlen bisher. Die türkische Regierung stellt den Schritt als Erfüllung der US-Bedingungen dar.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Turkiye says S-400 missile systems have left the country",
+                  "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
+                },
+                {
+                  "name": "Spiegel: Ankara bringt russisches S-400-Luftabwehrsystem ausser Landes",
+                  "url": "https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-krywyj-rih-bergleute-nach-angriff-eingeschlossen",
+              "slug": "krywyj-rih-bergleute-nach-angriff-eingeschlossen",
+              "title": "Ukraine: Über 220 Bergleute nach russischem Angriff unter Tage eingeschlossen",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "international",
+              "icon": "⛏️",
+              "edition": "midday",
+              "kurz": "Nach russischen Angriffen auf das Stromnetz fiel in Krywyj Rih der Strom aus; 223 Bergleute sassen unter Tage fest. Die Rettung läuft.",
+              "summary": "Russische Raketen- und Drohnenangriffe auf das ukrainische Energiesystem haben in der Nacht auf Mittwoch einen vollständigen Stromausfall in Krywyj Rih verursacht. Laut dem Chef des örtlichen Verteidigungsrats, Oleksandr Wilkul, sassen 223 Bergleute ohne Strom unter Tage fest; bis etwa 6 Uhr wurden 77 an die Oberfläche gebracht.",
+              "gegenstimme": "Eine russische Stellungnahme zu diesem Angriff lag nicht vor. Die Zahlen zu den Eingeschlossenen und zur Rettung stammen bisher ausschliesslich von ukrainischen Behörden und lassen sich nicht unabhängig überprüfen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff",
+                  "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b"
+                },
+                {
+                  "name": "TVP World: 223 miners trapped after Russian strikes",
+                  "url": "https://tvpworld.com/97289010/223-miners-trapped-after-russian-strikes-hit-ukraine-before-ceasefire"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-suedbaden-anschlagsplan-bundesanwaltschaft-vermutet-russland",
+              "slug": "suedbaden-anschlagsplan-bundesanwaltschaft-vermutet-russland",
+              "title": "Vereitelter Brandanschlag in Südbaden: Bundesanwaltschaft vermutet Russland",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "🕵️",
+              "edition": "midday",
+              "kurz": "Die deutsche Bundesanwaltschaft übernimmt die Ermittlungen gegen zwei Letten, die einen Brandanschlag auf einen Drohnen-Zulieferer geplant haben sollen.",
+              "summary": "Der deutsche Generalbundesanwalt hat die Ermittlungen gegen zwei Männer aus Lettland (26 und 34) übernommen, die einen Brandanschlag auf ein Unternehmen im Landkreis Breisgau-Hochschwarzwald vorbereitet haben sollen. Vorgeworfen werden ihnen die Vorbereitung einer terroristischen Straftat und Agententätigkeit zu Sabotagezwecken; die Ermittler vermuten staatliche russische Stellen hinter den Plänen.",
+              "gegenstimme": "Die Verdächtigen gelten bis zu einem Urteil als unschuldig, und öffentliche Belege für eine russische Steuerung hat die Bundesanwaltschaft nicht vorgelegt. Russland weist Vorwürfe staatlicher Sabotage in Europa regelmässig zurück; eine Stellungnahme zu diesem Fall lag nicht vor.",
+              "sources": [
+                {
+                  "name": "Spiegel: Bundesanwaltschaft übernimmt Ermittlungen zu Anschlagsplänen",
+                  "url": "https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f"
+                },
+                {
+                  "name": "FAZ/dpa: Anschlagsplan in Südbaden – Bundesanwaltschaft ermittelt",
+                  "url": "https://www.faz.net/agenturmeldungen/dpa/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt-201815003.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-karlsruhe-staerkt-rechtsschutz-im-flughafen-asylverfahren",
+              "slug": "karlsruhe-staerkt-rechtsschutz-im-flughafen-asylverfahren",
+              "title": "Karlsruhe stärkt Rechtsschutz im Asyl-Grenzverfahren am Flughafen",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "midday",
+              "kurz": "Das Bundesverfassungsgericht gibt zwei Asylbewerberinnen recht, deren Anträge am Frankfurter Flughafen im Schnellverfahren abgelehnt worden waren – obwohl das Bamf ihnen Täuschung vorwirft.",
+              "summary": "Das deutsche Bundesverfassungsgericht hat in zwei am Mittwoch veröffentlichten Beschlüssen den Verfassungsbeschwerden zweier Frauen stattgegeben, die am Flughafen Frankfurt Asyl beantragt hatten. Das Verwaltungsgericht habe die Ablehnung im beschleunigten Grenzverfahren nach der GEAS-Reform nicht eigenständig geprüft und damit ihr Grundrecht auf effektiven Rechtsschutz verletzt (Az. 2 BvR 1735/26 u. a.).",
+              "gegenstimme": "Die WELT stellt in den Vordergrund, dass das Bamf den Frauen Täuschung vorwirft: Sie reisten nach eigenen Angaben mit gefälschten Pässen und gaben eine Staatsangehörigkeit an, die die Behörden bezweifeln. Aus Sicht einer restriktiven Migrationspolitik erschwert der Entscheid schnelle Grenzverfahren. Das Gericht betont dagegen, es habe nicht über die Asylberechtigung entschieden, sondern verlange, dass Gerichte Vorwürfe wie «falsche Angaben» konkret benennen.",
+              "sources": [
+                {
+                  "name": "Bundesverfassungsgericht: Pressemitteilung zu Verfassungsbeschwerden im Asylgrenzverfahren",
+                  "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-085.html"
+                },
+                {
+                  "name": "WELT: Bamf wirft Asylbewerberinnen Täuschung vor – Karlsruhe gibt ihnen trotzdem recht",
+                  "url": "https://www.welt.de/politik/deutschland/article6b34c535a11b8fcd3184e985/migration-bamf-wirft-asylbewerberinnen-taeuschung-vor-karlsruhe-gibt-ihnen-trotzdem-recht.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-tesla-tuergriff-untersuchung-37-millionen-autos",
+              "slug": "tesla-tuergriff-untersuchung-37-millionen-autos",
+              "title": "USA weiten Tesla-Untersuchung zu Türgriffen auf 3,7 Millionen Autos aus",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "tech",
+              "icon": "🚗",
+              "edition": "midday",
+              "kurz": "Die US-Verkehrssicherheitsbehörde NHTSA prüft nun fast alle Teslas auf US-Strassen wegen elektrischer Türgriffe, die Insassen einschliessen können.",
+              "summary": "Die US-Behörde NHTSA hat ihre Untersuchung zu Teslas elektrischen Türöffnern von rund 174'000 Model Y auf etwa 3,7 Millionen Fahrzeuge aller fünf Baureihen ausgeweitet. Anlass sind 34 Beschwerden über ausgefallene Türgriffe, in 29 Fällen waren Insassen eingeschlossen. Einen Rückruf hat die Behörde bisher nicht angeordnet.",
+              "gegenstimme": "Gemessen an 3,7 Millionen Fahrzeugen ist die Zahl der Beschwerden klein, und gemeldet sind weder Unfälle noch Brände oder Todesfälle. Kritiker bemängeln aber, dass sich die Türen bei Stromausfall von aussen nicht mechanisch öffnen lassen, was Helfer behindern kann, und dass Tesla eigene Vorfallsdaten vertraulich hält.",
+              "sources": [
+                {
+                  "name": "Golem: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus",
+                  "url": "https://www.golem.de/news/elektrische-tueroeffner-us-behoerde-weitet-tuergriff-untersuchung-auf-3-7-millionen-teslas-aus-2612-216825.html"
+                },
+                {
+                  "name": "Electrek: NHTSA expands Tesla door handle probe to 3.7M cars",
+                  "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-kuba-trump-erhielt-israelische-hinweise-auf-iranische-drohnen",
+              "slug": "kuba-trump-erhielt-israelische-hinweise-auf-iranische-drohnen",
+              "title": "Kuba-Angriff: Trump erhielt israelische Hinweise auf iranische Drohnen",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "midday",
+              "kurz": "Laut Reuters wurde Trump 2025 über israelische Geheimdienstinformationen zu iranischen Drohnen auf Kuba informiert. US-Dienste haben Lieferungen nicht bestätigt.",
+              "summary": "Laut einem Reuters-Bericht mit drei anonymen Quellen erhielt US-Präsident Donald Trump im Sommer 2025 israelische Geheimdienstinformationen, wonach Iran Kuba mit Drohnen ausgestattet habe, die US-Ziele treffen könnten; zwei Quellen nennen Mar-a-Lago als mögliches Ziel. US-Geheimdienste haben Drohnenlieferungen laut dem Bericht nicht bestätigt. Trump sagte, Aussenminister Rubio verhandle «täglich, stündlich» mit kubanischen Vertretern.",
+              "gegenstimme": "Trump und seine Regierung begründen den Angriff mit der Gefahr kubanischer Drohnen für Florida; der Bericht stützt diese Darstellung teilweise. UNO-Generalsekretär Guterres nennt den Angriff dagegen völkerrechtswidrig und eine «gefährliche Eskalation», und Kritiker verweisen darauf, dass die eigenen US-Dienste die Drohnenlieferungen nicht bestätigen.",
+              "sources": [
+                {
+                  "name": "BBC: Trump says US talking to Cuba on daily basis after strikes",
+                  "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+                },
+                {
+                  "name": "ynet: Report – Israel warned Trump of possible Iranian drone threat from Cuba",
+                  "url": "https://www.ynetnews.com/article/skh9nrbfmg"
+                },
+                {
+                  "name": "Israel Hayom: Israeli intelligence on Iranian drones in Cuba",
+                  "url": "https://www.israelhayom.com/2026/12/30/israeli-intelligence-iran-drones-cuba-trump/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-30-libanon-unifil-mandat-endet",
+              "slug": "libanon-unifil-mandat-endet",
+              "title": "Libanon: Mandat der UNO-Truppe Unifil endet nach fast 50 Jahren",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "category": "international",
+              "icon": "🇺🇳",
+              "edition": "midday",
+              "kurz": "Am 31. Dezember läuft das Mandat der UNO-Friedenstruppe Unifil im Libanon aus. Der Abzug folgt 2027 – inmitten neuer Spannungen.",
+              "summary": "Das Mandat der UNO-Friedenstruppe Unifil im Libanon läuft am 31. Dezember 2026 aus, der Abzug soll 2027 abgeschlossen werden. Der UNO-Sicherheitsrat hatte im August 2025 einstimmig beschlossen, das Mandat nicht mehr zu verlängern. Unifil ist seit 1978 im Einsatz und überwacht unter anderem die «Blaue Linie» zwischen Israel und dem Libanon.",
+              "gegenstimme": "Kritiker der Mission, vor allem in Israel und den USA, werfen Unifil seit Jahren vor, die Aufrüstung der Hisbollah im Südlibanon nicht verhindert zu haben. Befürworter warnen dagegen, ohne UNO-Präsenz fehle an der Grenze ein neutraler Beobachter – gerade jetzt, da die Spannungen wieder zunehmen.",
+              "sources": [
+                {
+                  "name": "SRF: UNO-Mission endet im Libanon trotz wachsender Spannungen",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-uno-mission-endet-im-libanon-trotz-wachsender-spannungen"
+                },
+                {
+                  "name": "House of Commons Library: Lebanon and the end of UNIFIL's mandate",
+                  "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10348/"
                 }
               ]
             }
