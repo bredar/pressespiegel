@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:00:00+01:00",
+  "updated": "2026-12-31T17:21:00+01:00",
   "days": [
     {
       "date": "2026-12-31",
@@ -610,6 +610,218 @@
                 {
                   "name": "Apollo News (Einordnung): Polizeigewerkschaften warnen vor Silvester-Eskalation",
                   "url": "https://apollo-news.net/fast-linksterrorismus-polizeigewerkschaften-warnen-vor-silvester-eskalation/"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:21",
+          "articles": [
+            {
+              "id": "2026-12-31-matten-interlaken-drei-jugendliche-raub-u-haft",
+              "slug": "matten-interlaken-drei-jugendliche-raub-u-haft",
+              "title": "Matten bei Interlaken: Drei Jugendliche nach Raub in Einfamilienhaus in U-Haft",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "regional",
+              "icon": "🚔",
+              "edition": "evening",
+              "kurz": "Nach einem nächtlichen Raub in einem Einfamilienhaus im Berner Oberland fasste die Polizei drei 16- und 17-jährige Tatverdächtige.",
+              "summary": "Die Kantonspolizei Bern hat in der Nacht auf Mittwoch, 30. Dezember 2026, drei mutmassliche Täter nach einem Raub in einem Einfamilienhaus in Matten bei Interlaken angehalten. Laut Mitteilung vom Donnerstag handelt es sich um drei Minderjährige im Alter von 16 und 17 Jahren, die in Untersuchungshaft genommen wurden. Ein Bewohner des Hauses erwachte durch den Lärm, wurde mutmasslich angegriffen und dabei verletzt.",
+              "gegenstimme": "Für die drei jugendlichen Beschuldigten gilt bis zu einem rechtskräftigen Urteil die Unschuldsvermutung. Weil die Behörden weder zur Art der Verletzungen noch zu einem allfälligen Deliktsgut oder den Hintergründen der Tat Angaben machen, lässt sich die Schwere des Falls derzeit nur begrenzt einordnen.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Matten bei Interlaken – Drei mutmassliche Täter nach Raub angehalten",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html?newsID=e2ba6e58-5f65-4855-912b-6d0f2cc04974"
+                },
+                {
+                  "name": "SWI swissinfo.ch (Keystone-SDA): Berner Polizei fasst drei Jugendliche nach Raub in Matten BE",
+                  "url": "https://www.swissinfo.ch/ger/berner-polizei-fasst-drei-jugendliche-nach-raub-in-matten-be/92618748"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-oberglatt-mann-am-bahnhof-angegriffen-gleise",
+              "slug": "oberglatt-mann-am-bahnhof-angegriffen-gleise",
+              "title": "Oberglatt ZH: Zwei Unbekannte greifen 46-Jährigen am Bahnhof an und werfen ihn aufs Gleis",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "evening",
+              "kurz": "Vier Passanten retteten den schwer verletzten Mann kurz vor der Einfahrt eines Zuges zurück aufs Perron; die Täter sind flüchtig.",
+              "summary": "Am Bahnhof Oberglatt im Kanton Zürich haben am Mittwochabend gegen 18.10 Uhr zwei unbekannte Männer einen 46-jährigen Dominikaner auf dem Perron bei Gleis 1 mit Faustschlägen und Fusstritten angegriffen. Laut Kantonspolizei Zürich warf einer der Täter das Opfer anschliessend auf die Gleise. Vier Passanten halfen dem schwer verletzten Mann zurück aufs Perron, kurz bevor ein Zug auf dem Gleis einfuhr.",
+              "gegenstimme": "Die Polizei betont, dass es sich um erste Erkenntnisse handelt und sowohl der genaue Ablauf als auch das Motiv noch ungeklärt sind. Eine Beschreibung der beiden flüchtigen Täter veröffentlichten die Behörden in ihrem ersten Zeugenaufruf nicht, weshalb Spekulationen über Hintergründe verfrüht sind.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Zürich: Oberglatt – Mann bei tätlichem Angriff schwer verletzt",
+                  "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261231k_oberglatt_angriff.html"
+                },
+                {
+                  "name": "Watson: Unbekannte greifen Mann in Oberglatt ZH an – und werfen ihn aufs Gleis",
+                  "url": "https://www.watson.ch/schweiz/polizeirapport/426192411-unbekannte-greifen-mann-in-oberglatt-zh-an-und-werfen-ihn-aufs-gleis"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-schweiz-flugangebote-co2-emissionsangaben-ab-2027-pflicht",
+              "slug": "schweiz-flugangebote-co2-emissionsangaben-ab-2027-pflicht",
+              "title": "Schweiz: CO2-Emissionsangaben bei Flugangeboten ab 1. Januar 2027 Pflicht",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "schweiz",
+              "icon": "✈️",
+              "edition": "evening",
+              "kurz": "Fluggesellschaften, Reisebüros und Online-Portale müssen künftig vor der Buchung ausweisen, wie viel CO2 ein Flug voraussichtlich verursacht.",
+              "summary": "Ab dem 1. Januar 2027 müssen Anbieter von Flugangeboten in der Schweiz – darunter Airlines, Reisebüros und Online-Plattformen – bei jedem Angebot die voraussichtlichen CO2-Emissionen des Fluges angeben. Rechtsgrundlage ist Artikel 7a des CO2-Gesetzes sowie die zugehörige CO2-Verordnung. Ziel des Bundes ist es, Reisenden die Klimawirkung bereits beim Buchen transparent aufzuzeigen.",
+              "gegenstimme": "Die Umsetzung stösst in der Praxis auf Hürden: Martin Wittwer, Präsident des Schweizer Reise-Verbandes, äussert gegenüber SRF Zweifel daran, ob ausländische Fluggesellschaften die nötigen Emissionsdaten zuverlässig liefern werden. Zudem fehlt ein europaweit einheitlicher Berechnungsstandard, was Vergleiche zwischen Anbietern erschwert.",
+              "sources": [
+                {
+                  "name": "BAFU: Angabe der Emissionen bei Flugangeboten",
+                  "url": "https://www.bafu.admin.ch/de/angabe-der-emissionen-bei-flugangeboten"
+                },
+                {
+                  "name": "SRF: Fliegen ab Schweiz – CO2-Angaben werden ab 2027 Pflicht",
+                  "url": "https://www.srf.ch/wissen/klimawandel/transparenz-pflicht-ab-januar-fliegen-ab-schweiz-co2-angaben-werden-ab-2027-pflicht"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-properstar-immobilienportal-unbefugte-zugriffe-daten",
+              "slug": "properstar-immobilienportal-unbefugte-zugriffe-daten",
+              "title": "Immobilienportal Properstar: Zwei unbefugte Zugriffe – Nutzerdaten potenziell betroffen",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "tech",
+              "icon": "🔐",
+              "edition": "evening",
+              "kurz": "Am 27. November und am 21. Dezember stellte die Plattform unbefugte Systemzugriffe fest; Namen, Kontaktdaten und Passwörter könnten betroffen sein.",
+              "summary": "Das internationale Immobilienportal Properstar hat nach eigenen Angaben am 27. November und am 21. Dezember 2026 zwei unbefugte Zugriffe auf Teile seiner Systeme festgestellt. Potenziell betroffen sind Namen, E-Mail-Adressen, Telefonnummern, Immobilienanfragen sowie Passwörter, laut Fachmedien in gehashter Form. Das Unternehmen teilt mit, die Sicherheitslücken geschlossen und die Zugriffe blockiert zu haben.",
+              "gegenstimme": "Ob tatsächlich Daten abgeflossen sind, ist laut Economie Matin bisher nicht belegt. Gleichzeitig warnen Datenschützer und Fachportale, dass selbst potenziell eingesehene Angaben zu laufenden Wohnungssuchen für gezielte Phishing- und Betrugsversuche missbraucht werden könnten.",
+              "sources": [
+                {
+                  "name": "Watson: Cyberangriffe auf die Schweiz – Immobilienportal Properstar betroffen",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-immobilienportal-properstar-betroffen"
+                },
+                {
+                  "name": "Economie Matin: Properstar – les données de candidats à un logement potentiellement exposées",
+                  "url": "https://www.economiematin.fr/properstar-cyberattaque-donnees-immobilier-31-decembre-2026"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-kalifornien-gericht-lehnt-klage-meta-google-tiktok-ab",
+              "slug": "kalifornien-gericht-lehnt-klage-meta-google-tiktok-ab",
+              "title": "Kalifornien: Bundesrichter weist Klage von Meta, Google und TikTok gegen Jugendschutzgesetz ab",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "tech",
+              "icon": "📱",
+              "edition": "evening",
+              "kurz": "Ein Bundesgericht macht den Weg für das Gesetz AB 1709 frei, das ab 1. Januar 2027 suchtfördernde Funktionen für Nutzer unter 16 Jahren einschränkt.",
+              "summary": "US-Bezirksrichter Edward Davila hat am Mittwoch in Kalifornien den Eilantrag von Google, Meta und TikTok abgewiesen, das neue kalifornische Jugendschutzgesetz für soziale Medien (AB 1709) vorläufig zu stoppen. In seiner 61-seitigen Verfügung befand das Gericht, die Konzerne hätten kaum Aussicht auf Erfolg mit dem Argument, das Gesetz verstosse gegen die Meinungsfreiheit. Damit kann das Gesetz am 1. Januar 2027 in Kraft treten.",
+              "gegenstimme": "Google-Sprecher José Castaneda kündigte umgehend Berufung an: Eltern wüssten selbst am besten, was für ihre Familien richtig sei, und zu weit gefasste Gesetze untergrüben bestehende Jugendschutz-Werkzeuge der Plattformen. Kritiker aus der Tech-Branche bezweifeln zudem, dass sich «suchtfördernde» Funktionen rechtssicher abgrenzen lassen.",
+              "sources": [
+                {
+                  "name": "The Guardian: Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+                  "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+                },
+                {
+                  "name": "Mashable: Google, Meta, and TikTok lose bid to block social media law",
+                  "url": "https://mashable.com/tech/google-meta-tiktok-california-bill-social-media-addiction"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-usa-beenden-agoa-zollfreiheit-suedafrika-ruanda",
+              "slug": "usa-beenden-agoa-zollfreiheit-suedafrika-ruanda",
+              "title": "USA streichen Südafrika und Ruanda ab 1. Januar 2027 aus AGOA-Handelsabkommen",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "wirtschaft",
+              "icon": "🌍",
+              "edition": "evening",
+              "kurz": "Präsident Donald Trump beendet per Proklamation den zollfreien Marktzugang beider Länder im Rahmen des Afrika-Handelsprogramms AGOA.",
+              "summary": "US-Präsident Donald Trump hat am Mittwoch per Proklamation Südafrika und Ruanda mit Wirkung ab dem 1. Januar 2027 aus dem US-Handelspräferenzprogramm AGOA ausgeschlossen. Beide Länder verlieren damit den zollfreien Zugang für zahlreiche Exportgüter zum amerikanischen Markt. Washington begründet den Schritt mit Handelsbarrieren sowie einer Politik, die aus Sicht der US-Regierung amerikanische Sicherheits- und Aussenpolitikinteressen untergräbt.",
+              "gegenstimme": "Südafrika reagierte am Donnerstag mit dem Hinweis, umfangreiche Anstrengungen unternommen zu haben, um auf die Bedenken Washingtons einzugehen und zusätzliche Zugeständnisse anzubieten. Ökonomen und Handelsvertreter warnen, der Verlust der Zollpräferenzen könne Exportbranchen und Arbeitsplätze in den betroffenen Ländern belasten und die wirtschaftliche Annäherung an China weiter beschleunigen.",
+              "sources": [
+                {
+                  "name": "AP News: Trump administration will cut South Africa and Rwanda from the AGOA trade program",
+                  "url": "https://apnews.com/article/trump-us-south-africa-rwanda-trade-agoa-5b18b1db8995fec67b28b9680d9d8424"
+                },
+                {
+                  "name": "AFP: Trump removes South Africa, Rwanda from Africa trade deal",
+                  "url": "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-update-kuba-dissident-cuesta-morua-hausarrest",
+              "slug": "update-kuba-dissident-cuesta-morua-hausarrest",
+              "title": "Update Kuba: Dissident Manuel Cuesta Morúa nach 57 Stunden Haft unter Hausarrest",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "evening",
+              "kurz": "Nach der Festnahme im Zuge des US-Angriffs auf Havanna wurde der 63-jährige Oppositionelle aus der Polizeizelle entlassen, bleibt aber isoliert.",
+              "summary": "Der kubanische Oppositionelle Manuel Cuesta Morúa ist am Mittwoch nach 57 Stunden Haft in einer Polizeistation in Alamar (östlich von Havanna) freigelassen worden. Wie sein Bündnis Consejo para la Transición Democrática en Cuba (CTDC) am Donnerstag mitteilte, wurde der 63-Jährige jedoch unter Hausarrest gestellt und zu einer Geldstrafe von 7000 Pesos verurteilt. Die Behörden werfen ihm «Anstiftung zu Straftaten» vor.",
+              "gegenstimme": "Die kubanischen Behörden begründen den Vorwurf laut CTDC damit, Cuesta Morúa habe andere zu Protesten gegen die Regierung ermutigt. Menschenrechtsorganisationen und das CTDC weisen dies als politisch motiviert zurück und betonen, dass in Kuba keine unabhängige Justiz bestehe; zudem sei unklar, wie lange der Hausarrest gelte.",
+              "sources": [
+                {
+                  "name": "14ymedio: Liberado después de una detención de 57 horas, Cuesta Morúa está en arresto domiciliario",
+                  "url": "https://www.14ymedio.com/cuba/liberado-despues-detencion-57-horas-cuesta-morua-arresto-domiciliario_1_1135172.html"
+                },
+                {
+                  "name": "Deutsche Welle (DW): Líder opositor Manuel Cuesta Morúa, liberado por el Gobierno de Cuba",
+                  "url": "https://www.dw.com/es/l%C3%ADder-opositor-manuel-cuesta-mor%C3%BAa-liberado-por-el-gobierno-de-cuba/a-80326009"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-china-vorgehen-gegen-nicht-registrierte-christliche-gruppen-2026",
+              "slug": "china-vorgehen-gegen-nicht-registrierte-christliche-gruppen-2026",
+              "title": "China: Berichte dokumentieren verschärftes Vorgehen gegen nicht registrierte christliche Gruppen 2026",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "international",
+              "icon": "⛪",
+              "edition": "evening",
+              "kurz": "Kirchen, Menschenrechtler und Medien melden für 2026 Razzien, Festnahmen und Weihnachts-Einschränkungen gegen unabhängige Gemeinden in mehreren Provinzen.",
+              "summary": "Menschenrechtsorganisationen und unabhängige Kirchen werfen den chinesischen Behörden vor, 2026 systematisch gegen nicht staatlich registrierte christliche Gemeinden vorgegangen zu sein. Eine am Donnerstag veröffentlichte Auswertung des Guardian dokumentiert Razzien und Festnahmen in neun Provinzen, mit mindestens einer Festnahme in jedem Monat des Jahres. Auch kurz vor Weihnachten berichteten Christen laut Radio Free Asia über verschärfte Einschränkungen privater Gottesdienste und die zeitweilige Festnahme des Menschenrechtsanwalts Zhou Shifeng.",
+              "gegenstimme": "Die chinesische Regierung verweist offiziell darauf, dass Religionsfreiheit nur im Rahmen staatlich zugelassener, registrierter Kirchenverbände gilt und nicht genehmigte religiöse Versammlungen gegen nationale Vorschriften zur öffentlichen Ordnung verstossen. Unabhängige Beobachter sehen darin jedoch ein politisches Kontrollinstrument der Kommunistischen Partei.",
+              "sources": [
+                {
+                  "name": "The Guardian: China accused of crackdown on unofficial Christian groups in 2026",
+                  "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+                },
+                {
+                  "name": "Radio Free Asia: Chinese rights lawyer freed after detention amid Christmas church restrictions",
+                  "url": "https://www.rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-ungarn-neunjaehriges-roma-maedchen-erschossen",
+              "slug": "ungarn-neunjaehriges-roma-maedchen-erschossen",
+              "title": "Ungarn: 56-Jähriger erschiesst neunjähriges Roma-Mädchen – Premier fordert Untersuchung",
+              "date": "2026-12-31",
+              "time": "17:21",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Nach dem tödlichen Schuss im Dorf Zalaszentbalázs mahnt Premier Péter Magyar zur Ruhe und lässt auch mögliche Polizeiversäumnisse prüfen.",
+              "summary": "Ein 56-jähriger Mann hat am Mittwochabend im südwestungarischen Dorf Zalaszentbalázs ein neunjähriges Roma-Mädchen im Nachbarhaus mit einem Kopfschuss getötet. Premierminister Péter Magyar rief am Donnerstag zur Ruhe auf und kündigte eine umfassende Untersuchung des «entsetzlichen» Verbrechens an. Der Tatverdächtige wurde festgenommen und verweigerte bei der Einvernahme die Aussage.",
+              "gegenstimme": "Während Angehörige und Medien auf mutmassliche rassistische Drohungen des Mannes in sozialen Medien verweisen, betonen erste Ermittlungsergebnisse laut Magyar, dass der Verdächtige wahrscheinlich alkoholisiert war. Ein rassistisches Tatmotiv ist somit noch nicht abschliessend erwiesen und Gegenstand der laufenden Strafuntersuchung.",
+              "sources": [
+                {
+                  "name": "The Washington Post (AP): Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+                  "url": "https://www.washingtonpost.com/world/2026/12/30/hungary-shooting-roma-child-racist-threats/aae03f0a-04a1-11f2-8f0a-79edf4db0f21_story.html"
+                },
+                {
+                  "name": "Euronews: Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing",
+                  "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing"
                 }
               ]
             }
