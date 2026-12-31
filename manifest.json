@@ -1,6 +1,386 @@
 {
-  "updated": "2026-12-30T17:00:00+01:00",
+  "updated": "2026-12-31T06:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "editions": {
+        "morning": {
+          "time": "06:00",
+          "articles": [
+            {
+              "id": "2026-12-31-parmelin-uebernimmt-verantwortung-zollverhandlungen",
+              "slug": "parmelin-uebernimmt-verantwortung-zollverhandlungen",
+              "title": "Update Zollstreit: Parmelin übernimmt die Verantwortung für die Verhandlungen",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "Der abtretende Wirtschaftsminister Guy Parmelin reagiert in der NZZ auf den kritischen GPK-Bericht zu den Zollverhandlungen mit den USA.",
+              "summary": "Bundespräsident und Wirtschaftsminister Guy Parmelin sagt in einem Interview mit der NZZ vom Donnerstag: «Ich übernehme die Verantwortung für die Zollverhandlungen.» Der Bundesrat habe seine Arbeit gut gemacht; dank Staatssekretärin Helene Budliger Artieda, dem Seco und Wirtschaftsvertretern habe die Schweiz den US-Zollsatz von 39 auf 15 Prozent senken können. Den Vorwurf der Amtsgeheimnisverletzung weist er laut Keystone-SDA zurück.",
+              "gegenstimme": "Die Geschäftsprüfungskommission des Ständerats sieht erhebliche institutionelle Mängel: Die Verwaltung habe ohne formelles Mandat des Bundesrats Vorschläge an die USA weitergeleitet, die Rolle der Wirtschaftsvertreter sei unklar gewesen. Laut früheren Berichten von Blick und Tages-Anzeiger wollte Parmelin den GPK-Bericht zudem stoppen, was im Bundesrat scheiterte.",
+              "sources": [
+                {
+                  "name": "Nau.ch (Keystone-SDA): Parmelin übernimmt die Verantwortung für die Zollverhandlungen",
+                  "url": "https://www.nau.ch/news/wirtschaft/parmelin-ubernimmt-die-verantwortung-fur-die-zollverhandlungen-67220398"
+                },
+                {
+                  "name": "NZZ: Guy Parmelin – «Ich übernehme die Verantwortung für die Zollverhandlungen»",
+                  "url": "https://www.nzz.ch/schweiz/guy-parmelin-ich-uebernehme-die-verantwortung-fuer-die-zollverhandlungen-ld.10095687"
+                },
+                {
+                  "name": "Tages-Anzeiger: Parmelin wollte GPK-Bericht zum Zollstreit mit USA stoppen",
+                  "url": "https://www.tagesanzeiger.ch/parmelin-wollte-gpk-bericht-zum-zollstreit-mit-usa-stoppen-585365126665"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-magic-pass-gehackt-viseca-schaltet-webdienst-ab",
+              "slug": "magic-pass-gehackt-viseca-schaltet-webdienst-ab",
+              "title": "Cyberwelle: Magic Pass gehackt, Viseca schaltet Webdienst vorsorglich ab",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🔐",
+              "edition": "morning",
+              "kurz": "Beim Bergbahn-Abo Magic Pass haben Unbekannte Kundendaten abgegriffen; Viseca und die BCV legen Onlinedienste vorsorglich still.",
+              "summary": "Beim Bergbahn-Abonnement Magic Pass haben sich Unbekannte in der Nacht auf den 29. Dezember Zugriff auf Kundendaten verschafft, darunter Namen, E-Mail-Adressen und teils Telefonnummern und Adressen. Der Kartenanbieter Viseca hat seine Webanwendung «one Web» vorsorglich abgeschaltet, die Waadtländer Kantonalbank ihr Onlinetrading «TradeDirect» zeitweise. Beide betonen, es liege kein Sicherheitsfall vor.",
+              "gegenstimme": "Viseca und Magic Pass betonen, Zahlungen funktionierten normal und Passwörter, Zahlungsdaten und QR-Codes seien nicht betroffen. Präventive Abschaltungen können auch als vernünftige Vorsicht gelten und müssen nicht auf eine akute Bedrohung hindeuten.",
+              "sources": [
+                {
+                  "name": "watson: Magic Pass von Cyberangriff betroffen",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen"
+                },
+                {
+                  "name": "RTS: Magic Pass – des données de clients potentiellement volées",
+                  "url": "https://www.rts.ch/info/suisse/2026/article/magic-pass-des-donnees-de-clients-potentiellement-volees-29462828.html"
+                },
+                {
+                  "name": "Nau.ch: Magic Pass gehackt – Kundendaten betroffen",
+                  "url": "https://www.nau.ch/news/schweiz/magic-pass-gehackt-kundendaten-betroffen-67220288"
+                },
+                {
+                  "name": "watson: Cyber-Alarm bei Kreditkarten-Anbieter – Viseca stellt Online-Service ein",
+                  "url": "https://www.watson.ch/schweiz/digital/800949058-cyber-alarm-bei-kreditkarten-anbieter-viseca-stellt-online-service-ein"
+                },
+                {
+                  "name": "Inside Paradeplatz: Karten-Viseca macht schlapp, Waadtland-KB ebenso",
+                  "url": "https://insideparadeplatz.ch/2026/12/30/karten-viseca-macht-schlapp-waadtland-kb-ebenso/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-bka-fahndet-nach-noname-hackerin-angriffe-auf-schweiz",
+              "slug": "bka-fahndet-nach-noname-hackerin-angriffe-auf-schweiz",
+              "title": "BKA fahndet nach mutmasslicher Entwicklerin der Hackergruppe NoName057(16)",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🕵️",
+              "edition": "morning",
+              "kurz": "Deutschland sucht die 23-jährige Russin Olga Evstratova; ihre Gruppe griff laut Bundesanwaltschaft über 200 Schweizer Websites an.",
+              "summary": "Das deutsche Bundeskriminalamt fahndet öffentlich nach der 23-jährigen Russin Olga Evstratova. Sie soll als zentrales Mitglied der prorussischen Hackergruppe NoName057(16) die Angriffssoftware DDoSia weiterentwickelt haben. Laut Bundesanwaltschaft griff die Gruppe zwischen Juni 2023 und Mai 2025 mehr als 200 Schweizer Websites an.",
+              "gegenstimme": "Evstratova gilt bis zu einem Urteil als unschuldig; die Vorwürfe stammen von deutschen Ermittlern. DDoS-Angriffe legen Websites zeitweise lahm, verschaffen aber in der Regel keinen Zugriff auf Daten; sie sind nicht mit den aktuellen Datendiebstählen bei Schweizer Firmen gleichzusetzen.",
+              "sources": [
+                {
+                  "name": "BKA: Fahndung nach Olga Evstratova",
+                  "url": "https://www.bka.de/DE/IhreSicherheit/Fahndungen/Personen/BekanntePersonen/OP_EastW/EO/Sachverhalt.html"
+                },
+                {
+                  "name": "20 Minuten: Fahndung nach Olga (23) – Hackergruppe griff auch die Schweiz an",
+                  "url": "https://www.20min.ch/story/noname05716-fahndung-nach-olga-23-hackergruppe-griff-auch-die-schweiz-an-103694416"
+                },
+                {
+                  "name": "t-online: Das BKA jagt diese Russin",
+                  "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101598086/hackergruppe-weiter-aktiv-bka-fahndet-nach-olga-evstratova.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-stadler-auftrag-boston-batteriezuege",
+              "slug": "stadler-auftrag-boston-batteriezuege",
+              "title": "Stadler liefert batterieelektrische Züge nach Boston",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🚆",
+              "edition": "morning",
+              "kurz": "Stadler baut sieben Batteriezüge für die Fairmount Line im Grossraum Boston, mit Option auf 24 weitere.",
+              "summary": "Der Ostschweizer Zugbauer Stadler liefert sieben vierteilige, batterieelektrische Doppelstockzüge an die Bostoner Verkehrsbehörde MBTA. Der am Mittwoch bekanntgegebene Vertrag enthält eine Option auf 24 weitere Züge. Die Fahrzeuge sollen ab etwa 2030 auf der Fairmount Line die Dieselzüge ersetzen.",
+              "gegenstimme": "Den Auftragswert nennen die Beteiligten nicht. Die Züge werden im Stadler-Werk in Salt Lake City gebaut, die Wertschöpfung fällt also grösstenteils in den USA an. Die MBTA hatte den Zeitplan für die Elektrifizierung der Linie bereits früher nach hinten verschoben.",
+              "sources": [
+                {
+                  "name": "Stadler: Medienmitteilung Fairmount Line (PDF)",
+                  "url": "https://www.stadlerrail.com/api/docs/x/5f869de3e3/media-release_-12-30-26_battery-kiss-for-boston_en.pdf"
+                },
+                {
+                  "name": "watson (Keystone-SDA): Stadler Rail sichert sich Auftrag im Grossraum Boston",
+                  "url": "https://www.watson.ch/wirtschaft/schweiz/493114023-stadler-rail-sichert-sich-auftrag-im-grossraum-boston"
+                },
+                {
+                  "name": "Trains: Stadler, MBTA announce order for new battery-electric trainsets",
+                  "url": "https://www.trains.com/pro/passenger/commuter-regional/stadler-mbta-announce-order-for-new-battery-electric-trainsets/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-grippewelle-steigt-corona-stagniert",
+              "slug": "grippewelle-steigt-corona-stagniert",
+              "title": "Grippewelle nimmt zu, Coronafälle stagnieren auf hohem Niveau",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "schweiz",
+              "icon": "🤒",
+              "edition": "morning",
+              "kurz": "Das BAG meldet 15,3 laborbestätigte Grippefälle pro 100'000 Personen, knapp 6 Prozent mehr als in der Vorwoche.",
+              "summary": "In der Schweiz und Liechtenstein wurden letzte Woche 15,34 laborbestätigte Grippefälle pro 100'000 Einwohner gemeldet, 5,8 Prozent mehr als in der Vorwoche. Das zeigen die am Mittwoch aktualisierten Zahlen des Bundesamts für Gesundheit (BAG). Die Coronafälle gingen nach einem Mehrjahreshoch leicht zurück, auf 16,58 pro 100'000.",
+              "gegenstimme": "Laut BAG liegen die Grippezahlen im erwarteten Bereich und deutlich unter jenen der Saison 2025/2026. Laborbestätigte Fälle bilden zudem nur einen Teil der Ansteckungen ab; aussagekräftig ist vor allem der Trend.",
+              "sources": [
+                {
+                  "name": "watson (Keystone-SDA): Grippewelle weiter ansteigend – Verbreitung von Corona stagniert",
+                  "url": "https://www.watson.ch/schweiz/gesundheit/726759326-grippewelle-weiter-ansteigend-verbreitung-von-corona-stagniert"
+                },
+                {
+                  "name": "NZZ: Neue Coronavariante Perijove und Grippe sorgen für Doppelwelle",
+                  "url": "https://www.nzz.ch/wissenschaft/neue-coronavariante-perijove-und-grippe-sorgen-fuer-doppelwelle-ld.10103591"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-bern-bahnhofplatz-mann-angegriffen-taeter-festgenommen",
+              "slug": "bern-bahnhofplatz-mann-angegriffen-taeter-festgenommen",
+              "title": "Bern: Mann am Bahnhofplatz angegriffen, mutmasslicher Täter festgenommen",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "regional",
+              "icon": "🚨",
+              "edition": "morning",
+              "kurz": "Am Dienstagabend schlug ein Mann am Berner Bahnhofplatz einem anderen mehrmals ins Gesicht; die Polizei fasste ihn kurz darauf.",
+              "summary": "Am Dienstag, 29. Dezember, kurz vor 23 Uhr, schlug ein Mann am Bahnhofplatz in Bern einem anderen Mann mehrmals ins Gesicht. Das Opfer wurde von Mitarbeitenden der Transsicura erstversorgt und mit der Ambulanz ins Spital gebracht. Dank Hinweisen einer Auskunftsperson hielt die Kantonspolizei den mutmasslichen Täter kurz darauf in der Nähe an und nahm ihn vorläufig fest.",
+              "gegenstimme": "Die Polizei nennt weder Alter noch Herkunft von Täter und Opfer und auch kein Motiv; ob sich die beiden kannten, wird noch ermittelt. Ein Einzelfall erlaubt keine Aussage über die Sicherheitslage am Bahnhof insgesamt.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Bern: Mann bei Körperverletzung verletzt – Täter angehalten",
+                  "url": "https://www.police.be.ch/de/start/themen/news/medienmitteilungen.html?newsID=02778ae6-6e77-4548-8a2f-51f61875b535"
+                },
+                {
+                  "name": "Swissinfo (Keystone-SDA): Polizei nimmt Mann nach Angriff am Berner Bahnhofplatz fest",
+                  "url": "https://www.swissinfo.ch/ger/polizei-nimmt-mann-nach-angriff-am-berner-bahnhofplatz-fest/92615782"
+                },
+                {
+                  "name": "BärnerBär: Mann am Bahnhofplatz verletzt – Verdächtiger festgenommen",
+                  "url": "https://baernerbaer.ch/ort/bern/bern-mann-am-bahnhofplatz-verletzt-tater-festgenommen-67220254"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-ukraine-zweite-waffenruhe-jahreswechsel",
+              "slug": "ukraine-zweite-waffenruhe-jahreswechsel",
+              "title": "Ukraine: Zweite Waffenruhe zum Jahreswechsel in Kraft",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🕊️",
+              "edition": "morning",
+              "kurz": "Russland und die Ukraine haben am Mittwochabend die zweite von drei 48-stündigen Feuerpausen begonnen.",
+              "summary": "Am Mittwochabend um 22.01 Uhr Schweizer Zeit ist die zweite von drei vereinbarten Waffenruhen im Ukraine-Krieg in Kraft getreten; sie dauert bis Freitagabend. Zuvor hatten sich beide Seiten heftig angegriffen: In Kiew starb laut BBC ein Mensch, Tausende waren ohne Strom und Wasser. In der russischen Stadt Lgow (Region Kursk) wurden laut dem Gouverneur bei einem ukrainischen Drohnenangriff 18 Menschen getötet, darunter ein vierjähriges Kind.",
+              "gegenstimme": "In der Ukraine wächst laut BBC die Skepsis, was 48-stündige Pausen bringen, wenn Russland davor und danach weiter Energieanlagen angreift. Russland verweist seinerseits auf ukrainische Drohnenangriffe auf russische Städte wie Lgow; die Opferzahlen beider Seiten sind unabhängig kaum überprüfbar.",
+              "sources": [
+                {
+                  "name": "BBC: Second 48-hour ceasefire between Ukraine and Russia takes effect",
+                  "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+                },
+                {
+                  "name": "WELT: Zweite von drei Feuerpausen im Ukraine-Krieg läuft",
+                  "url": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html"
+                },
+                {
+                  "name": "Al Jazeera: Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-trump-beraet-ueber-neue-angriffe-auf-iran",
+              "slug": "trump-beraet-ueber-neue-angriffe-auf-iran",
+              "title": "Trump berät in Mar-a-Lago über neue Angriffe auf den Iran",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇮🇷",
+              "edition": "morning",
+              "kurz": "Zwei Tage nach dem Angriff auf Kuba hat Trump sein Sicherheitskabinett zum Iran versammelt; entschieden ist noch nichts.",
+              "summary": "US-Präsident Donald Trump hat am Mittwoch in Mar-a-Lago mit seinen wichtigsten Sicherheitsberatern über das Vorgehen gegenüber dem Iran beraten, auch über militärische Optionen. Das berichten Fox News sowie laut WELT die New York Times, CNN und Axios. Eine Entscheidung hat Trump laut diesen Berichten noch nicht getroffen.",
+              "gegenstimme": "Trump hat in diesem Jahr laut WELT mehrfach neue Angriffe erwogen und sich dann dagegen entschieden; die Beratung muss also nicht zu einem Schlag führen. Die Berichte beruhen auf anonymen Quellen, das Weisse Haus hat keine Angriffspläne bestätigt.",
+              "sources": [
+                {
+                  "name": "WELT: Trump-Regierung erwägt offenbar neue Angriffe gegen den Iran",
+                  "url": "https://www.welt.de/politik/ausland/article6b35af06a11b8fcd3184fc47/medienberichte-trump-regierung-erwaegt-offenbar-neue-angriffe-gegen-den-iran.html"
+                },
+                {
+                  "name": "Fox News: Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+                  "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-kuba-dissident-cuesta-morua-verschwunden-kein-dialog",
+              "slug": "kuba-dissident-cuesta-morua-verschwunden-kein-dialog",
+              "title": "Kuba: Dissident Cuesta Morúa verschwunden, Havanna bestreitet Verhandlungen",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "morning",
+              "kurz": "Seit dem US-Angriff fehlt vom Oppositionellen Manuel Cuesta Morúa jede Spur; ein UNO-Ausschuss verlangt Auskunft.",
+              "summary": "Der kubanische Oppositionelle Manuel Cuesta Morúa ist laut seinem Umfeld wenige Stunden nach dem US-Angriff vom Montag in Havanna festgenommen worden; seither fehlt jedes Lebenszeichen. Der UNO-Ausschuss gegen das Verschwindenlassen hat laut Oppositionsrat und der Rechtshilfegruppe Cubalex dringliche Massnahmen beschlossen. Vizeaussenminister Carlos Fernández de Cossío bestreitet derweil formelle Verhandlungen mit Washington; es gebe nur «Kommunikation».",
+              "gegenstimme": "Die kubanische Regierung hat sich zur Festnahme laut den vorliegenden Berichten nicht geäussert; sie stellt den US-Angriff als «feige Aggression» dar. Angaben von Exil- und Oppositionsgruppen lassen sich aus Kuba heraus kaum unabhängig überprüfen.",
+              "sources": [
+                {
+                  "name": "Spiegel: Verbleib von Regierungskritiker Manuel Cuesta Morúa unklar",
+                  "url": "https://www.spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9"
+                },
+                {
+                  "name": "Al Jazeera: UN calls for 'urgent action' over Cuba opposition leader's detention",
+                  "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
+                },
+                {
+                  "name": "WELT: Kuba bestreitet formellen Dialog mit Washington",
+                  "url": "https://www.welt.de/politik/ausland/article6b35a06ea11b8fcd3184fc2e/nach-us-militaerschlag-kuba-bestreitet-formellen-dialog-mit-washington-schicksal-von-regierungskritiker-unklar.html"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-usa-verbieten-chinesische-autos-kupferzoelle",
+              "slug": "usa-verbieten-chinesische-autos-kupferzoelle",
+              "title": "USA verbieten chinesische Autos bis 2042 und erheben Kupferzölle",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "wirtschaft",
+              "icon": "🚗",
+              "edition": "morning",
+              "kurz": "Trump hat ein Gesetz gegen vernetzte Autos aus China unterzeichnet und Zölle von 15 Prozent auf raffiniertes Kupfer verfügt.",
+              "summary": "Präsident Trump hat am Mittwoch den Connected Vehicle Security Act unterzeichnet, der Import, Herstellung und Verkauf chinesischer Autos und zugehöriger Technik in den USA bis mindestens 2042 verbietet. Gleichzeitig verfügte er Zölle auf raffiniertes Kupfer: 15 Prozent ab 1. Januar 2027, 30 Prozent ab 2028. Das Gesetz gilt auch für Fahrzeuge aus Russland, Iran und Nordkorea.",
+              "gegenstimme": "China lehnt das Verbot ab: Es sei unfair, verletze Marktprinzipien und verwehre US-Konsumenten hochwertige Fahrzeuge. Laut BBC halten zudem bereits bestehende hohe Zölle chinesische Autos faktisch vom US-Markt fern; die praktische Wirkung des Gesetzes ist damit vorerst begrenzt.",
+              "sources": [
+                {
+                  "name": "BBC: Trump signs legislation to ban Chinese cars from US market",
+                  "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+                },
+                {
+                  "name": "Lianhe Zaobao (AFP): Trump announces tariffs on refined copper, bans Chinese cars until 2042",
+                  "url": "https://www.zaobao.com.sg/en/news/world/trump-announces-tariffs-refined-copper-bans-chinese-cars-until-2042"
+                },
+                {
+                  "name": "Weisses Haus: Fact Sheet zu den Kupferzöllen",
+                  "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-meta-ki-chef-wang-entschuldigt-sich",
+              "slug": "meta-ki-chef-wang-entschuldigt-sich",
+              "title": "Metas KI-Chef Alexandr Wang entschuldigt sich für Aussagen über «dumme» Menschen",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "kurz": "Eine durchgesickerte Aufnahme zeigt Wang, wie er Menschen als «so dumm» bezeichnet und KI als Ersatz für Unternehmer sieht.",
+              "summary": "Alexandr Wang, Leiter von Metas KI-Sparte, hat sich für Äusserungen auf einer privaten Veranstaltung im Sommer entschuldigt. Laut einer Tonaufnahme, die der New York Times vorliegt, nannte er Menschen «so dumm» und benutzte ein abwertendes Schimpfwort. Wang bezeichnete seine Wortwahl auf X als «völlig dumm» und «falsch».",
+              "gegenstimme": "Wang und Meta sagen, er sei gebeten worden, provokative Zukunftsszenarien durchzuspielen, und die Auszüge seien aus dem Zusammenhang gerissen. Auch der Veranstalter Greenoaks verweist auf diesen Kontext.",
+              "sources": [
+                {
+                  "name": "BBC: Meta AI boss apologises for using slur and calling humans 'stupid'",
+                  "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo"
+                },
+                {
+                  "name": "20 Minuten: «Menschen sind so dumm» – jetzt entschuldigt sich Metas KI-Chef",
+                  "url": "https://www.20min.ch/story/alexandr-wang-menschen-sind-so-dumm-jetzt-entschuldigt-sich-metas-ki-chef-103694561"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-musk-kappte-anthropic-zugang-spacex-tesla",
+              "slug": "musk-kappte-anthropic-zugang-spacex-tesla",
+              "title": "Musk kappte Zugang zu Anthropic-KI bei SpaceX und Tesla",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "morning",
+              "kurz": "Nach einem Bericht über verdecktes Training von Grok mit Claude sagt Musk, er habe den Zugang wegen eines Datenstreits selbst gesperrt.",
+              "summary": "SpaceX-Ingenieure sollen laut New York Times über ein Jahr lang KI-Modelle von Anthropic verdeckt genutzt haben, um den Chatbot Grok zu trainieren; nach Beschwerden von Anthropic sei der Zugang gesperrt worden. Elon Musk widerspricht: Er selbst habe den Zugang bei SpaceX und Tesla wegen eines Streits um «verunreinigte Daten» kurzzeitig gekappt. Tesla habe letzte Woche einen langfristigen Vertrag mit Anthropic unterzeichnet.",
+              "gegenstimme": "Musk nennt den Bericht «Halbwahrheiten und Lügen» und sagt, eine «mikroskopische» Zahl von Anthropic-Codebeispielen sei bei rund 130 Billionen Trainings-Tokens irrelevant. Ausdrücklich bestritten hat er das Training mit Anthropic-Daten laut Yahoo Finance aber nicht.",
+              "sources": [
+                {
+                  "name": "Spiegel: Elon Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt",
+                  "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db"
+                },
+                {
+                  "name": "Yahoo Finance: Musk reveals long-term Tesla deal with Anthropic",
+                  "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html"
+                },
+                {
+                  "name": "Boston Globe (NYT): How Elon Musk copied Anthropic's AI and got caught",
+                  "url": "https://www.bostonglobe.com/2026/12/30/business/musk-spacex-anthropic-ai/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-griechenland-social-media-verbot-unter-15",
+              "slug": "griechenland-social-media-verbot-unter-15",
+              "title": "Griechenland setzt ab Neujahr Social-Media-Verbot für unter 15-Jährige durch",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "politik",
+              "icon": "📵",
+              "edition": "morning",
+              "kurz": "Ab 1. Januar dürfen Kinder unter 15 in Griechenland keine Konten auf Plattformen wie Instagram, TikTok oder Facebook mehr haben.",
+              "summary": "Griechenland setzt ab 1. Januar ein Verbot grosser Social-Media-Plattformen für Kinder unter 15 Jahren durch. Das hat Premierminister Kyriakos Mitsotakis angekündigt, nach eigenen Angaben mit Zustimmung der EU-Kommission. Betroffen sind unter anderem Facebook, Instagram, TikTok, LinkedIn sowie Dienste von YouTube und Snapchat.",
+              "gegenstimme": "Kritiker solcher Verbote warnen vor Altersnachweisen, die mehr Daten von allen Nutzern verlangen, und bezweifeln die Wirksamkeit, weil Jugendliche Sperren umgehen können. Ob das Verbot für unter 16-Jährige in Australien wirkt, wird ein Jahr nach der Einführung weiterhin diskutiert.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Greece to enforce social media ban for under-15s from January 1",
+                  "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
+                },
+                {
+                  "name": "Kathimerini: Government unveils measures to enforce social media ban for under-15s",
+                  "url": "https://www.ekathimerini.com/society/1325767/government-unveils-measures-to-enforce-social-media-ban-for-under-15s/"
+                }
+              ]
+            },
+            {
+              "id": "2026-12-31-unhcr-4400-tote-auf-meeresrouten-2026",
+              "slug": "unhcr-4400-tote-auf-meeresrouten-2026",
+              "title": "UNHCR: Mindestens 4400 Tote und Vermisste auf Fluchtrouten über das Meer",
+              "date": "2026-12-31",
+              "time": "06:00",
+              "category": "international",
+              "icon": "🌊",
+              "edition": "morning",
+              "kurz": "Das UNO-Flüchtlingshilfswerk zählt für 2026 fast 90 Tote oder Vermisste pro Woche auf den sechs grössten Meeresrouten.",
+              "summary": "Auf den sechs wichtigsten Fluchtrouten über das Meer sind 2026 laut UNHCR mindestens 4400 Menschen gestorben oder werden vermisst, fast 90 pro Woche. Allein auf den Mittelmeerrouten zählte das Hilfswerk von Januar bis November 2233 Tote und Vermisste. Insgesamt wagten laut UNO weniger Menschen die Überfahrt.",
+              "gegenstimme": "Befürworter einer strengen Migrationspolitik verweisen darauf, dass die Zahl der Überfahrten sinkt, wenn Staaten konsequent kontrollieren: Grossbritannien verzeichnet laut NZZ die tiefste Nettozuwanderung seit 1997, als Folge hoher Auswanderung und jahrelang restriktiver Politik. Wer die Seenotrettung kritisiert, sieht in ihr einen Anreiz für Schlepper; Hilfsorganisationen bestreiten das.",
+              "sources": [
+                {
+                  "name": "Tagesschau: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+                  "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html"
+                },
+                {
+                  "name": "Spiegel: Mehr als 4400 Tote und Vermisste bei Bootsfluchten",
+                  "url": "https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a"
+                },
+                {
+                  "name": "NZZ: Nettozuwanderung nach Grossbritannien auf tiefstem Stand seit dreissig Jahren",
+                  "url": "https://www.nzz.ch/international/illegale-migration-ueber-den-aermelkanal-tiefster-stand-seit-2021-ld.10104373"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "editions": {
