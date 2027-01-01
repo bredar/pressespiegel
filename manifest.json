@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:09:00+01:00",
+  "updated": "2027-01-01T17:08:00+01:00",
   "days": [
     {
       "date": "2027-01-01",
@@ -655,6 +655,276 @@
                 {
                   "name": "Assemblée nationale: Communiqué zur Cyberattacke (X)",
                   "url": "https://x.com/AssembleeNat/status/2138667574959145181"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:08",
+          "articles": [
+            {
+              "id": "2027-01-01-mezzovico-zwei-tote-silvesternacht-fahndung",
+              "slug": "mezzovico-zwei-tote-silvesternacht-fahndung",
+              "title": "Mezzovico TI: Frau und Mann in der Silvesternacht getötet, Polizei fahndet nach einer Person",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "evening",
+              "kurz": "An der Via Cantonale nördlich von Lugano wurden zwei Leichen mit Stich- oder Schnittverletzungen gefunden; die Staatsanwaltschaft ermittelt.",
+              "summary": "In Mezzovico TI sind in der Silvesternacht kurz nach 2.30 Uhr an der Via Cantonale eine Frau und ein Mann tot aufgefunden worden. Laut Tessiner Staatsanwaltschaft und Kantonspolizei wiesen beide Verletzungen durch eine Klingenwaffe auf; die Behörden suchen eine Person, die mit der Tat in Verbindung stehen könnte.",
+              "gegenstimme": "Die Behörden geben wegen der laufenden Ermittlungen bewusst kaum Informationen heraus: Identität, Alter, Herkunft und Beziehung der Opfer zueinander sind offiziell nicht bekannt, ebenso wenig Motiv und Rolle der gesuchten Person. Medienberichte über junge Opfer und ein sichergestelltes Auto beruhen auf Recherchen von RSI, nicht auf einer Behördenmitteilung.",
+              "sources": [
+                {
+                  "name": "RSI: Fatto di sangue a Mezzovico, ricercata una persona",
+                  "url": "https://www.rsi.ch/info/ticino-grigioni-e-insubria/Fatto-di-sangue-a-Mezzovico-ricercata-una-persona--4354513.html"
+                },
+                {
+                  "name": "Blick: Silvesternacht in Mezzovico – Frau und Mann tot aufgefunden",
+                  "url": "https://www.blick.ch/schweiz/tessin/silvesternacht-in-mezzovico-frau-und-mann-tot-aufgefunden/tm8zevb"
+                },
+                {
+                  "name": "20 Minuten: Mezzovico TI – Gewalttat in Silvesternacht",
+                  "url": "https://www.20min.ch/story/mezzovico-ti-junge-frau-und-mann-tot-auf-kantonsstrasse-gefunden-103695208"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-schweiz-silvesterbilanz-angriffe-auf-polizei",
+              "slug": "schweiz-silvesterbilanz-angriffe-auf-polizei",
+              "title": "Silvester in der Schweiz: Polizisten verletzt, Feuerwerk gezielt auf Menschen abgefeuert",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "schweiz",
+              "icon": "🎆",
+              "edition": "evening",
+              "kurz": "Nach Zürich ziehen auch Aargau, Luzern, St. Gallen und Thurgau Bilanz: verletzte Polizisten, gesprengte Briefkästen und ein Einsatzrekord.",
+              "summary": "In mehreren Kantonen haben Unbekannte in der Silvesternacht Feuerwerk gezielt auf Menschen, Fahrzeuge und Gebäude abgefeuert; in Luzern und im Aargau wurden Polizisten verletzt. Die Kantonspolizei St. Gallen verzeichnete mit rund 120 Einsätzen einen Silvesterrekord, die Kantonspolizei Aargau rückte über 100-mal aus.",
+              "gegenstimme": "Die Bilanzen stammen fast ausschliesslich aus Polizeimitteilungen; zu den meisten Tätern gibt es keine Angaben zu Alter oder Herkunft, weil sie nicht ermittelt sind. Nur in Luzern nennt die Polizei den Festgenommenen (einen 23-jährigen Spanier). Laut Kantonspolizei Zürich stammten zahlreiche Meldungen aus Gemeinden mit Feuerwerksverbot, was zeigt, dass Verbote allein den Missbrauch nicht verhindern.",
+              "sources": [
+                {
+                  "name": "Blick: Verletzte Polizisten, brennende Autos und Böller-Angriffe in der Schweiz",
+                  "url": "https://www.blick.ch/schweiz/mittelland/aargau/silvester-in-der-schweiz-verletzte-und-angriffe-auf-polizei/y37gqg9"
+                },
+                {
+                  "name": "Nau.ch: Polizei wird in Basel und im Aargau mit Feuerwerk beschossen",
+                  "url": "https://www.nau.ch/news/schweiz/polizei-wird-in-basel-und-im-aargau-mit-feuerwerk-beschossen-67220626"
+                },
+                {
+                  "name": "SRF: Bilanz an Neujahr – Schweizer Polizeien im Dauereinsatz",
+                  "url": "https://www.srf.ch/news/schweiz/bilanz-an-neujahr-mehrere-festnahmen-in-zuerich-schweizer-polizeien-im-dauereinsatz"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-blocher-meldet-sich-nach-lungenentzuendung-zurueck",
+              "slug": "blocher-meldet-sich-nach-lungenentzuendung-zurueck",
+              "title": "Christoph Blocher meldet sich nach schwerer Lungenentzündung aus der Reha zurück",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "politik",
+              "icon": "🏥",
+              "edition": "evening",
+              "kurz": "Der 86-jährige alt Bundesrat lag zehn Tage im Spital und spricht in «Teleblocher» offen über den Ernst seiner Lage.",
+              "summary": "Alt Bundesrat Christoph Blocher (86) hat sich in der Neujahrsausgabe seiner Internetsendung «Teleblocher» nach einer schweren Lungenentzündung zurückgemeldet. Er war Mitte Dezember notfallmässig ins Spital eingeliefert worden, verbrachte dort zehn Tage, davon sieben in Isolation, und erholt sich nun in einer Rehaklinik.",
+              "gegenstimme": "Alle Angaben zum Gesundheitszustand stammen von Blocher selbst, aufgezeichnet in seiner eigenen Sendung; eine ärztliche Stellungnahme gibt es nicht. Wie stark und wie lange er politisch wieder aktiv sein kann, ist offen; zuletzt hatte er sich Ende November noch pointiert zum SVP-Bundesratsticket geäussert.",
+              "sources": [
+                {
+                  "name": "SRF: Christoph Blocher meldet sich aus Rehaklinik zurück",
+                  "url": "https://www.srf.ch/news/schweiz/schwere-lungenentzuendung-christoph-blocher-meldet-sich-aus-rehaklinik-zurueck"
+                },
+                {
+                  "name": "Blick: Lungenentzündung – So ernst stand es um Christoph Blocher",
+                  "url": "https://www.blick.ch/politik/lungenentzuendung-so-ernst-stand-es-um-christoph-blocher/70lv76z"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-zuerich-letzte-zeitungsdruckerei-schliesst-druck-geht-nach-bern",
+              "slug": "zuerich-letzte-zeitungsdruckerei-schliesst-druck-geht-nach-bern",
+              "title": "Zürichs letzte Zeitungsdruckerei schliesst, der Druck geht nach Bern",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "wirtschaft",
+              "icon": "🗞️",
+              "edition": "evening",
+              "kurz": "Tamedia hat das Druckzentrum Zürich in Wiedikon Ende 2026 geschlossen; NZZ, Blick und Tamedia-Titel werden künftig grösstenteils in Bern gedruckt.",
+              "summary": "Die Tamedia AG hat ihr Druckzentrum Zürich (DZZ) in Wiedikon, die grösste Zeitungsdruckerei der Schweiz, zum Jahresende 2026 geschlossen; in der letzten Nacht auf den 31. Dezember liefen die letzten Ausgaben vom Band. Die meisten dort gedruckten Zeitungen, darunter Tamedia-Titel, die NZZ, die «NZZ am Sonntag» und der «Blick», werden künftig am Standort Bern gedruckt.",
+              "gegenstimme": "Für die 144 Mitarbeitenden bedeutet die Schliessung das Ende ihrer Stellen in Zürich; Tamedia hatte ihnen bis Ende 2026 eine Anstellungsgarantie und einen Sozialplan zugesichert. Mit der Konzentration auf Bern hängt der Druck mehrerer grosser Deutschschweizer Zeitungen künftig weitgehend an einem Standort.",
+              "sources": [
+                {
+                  "name": "NZZ: Das Ende des Zeitungsdrucks in Zürich",
+                  "url": "https://www.nzz.ch/zuerich/das-ende-des-zeitungsdrucks-in-zuerich-um-23-uhr-51-steht-jolanda-fuer-immer-still-ld.10105152"
+                },
+                {
+                  "name": "Tamedia: Sozialpläne für die Druckzentren CIL und DZZ (19.12.2024)",
+                  "url": "https://www.tamedia.ch/news/tamedia-verstaendigt-sich-auch-mit-arbeitnehmervertretern-der-druckzentren-cil-in-bussigny-und-dzz-in-zuerich-auf-neue-sozialplaene-mit-einem-umfangreichen-gesamtpaket"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-cassis-neujahrsansprache-sicherheit-wohlstand-freiheit",
+              "slug": "cassis-neujahrsansprache-sicherheit-wohlstand-freiheit",
+              "title": "Cassis' Neujahrsansprache: Sicherheit, Wohlstand und Entscheidungsfreiheit als Prioritäten",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "politik",
+              "icon": "🇨🇭",
+              "edition": "evening",
+              "kurz": "Der Bundespräsident spricht von einer Welt, in der «die Macht wieder zunehmend über das Recht siegt», und erinnert an Crans-Montana.",
+              "summary": "In seiner Neujahrsansprache hat Bundespräsident Ignazio Cassis die Sicherheit des Landes, den Wohlstand und die Entscheidungsfreiheit der Schweiz als Prioritäten des Bundesrats für 2027 genannt. Er begann mit dem Gedenken an die Opfer von Crans-Montana und beschrieb 2026 als Jahr, in dem die Macht zunehmend über das Recht gesiegt habe.",
+              "gegenstimme": "Die Ansprache bleibt allgemein: Sie nennt keine konkreten Vorhaben, weder zu den Verträgen mit der EU noch zur Armee, zu Migration oder zu den Bundesfinanzen. Dass «viele sich Sorgen um ihren Arbeitsplatz oder das Familienbudget» machten, räumt Cassis ein, ohne zu sagen, was der Bundesrat dagegen tun will.",
+              "sources": [
+                {
+                  "name": "Bundesrat: Neujahrsansprache 2027 von Bundespräsident Ignazio Cassis",
+                  "url": "https://www.admin.ch/de/neujahrsansprache-2027"
+                },
+                {
+                  "name": "SRF: Cassis setzt auf Sicherheit, Wohlstand und Freiheit",
+                  "url": "https://www.srf.ch/news/schweiz/neujahrsansprache-cassis-setzt-auf-sicherheit-wohlstand-und-freiheit"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-strassburg-beide-maenner-frei-keine-strafverfolgung",
+              "slug": "update-strassburg-beide-maenner-frei-keine-strafverfolgung",
+              "title": "Update Strassburg: Beide Männer nach «Allahu akbar»-Rufen frei, einer psychiatrisch betreut",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "international",
+              "icon": "⛪",
+              "edition": "evening",
+              "kurz": "Die Staatsanwaltschaft sieht keinen Zusammenhang zwischen den Vorfällen im Münster und in der Kirche Saint-Jean; Strafverfahren gibt es keine.",
+              "summary": "Die beiden Männer, die am 31. Dezember in zwei Strassburger Kirchen «Allahu akbar» gerufen hatten, sind wieder frei. Laut Staatsanwältin Clarisse Taron war die Urteilsfähigkeit des Mannes im Münster «aufgehoben», er wird psychiatrisch betreut; beim zweiten Mann in der Kirche Saint-Jean sei eine Straftat nach den Befragungen «nicht ausreichend belegt».",
+              "gegenstimme": "Für die Besucher, die in Panik aus dem Münster flohen, war die Bedrohung real; das Münster wurde geräumt, Strassen gesperrt und ein verdächtiges Fahrzeug untersucht. Laut franceinfo ist der Mann aus dem Münster der Polizei bereits bekannt. Ob die Rufe einen religiösen oder politischen Hintergrund hatten, hat die Staatsanwaltschaft öffentlich nicht erläutert; sie betont nur, es gebe keinen Zusammenhang zwischen den Fällen.",
+              "sources": [
+                {
+                  "name": "franceinfo: Cris «Allah akbar» dans des églises à Strasbourg – gardes à vue levées",
+                  "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html"
+                },
+                {
+                  "name": "WELT: «Allahu akbar»-Rufe in Strassburger Kirchen – beide Männer wieder auf freiem Fuss",
+                  "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b367ba15a25007e0a372d32/besucher-in-panik-allahu-akbar-rufe-in-strassburger-kirchen-beide-maenner-wieder-auf-freiem-fuss.html"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-cdu-hackerangriff-mitgliederportal-merz",
+              "slug": "cdu-hackerangriff-mitgliederportal-merz",
+              "title": "CDU nimmt internes Mitgliederportal nach mutmasslichem Angriff vom Netz",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "evening",
+              "kurz": "Auf «CDUplus» erschienen im Namen von Kreisverbänden Beiträge, die Merz' Rücktritt nahelegen; die Absender bestreiten, sie verfasst zu haben.",
+              "summary": "Die CDU hat ihr internes Mitgliederportal «CDUplus» am Silvesterabend um 22.20 Uhr abgeschaltet, nachdem dort im Namen zahlreicher Kreis- und Bezirksverbände gleichlautende Beiträge gegen Bundeskanzler Friedrich Merz erschienen waren. Die Partei geht nach eigenen Angaben von einem Angriff aus und steht mit den Sicherheitsbehörden in Kontakt.",
+              "gegenstimme": "Ob tatsächlich Hacker von aussen eingedrungen sind oder Zugangsdaten missbraucht wurden, ist nicht geklärt; WELT spricht vom «Verdacht einer missbräuchlichen Nutzung». Die Partei spricht selbst nur von einer Annahme. Inhaltlich zeigen die Beiträge nicht, ob sie die Stimmung in der Partei spiegeln oder gezielt Unruhe stiften sollten.",
+              "sources": [
+                {
+                  "name": "n-tv: Hacker greifen die CDU an – und ätzen gegen Merz",
+                  "url": "https://www.n-tv.de/politik/Hacker-greifen-die-CDU-an-und-aetzen-gegen-Merz-id31693757.html"
+                },
+                {
+                  "name": "WELT: CDU nimmt Mitgliederplattform nach Angriff vom Netz",
+                  "url": "https://www.welt.de/politik/deutschland/article6b379ce30547fc4e3fd4c023/cdu-plus-warum-ist-merz-eigentlich-noch-im-amt-cdu-nimmt-mitgliederplattform-nach-angriff-vom-netz.html"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-libanon-24-sicherheitskraefte-verletzt-hisbollah-proteste",
+              "slug": "libanon-24-sicherheitskraefte-verletzt-hisbollah-proteste",
+              "title": "Libanon: 24 Soldaten und Polizisten bei Hisbollah-Protesten verletzt, Handgranate eingesetzt",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "international",
+              "icon": "🇱🇧",
+              "edition": "evening",
+              "kurz": "Bei Protesten von Hisbollah-Anhängern gegen die Entwaffnung der Miliz wurden Sicherheitskräfte in Beirut mit Kriegswaffen angegriffen.",
+              "summary": "Bei Protesten von Hisbollah-Anhängern in der Silvesternacht in Beirut sind laut libanesischer Armee 24 Soldaten und Sicherheitskräfte verletzt worden, zwei davon schwer. Sie seien mit militärischen Waffen, darunter einer Handgranate, angegriffen worden; zwei Personen wurden festgenommen.",
+              "gegenstimme": "Die Hisbollah-Anhänger protestieren gegen die Pläne der Regierung, die Miliz zu entwaffnen, und gegen die Regierung selbst. Wer die Handgranate geworfen hat, ist nicht öffentlich bekannt. Die Zahlen unterscheiden sich je nach Stelle: Die Armee nennt 24 Verletzte aus Armee und Sicherheitskräften, die Polizei (ISF) allein 16 Verletzte aus ihren Reihen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera (AFP/Reuters): Lebanon says 24 soldiers, security personnel wounded by protesters",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters"
+                },
+                {
+                  "name": "Shafaq News: Grenades, gunfire wound 16 Lebanese security personnel",
+                  "url": "https://shafaq.com/en/Middle-East/Grenades-gunfire-wound-16-Lebanese-security-personnel"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-china-entwurf-ki-gesetz-abschaltung-von-modellen",
+              "slug": "china-entwurf-ki-gesetz-abschaltung-von-modellen",
+              "title": "China legt KI-Gesetz vor: Behörden sollen ausser Kontrolle geratene Modelle abschalten dürfen",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "evening",
+              "kurz": "Der Entwurf mit 81 Artikeln sieht Bussen bis 10 Millionen Yuan vor und gilt auch für ausländische Anbieter.",
+              "summary": "China hat den vollständigen Entwurf eines KI-Gesetzes mit 81 Artikeln veröffentlicht, das Peking erlauben würde, KI-Systeme abzuschalten oder zerstören zu lassen, die sich der Kontrolle entziehen oder Opfer verursachen. Bei besonders schweren Verstössen drohen Bussen bis 10 Millionen Yuan (rund 1,5 Millionen Dollar); die Öffentlichkeit kann sich bis 29. Januar äussern.",
+              "gegenstimme": "Eine verpflichtende unabhängige Sicherheitsprüfung von KI-Modellen sieht der Entwurf laut Guardian nicht vor. Zudem enthält er laut TNW Gegenmassnahmen gegen Staaten, die chinesische KI einschränken, was eher auf Rivalität als auf Kooperation hindeutet. Die Bussen sind gemessen an der Grösse der Techkonzerne gering.",
+              "sources": [
+                {
+                  "name": "The Guardian: China proposes law to curb runaway AI models",
+                  "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+                },
+                {
+                  "name": "The Next Web: China’s draft AI law could force companies to destroy an AI system",
+                  "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-usa-roberts-jahresbericht-warnt-vor-drohungen-gegen-richter",
+              "slug": "usa-roberts-jahresbericht-warnt-vor-drohungen-gegen-richter",
+              "title": "USA: Oberster Richter Roberts warnt vor Drohungen gegen Richter",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Im Jahresbericht unterscheidet John Roberts zwischen berechtigter Kritik am Supreme Court und gefährlichen Drohungen.",
+              "summary": "Der Vorsitzende Richter des US Supreme Court, John Roberts, hat in seinem Jahresbericht 2026 zur Bundesjustiz vor Drohungen gegen Richter und vor «unangemessenem politischem Einfluss» gewarnt. Es gebe einen Unterschied zwischen konstruktiver und masslos überzogener Kritik: «Das eine ist nützlich, das andere gefährlich.»",
+              "gegenstimme": "Roberts nennt keine Namen. Kritik am Gericht kommt von beiden Seiten: Demokraten werfen dem konservativ dominierten Gericht Nähe zu Trump vor und fordern mehr Richter und Amtszeitbeschränkungen, Senator Richard Blumenthal sagte den Richtern laut SCOTUSblog, sie hätten «Blut an den Händen», falls sie Verbote von AR-15-Gewehren kippten. Gleichzeitig greift auch Trump Richter wiederholt wegen Urteilen an, die ihm missfallen.",
+              "sources": [
+                {
+                  "name": "The Guardian: John Roberts warns of dangers of threats to judges",
+                  "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats"
+                },
+                {
+                  "name": "SCOTUSblog: Chief justice’s year-end report warns against intemperate criticism",
+                  "url": "https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary/"
+                },
+                {
+                  "name": "US Courts: Chief Justice Roberts Issues 2026 Year-End Report",
+                  "url": "https://www.uscourts.gov/data-news/judiciary-news/2026/12/31/chief-justice-roberts-issues-2026-year-end-report"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-deutschland-tankrabatt-endet-spritpreise-steigen",
+              "slug": "deutschland-tankrabatt-endet-spritpreise-steigen",
+              "title": "Deutschland: Ende des Tankrabatts lässt Spritpreise um fast 17 Cent steigen",
+              "date": "2027-01-01",
+              "time": "17:08",
+              "category": "wirtschaft",
+              "icon": "⛽",
+              "edition": "evening",
+              "kurz": "Seit Neujahr kostet E10 im Schnitt über 2,05 Euro, Diesel über 2,25 Euro; an Silvester bildeten sich lange Schlangen an den Tankstellen.",
+              "summary": "Mit dem Auslaufen des sogenannten Tankrabatts und der 12-Uhr-Regel zum Jahreswechsel sind die Spritpreise in Deutschland laut ADAC über Nacht um knapp 17 Cent gestiegen. Am Neujahrsmorgen kostete Super E10 im Bundesdurchschnitt 2,053 Euro, Diesel 2,256 Euro.",
+              "gegenstimme": "Der ADAC hält den durch den Wegfall der Steuersenkung begründbaren Preisanstieg bereits für «ausgereizt»; laut dem Portal Tankerkönig sprangen die Preise zur Mittagszeit dennoch überraschend nochmals nach oben. Der Bundesverband Freier Tankstellen sprach wegen des Ansturms an Silvester von «Chaos», mancherorts musste die Polizei den Verkehr regeln.",
+              "sources": [
+                {
+                  "name": "tagesschau: Preise für Benzin und Diesel nach Auslaufen des Tankrabatts gestiegen",
+                  "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+                },
+                {
+                  "name": "Der Spiegel: Tankrabatt endet – Verband spricht von «Chaos»",
+                  "url": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a"
                 }
               ]
             }
