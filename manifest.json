@@ -1,6 +1,354 @@
 {
-  "updated": "2026-12-31T17:21:00+01:00",
+  "updated": "2027-01-01T06:03:00+01:00",
   "days": [
+    {
+      "date": "2027-01-01",
+      "editions": {
+        "morning": {
+          "time": "06:03",
+          "articles": [
+            {
+              "id": "2027-01-01-update-sturm-eric-genf-sagt-silvesterfeiern-ab",
+              "slug": "update-sturm-eric-genf-sagt-silvesterfeiern-ab",
+              "title": "Update Sturm Eric: Genf sagt Silvesterfeiern ab, Züge bleiben in Freiburg stehen",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "schweiz",
+              "icon": "🌬️",
+              "edition": "morning",
+              "kurz": "Die Stadt Genf strich wegen des Windes das Neujahrsfeuerwerk am See; im Kanton Freiburg musste die Feuerwehr Passagiere aus einem Zug evakuieren.",
+              "summary": "Die Stadt Genf hat am 31. Dezember ihre öffentlichen Silvesterfeiern am Quai Gustave-Ador wegen des Sturmtiefs Eric abgesagt. Bereits am Donnerstagmorgen unterbrachen Windböen im Kanton Freiburg den Zugverkehr zwischen Romont und Bulle; die stärksten Böen in der Schweiz erwartet SRF Meteo am Nachmittag und Abend des Neujahrstags.",
+              "gegenstimme": "Die Stadt Genf handelte vorsorglich, obwohl für den Silvesterabend selbst nur Böen bis 60 km/h vorhergesagt waren; Besucher und Betreiber von Ständen verloren damit die geplante Feier. SRF Meteo stuft Eric zudem als Sturm ein, wie er statistisch alle zwei bis vier Jahre vorkommt, und als deutlich schwächer als Lothar 1999 oder Burglind 2018.",
+              "sources": [
+                {
+                  "name": "SRF: Windiger Jahreswechsel – Sturmtief «Eric»",
+                  "url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu"
+                },
+                {
+                  "name": "Süddeutsche Zeitung (dpa/Keystone-SDA): Genf – Silvesterfeiern wegen Sturm abgesagt",
+                  "url": "https://www.sueddeutsche.de/panorama/jahreswechsel-genf-silvesterfeiern-wegen-sturm-abgesagt-dpa.urn-newsml-dpa-com-20090101-261231-930-224778"
+                },
+                {
+                  "name": "20 Minuten: Sturm Eric stoppt Regionalzug – Passagiere laufen über Gleise",
+                  "url": "https://www.20min.ch/story/kanton-freiburg-sturm-eric-stoppt-regionalzug-passagiere-laufen-ueber-gleise-103694941"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-crans-montana-feuerwehrchef-vocat-tritt-zurueck",
+              "slug": "update-crans-montana-feuerwehrchef-vocat-tritt-zurueck",
+              "title": "Update Crans-Montana: Feuerwehrchef David Vocat tritt Ende März zurück",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "schweiz",
+              "icon": "🚒",
+              "edition": "morning",
+              "kurz": "Ein Jahr nach dem Brand im «Le Constellation» gibt der derzeit krankgeschriebene Kommandant der Rettungs- und Feuerwehrzentrale sein Amt ab.",
+              "summary": "David Vocat, Kommandant der Rettungs- und Feuerwehrzentrale von Crans-Montana, tritt Ende März 2027 zurück, wie der zuständige Gemeindeverband am 31. Dezember 2026 mitteilte. Vocat ist gegenwärtig krankgeschrieben; die operative Leitung übernehmen bis auf Weiteres sein Stellvertreter Nicolas Othenin-Girard und der Stab.",
+              "gegenstimme": "Die offizielle Mitteilung nennt keinen Grund für den Rücktritt. Vocat selbst sprach gegenüber Repubblica von einem sehr schwierigen Jahr und dem Wunsch, sich um seine Gesundheit zu kümmern; ein Zusammenhang mit dem von RTS berichteten Äusserungsverbot der Gemeinde ist damit nicht belegt.",
+              "sources": [
+                {
+                  "name": "RTS: Crans-Montana – le chef des pompiers démissionne un an après l'incendie",
+                  "url": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-chef-des-pompiers-demissionne-un-an-apres-l-incendie-29463376.html"
+                },
+                {
+                  "name": "SRF: David Vocat – Feuerwehrchef von Crans-Montana tritt zurück",
+                  "url": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck"
+                },
+                {
+                  "name": "Adnkronos (via Jiji): Crans-Montana – Fire Chief Resigns One Year After the Tragedy",
+                  "url": "https://jen.jiji.com/partners/adnkronos/20270101KRONOS-202612121919283746_eng/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-oberglatt-zwei-deutsche-brueder-verhaftet",
+              "slug": "update-oberglatt-zwei-deutsche-brueder-verhaftet",
+              "title": "Update Oberglatt ZH: Polizei verhaftet zwei deutsche Brüder nach Angriff am Bahnhof",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "morning",
+              "kurz": "Einen Tag nach dem Angriff auf einen 46-Jährigen, der auf die Gleise geworfen wurde, nahm die Kantonspolizei Zürich die Tatverdächtigen fest.",
+              "summary": "Die Kantonspolizei Zürich hat am Donnerstag, 31. Dezember 2026, gegen 16.40 Uhr in Niederglatt zwei Männer verhaftet, die am Vorabend einen 46-jährigen Dominikaner am Bahnhof Oberglatt schwer verletzt und auf die Gleise geworfen haben sollen. Bei den Verhafteten handelt es sich um zwei deutsche Brüder im Alter von 42 und 47 Jahren.",
+              "gegenstimme": "Für beide Beschuldigten gilt die Unschuldsvermutung. Da weder das Motiv noch Angaben zur Beziehung zwischen den Verdächtigen und dem Opfer bekannt sind, lässt sich die Tat derzeit nicht einordnen; Folgerungen aus der Staatsangehörigkeit der Beteiligten wären unbelegt.",
+              "sources": [
+                {
+                  "name": "Kantonspolizei Zürich: Oberglatt – Zwei Tatverdächtige nach tätlichem Angriff verhaftet",
+                  "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261231k_oberglatt_verhaft.html"
+                },
+                {
+                  "name": "Watson (Keystone-SDA): Zwei Männer nach heftigem Angriff in Oberglatt ZH verhaftet",
+                  "url": "https://www.watson.ch/schweiz/polizeirapport/102139652-zwei-maenner-nach-heftigem-angriff-in-oberglatt-zh-verhaftet"
+                },
+                {
+                  "name": "WELT: Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
+                  "url": "https://www.welt.de/vermischtes/article6b36ccee5a25007e0a373161/schweiz-mann-angegriffen-und-aufs-gleis-geworfen-zwei-deutsche-festgenommen.html"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-thun-hotel-holiday-kuendigungen-betreiberwechsel",
+              "slug": "thun-hotel-holiday-kuendigungen-betreiberwechsel",
+              "title": "Thun: Hotelbetreiberin bestätigt Wechsel nach Kündigung an 13 Angestellte",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "regional",
+              "icon": "🏨",
+              "edition": "morning",
+              "kurz": "Alle Angestellten des Hotels sollen sich beim künftigen Betreiber neu bewerben; ein Arbeitsrechtler zweifelt an der Zulässigkeit.",
+              "summary": "Die SIS Group hat am 31. Dezember 2026 gegenüber 20 Minuten bestätigt, dass eine externe Gesellschaft künftig die Hotels Holiday in Thun und Bellevue au Lac in Hilterfingen führen wird. Zuvor hatte sie kurz vor Weihnachten allen 13 Angestellten des Hotels Holiday per Ende Januar gekündigt und ihnen angeboten, sich erneut zu bewerben.",
+              "gegenstimme": "Die SIS Group begründet die Massnahmen mit dem Betreiberwechsel. Der Vertreter des neuen Betreibers stellt eine Weiterbeschäftigung in Aussicht, wenn die Voraussetzungen passen, und erklärt gegenüber 20 Minuten, das Hotel sei auf diese Menschen angewiesen. Wirtschaftlich begründete Kündigungen wären laut dem von 20 Minuten befragten Anwalt zulässig.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Pächterwechsel entbindet nicht von Pflichten – Folgen für das Hotel Holiday",
+                  "url": "https://www.20min.ch/story/thuner-hotel-holiday-kuendigung-fuer-alle-paechterwechsel-ist-kein-freipass-103694871"
+                },
+                {
+                  "name": "Blick: Arabischer Investor kündigt Belegschaft im Hotel Holiday Thun",
+                  "url": "https://www.blick.ch/wirtschaft/arabischer-investor-kuendigt-belegschaft-im-hotel-holiday-thun/xwhpw05"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-bern-neues-sozialhilfegesetz-tritt-in-kraft",
+              "slug": "bern-neues-sozialhilfegesetz-tritt-in-kraft",
+              "title": "Kanton Bern: Neues Sozialhilfegesetz tritt in Kraft",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "regional",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "Der Kanton erhöht den Grundbedarf, verschärft teils die Anforderungen und verzichtet in bestimmten Fällen auf die Rückforderung von Sozialhilfe.",
+              "summary": "Seit dem 1. Januar 2027 gelten im Kanton Bern ein revidiertes Sozialhilfegesetz und die dazugehörige neue Verordnung. Der Grundbedarf für den Lebensunterhalt steigt um rund 2,5 Prozent; Sozialhilfebeziehende müssen neu mindestens Grundkenntnisse in Deutsch oder Französisch auf Niveau A1 erwerben, mit Ausnahmen etwa bei Krankheit oder Behinderung.",
+              "gegenstimme": "Die Reform kostet laut Kanton rund 17,5 Millionen Franken pro Jahr, die Kanton und Gemeinden je zur Hälfte tragen. Die Gemeinden müssen zudem früher als geplant Personen aus dem Asyl- und Flüchtlingsbereich übernehmen, was die kommunalen Sozialdienste zusätzlich belastet.",
+              "sources": [
+                {
+                  "name": "Kanton Bern: Nouvelle législation sur l’aide sociale en vigueur à partir du 1er janvier 2027",
+                  "url": "https://www.be.ch/fr/start/dienstleistungen/medien/medienmitteilungen.html?newsID=10374641-7669-4475-a9b2-7db907c79e57"
+                },
+                {
+                  "name": "BärnerBär (Keystone-SDA): Steuern, Prämien, Wärmepumpen – Das ändert sich 2027 im Kanton Bern",
+                  "url": "https://baernerbaer.ch/politik/regional/steuern-pramien-warmepumpen-das-andert-sich-2027-im-kanton-bern-67219560"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-cassis-uebernimmt-bundespraesidium-2027",
+              "slug": "cassis-uebernimmt-bundespraesidium-2027",
+              "title": "Ignazio Cassis übernimmt das Bundespräsidium für 2027",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "politik",
+              "icon": "🇨🇭",
+              "edition": "morning",
+              "kurz": "Der Aussenminister stellt sein zweites Präsidialjahr unter das Motto «Brücken bauen» und folgt auf den abtretenden Guy Parmelin.",
+              "summary": "Seit dem 1. Januar 2027 ist Aussenminister Ignazio Cassis Bundespräsident der Schweiz; die formelle Übergabe durch Guy Parmelin erfolgte am Vortag telefonisch. Cassis, der das Amt bereits 2022 innehatte, stellt sein Präsidialjahr laut dem Eidgenössischen Departement für auswärtige Angelegenheiten unter das Thema «Brücken bauen».",
+              "gegenstimme": "Das Bundespräsidium ist in der Schweiz vor allem ein repräsentatives Amt; der Bundespräsident verfügt gegenüber seinen Kolleginnen und Kollegen über keine weitergehenden Entscheidungskompetenzen. Das offizielle Regierungsfoto machte zudem sichtbar, dass die Westschweiz nur noch durch Elisabeth Baume-Schneider im Bundesrat vertreten ist, während das Tessin mit Cassis und Marco Chiesa erstmals zwei Bundesräte stellt.",
+              "sources": [
+                {
+                  "name": "EDA: Bundespräsident Ignazio Cassis – Themen und Anlässe 2027",
+                  "url": "https://www.eda.admin.ch/de/praesidentschaft-2027"
+                },
+                {
+                  "name": "SRF: Bundesratsfoto 2027 – Landesregierung posiert auf der Bahnkarte der Schweiz",
+                  "url": "https://www.srf.ch/news/schweiz/bundesratsfoto-2027-landesregierung-posiert-auf-der-bahnkarte-der-schweiz"
+                },
+                {
+                  "name": "20 Minuten: Bundesratsfoto 2027 – Ignazio Cassis kopiert sein Sujet von 2022",
+                  "url": "https://www.20min.ch/story/bundesratsfoto-2027-chiesa-mit-halbem-fuss-in-italien-luecke-in-der-romandie-103694638"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-deutschland-silvester-angriffe-und-ueber-200-festnahmen",
+              "slug": "update-deutschland-silvester-angriffe-und-ueber-200-festnahmen",
+              "title": "Update Deutschland: Über 200 Festnahmen in Berlin und Angriffe auf Polizei an Silvester",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "international",
+              "icon": "🎆",
+              "edition": "morning",
+              "kurz": "In mehreren deutschen Städten wurden Feiernde und Einsatzkräfte mit Feuerwerk, Flaschen und Steinen angegriffen; viele Feiern verliefen zugleich friedlich.",
+              "summary": "In der Silvesternacht auf den 1. Januar 2027 hat die Berliner Polizei mindestens 200 Menschen festgenommen, unter anderem wegen gefährlicher Angriffe mit Böllern und Attacken auf Einsatzkräfte. In Leipzig bewarfen Unbekannte um Mitternacht Polizeikräfte mit Flaschen, Steinen und Pyrotechnik und zündeten Gegenstände auf der Strasse an.",
+              "gegenstimme": "Mehrere Polizeibehörden, unter anderem in Hamburg, Stuttgart und München, beschrieben die Nacht weitgehend oder überwiegend als ruhig. Ein Berliner Polizeisprecher führte die spürbar gestiegene Sicherheit auf die grosse Polizeipräsenz zurück und erklärte, kein Polizist sei so verletzt worden, dass er seinen Dienst habe beenden müssen.",
+              "sources": [
+                {
+                  "name": "WELT: Jahreswechsel – Ein Toter durch Feuerwerk, Raketen in Menschengruppen und Krawalle",
+                  "url": "https://www.welt.de/vermischtes/article6b371bea5a25007e0a373471/jahreswechsel-ein-toter-durch-feuerwerk-raketen-in-menschengruppen-und-krawalle-so-lief-die-silvesternacht.html"
+                },
+                {
+                  "name": "Der Spiegel: Silvester in Deutschland – Feuerwerk und Zwischenfälle zum Jahreswechsel 2027",
+                  "url": "https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-niederlande-erstes-silvester-mit-feuerwerksverbot",
+              "slug": "niederlande-erstes-silvester-mit-feuerwerksverbot",
+              "title": "Niederlande: Toter und Angriffe auf Einsatzkräfte beim ersten Silvester mit Feuerwerksverbot",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "international",
+              "icon": "🧨",
+              "edition": "morning",
+              "kurz": "Trotz des neuen umfassenden Verbots zündeten viele Menschen Feuerwerk; Behörden beobachteten dennoch insgesamt weniger Knallerei als im Vorjahr.",
+              "summary": "In den Niederlanden galt zum Jahreswechsel 2026/27 erstmals ein landesweites Verbot für Verkauf und Verwendung von Feuerwerk für Privatpersonen. Trotzdem wurde vielerorts Feuerwerk gezündet; in Oldenzaal starb dabei ein 40-jähriger Mann, und in mehreren Orten wurden Polizisten und Rettungskräfte mit Feuerwerk angegriffen.",
+              "gegenstimme": "Vertreter der Befürworter sehen erste Wirkungen: Der Bürgermeister von Arnheim, Ahmed Marcouch, erklärte, es sei später und deutlich weniger geböllert worden als im Vorjahr; laut Umfragen stehen gut zwei Drittel der Niederländer hinter dem Verbot. Etwa jeder Vierte betrachtet Feuerwerk hingegen als Tradition, die nicht vollständig abgeschafft werden sollte.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: Silvester – Trotz Böllerverbot knallt es in den Niederlanden – ein Toter",
+                  "url": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33"
+                },
+                {
+                  "name": "Omroep Brabant: Vuurwerkdode in Oldenzaal bij eerste jaarwisseling met vuurwerkverbod",
+                  "url": "https://www.omroepbrabant.nl/nieuws/b125d3e7-74b9-365c-b11b-f40df0257d8d/vuurwerkdode-in-oldenzaal-bij-eerste-jaarwisseling-met-vuurwerkverbod"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-strassburg-allahu-akbar-rufe-kirchen-panik",
+              "slug": "strassburg-allahu-akbar-rufe-kirchen-panik",
+              "title": "Strassburg: «Allahu akbar»-Rufe in zwei Kirchen lösen Panik aus, zwei Männer festgenommen",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "international",
+              "icon": "⛪",
+              "edition": "morning",
+              "kurz": "Das Strassburger Münster wurde geräumt, nachdem Besucher geflohen waren; verletzt wurde niemand, Waffen wurden keine gefunden.",
+              "summary": "Am 31. Dezember 2026 hat die Polizei in Strassburg zwei Männer festgenommen, nachdem sie getrennt voneinander in zwei Kirchen «Allahu akbar» gerufen hatten. Gegen 14.40 Uhr flüchteten daraufhin Besucher aus dem Strassburger Münster, das anschliessend geräumt wurde; zuvor hatte es gegen 13 Uhr einen ähnlichen Vorfall in der Kirche Saint-Jean nahe dem Bahnhof gegeben.",
+              "gegenstimme": "Die Polizei fand bei beiden Männern keine Waffen oder verdächtigen Gegenstände. Laut Spiegel teilte sie mit, es gebe keine Hinweise auf eine Straftat; der Ausdruck «Allahu akbar» bedeutet «Gott ist der Grösste» und ist für sich genommen kein Beleg für ein terroristisches Motiv.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Strassburger Münster – «Allahu akbar»-Rufe lösen Panik aus – zwei Festnahmen",
+                  "url": "https://www.20min.ch/story/strassburg-f-allahu-akbar-rufe-loesen-panik-aus-zwei-maenner-festgenommen-103694974"
+                },
+                {
+                  "name": "Der Spiegel: Frankreich – Strassburger Münster nach »Allahu Akbar«-Ruf evakuiert",
+                  "url": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-usa-erhoehen-autozoelle-kanada-35-prozent",
+              "slug": "usa-erhoehen-autozoelle-kanada-35-prozent",
+              "title": "USA erhöhen Zölle auf Autos und Autoteile aus Kanada auf 35 Prozent",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "wirtschaft",
+              "icon": "🚗",
+              "edition": "morning",
+              "kurz": "Donald Trump verschärft den Handelsstreit mit dem Nachbarland; Kanadas Regierung spricht von einem Bruch des nordamerikanischen Handelsabkommens.",
+              "summary": "US-Präsident Donald Trump hat am 31. Dezember 2026 eine Erhöhung der US-Zölle auf Personenwagen und wichtige Autoteile aus Kanada von 25 auf 35 Prozent unterzeichnet. Die neuen Zölle sollen eine Woche nach der Veröffentlichung im Amtsblatt gelten; das Weisse Haus begründet sie mit dem Schutz der nationalen Sicherheit und kanadischen Vergeltungszöllen.",
+              "gegenstimme": "Kanadas Premierminister Mark Carney bezeichnete die Zölle als völlig ungerechtfertigt und als klaren Verstoss gegen das Handelsabkommen USMCA zwischen den USA, Mexiko und Kanada. Er kündigte an, Kanada werde seine Arbeitnehmenden und Unternehmen schützen, falls die Zölle in Kraft treten.",
+              "sources": [
+                {
+                  "name": "BBC: Trump raises US auto tariffs on Canada in trade war escalation",
+                  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+                },
+                {
+                  "name": "SRF: Handelskonflikt flammt neu auf – USA wollen Autozölle gegen Kanada auf 35 Prozent erhöhen",
+                  "url": "https://www.srf.ch/news/international/handelskonflikt-flammt-neu-auf-usa-wollen-autozoelle-gegen-kanada-auf-35-prozent-erhoehen"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-usa-trump-antikommunistisches-gesetz-kuba",
+              "slug": "usa-trump-antikommunistisches-gesetz-kuba",
+              "title": "Trump will Gesetz aus dem Kalten Krieg gegen Unterstützer der kubanischen Regierung prüfen lassen",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "morning",
+              "kurz": "Wenige Tage nach dem US-Angriff auf Kuba soll das Justizministerium prüfen, ob Personen und Organisationen mit Verbindungen zur Regierung in Havanna verfolgt werden können.",
+              "summary": "US-Präsident Donald Trump hat am 31. Dezember 2026 per Memorandum das Justizministerium angewiesen zu prüfen, ob der Communist Control Act von 1954 gegen Personen und Organisationen angewendet werden kann, die mit der kommunistischen Führung Kubas verbunden sind. Welche Personen oder Organisationen betroffen sein könnten, nennt das Dokument nicht.",
+              "gegenstimme": "Rechtsexperten und Verfechter der Meinungsfreiheit halten ein solches Vorgehen für verfassungswidrig. Nico Perrino von der Organisation Fire erklärte, Meinungen seien in den USA nicht strafbar; laut Guardian/AP gab es bereits in der Vergangenheit gerichtliche Einschränkungen des Gesetzes.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+                },
+                {
+                  "name": "The Guardian (AP): Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+                  "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-iran-trump-keine-unmittelbaren-angriffe",
+              "slug": "update-iran-trump-keine-unmittelbaren-angriffe",
+              "title": "Update Iran: Trump sieht keine unmittelbaren Angriffe, Teheran erklärt sich kriegsbereit",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "international",
+              "icon": "⚠️",
+              "edition": "morning",
+              "kurz": "Einen Tag nach Beratungen über neue Militärschläge schliesst der US-Präsident weitere Angriffe nicht aus; mehrere Staaten der Region planen Gespräche in Teheran.",
+              "summary": "US-Präsident Donald Trump hat am späten Abend des 31. Dezember 2026 erklärt, erneute Angriffe auf den Iran stünden nicht unmittelbar bevor, der Iran verhalte sich aber schlecht. Zuvor hatte der iranische Aussenminister Abbas Araghchi die USA gewarnt: «Droht uns nicht. Wir sind bereit für den Krieg, bereiter als je zuvor.»",
+              "gegenstimme": "Der demokratische US-Senator Chris Murphy warnte, neue Angriffe wären illegal und leichtsinnig; die USA könnten die Drohnen und Raketen des Irans nicht zerstören. Während Teile der iranischen Führung auf Diplomatie setzen und einen Krieg nicht als Lösung bezeichnen, droht das iranische Militär bei einem Angriff mit einer sofortigen und unbegrenzten Antwort.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+                },
+                {
+                  "name": "The Straits Times (AFP): Trump says no attacks imminent but Iran is ‘misbehaving’",
+                  "url": "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-ukraine-drei-tote-trotz-neujahrswaffenruhe",
+              "slug": "update-ukraine-drei-tote-trotz-neujahrswaffenruhe",
+              "title": "Update Ukraine: Kiew meldet drei Tote trotz Neujahrswaffenruhe",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "kurz": "Beide Seiten werfen sich zahlreiche Verstösse gegen die Feuerpause vor; grosse Angriffe mit Raketen blieben laut Ukraine dennoch aus.",
+              "summary": "Der ukrainische Generalstab hat am 31. Dezember 2026 gemeldet, bei russischen Verstössen gegen die Neujahrswaffenruhe seien drei Menschen getötet und elf verletzt worden. Russland warf seinerseits der Ukraine Verstösse vor; laut dem russischen Verteidigungsministerium vom Donnerstagnachmittag waren es 420.",
+              "gegenstimme": "Beide Seiten bestätigten trotz der Vorwürfe eine gewisse Abschwächung der Kämpfe: Moskau sprach insgesamt von einer geringeren Intensität des Feuers, Kiew erklärte, Russland habe im Tagesverlauf keine Raketen, Fliegerbomben oder massiven Drohnenangriffe eingesetzt. Viele Menschen in Kiew bezweifeln laut BBC jedoch, dass Russland es mit den Feuerpausen ernst meint.",
+              "sources": [
+                {
+                  "name": "Der Spiegel: Krieg gegen die Ukraine – Kyjiw wirft Russland massive Verstösse gegen Neujahrswaffenruhe vor",
+                  "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03"
+                },
+                {
+                  "name": "BBC: Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+                  "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-fcc-genehmigt-starcloud-88000-satelliten",
+              "slug": "fcc-genehmigt-starcloud-88000-satelliten",
+              "title": "US-Regulierungsbehörde genehmigt Starcloud bis zu 88'000 Satelliten als Rechenzentren",
+              "date": "2027-01-01",
+              "time": "06:03",
+              "category": "tech",
+              "icon": "🛰️",
+              "edition": "morning",
+              "kurz": "Das von Nvidia unterstützte Start-up will ab 2028 Datenverarbeitung für künstliche Intelligenz in die Erdumlaufbahn verlegen; Astronomen warnen vor Folgen.",
+              "summary": "Die US-Kommunikationsbehörde FCC hat am 31. Dezember 2026 dem Start-up Starcloud aus dem Bundesstaat Washington erlaubt, bis zu 88'000 Satelliten zu betreiben, die als Rechenzentren in einer erdnahen Umlaufbahn dienen sollen. Starcloud soll mit dem Aufbau der Konstellation 2028 beginnen.",
+              "gegenstimme": "Wissenschaftler warnen vor den Folgen: Die American Astronomical Society wies die FCC im April darauf hin, dass die Satelliten voraussichtlich nur fünf Jahre halten. Bei vollem Betrieb müsste Starcloud demnach jedes Jahr rund 17'600 Satelliten ersetzen; beim Verglühen in der Atmosphäre entstehende Metallpartikel könnten das Klima beeinflussen.",
+              "sources": [
+                {
+                  "name": "FCC: FCC Authorizes Starcloud Data Centers in Space",
+                  "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+                },
+                {
+                  "name": "Al Jazeera: FCC approves second US data centre project in space",
+                  "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-31",
       "editions": {
