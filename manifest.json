@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:03:00+01:00",
+  "updated": "2027-01-01T12:09:00+01:00",
   "days": [
     {
       "date": "2027-01-01",
@@ -342,6 +342,319 @@
                 {
                   "name": "Al Jazeera: FCC approves second US data centre project in space",
                   "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:09",
+          "articles": [
+            {
+              "id": "2027-01-01-crans-montana-gedenkfeier-cassis-recht-auf-wahrheit",
+              "slug": "crans-montana-gedenkfeier-cassis-recht-auf-wahrheit",
+              "title": "Crans-Montana: Cassis verspricht an der Gedenkfeier «ein Recht auf Wahrheit»",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "schweiz",
+              "icon": "🕯️",
+              "edition": "midday",
+              "kurz": "Ein Jahr nach dem Barbrand mit 41 Toten gedachten Angehörige, Überlebende und der Bundespräsident in Grône der Opfer.",
+              "summary": "In Grône VS fand am Neujahrstag die offizielle Gedenkfeier für die Opfer des Brandes in der Bar «Le Constellation» in Crans-Montana statt, bei dem in der Neujahrsnacht 2026 41 Menschen starben und 115 verletzt wurden. Bundespräsident Ignazio Cassis sagte, die Betroffenen hätten ein Recht zu erfahren, wie die Katastrophe möglich war und wer dafür verantwortlich sei; die Justiz arbeite langsam, aber es werde Urteile geben.",
+              "gegenstimme": "Für viele Betroffene ist die Aufarbeitung zu langsam: Die Überlebende Charlotte sagte an der Feier, die Katastrophe hätte nie passieren dürfen, und beschrieb anhaltende Schmerzen und Schuldgefühle. Ein Jahr nach dem Brand gibt es noch keine Urteile; Cassis selbst räumte ein, dass die juristische Aufarbeitung lange dauern werde.",
+              "sources": [
+                {
+                  "name": "NZZ: Trauerfeier zu Crans-Montana – «Es gibt ein Recht auf Wahrheit»",
+                  "url": "https://www.nzz.ch/schweiz/ein-jahr-danach-die-grosse-trauerfeier-von-crans-montana-ld.10105278"
+                },
+                {
+                  "name": "SRF: Gedenkfeier von Crans-Montana – Cassis: «Ihr habt ein Recht auf die Wahrheit»",
+                  "url": "https://www.srf.ch/news/schweiz/gedenkfeier-von-crans-montana-cassis-ihr-habt-ein-recht-auf-die-wahrheit"
+                },
+                {
+                  "name": "20 Minuten: Gedenkfeier in Crans-Montana – «Agata geht es nicht gut»",
+                  "url": "https://www.20min.ch/video/ein-jahr-danach-gedenkfeier-in-crans-montana-agata-geht-es-nicht-gut-103695157"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-zuerich-silvester-krawalle-kreis-4-22-festnahmen",
+              "slug": "zuerich-silvester-krawalle-kreis-4-22-festnahmen",
+              "title": "Zürich: 22 Festnahmen nach Krawallen im Kreis 4 und am Silvesterzauber",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "midday",
+              "kurz": "Teils vermummte Demonstrierende beschossen die Polizei mit Feuerwerk und zündeten Container an; am Silvesterzauber wurde ein 17-Jähriger niedergestochen.",
+              "summary": "Die Stadtpolizei Zürich hat in der Silvesternacht 22 Personen festgenommen, 17 davon im Zusammenhang mit einer unbewilligten Demonstration im Kreis 4, und 42 Wegweisungen ausgesprochen. Mehrere Dutzend teils vermummte Personen beschossen die Einsatzkräfte mit Feuerwerk; die Polizei setzte Gummischrot, Handwurfkörper und einen Wasserwerfer ein. Am Silvesterzauber erlitt ein 17-jähriger Afghane mehrere Stichverletzungen.",
+              "gegenstimme": "Die Organisatoren der unbewilligten Demonstration haben sich in den ausgewerteten Quellen nicht geäussert, ihre Anliegen und allfällige Kritik am Polizeieinsatz sind damit nicht bekannt. Umgekehrt geht in der Berichterstattung über die «Krawallnacht» weitgehend unter, dass die Kantonspolizei im Hauptbahnhof zusätzlich zehn Personen festnahm, unter anderem wegen Verstössen gegen das Ausländer- und Integrationsgesetz, Diebstahl und Körperverletzung.",
+              "sources": [
+                {
+                  "name": "Blick: Ausschreitungen in Zürcher Silvesternacht – Fernsehteam muss flüchten",
+                  "url": "https://www.blick.ch/schweiz/zuerich/zuerich-ausschreitungen-im-kreis-4-in-der-silvesternacht/jz4s63m"
+                },
+                {
+                  "name": "Nau.ch: Silvester-Bilanz in Zürich – 22 Festnahmen und 42 Wegweisungen",
+                  "url": "https://www.nau.ch/news/schweiz/polizei-wird-in-basel-und-im-aargau-mit-feuerwerk-beschossen-67220626"
+                },
+                {
+                  "name": "SRF: Mehrere Festnahmen in Zürich – Schweizer Polizeien im Dauereinsatz",
+                  "url": "https://www.srf.ch/news/schweiz/bilanz-an-neujahr-mehrere-festnahmen-in-zuerich-schweizer-polizeien-im-dauereinsatz"
+                },
+                {
+                  "name": "20 Minuten: Brennende Container – Krawalle eskalieren",
+                  "url": "https://www.20min.ch/story/kreis-4-brennende-container-krawalle-in-zuerich-eskalieren-103695079"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-schweiz-doppelname-wieder-erlaubt",
+              "slug": "schweiz-doppelname-wieder-erlaubt",
+              "title": "Ehepaare dürfen in der Schweiz wieder Doppelnamen tragen",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "schweiz",
+              "icon": "💍",
+              "edition": "midday",
+              "kurz": "Seit dem 1. Januar 2027 ist der amtliche Doppelname für Ehegatten nach 14 Jahren wieder möglich, für Kinder aber nicht.",
+              "summary": "Seit dem 1. Januar 2027 können Ehegatten in der Schweiz wieder einen amtlichen Doppelnamen tragen, mit oder ohne Bindestrich. Das Parlament hatte die Änderung des Zivilgesetzbuchs am 20. März 2026 beschlossen, der Bundesrat setzte sie auf Neujahr in Kraft. Für Kinder bleibt ein Doppelname ausgeschlossen.",
+              "gegenstimme": "Ob die Rückkehr des Doppelnamens die Gleichstellung voranbringt, ist umstritten: SRF erinnert daran, dass der Doppelname früher vor allem Frauen vorbehalten war und der Europäische Gerichtshof für Menschenrechte das Schweizer Namensrecht 1994 als gleichstellungswidrig rügte. Zudem fällt mit dem neuen Recht nach einer Übergangsfrist der Allianzname im Pass weg, den bisher viele als Ersatz nutzten.",
+              "sources": [
+                {
+                  "name": "Bundesrat: Doppelnamen sind ab dem ersten Januar 2027 wieder möglich",
+                  "url": "https://www.admin.ch/de/newnsb/Ny7v08QnC6Av"
+                },
+                {
+                  "name": "SRF: Der Doppelname ist zurück – bringt er nun Gleichstellung?",
+                  "url": "https://www.srf.ch/radio-srf-1/mundart/neues-namensrecht-ab-2027-der-doppelname-ist-zurueck-bringt-er-nun-gleichstellung"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-sturm-eric-hoehepunkt-skigebiete-berner-oberland",
+              "slug": "update-sturm-eric-hoehepunkt-skigebiete-berner-oberland",
+              "title": "Update Sturm Eric: Höhepunkt am Neujahrstag, Skigebiete schliessen",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "schweiz",
+              "icon": "🌬️",
+              "edition": "midday",
+              "kurz": "Meteo Schweiz erwartet bis Samstagmorgen Böen bis 120 km/h im Flachland; Engelberg-Titlis und Teile von Adelboden sind zu.",
+              "summary": "Sturm Eric erreicht laut Meteo Schweiz am Neujahrstag seinen Höhepunkt: Die stärkste Phase wird zwischen Freitag 14 Uhr und Samstag 2 Uhr erwartet, mit Böen von 80 bis 120 km/h im Flachland und bis 160 km/h auf den Gipfeln. In mehreren Regionen gilt die zweithöchste Gefahrenstufe. Das Skigebiet Engelberg-Titlis bleibt geschlossen, in Adelboden ist nur das Gebiet beim Chuenisbärgli offen.",
+              "gegenstimme": "Für die Bergbahnen und den Tourismus fällt der Sturm auf einen der wichtigsten Ferientage, gleichzeitig bringt er vor allem im Berner Oberland viel Neuschnee. Die Warnungen beruhen auf Prognosen; wie stark die Böen lokal tatsächlich ausfallen, zeigt sich erst im Tagesverlauf.",
+              "sources": [
+                {
+                  "name": "Blick: Sturm Eric erreicht heute seinen Höhepunkt – erste Skigebiete schliessen",
+                  "url": "https://www.blick.ch/schweiz/sturm-eric-erreicht-schweiz-boeen-bis-120-kmh/j7c67fg"
+                },
+                {
+                  "name": "Nau.ch: Sturm Eric – Skigebiet Engelberg-Titlis bleibt geschlossen",
+                  "url": "https://www.nau.ch/news/schweiz/sturm-eric-skigebiet-engelberg-titlis-bleibt-geschlossen-67220614"
+                },
+                {
+                  "name": "Blick: Sturm Eric – Lifte in Adelboden schliessen",
+                  "url": "https://www.blick.ch/schweiz/sturm-eric-lifte-in-adelboden-schliessen-wegen-wetter/tj04jd0"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-eu-importverbot-russisches-fluessiggas-in-kraft",
+              "slug": "eu-importverbot-russisches-fluessiggas-in-kraft",
+              "title": "EU-Importverbot für russisches Flüssiggas ist in Kraft",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "wirtschaft",
+              "icon": "⛽",
+              "edition": "midday",
+              "kurz": "Seit Neujahr darf kein russisches LNG mehr in die EU; zuletzt stammten noch 15 Prozent der Einfuhren aus Russland.",
+              "summary": "Seit dem 1. Januar 2027 darf kein Flüssigerdgas (LNG) aus Russland mehr in die Europäische Union eingeführt werden. Bis November 2026 stammten laut EU-Kommission noch 15 Prozent der LNG-Einfuhren aus Russland, 63 Prozent aus den USA; bis Ende Oktober flossen dafür rund 7,5 Milliarden Euro nach Moskau.",
+              "gegenstimme": "Günstiger wird Energie dadurch nicht: Euronews hält fest, dass Verbraucher keine tieferen Rechnungen erwarten sollten. Russland kann sein LNG weiterhin ausserhalb der EU verkaufen, und die Abhängigkeit verschiebt sich stark auf US-Lieferungen, die bereits fast zwei Drittel der Importe ausmachen.",
+              "sources": [
+                {
+                  "name": "Tagesschau: EU verbietet Importe von russischem Flüssiggas",
+                  "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html"
+                },
+                {
+                  "name": "Euronews: EU's Russian LNG ban marks historic break with Moscow",
+                  "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-kuba-raul-castro-trump-exil-dialog",
+              "slug": "update-kuba-raul-castro-trump-exil-dialog",
+              "title": "Update Kuba: Raúl Castro gibt sich kämpferisch, Havanna signalisiert Gesprächsbereitschaft",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "international",
+              "icon": "🇨🇺",
+              "edition": "midday",
+              "kurz": "Trump erwartet, dass die Familie Castro Kuba verlässt; Kubas Vizeaussenminister bietet einen «ernsthaften Dialog» an.",
+              "summary": "Der 95-jährige frühere Präsident Raúl Castro erklärte in seiner am Staatsfernsehen verlesenen Neujahrsbotschaft, Kuba werde «alle Hindernisse überwinden»; es waren seine ersten Worte seit dem US-Angriff auf eine Marinewerft in Havanna am Montag. US-Präsident Donald Trump sagte, er erwarte, dass die Familie Castro das Land verlasse, alle Optionen blieben auf dem Tisch. Vizeaussenminister Carlos Fernández de Cossío sprach gegenüber AP von der Möglichkeit eines «strukturierten, ernsthaften und verantwortungsvollen Dialogs».",
+              "gegenstimme": "Washington begründet den Angriff damit, dass in der Werft kubanische Drohnen und Raketen stationiert gewesen seien, die die USA bedrohten; Trump verwies zudem auf israelische Geheimdiensthinweise zu möglichen Drohnenangriffen auf Mar-a-Lago. Kuba bestreitet das und spricht von einem «brutalen Akt der Aggression»; Frankreich, Russland und China verurteilten den Angriff, Grossbritannien erklärte, es könne ihn nicht unterstützen.",
+              "sources": [
+                {
+                  "name": "BBC: Raúl Castro says Cuba will overcome obstacles as Trump says Castros could leave",
+                  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+                },
+                {
+                  "name": "Al Jazeera: Cuba ready for serious US talks after attack",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-xi-neujahrsansprache-taiwan-wiedervereinigung",
+              "slug": "xi-neujahrsansprache-taiwan-wiedervereinigung",
+              "title": "Xi ruft in Neujahrsansprache mehr Taiwaner zur «Wiedervereinigung» auf",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "international",
+              "icon": "🇨🇳",
+              "edition": "midday",
+              "kurz": "Der chinesische Präsident wählte mildere Worte als im Vorjahr, nannte aber keinen Zeitplan für Taiwan.",
+              "summary": "Chinas Präsident Xi Jinping hat in seiner am Silvesterabend ausgestrahlten Neujahrsbotschaft mehr Menschen in Taiwan aufgerufen, sich für die «friedliche Entwicklung» der Beziehungen und die «grosse Sache der Wiedervereinigung» einzusetzen. Einen Zeitplan nannte er nicht. Zudem lobte er sein Treffen mit den Staatschefs der USA und Russlands im vergangenen Monat.",
+              "gegenstimme": "Dass Xi milder formulierte als im Vorjahr, als er die Wiedervereinigung für «unaufhaltsam» erklärte, ändert laut Fox News nichts an den Warnungen der US-China-Kommission vor Chinas wachsenden militärischen Fähigkeiten und Drohungen gegen Taiwan. Taiwan ist laut AP eine selbst regierte Insel, die Peking als eigenes Territorium beansprucht.",
+              "sources": [
+                {
+                  "name": "PBS/AP: Xi calls on more people in Taiwan to join reunification cause",
+                  "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+                },
+                {
+                  "name": "Fox News: Xi renews Taiwan reunification push",
+                  "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-grossbritannien-rauchfreie-generation-gesetz-in-kraft",
+              "slug": "grossbritannien-rauchfreie-generation-gesetz-in-kraft",
+              "title": "Grossbritannien: Wer ab 2009 geboren ist, darf nie legal Tabak kaufen",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "politik",
+              "icon": "🚭",
+              "edition": "midday",
+              "kurz": "Das Generationen-Verkaufsverbot für Tabak ist seit Neujahr in Kraft – als erstes dieser Art in Europa.",
+              "summary": "Seit dem 1. Januar 2027 ist es in Grossbritannien verboten, Zigaretten, andere Tabakprodukte, Kräuterrauchwaren oder Zigarettenpapier an Personen zu verkaufen, die am oder nach dem 1. Januar 2009 geboren sind. Das Verbot gilt lebenslang, auch wenn die Betroffenen volljährig werden. Grundlage ist der Tobacco and Vapes Act 2026, den das Parlament im April mit parteiübergreifender Mehrheit verabschiedet hat.",
+              "gegenstimme": "Tabakindustrie und Händler warnen vor mehr Schwarzhandel und schwierigeren Alterskontrollen, weil künftig das Geburtsjahr statt nur die Volljährigkeit geprüft werden muss. Der konservative Abgeordnete Jack Rankin kritisierte das Gesetz im Unterhaus als ideologisch getrieben; ein Kommentar in The Critic (Meinung) verweist auf Analysen, wonach die 18- bis 24-Jährigen auch ohne Verbot bis 2027 praktisch rauchfrei würden.",
+              "sources": [
+                {
+                  "name": "GOV.UK: Historic day in fight against harms of smoking",
+                  "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+                },
+                {
+                  "name": "Al Jazeera: Groundbreaking law to create smoke-free generation in the UK comes into force",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
+                },
+                {
+                  "name": "The Critic (Meinung): The Tobacco and Vapes Bill is a masterclass in self-defeat",
+                  "url": "https://thecritic.co.uk/the-tobacco-and-vapes-bill-is-a-masterclass-in-self-defeat/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-gaza-tote-bei-israelischen-angriffen-neujahr",
+              "slug": "gaza-tote-bei-israelischen-angriffen-neujahr",
+              "title": "Gaza: Mehrere Tote bei israelischen Angriffen in der Neujahrsnacht",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "international",
+              "icon": "💥",
+              "edition": "midday",
+              "kurz": "Palästinensische Stellen melden zwischen 9 und 15 Tote, darunter sieben Mitglieder einer Familie in Gaza-Stadt.",
+              "summary": "Bei israelischen Angriffen im Gazastreifen sind laut palästinensischen Angaben in der Nacht und am Neujahrstag mindestens neun, nach Zählung von Al Jazeera 15 Menschen getötet worden. Kurz vor Mitternacht tötete Artilleriebeschuss eines Hauses im Quartier Tuffah in Gaza-Stadt sieben Angehörige einer Familie, darunter mindestens ein Kind. Die Angriffe erfolgten trotz einer eigentlich geltenden Waffenruhe.",
+              "gegenstimme": "Die israelische Armee reagierte gegenüber NBC News zunächst nicht auf eine Anfrage; ihre Sicht zu Zielen und Anlass der Angriffe ist damit nicht bekannt. Sämtliche Opferangaben stammen von palästinensischen Stellen, darunter dem von der Hamas kontrollierten Gesundheitsministerium, und lassen sich unabhängig nicht überprüfen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Israeli attacks in Gaza kill 14, including two children",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
+                },
+                {
+                  "name": "SRF: Berichte – Viele Tote bei neuen Angriffen Israels auf Gaza",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-berichte-viele-tote-bei-neuen-angriffen-israels-auf-gaza"
+                },
+                {
+                  "name": "NBC News: Israeli strikes in Gaza kill 9 on New Year's Day, Palestinian officials say",
+                  "url": "https://www.nbcnews.com/world/gaza/israeli-strikes-gaza-kill-9-new-years-day-palestinian-officials-say-rcna617334"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-update-kaschmir-lawine-ueber-40-tote",
+              "slug": "update-kaschmir-lawine-ueber-40-tote",
+              "title": "Update Kaschmir: Über 40 Tote nach Lawine im Gurez-Tal",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "international",
+              "icon": "🏔️",
+              "edition": "midday",
+              "kurz": "Die Zahl der Toten im verschütteten Dorf nahe der Kontrolllinie steigt; Dutzende werden noch vermisst.",
+              "summary": "Nach dem Lawinenniedergang auf das Dorf Gund Gul Sheikh im Gurez-Tal im indisch verwalteten Kaschmir sind laut lokalen Behörden mehr als 40 Menschen gestorben, Dutzende werden vermisst. Die Armee hat nach eigenen Angaben 107 Personen gerettet. Der indische Wissenschaftsminister Jitendra Singh rechnet mit über 65 Toten.",
+              "gegenstimme": "Bewohner werfen der Regierung laut Al Jazeera eine langsame Reaktion vor und fühlen sich in abgelegenen Gebieten im Stich gelassen. Nach Angaben der Behörden ging die Lawine vermutlich bereits am 27. Dezember nieder; wegen Kommunikationsausfällen und Unwetter erfuhren die Behörden erst am Donnerstag davon.",
+              "sources": [
+                {
+                  "name": "BBC: More than 40 dead and dozens missing in Kashmir avalanche",
+                  "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+                },
+                {
+                  "name": "NZZ (dpa): Mindestens 30 Tote nach Lawinenunglück in Kaschmir",
+                  "url": "https://www.nzz.ch/panorama/mindestens-30-tote-nach-lawinenunglueck-in-kaschmir-suche-nach-vermissten-wird-verstaerkt-ld.10105121"
+                },
+                {
+                  "name": "Al Jazeera: Snow graves – Families mourn relatives killed in Kashmir avalanche",
+                  "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-kalifornien-gericht-stoppt-newsom-massenbegnadigung-todeszellen",
+              "slug": "kalifornien-gericht-stoppt-newsom-massenbegnadigung-todeszellen",
+              "title": "Kalifornien: Oberstes Gericht stoppt Newsoms Plan, die Todeszellen zu leeren",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "politik",
+              "icon": "⚖️",
+              "edition": "midday",
+              "kurz": "Der abtretende Gouverneur wollte alle 548 Todesurteile umwandeln; nun wandelt er nur die Urteile in Fällen mit einer einzigen Verurteilung um.",
+              "summary": "Das Oberste Gericht Kaliforniens hat am Donnerstag den Antrag von Gouverneur Gavin Newsom abgelehnt, Hunderte Todesurteile in lebenslange Haft ohne Bewährung umzuwandeln. Betroffen sind 382 der 548 Todeskandidaten, deren Begnadigung wegen mehrfacher Verurteilung die Zustimmung von vier Richtern braucht. Newsom kündigte an, die übrigen Todesurteile selbst umzuwandeln.",
+              "gegenstimme": "Newsom wirft dem Gericht vor, eine Minderheit habe entschieden: Von den fünf beteiligten Richtern habe eine Mehrheit zugestimmt, die Gerichtsvorsitzende (Chief Justice) Guerrero habe aber keine Ersatzrichter ernannt. Umgekehrt hatten die Richter bei der Anhörung am 14. Dezember grundsätzlich hinterfragt, ob ein Gouverneur Hunderte Todesurteile auf einmal umwandeln darf; die Vierstimmen-Regel steht in der Verfassung.",
+              "sources": [
+                {
+                  "name": "CBS News: California Supreme Court rejects Newsom's request on death row commutations",
+                  "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+                },
+                {
+                  "name": "Governor of California: Newsom to commute 167 death row convictions",
+                  "url": "https://www.gov.ca.gov/2026/12/31/governor-newsom-to-commute-167-death-row-convictions/"
+                },
+                {
+                  "name": "Al Jazeera: California Supreme Court blocks Newsom's bid to commute all death sentences",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-01-frankreich-nationalversammlung-website-gehackt-daten",
+              "slug": "frankreich-nationalversammlung-website-gehackt-daten",
+              "title": "Frankreich: Hacker kapern Website der Nationalversammlung und greifen Daten ab",
+              "date": "2027-01-01",
+              "time": "12:09",
+              "category": "tech",
+              "icon": "💻",
+              "edition": "midday",
+              "kurz": "Die Assemblée nationale bestätigt den Abfluss persönlicher Daten von Besuchern und hat Anzeige erstattet; die Pariser Staatsanwaltschaft ermittelt.",
+              "summary": "Unbekannte haben in der Nacht auf den 30. Dezember die Website der französischen Nationalversammlung übernommen und umgestaltet. Die Assemblée nationale bestätigte, dass dabei auch personenbezogene Daten kompromittiert worden sein könnten, vor allem von Personen, die das Parlament besucht oder an Veranstaltungen teilgenommen haben. Sie hat Anzeige erstattet, die Pariser Staatsanwaltschaft hat eine Untersuchung eröffnet.",
+              "gegenstimme": "Das Parlament betont, nur die Hauptwebsite und eine Nebenseite mit öffentlichen Daten zu früheren Parlamentswahlen seien betroffen gewesen, nicht das für die parlamentarische Arbeit nötige Informationssystem. Wie viele Personen betroffen sind und welche Daten genau abflossen, ist aber nicht bekannt.",
+              "sources": [
+                {
+                  "name": "heise online: Webseite der französischen Nationalversammlung gekapert",
+                  "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+                },
+                {
+                  "name": "Assemblée nationale: Communiqué zur Cyberattacke (X)",
+                  "url": "https://x.com/AssembleeNat/status/2138667574959145181"
                 }
               ]
             }
