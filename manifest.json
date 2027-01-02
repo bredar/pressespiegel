@@ -1,6 +1,382 @@
 {
-  "updated": "2027-01-01T17:08:00+01:00",
+  "updated": "2027-01-02T06:08:58+01:00",
   "days": [
+    {
+      "date": "2027-01-02",
+      "editions": {
+        "morning": {
+          "time": "06:08",
+          "articles": [
+            {
+              "id": "2027-01-02-iran-neue-us-israelische-angriffe-jalili-getoetet",
+              "slug": "iran-neue-us-israelische-angriffe-jalili-getoetet",
+              "title": "Neue US-israelische Angriffswelle auf den Iran: Jalili getötet, Revolutionsführer offenbar Ziel",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "international",
+              "icon": "⚠️",
+              "edition": "morning",
+              "kurz": "In der Nacht auf Samstag griffen die USA und Israel Ziele in mehreren iranischen Städten an; Trump hält den Tod von Mojtaba Khamenei für möglich.",
+              "summary": "Die USA und Israel haben in der Nacht auf den 2. Januar 2027 erneut Ziele im Iran angegriffen, darunter Teheran, Mashhad, Isfahan, Qom und die Atomanlage Fordo. Laut der iranischen Agentur Tasnim wurde der frühere Atomunterhändler Saeed Jalili mit Frau und Sohn getötet. Das US-Militär bestätigte den Abwurf einer GBU-43-Bombe («Mutter aller Bomben») auf eine Insel der Revolutionsgarden im Persischen Golf.",
+              "gegenstimme": "Iran bezeichnet die Angriffe als «Aggression und flagranten Friedensbruch» und verlangt eine Dringlichkeitssitzung des UNO-Sicherheitsrats. In den USA wollen die Demokraten, die demnächst den Kongress kontrollieren, den Präsidenten laut Der Bund stoppen; Rufe nach einem Impeachment werden lauter. Die US-Regierung begründet den Schlag mit einem freigegebenen Geheimdienstbericht über iranische Anschlagspläne gegen US-Vertreter, der allerdings keine konkrete künftige Tat nennt.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: US-Israel strikes target Iran’s supreme leader and other officials",
+                  "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+                },
+                {
+                  "name": "CBS News: U.S., Israel launch renewed airstrikes on Iran (Live)",
+                  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+                },
+                {
+                  "name": "Times of Israel: Top hardliner Jalili killed with family in strike on Tehran",
+                  "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
+                },
+                {
+                  "name": "NZZ: Die USA und Israel beginnen eine neue Angriffswelle gegen Iran",
+                  "url": "https://www.nzz.ch/"
+                },
+                {
+                  "name": "Der Bund: Trump greift erneut den Iran an (Teaser)",
+                  "url": "https://www.derbund.ch/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-iran-gegenschlag-raketen-auf-israel-und-golfstaaten",
+              "slug": "iran-gegenschlag-raketen-auf-israel-und-golfstaaten",
+              "title": "Iran feuert Raketen und Drohnen auf Israel und mehrere Golfstaaten",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "international",
+              "icon": "🚀",
+              "edition": "morning",
+              "kurz": "Unter dem Namen «Fath al-Mubin» griff der Iran Ziele in Israel, Saudi-Arabien, Kuwait und weiteren Golfstaaten an; Saudi-Arabien meldet fünf abgefangene Raketen.",
+              "summary": "Als Antwort auf die Angriffe hat der Iran in der Nacht auf Samstag ballistische Raketen und Drohnen auf Israel und US-verbündete Golfstaaten abgefeuert. In Zentral- und Nordisrael, Jerusalem und Kuwait heulten die Sirenen; Saudi-Arabiens Verteidigungsministerium meldete fünf abgefangene Raketen Richtung Al-Kharj. Laut israelischer Armee gab es zunächst keine direkten Verletzten oder grösseren Schäden.",
+              "gegenstimme": "Teheran stellt den Gegenschlag als legitime Selbstverteidigung dar; Parlamentspräsident Ghalibaf droht den Gegnern und ihren regionalen Verbündeten mit «verheerenden Schlägen». Golfstaaten, die selbst nicht angegriffen haben, geraten damit unfreiwillig in den Krieg, weil sie US-Truppen beherbergen. Kritiker der US-Politik sehen gerade diese Ausweitung als vorhersehbare Folge der neuen Angriffe.",
+              "sources": [
+                {
+                  "name": "Fox News: Iran unleashes ballistic missile waves under Khamenei war plan",
+                  "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you"
+                },
+                {
+                  "name": "WELT: Iran-Krieg Liveticker",
+                  "url": "https://www.welt.de/"
+                },
+                {
+                  "name": "CBS News: Iran requests emergency UN Security Council meeting",
+                  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+                },
+                {
+                  "name": "Blick: Alarm in Dubai – Swiss leitet zwei Flüge nach Athen um",
+                  "url": "https://www.blick.ch/ausland/flughafen-in-dubai-geschlossen-swiss-leitet-zwei-fluege-nach-athen-um/q08wf7s"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-swiss-leitet-fluege-tel-aviv-beirut-nach-athen-um",
+              "slug": "swiss-leitet-fluege-tel-aviv-beirut-nach-athen-um",
+              "title": "Swiss leitet Flüge nach Tel Aviv und Beirut nach Athen um und setzt Verbindungen bis 4. Januar aus",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "schweiz",
+              "icon": "✈️",
+              "edition": "morning",
+              "kurz": "Wegen gesperrter Lufträume landeten zwei Swiss-Maschinen mit 85 Passagieren in Athen; zehn Swiss-Mitarbeitende sitzen in Tel Aviv fest.",
+              "summary": "Die Swiss hat wegen der Eskalation im Nahen Osten zwei Flüge nach Tel Aviv und Beirut nach Athen umgeleitet, mit 62 beziehungsweise 23 Passagieren an Bord. Beide Maschinen sind sicher gelandet. Die Fluggesellschaft setzt ihre Flüge in die beiden Städte bis und mit 4. Januar aus.",
+              "gegenstimme": "Für Reisende bleibt die Lage unklar: Die Swiss kann laut eigener Aussage noch nicht abschätzen, wie sich die Krise auf das Flugprogramm der nächsten Tage auswirkt. Wer über Dubai oder andere Drehkreuze am Golf aus Asien zurückreist, ist von Sperrungen betroffen, auf die die Swiss keinen Einfluss hat.",
+              "sources": [
+                {
+                  "name": "Swissinfo (Keystone-SDA): Swiss leitet Flüge nach Tel Aviv und Beirut nach Athen um",
+                  "url": "https://www.swissinfo.ch/ger/swiss-leitet-fl%c3%bcge-nach-tel-aviv-und-beirut-nach-athen-um/92622906"
+                },
+                {
+                  "name": "Blick: Alarm in Dubai – Swiss leitet zwei Flüge nach Athen um",
+                  "url": "https://www.blick.ch/ausland/flughafen-in-dubai-geschlossen-swiss-leitet-zwei-fluege-nach-athen-um/q08wf7s"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-sturm-eric-bilanz-bantiger-stromausfaelle-kanton-bern",
+              "slug": "update-sturm-eric-bilanz-bantiger-stromausfaelle-kanton-bern",
+              "title": "Update Sturm Eric: Orkanböen im Kanton Bern, Tausende ohne Strom im Berner Jura",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "regional",
+              "icon": "🌪️",
+              "edition": "morning",
+              "kurz": "Auf dem Bantiger wurde laut SRF Meteo eine Böe von 166 km/h gemessen; die BKW meldete zahlreiche Stromausfälle im Jura, Berner Jura, Oberland und Mittelland.",
+              "summary": "Sturmtief Eric ist in der Nacht auf Samstag abgezogen und hat besonders den Kanton Bern getroffen. SRF Meteo mass auf dem Bantiger eine Spitzenböe von 166 km/h, in Koppigen BE 119 km/h; in Bern waren die Windspitzen stärker als bei Sturm Sabine 2020. Die BKW meldete am Freitagabend rund 5000 Kundenanschlüsse ohne Strom allein in der Region Jura.",
+              "gegenstimme": "SRF Meteo ordnet Eric als sehr starken, aber klar schwächeren Sturm als Lothar 1999, Vivian 1990 oder Burglind 2018 ein. Im Flachland gab es verbreitet Böen zwischen 70 und 110 km/h, Orkanböen nur lokal. Der abziehende Sturm bringt zudem Neuschnee in die Berge, wo viele kleine Skigebiete bisher unter Schneemangel litten.",
+              "sources": [
+                {
+                  "name": "SRF Meteo: Sturmtief Eric – Die Bilanz des Neujahrssturms",
+                  "url": "https://www.srf.ch/meteo/meteo-stories/sturmtief-eric-die-vorlaeufige-bilanz-des-neujahrssturms"
+                },
+                {
+                  "name": "BKW: Tempête hivernale «Eric»: coupures de courant",
+                  "url": "https://www.bkw.com/fr/insights/tempete-hivernale-eric-coupures-de-courant-dans-la-zone-de-desserte-de-bkw"
+                },
+                {
+                  "name": "RTS: Tempête Eric – rafales à 150 km/h et coupures de courant en Suisse",
+                  "url": "https://www.rts.ch/info/suisse/2027/article/tempete-eric-des-rafales-a-138-km-h-et-de-la-neige-en-suisse-29463862.html"
+                },
+                {
+                  "name": "Der Bund: Böenspitzen auf dem Bantiger, Stromausfälle im Kanton Bern (Teaser)",
+                  "url": "https://www.derbund.ch/"
+                },
+                {
+                  "name": "Al Jazeera: Storm Eric leaves 550,000 without power in France",
+                  "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-mezzovico-43-jaehriger-italiener-in-italien-verhaftet",
+              "slug": "update-mezzovico-43-jaehriger-italiener-in-italien-verhaftet",
+              "title": "Update Mezzovico TI: 43-jähriger Italiener nach Tötung von zwei Menschen in Italien verhaftet",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "schweiz",
+              "icon": "🚨",
+              "edition": "morning",
+              "kurz": "Der Verdächtige wohnt in der Region Lugano und wurde auf Ersuchen der Tessiner Staatsanwaltschaft von der italienischen Justiz festgenommen.",
+              "summary": "Nach dem Fund einer toten Frau und eines toten Mannes in der Silvesternacht in Mezzovico TI ist ein Verdächtiger in Italien verhaftet worden. Laut Tessiner Kantonspolizei und Staatsanwaltschaft handelt es sich um einen 43-jährigen Italiener, der in der Region Lugano wohnt. Die italienischen Justizbehörden nahmen ihn am Neujahrstag auf Ersuchen der Tessiner Staatsanwaltschaft fest.",
+              "gegenstimme": "Die Behörden geben weiterhin kaum Informationen heraus: Identität der Opfer, Beziehung zum Verdächtigen und Motiv sind offiziell nicht bekannt. Bis zu einem Urteil gilt die Unschuldsvermutung; die Festnahme allein belegt keine Täterschaft.",
+              "sources": [
+                {
+                  "name": "Watson (SDA): Mezzovico TI – Kantonspolizei findet 2 Leichen und verhaftet Verdächtigen",
+                  "url": "https://www.watson.ch/schweiz/polizeirapport/461388805-mezzovico-ti-kantonspolizei-findet-2-leichen-und-verhaftet-verdaechtigen"
+                },
+                {
+                  "name": "Blick: Bluttat in Mezzovico TI – Polizei verhaftet Mann (43) in Italien (Übersicht)",
+                  "url": "https://www.blick.ch/schweiz/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-rapperswil-jona-streit-drei-verletzte-fuenf-festnahmen",
+              "slug": "rapperswil-jona-streit-drei-verletzte-fuenf-festnahmen",
+              "title": "Rapperswil-Jona SG: Drei Verletzte bei Streit in Wohnung, fünf Personen festgenommen",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "schweiz",
+              "icon": "🚔",
+              "edition": "morning",
+              "kurz": "Ein 34-jähriger Rumäne erlitt am Neujahrsmorgen eine Schnittverletzung am Kopf; ein 24-jähriger Schweizer steht im Verdacht.",
+              "summary": "In einer Wohnung an der Meienbergstrasse in Rapperswil-Jona ist am Neujahrsmorgen kurz nach 6 Uhr ein Streit eskaliert. Ein 34-jähriger Rumäne kam mit eher schweren Kopfverletzungen ins Spital, ein 24-jähriger Schweizer und eine 24-jährige Rumänin wurden leicht verletzt. Die Kantonspolizei St. Gallen nahm alle fünf Anwesenden fest, zwei Frauen und drei Männer.",
+              "gegenstimme": "Die Polizei geht davon aus, dass der 24-jährige Schweizer den 34-Jährigen mit einer Stichwaffe verletzt hat; ob er in Notwehr oder im Streit handelte, ist offen. Über Anlass und Vorgeschichte des Streits ist nichts bekannt, und für alle Beteiligten gilt die Unschuldsvermutung.",
+              "sources": [
+                {
+                  "name": "Nau.ch (Kapo SG): Rapperswil-Jona – Drei Verletzte nach Streit in Wohnung",
+                  "url": "https://www.nau.ch/ort/rapperswil-jona/rapperswil-jona-sg-drei-verletzte-nach-streit-in-wohnung-funf-festnahmen-67220718"
+                },
+                {
+                  "name": "20 Minuten: Rapperswil-Jona SG – Drei Verletzte bei Streit in Wohnung",
+                  "url": "https://www.20min.ch/story/rapperswil-jona-sg-streit-an-neujahr-mann-erleidet-schnittverletzung-am-kopf-103695237"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-kuehne-nagel-cyberangriff-unbefugter-datenzugriff",
+              "slug": "kuehne-nagel-cyberangriff-unbefugter-datenzugriff",
+              "title": "Kühne+Nagel meldet Cyberangriff mit unbefugtem Datenzugriff",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "wirtschaft",
+              "icon": "🔐",
+              "edition": "morning",
+              "kurz": "Der Logistikkonzern aus Schindellegi SZ hat die Datenschutz- und Strafverfolgungsbehörden informiert; welche Daten betroffen sind, ist offen.",
+              "summary": "Der Schweizer Logistikkonzern Kühne+Nagel ist Opfer eines Cyberangriffs geworden, bei dem Dritte unbefugt auf Daten zugegriffen haben. Das teilte das Unternehmen am Neujahrstag mit. Die Lage sei unter Kontrolle und der Betrieb laufe normal, die zuständigen Behörden seien informiert.",
+              "gegenstimme": "Das Unternehmen macht keine Angaben dazu, welche und wie viele Daten abgeflossen sind; Kunden und Geschäftspartner wissen damit noch nicht, ob sie betroffen sind. Die Aussage, die Lage sei unter Kontrolle, lässt sich von aussen nicht überprüfen.",
+              "sources": [
+                {
+                  "name": "Nau.ch (Keystone-SDA): Kühne+Nagel von Cyberangriff betroffen",
+                  "url": "https://www.nau.ch/news/wirtschaft/kuhnenagel-von-cyberangriff-betroffen-67220730"
+                },
+                {
+                  "name": "SRF: Cyberangriffe und Datenlecks – Logistikkonzern Kühne+Nagel meldet Cyberangriff",
+                  "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-logistikkonzern-kuehne-nagel-meldet-cyberangriff"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-cyberangriff-glomas-deutsche-landtage-offline",
+              "slug": "cyberangriff-glomas-deutsche-landtage-offline",
+              "title": "Cyberangriff auf IT-Dienstleister Glomas: Deutsche Landtage nehmen Dienste vom Netz",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "tech",
+              "icon": "🏛️",
+              "edition": "morning",
+              "kurz": "Glomas betreibt für elf der sechzehn Landtage die Parlamentsdokumentation; Brandenburg schaltete Teile seiner Online-Angebote ab.",
+              "summary": "Der IT-Dienstleister Glomas, der für elf der sechzehn deutschen Landtage die Software der Parlamentsdokumentation bereitstellt, ist mutmasslich Ziel eines Cyberangriffs geworden. Glomas empfahl allen Kunden am 30. Dezember, die betroffenen Anwendungen vom Netz zu trennen. Der Brandenburger Landtag schaltete daraufhin unter anderem Parlamentsdokumentation, Bibliothek und Lobbyregister ab.",
+              "gegenstimme": "Bisher ist offiziell nur von einem mutmasslichen Angriff die Rede; ob Daten abgeflossen sind oder nur Systeme vorsorglich abgeschaltet wurden, ist nicht bekannt. Dass so viele Parlamente von einem einzigen Anbieter abhängen, wird als Klumpenrisiko kritisiert, für kleinere Landtage ist eine eigene Lösung aber teuer.",
+              "sources": [
+                {
+                  "name": "Tagesspiegel: Brandenburger Landtag schaltet Teil seiner Online-Angebote ab",
+                  "url": "https://www.tagesspiegel.de/potsdam/brandenburg/nach-silvester-cyberangriff-brandenburger-landtag-schaltet-teil-seiner-online-angebote-ab-16471259.html"
+                },
+                {
+                  "name": "rbb24 (dpa): Brandenburger Landtag mutmasslich von Cyberangriff betroffen",
+                  "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-it-landtag-cyberangriff-dienste-offline.html"
+                },
+                {
+                  "name": "heise online: Startseite, «Mutmasslicher Cyberangriff: Landtage in Deutschland betroffen»",
+                  "url": "https://www.heise.de/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-frankreich-france-titres-datenleck-ausweise-fuehrerscheine",
+              "slug": "frankreich-france-titres-datenleck-ausweise-fuehrerscheine",
+              "title": "Frankreich: Datenleck bei Ausweisbehörde France Titres, Angreifer bietet Daten von 4,5 Millionen Personen an",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "tech",
+              "icon": "🪪",
+              "edition": "morning",
+              "kurz": "Die frühere ANTS hat ihre Onlinedienste für Ausweise, Pässe und Führerscheine abgeschaltet; das Innenministerium bestätigt einen Datenabfluss.",
+              "summary": "Die französische Behörde France Titres, früher ANTS, hat nach einem am 30. Dezember entdeckten Cyberangriff ihre Onlinedienste für Ausweise, Pässe und Führerscheine abgeschaltet. Das Innenministerium räumt ein, dass personenbezogene Daten entwendet wurden. Ein Angreifer mit dem Namen «0xRuby» bietet 45 Gigabyte Daten mit 120 Millionen Einträgen an, nach eigenen Angaben zu über 4,5 Millionen Personen.",
+              "gegenstimme": "Innenminister Laurent Nuñez hatte am Morgen des 31. Dezember noch von einem Eindringen ohne Datenabfluss gesprochen; das Ministerium korrigierte dies am Nachmittag, was Kritik an der Kommunikation auslöst. Die Angaben des Angreifers zum Umfang sind unbestätigt und könnten übertrieben sein.",
+              "sources": [
+                {
+                  "name": "heise online: Cyberangriff auf französische Ausweisbehörde",
+                  "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
+                },
+                {
+                  "name": "Biometric Update: France’s national ID agency breached for second time in nine months",
+                  "url": "https://www.biometricupdate.com/202701/frances-national-id-agency-breached-for-second-time-in-nine-months-portal-taken-offline"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-anthropic-claude-chattitel-an-sift-uebermittelt",
+              "slug": "anthropic-claude-chattitel-an-sift-uebermittelt",
+              "title": "Anthropic räumt ein: Claude schickte Chattitel zweieinhalb Jahre an Betrugsschutzdienst",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "tech",
+              "icon": "🤖",
+              "edition": "morning",
+              "kurz": "Seit Juni 2024 gingen Titel von Chats, Projekten und Artefakten an den Dienstleister Sift, teils auch Standortdaten; Anthropic nennt keine Zahlen.",
+              "summary": "Das KI-Unternehmen Anthropic hat eingeräumt, dass seine Claude-Apps seit Juni 2024 Titel von Chats, Projekten und Artefakten an den Betrugspräventionsanbieter Sift übermittelt haben. In einer begrenzten Zahl von Fällen seien auch Standortdaten von Mobilgeräten geflossen. Anthropic schreibt, Sift brauche diese Daten nicht und man hätte sie nicht senden sollen.",
+              "gegenstimme": "Anthropic spricht von einer unbeabsichtigten Übermittlung an einen Vertragspartner zur Betrugsabwehr, nicht von einem Datenleck an Unbefugte; Sift arbeite an der Löschung. Datenschützer kritisieren dagegen, dass ein Anbieter, der mit Privatsphäre wirbt, erst nach externer Recherche informierte und bis heute keine Zahl der Betroffenen nennt.",
+              "sources": [
+                {
+                  "name": "heise online: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+                  "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
+                },
+                {
+                  "name": "The Verge: Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+                  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-grossbritannien-aermelkanal-ueberfahrten-tiefster-stand-seit-2020",
+              "slug": "grossbritannien-aermelkanal-ueberfahrten-tiefster-stand-seit-2020",
+              "title": "Grossbritannien: Überfahrten über den Ärmelkanal 2026 auf tiefstem Stand seit sechs Jahren",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "international",
+              "icon": "🚤",
+              "edition": "morning",
+              "kurz": "25'636 Menschen kamen 2026 in kleinen Booten nach Grossbritannien, 38 Prozent weniger als 2025; die Regierung spricht von einem Erfolg gegen Schlepper.",
+              "summary": "2026 haben laut britischem Innenministerium 25'636 Menschen den Ärmelkanal in kleinen Booten überquert, 38 Prozent weniger als die 41'472 im Vorjahr. Das ist der tiefste Jahreswert seit 2020. Mindestens 24 Menschen starben laut BBC bei der Überfahrt.",
+              "gegenstimme": "Oppositionsparteien halten der Regierung vor, sie scheitere weiterhin, da immer noch über 25'000 Menschen irregulär ankämen; laut BBC haben sie eigene Pläne, die Überfahrten ganz zu stoppen. Der Migrationsforscher Mihnea Cuibus von der Universität Oxford betont, die Ursachen seien kaum auseinanderzuhalten; neben britischer Politik spielten EU-Massnahmen und weltweite Entwicklungen eine Rolle.",
+              "sources": [
+                {
+                  "name": "GOV.UK: 2026 wraps with the lowest small boat arrivals in 6 years",
+                  "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+                },
+                {
+                  "name": "Al Jazeera (AP): UK migrant crossings fall to lowest level in six years",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026"
+                },
+                {
+                  "name": "BBC: Small boat arrivals fell in 2026 – what might be behind the drop?",
+                  "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-libanon-unifil-beginnt-abzug",
+              "slug": "libanon-unifil-beginnt-abzug",
+              "title": "Libanon: UNO-Truppe Unifil beginnt nach fast 50 Jahren mit dem Abzug",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "international",
+              "icon": "🇺🇳",
+              "edition": "morning",
+              "kurz": "Nach dem Ende des Mandats am 31. Dezember zieht Unifil schrittweise ab; der Abzug soll bis Ende 2027 abgeschlossen sein.",
+              "summary": "Die UNO-Friedenstruppe im Südlibanon (Unifil) hat am 1. Januar 2027 mit ihrem Abzug begonnen, nachdem ihr Mandat am 31. Dezember 2026 geendet hat. Der Rückzug erfolgt in Phasen und soll bis Ende 2027 abgeschlossen sein. Unifil war seit 1978 als Puffer zwischen Israel und Libanon stationiert.",
+              "gegenstimme": "Libanesische Politiker warnen laut Times of Israel vor einem Sicherheitsvakuum und hatten eine Verlängerung verlangt. Israel wirft der Truppe dagegen vor, sie habe zugelassen, dass die Hisbollah im Südlibanon ihre Infrastruktur ausbaute, und hatte sich gegen eine Verlängerung ausgesprochen.",
+              "sources": [
+                {
+                  "name": "Unifil: Statement on end of mandate (1 January 2027)",
+                  "url": "https://unifil.unmissions.org/en/press-releases/unifil-statement-on-end-of-mandate-1-january-2027"
+                },
+                {
+                  "name": "Al Jazeera (AFP): UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends"
+                },
+                {
+                  "name": "Times of Israel: UNIFIL confirms it will start leaving south Lebanon",
+                  "url": "https://www.timesofisrael.com/unifil-confirms-it-will-start-leaving-south-lebanon-when-mandate-ends-on-dec-31/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-ukraine-neujahrswaffenruhe-sechs-tote-zivilisten",
+              "slug": "update-ukraine-neujahrswaffenruhe-sechs-tote-zivilisten",
+              "title": "Update Ukraine: Neujahrswaffenruhe zu Ende, Kiew meldet sechs tote Zivilisten",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "international",
+              "icon": "🇺🇦",
+              "edition": "morning",
+              "kurz": "Laut ukrainischem Generalstab verletzte Russland die 48-stündige Feuerpause über 5000 Mal; Moskau wirft Kiew ebenfalls Verstösse vor.",
+              "summary": "Während der 48-stündigen Neujahrswaffenruhe sind laut ukrainischem Generalstab sechs Zivilisten getötet und 15 verletzt worden. Kiew zählte bis Freitagmorgen 5726 russische Verstösse, darunter fast 4700 Drohnenangriffe an der Front. Unter den Toten ist ein Kind, dessen Auto in der Region Charkiw von russischen Drohnen getroffen wurde.",
+              "gegenstimme": "Das russische Verteidigungsministerium erklärte, entlang der gesamten Front sei die Intensität des Beschusses insgesamt zurückgegangen, und wirft der Ukraine ihrerseits Verstösse vor. In den Städten beider Länder hielt die Waffenruhe für die Zivilbevölkerung weitgehend.",
+              "sources": [
+                {
+                  "name": "Al Jazeera (AFP): Ukraine reports six civilians killed during new year truce",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+                },
+                {
+                  "name": "TRT World: Russia, Ukraine trade accusations of New Year truce violations",
+                  "url": "https://www.trtworld.com/article/084d5369d1ef"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-venezuela-machado-ruft-zu-protesten-fuer-wahltermin-auf",
+              "slug": "venezuela-machado-ruft-zu-protesten-fuer-wahltermin-auf",
+              "title": "Venezuela: Machado ruft für den 23. Januar zu Protesten für einen Wahltermin auf",
+              "date": "2027-01-02",
+              "time": "06:08",
+              "category": "international",
+              "icon": "🇻🇪",
+              "edition": "morning",
+              "kurz": "Die Oppositionsführerin und Friedensnobelpreisträgerin verlangt von der Übergangsregierung unter Delcy Rodríguez Präsidentschaftswahlen noch 2027.",
+              "summary": "Die venezolanische Oppositionsführerin María Corina Machado hat ihre Anhänger im In- und Ausland aufgerufen, am 23. Januar auf die Strasse zu gehen. Sie fordert von der Übergangspräsidentin Delcy Rodríguez ein Datum für Präsidentschaftswahlen im Jahr 2027. Rodríguez hat bisher keinen Zeitplan genannt.",
+              "gegenstimme": "Machado wirft «dunklen Kräften» vor, Wahlen in diesem Jahr verhindern zu wollen, nennt aber keine Namen. Die Übergangsregierung, die laut EFE unter Druck aus Washington amtet, hat auf den Aufruf in den vorliegenden Berichten nicht reagiert; ihre Gründe für den fehlenden Zeitplan sind nicht bekannt.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Venezuelan opposition leader Machado calls for protests demanding elections",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+                },
+                {
+                  "name": "El Nacional (EFE): María Corina Machado llama a protesta el 23 de enero",
+                  "url": "https://www.elnacional.com/2027/01/maria-corina-machado-llama-a-protesta-el-23-de-enero-para-exigir-elecciones/"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2027-01-01",
       "editions": {
