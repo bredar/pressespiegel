@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T12:11:29+01:00",
+  "updated": "2027-01-02T17:10:40+01:00",
   "days": [
     {
       "date": "2027-01-02",
@@ -730,6 +730,334 @@
                 {
                   "name": "Iran International: US embassy in Riyadh hit at least twice as Iran war spreads",
                   "url": "https://iranintl.com/en/202701025167"
+                }
+              ]
+            }
+          ]
+        },
+        "evening": {
+          "time": "17:10",
+          "articles": [
+            {
+              "id": "2027-01-02-schweiz-eda-ruft-zu-deeskalation-im-nahen-osten-auf",
+              "slug": "schweiz-eda-ruft-zu-deeskalation-im-nahen-osten-auf",
+              "title": "Schweiz ruft im Iran-Krieg zur Deeskalation auf und warnt vor Reisen nach Israel",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "schweiz",
+              "icon": "🇨🇭",
+              "edition": "evening",
+              "kurz": "Das Aussendepartement meldet, seine Mitarbeitenden in der Region seien in Sicherheit; Israel-Reisende sollen im Notfall nur mit beschränkter Hilfe rechnen.",
+              "summary": "Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) hat sich am Samstag zutiefst besorgt über die Eskalation im Nahen Osten nach den Militärschlägen gegen den Iran gezeigt. Es fordert die uneingeschränkte Einhaltung des Völkerrechts und ruft alle Parteien zur Zurückhaltung auf. Zugleich rät es von touristischen und anderen nicht dringenden Reisen nach Israel ab.",
+              "gegenstimme": "Das EDA richtet seinen Aufruf an alle Parteien und verurteilt in den eingesehenen Mitteilungen keine Seite namentlich. Die USA begründen ihre Angriffe dagegen als notwendige Massnahme gegen die iranische Führung, während der Iran sie als ungerechtfertigte Aggression bezeichnet. Stellungnahmen der Konfliktparteien zur Schweizer Erklärung liegen nicht vor.",
+              "sources": [
+                {
+                  "name": "EDA: Stellungnahme Situation im Nahen und Mittleren Osten",
+                  "url": "https://www.eda.admin.ch/de/stellungnahme-situation-iran"
+                },
+                {
+                  "name": "SWI swissinfo.ch: Switzerland updates Israel travel advice amid Middle East escalation",
+                  "url": "https://www.swissinfo.ch/eng/foreign-affairs/switzerland-updates-israel-travel-advice-amid-middle-east-escalation/92624315"
+                },
+                {
+                  "name": "SRF: Trump will Angriffe bis zu vollständigem Sieg fortsetzen",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-trump-will-angriffe-bis-zu-vollstaendigem-sieg-fortsetzen"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-buelach-lastwagen-rammt-waffengeschaeft-zwei-polizisten-verletzt",
+              "slug": "buelach-lastwagen-rammt-waffengeschaeft-zwei-polizisten-verletzt",
+              "title": "Bülach ZH: Zwei mutmassliche Einbrecher rammen mit Lastwagen Waffengeschäft und Polizeiauto",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "schweiz",
+              "icon": "🚔",
+              "edition": "evening",
+              "kurz": "Die beiden 21- und 22-jährigen französischen Staatsangehörigen wurden festgenommen; Waffen erbeuteten sie nicht.",
+              "summary": "In Bülach im Kanton Zürich haben zwei Männer am frühen Samstagmorgen versucht, mit einem gestohlenen Lastwagen in ein Waffengeschäft einzubrechen. Auf der Flucht stiess der Fahrer mit dem Lastwagen ein Polizeiauto mehrere Meter weg; eine Polizistin und ein Polizist wurden leicht verletzt. Die Kantonspolizei Zürich nahm beide Tatverdächtigen fest.",
+              "gegenstimme": "Es gilt die Unschuldsvermutung; Aussagen der beiden Festgenommenen enthalten die Berichte nicht. Die Kantonspolizei nennt keinen Zusammenhang zum ebenfalls am Samstagmorgen verübten Rammbock-Einbruch in ein Schmuckgeschäft an der Zürcher Bahnhofstrasse, dessen Täter flüchteten.",
+              "sources": [
+                {
+                  "name": "Polizeinews.ch (Kantonspolizei Zürich): Lastwagen rammt Polizeiauto",
+                  "url": "https://www.polizeinews.ch/2027/01/02/lastwagen-rammt-polizeiauto-zwei-polizeikraefte-verletzt-zwei-franzosen-verhaftet/"
+                },
+                {
+                  "name": "SWI swissinfo.ch (Keystone-SDA): Einbrecher verletzen zwei Polizisten in Bülach",
+                  "url": "https://www.swissinfo.ch/ger/einbrecher-verletzen-zwei-polizisten-in-b%c3%bclach-nach-einbruchversuch/92624297"
+                },
+                {
+                  "name": "20 Minuten: Bülach ZH – Rammbock-Einbruch mit Lastwagen",
+                  "url": "https://www.20min.ch/story/buelach-zh-rammbock-einbruch-mit-lastwagen-zwei-polizisten-verletzt-103695542"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-schweiz-zahlt-frankreich-98-millionen-telearbeit-grenzgaenger",
+              "slug": "schweiz-zahlt-frankreich-98-millionen-telearbeit-grenzgaenger",
+              "title": "Telearbeit von Grenzgängern: Schweiz zahlte Frankreich 97,8 Millionen Franken Ausgleich",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "wirtschaft",
+              "icon": "💶",
+              "edition": "evening",
+              "kurz": "Der grösste Teil des Ausgleichs für die Jahre 2023 bis 2025 entfiel auf Genf.",
+              "summary": "Die Schweiz hat Frankreich am 30. Juni 2026 insgesamt 97,8 Millionen Franken als Steuerausgleich überwiesen. Es geht um französische Grenzgänger, die bei Schweizer Arbeitgebern angestellt sind und teilweise im Homeoffice in Frankreich arbeiteten. Die Eidgenössische Steuerverwaltung teilte dies dem «Blick» auf Anfrage mit.",
+              "gegenstimme": "Der «Blick» beschreibt die Zahlung als Verlust an Steuergeldern, insbesondere für Genf. Frankreich hatte dagegen gedroht, die Homeoffice-Einkommen selbst zu besteuern; laut «Blick» hätte dies die Schweiz noch mehr Geld gekostet. Das Abkommen erlaubt den Arbeitnehmenden zudem, einen Teil ihrer Arbeit im Heimatland zu erledigen.",
+              "sources": [
+                {
+                  "name": "Blick: Schweiz überweist Frankreich 100 Millionen Franken",
+                  "url": "https://www.blick.ch/politik/schweiz-ueberweist-frankreich-100-millionen-franken/jetw23d"
+                },
+                {
+                  "name": "Kanton Luzern, Dienststelle Steuern: Zusatzabkommen mit Frankreich hinsichtlich Telearbeit",
+                  "url": "https://steuern.lu.ch/-/media/Steuern/Dokumente/Publikationen/2026/QS_Factsheet_Telearbeit_franz_Grenzgaenger.pdf?rev=93f07adee8ca44baa45cb22568e4cb42"
+                },
+                {
+                  "name": "20 minutes: Télétravail des frontaliers – la Suisse a versé 98 millions à la France",
+                  "url": "https://www.20min.ch/fr/story/98-millions-de-francs-la-suisse-passe-a-la-caisse-pour-les-frontaliers-en-teletravail-103695498"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-schweiz-neue-verguetungsregeln-solarstrom-2027",
+              "slug": "schweiz-neue-verguetungsregeln-solarstrom-2027",
+              "title": "Schweiz: Vergütung für eingespeisten Solarstrom richtet sich neu nach Viertelstundenpreisen",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "wirtschaft",
+              "icon": "☀️",
+              "edition": "evening",
+              "kurz": "Ohne andere Vereinbarung wird eingespeister Strom seit dem 1. Januar nach dem Börsenpreis im Zeitpunkt der Einspeisung vergütet.",
+              "summary": "Seit dem 1. Januar 2027 richtet sich die Vergütung für ins Netz eingespeisten Solarstrom in der Schweiz nach dem viertelstündlichen Strompreis, sofern Netzbetreiber und Produzenten nichts anderes vereinbaren. Zuvor galt ein vierteljährlicher Durchschnittspreis. Damit sollen Betreiber ihren Strom bei Überangeboten eher selbst nutzen oder speichern.",
+              "gegenstimme": "Der Verband Schweizerischer Elektrizitätsunternehmen (VSE) erwartet, dass die Neuregelung Produktion, Verbrauch und Speicherung besser abstimmt und die Netze entlastet. Der Verband unabhängiger Energieerzeuger (VESE) warnte dagegen vor Nachrüstkosten und geringerer Planungssicherheit, was die Ausbauziele des Bundes gefährden könnte.",
+              "sources": [
+                {
+                  "name": "VSE: Dynamische Abnahmevergütung für Strom aus Solaranlagen ab 2027",
+                  "url": "https://www.strom.ch/de/news-und-medien/dynamische-abnahmeverguetung-fuer-strom-aus-solaranlagen-ab-2027"
+                },
+                {
+                  "name": "Schweizer Bauer: Solarstrom – Ab 2027 gelten neue Vergütungsregeln",
+                  "url": "https://www.schweizerbauer.ch/artikel/vermischtes/allerlei/ab-2027-gelten-neue-verguetungsregeln-fuer-solarstrom"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-bern-seilbahnen-berner-oberland-neun-prozent-weniger-gaeste",
+              "slug": "bern-seilbahnen-berner-oberland-neun-prozent-weniger-gaeste",
+              "title": "Berner Oberland: Seilbahnen verzeichnen bis Ende Dezember neun Prozent weniger Gäste",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "regional",
+              "icon": "🎿",
+              "edition": "evening",
+              "kurz": "Schweizweit lag die Zahl der Gäste vier Prozent unter dem Vorjahr, aber zehn Prozent über dem Fünfjahresschnitt.",
+              "summary": "Die Seilbahnen im Berner Oberland zählten bis zum 31. Dezember 2026 neun Prozent weniger Gäste als im Vorjahr. Schweizweit betrug der Rückgang vier Prozent, wie der Branchenverband Seilbahnen Schweiz mitteilte. Der Verband nennt die Wintersaison dennoch einen soliden Start.",
+              "gegenstimme": "Gemessen am Fünfjahresdurchschnitt liegt die Schweiz zehn Prozent im Plus, das Berner Oberland vier Prozent. Der Verband verweist zudem darauf, dass das Vorjahr mit aussergewöhnlich guten Bedingungen eine hohe Vergleichsbasis sei.",
+              "sources": [
+                {
+                  "name": "Seilbahnen Schweiz: Solider Saisonstart trotz schwieriger Witterungsverhältnisse",
+                  "url": "https://www.seilbahnen.org/news/saisonmonitoring-dezember-2026"
+                },
+                {
+                  "name": "SWI swissinfo.ch (Keystone-SDA): Leicht weniger Gäste bei Schweizer Seilbahnen per Ende Dezember",
+                  "url": "https://www.swissinfo.ch/ger/leicht-weniger-g%c3%a4ste-bei-schweizer-seilbahnen-per-ende-dezember/92624548"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-iran-trump-kuendigt-fortsetzung-bis-totalem-sieg-an",
+              "slug": "update-iran-trump-kuendigt-fortsetzung-bis-totalem-sieg-an",
+              "title": "Update Iran-Krieg: Trump kündigt Fortsetzung der Angriffe bis zum «totalen Sieg» an",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "international",
+              "icon": "🇺🇸",
+              "edition": "evening",
+              "kurz": "US-Präsident Trump nannte kein Zeitlimit für die Militärschläge; der Iran meldet laut SRF über 160 Tote.",
+              "summary": "US-Präsident Donald Trump hat am Samstag erklärt, die USA und Israel setzten ihre Angriffe auf den Iran bis zu einem «totalen Sieg» fort. Ziel sei laut SRF, dass der Iran niemals über Atomwaffen verfüge. Iranische Angaben sprechen inzwischen von mehr als 160 Toten durch die Angriffe.",
+              "gegenstimme": "US-Aussenminister Marco Rubio sagte, Trump habe dem Iran jede Gelegenheit zur Diplomatie gegeben, Teheran lehne Frieden aber ab. Die iranischen Revolutionsgarden bezeichnen die Angriffe als ungerechtfertigte Aggression und das Töten von Zivilisten. Die Demokraten im US-Kongress wollen gegen die Angriffe vorgehen.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Trump says military strikes on Iran will continue until ‘total victory’",
+                  "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference"
+                },
+                {
+                  "name": "SRF: Trump will Angriffe bis zu vollständigem Sieg fortsetzen",
+                  "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-trump-will-angriffe-bis-zu-vollstaendigem-sieg-fortsetzen"
+                },
+                {
+                  "name": "BBC: Military action not the answer when dealing with Iran, Burnham tells BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-iran-angriff-auf-saudi-raffinerie-ras-tanura",
+              "slug": "update-iran-angriff-auf-saudi-raffinerie-ras-tanura",
+              "title": "Update Iran-Krieg: Iran greift grösste saudische Raffinerie in Ras Tanura an, Golfhäfen stoppen Betrieb",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "wirtschaft",
+              "icon": "🛢️",
+              "edition": "evening",
+              "kurz": "Mehrere Häfen am Golf haben Schiffe zum Verlassen aufgefordert; das US-Militär hat laut einer Quelle seine Unterstützung für Schiffe ausgesetzt.",
+              "summary": "Das saudische Verteidigungsministerium hat gemeldet, dass die Raffinerie Ras Tanura, die grösste des Landes, vom Iran angegriffen wurde. Die iranischen Revolutionsgarden bekannten sich zu Angriffen auf Energieanlagen in Saudi-Arabien und den Vereinigten Arabischen Emiraten. Zugleich stellten mehrere grosse Häfen in der Golfregion ihren Betrieb ein.",
+              "gegenstimme": "Die Revolutionsgarden bezeichnen die Angriffe als erste Antwort auf einen Angriff auf die iranische Raffinerie Shazand, den sie den USA und Israel zuschreiben. Sie drohen mit einer vielfach stärkeren Antwort, falls weitere iranische Industrie- und Ölanlagen getroffen werden.",
+              "sources": [
+                {
+                  "name": "Al-Monitor (Reuters): Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit",
+                  "url": "https://www.al-monitor.com/originals/2027/01/iran-threatens-gulf-oil-terminal-attacks-saudi-arabia-says-largest-refinery-hit"
+                },
+                {
+                  "name": "Jerusalem Post: IRGC says it struck Saudi, UAE oil sites in response to Shazand attack",
+                  "url": "https://www.jpost.com/middle-east/iran-news/article-920115"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-iran-angriffe-im-irak-42-tote",
+              "slug": "update-iran-angriffe-im-irak-42-tote",
+              "title": "Update Iran-Krieg: Irak meldet 42 Tote bei Angriffen in zehn Provinzen und schliesst Luftraum",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "international",
+              "icon": "🇮🇶",
+              "edition": "evening",
+              "kurz": "Das grösste schiitische Parteienbündnis im irakischen Parlament macht die USA und Israel verantwortlich.",
+              "summary": "Bei Angriffen auf 25 Orte in zehn irakischen Provinzen sind laut irakischen Behörden seit Mitternacht 42 Menschen getötet und 165 verletzt worden, darunter Angehörige der Sicherheitskräfte und Zivilisten. Das schiitische Parteienbündnis Koordinierungsrahmen beschuldigt die USA und Israel. Der Irak kündigte an, seinen Luftraum für 24 Stunden zu schliessen.",
+              "gegenstimme": "Das Parteienbündnis und Premierminister Ali al-Zaidi verurteilen die Angriffe als Verletzung der irakischen Souveränität; der Irak sei keine Kriegspartei. Einige Gruppen der ebenfalls getroffenen Volksmobilisierungskräfte stehen dem Iran nahe und haben sich seit Februar 2026 zu Angriffen auf US-Einrichtungen bekannt. Eine Stellungnahme der USA oder Israels zu diesen Angriffen enthalten die Berichte nicht.",
+              "sources": [
+                {
+                  "name": "Straits Times (AFP): Shi’ite parties blame US, Israel for deadly strikes in Iraq",
+                  "url": "https://www.straitstimes.com/world/middle-east/shiite-iraqi-parties-blame-us-israel-for-deadly-strikes"
+                },
+                {
+                  "name": "Kurdistan24: Iraq’s Shia Coordination Framework blames US, Israel for strikes that killed 42",
+                  "url": "https://www.kurdistan24.net/en/story/964562"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-iran-drohne-trifft-schule-in-doha",
+              "slug": "update-iran-drohne-trifft-schule-in-doha",
+              "title": "Update Iran-Krieg: Katar wirft Iran Drohnenangriff auf Schule für Kinder mit Lernschwierigkeiten vor",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "international",
+              "icon": "🏫",
+              "edition": "evening",
+              "kurz": "Das Gebäude der Awsaj Academy in Doha wurde beschädigt; Verletzte wurden nicht gemeldet.",
+              "summary": "Katar hat dem Iran einen Drohnenangriff auf die Awsaj Academy in Doha vorgeworfen, eine Schule für Kinder mit Lernschwierigkeiten. Das Gebäude wurde am Samstag beschädigt; laut der Betreiberin Qatar Foundation wurde niemand verletzt. Das katarische Aussenministerium bezeichnete den Vorfall als Verstoss gegen das Völkerrecht.",
+              "gegenstimme": "Katar betont, nicht am Krieg beteiligt zu sein, und behält sich Massnahmen zum Schutz seiner Bevölkerung vor. Der Iran hat allgemein erklärt, seine Vergeltungsangriffe richteten sich gegen die USA und Israel. Eine iranische Stellungnahme speziell zur Schule enthalten die eingesehenen Berichte nicht.",
+              "sources": [
+                {
+                  "name": "Al Jazeera: Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+                  "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha"
+                },
+                {
+                  "name": "The Peninsula: Qatar Foundation strongly condemns targeting of Awsaj Academy",
+                  "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-foundation-strongly-condemns-targeting-of-awsaj-academy"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-grossbritannien-burnham-unterstuetzt-iran-angriffe-nicht",
+              "slug": "grossbritannien-burnham-unterstuetzt-iran-angriffe-nicht",
+              "title": "Grossbritannien: Premierminister Burnham unterstützt US-israelische Angriffe auf den Iran nicht",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "politik",
+              "icon": "🇬🇧",
+              "edition": "evening",
+              "kurz": "Burnham hatte Trump am Vorabend stattdessen stärkeren wirtschaftlichen Druck auf den Iran vorgeschlagen.",
+              "summary": "Der britische Premierminister Andy Burnham erklärte am Samstag, Grossbritannien sei an den neuen Angriffen der USA und Israels auf den Iran nicht beteiligt und unterstütze sie nicht. Zuvor hatte er am Freitagabend in einem Telefongespräch US-Präsident Donald Trump zu Zurückhaltung aufgefordert. Burnham hält stärkeren wirtschaftlichen Druck und Diplomatie für den richtigen Weg.",
+              "gegenstimme": "Der Führer der Liberaldemokraten, Ed Davey, und der Grünen-Vorsitzende Zack Polanski forderten von Burnham eine schärfere Verurteilung der Angriffe. Die konservative Parteichefin Kemi Badenoch vermisste eine klare Strategie zur Beendigung des Konflikts. Trump und seine Regierung begründen die Angriffe damit, dass der Iran Verhandlungen abgelehnt und sein Atomprogramm vorangetrieben habe.",
+              "sources": [
+                {
+                  "name": "BBC: Military action not the answer when dealing with Iran, Burnham tells BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo"
+                },
+                {
+                  "name": "The Guardian: UK does not support Iran strikes, says Burnham",
+                  "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-deutschland-csu-fordert-kopftuchverbot-und-haertere-strafen",
+              "slug": "deutschland-csu-fordert-kopftuchverbot-und-haertere-strafen",
+              "title": "Deutschland: CSU fordert Kopftuchverbot für Schülerinnen unter 14 und härtere Strafen",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "politik",
+              "icon": "🇩🇪",
+              "edition": "evening",
+              "kurz": "Die CSU-Bundestagsabgeordneten wollen ihre Forderungen ab dem 6. Januar bei ihrer Klausur in Kloster Seeon beraten.",
+              "summary": "Die CSU-Landesgruppe im Deutschen Bundestag will an Schulen ein Kopftuchverbot für Mädchen unter 14 Jahren sowie härtere Strafen unter anderem bei Landfriedensbruch und Sabotage. Das geht aus einem Papier für ihre Winterklausur im Kloster Seeon vom 6. bis 8. Januar hervor. Mit dem Kopftuchverbot will die CSU familiären und gesellschaftlichen Druck auf Mädchen verhindern.",
+              "gegenstimme": "Die CSU begründet das Kopftuchverbot mit dem Schutz des Kindeswohls, der freien Persönlichkeitsentwicklung und der Gleichberechtigung. Nach konservativen Auslegungen islamischer Glaubensvorschriften ist das Kopftuch für Frauen und Mädchen ab der Pubertät Pflicht; in Deutschland wird seit Jahren über ein solches Verbot gestritten. Konkrete Reaktionen auf das neue Papier enthalten die eingesehenen Berichte nicht.",
+              "sources": [
+                {
+                  "name": "tagesschau: CSU will härtere Strafen und ein Kopftuchverbot",
+                  "url": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html"
+                },
+                {
+                  "name": "Focus (AFP): CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen",
+                  "url": "https://www.focus.de/politik/deutschland/csu-landesgruppe-fordert-kopftuchverbot-an-deutschen-schulen_be6972a5-3e11-42f4-95d8-80075e7875da.html"
+                },
+                {
+                  "name": "BR24: CSU will härteren Kurs in der Innenpolitik",
+                  "url": "https://www.br.de/nachrichten/meldung/csu-will-haerteren-kurs-in-der-innenpolitik%2C30083aa50"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-tesla-rekordauslieferungen-viertes-quartal-2026",
+              "slug": "tesla-rekordauslieferungen-viertes-quartal-2026",
+              "title": "Tesla meldet Rekordauslieferungen für das vierte Quartal und das Jahr 2026",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "tech",
+              "icon": "🔋",
+              "edition": "evening",
+              "kurz": "Mit gut 511'000 Fahrzeugen im vierten Quartal übertraf Tesla die Erwartungen der Analysten deutlich.",
+              "summary": "Tesla hat im vierten Quartal 2026 rund 511'000 Fahrzeuge ausgeliefert und damit die Erwartungen von Analysten mit rund 480'000 bis 482'000 Fahrzeugen übertroffen. Im Gesamtjahr 2026 waren es 1,84 Millionen Fahrzeuge, nach 1,64 Millionen im Jahr 2025. Tesla bezeichnet die Zahlen als Rekord.",
+              "gegenstimme": "Tesla selbst weist darauf hin, dass Auslieferungen und Produktion nur zwei Messgrössen seien und nicht als verlässlicher Hinweis auf die Finanzergebnisse dienen sollten. Laut CNBC verlor die Tesla-Aktie 2026 trotz des Absatzwachstums etwa 13 Prozent. In der Schweiz organisieren sich zudem Besitzer älterer Tesla wegen eines fehlenden Fahrassistenten.",
+              "sources": [
+                {
+                  "name": "Tesla (Business Wire via TradingView): Fourth Quarter 2026 Production, Deliveries & Deployments",
+                  "url": "https://www.tradingview.com/news/business_wire:357ba9713460d:0-tesla-fourth-quarter-2026-production-deliveries-deployments/"
+                },
+                {
+                  "name": "CNBC: Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+                  "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-nuernberg-vier-jugendliche-nach-toedlichem-silvesterangriff-festgenommen",
+              "slug": "nuernberg-vier-jugendliche-nach-toedlichem-silvesterangriff-festgenommen",
+              "title": "Nürnberg: Vier Jugendliche nach tödlichem Angriff in der Silvesternacht festgenommen",
+              "date": "2027-01-02",
+              "time": "17:10",
+              "category": "international",
+              "icon": "⚖️",
+              "edition": "evening",
+              "kurz": "Gegen einen 15- und einen 17-Jährigen wurde Haft beantragt; das Motiv ist unklar.",
+              "summary": "In Nürnberg hat die Polizei vier Jugendliche im Alter von 15 bis 17 Jahren festgenommen, die im Zusammenhang mit dem Tod eines 48-jährigen Mannes in der Silvesternacht stehen. Laut Polizei griffen in der Breiten Gasse zwei junge Männer den 48-Jährigen an; er starb kurz darauf im Spital. Gegen einen 15- und einen 17-Jährigen beantragte die Staatsanwaltschaft Haft.",
+              "gegenstimme": "Für alle vier Jugendlichen gilt die Unschuldsvermutung. Nur zwei von ihnen sollen direkt an dem Angriff beteiligt gewesen sein; welche Rolle die beiden anderen spielten, geht aus den Berichten nicht hervor. Eine Aussage der Verdächtigen oder ihrer Verteidigung liegt nicht vor.",
+              "sources": [
+                {
+                  "name": "Nordbayern.de: Nach tödlichem Angriff in der Breiten Gasse – Polizei nimmt vier jugendliche Tatverdächtige fest",
+                  "url": "https://www.nordbayern.de/nuernberg/polizeibericht/nach-todlichem-angriff-in-der-breiten-gasse-polizei-nimmt-vier-jugendliche-tatverdachtige-fest-polizei-1.15412583"
+                },
+                {
+                  "name": "WELT: Nürnberg – 48-Jähriger tot, vier Jugendliche gefasst",
+                  "url": "https://www.welt.de/vermischtes/article6b37ebcb5a25007e0a37431f/nuernberg-48-jaehriger-tot-vier-jugendliche-gefasst.html"
+                },
+                {
+                  "name": "Spiegel: Nürnberg – Jugendliche nach tödlichem Silvesterstreit festgenommen",
+                  "url": "https://www.spiegel.de/panorama/justiz/nuernberg-jugendliche-nach-toedlichem-silvesterstreit-festgenommen-a-626c2a2f-d408-4403-b6c7-35e4381cda70"
                 }
               ]
             }
