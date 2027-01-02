@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:08:58+01:00",
+  "updated": "2027-01-02T12:11:29+01:00",
   "days": [
     {
       "date": "2027-01-02",
@@ -370,6 +370,366 @@
                 {
                   "name": "El Nacional (EFE): María Corina Machado llama a protesta el 23 de enero",
                   "url": "https://www.elnacional.com/2027/01/maria-corina-machado-llama-a-protesta-el-23-de-enero-para-exigir-elecciones/"
+                }
+              ]
+            }
+          ]
+        },
+        "midday": {
+          "time": "12:11",
+          "articles": [
+            {
+              "id": "2027-01-02-bern-anfechtungen-anfangsmietzinse-deutlich-gestiegen",
+              "slug": "bern-anfechtungen-anfangsmietzinse-deutlich-gestiegen",
+              "title": "Bern: Seit Offenlegung der Vormieten deutlich mehr Anfechtungen von Anfangsmietzinsen",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "regional",
+              "icon": "🏠",
+              "edition": "midday",
+              "kurz": "Das Berner Obergericht rechnet für 2026 mit 115 Anfechtungen; zuvor waren es jährlich höchstens 24.",
+              "summary": "Im Kanton Bern fechten Mieterinnen und Mieter ihren Anfangsmietzins deutlich häufiger an, seit Vermieter bei neuen Verträgen die bisherige Miete offenlegen müssen. Laut einer Hochrechnung des Berner Obergerichts von Ende November sind für 2026 rund 115 Anfechtungen zu erwarten. In den fünf Jahren davor waren es jährlich zwischen 13 und 24.",
+              "gegenstimme": "Der Hauseigentümerverband Kanton Bern bezeichnet die Formularpflicht als weitgehend symbolpolitisch: Sie schaffe keinen Wohnraum und habe keinen nachweisbaren Rückgang der Mieten bewirkt, verursache aber zusätzlichen Verwaltungsaufwand. Der Mieterverband Kanton Bern sieht eine präventive Wirkung, hält die Zahl der Anfechtungen aber selbst für zu gering, um steigende Mieten zu stoppen.",
+              "sources": [
+                {
+                  "name": "Swissinfo (Keystone-SDA): Berner Mietende fechten Anfangsmietzinse häufiger an",
+                  "url": "https://www.swissinfo.ch/ger/berner-mietende-fechten-anfangsmietzinse-h%c3%a4ufiger-an/92623612"
+                },
+                {
+                  "name": "Kanton Bern: Vormieten müssen ab 1. Dezember 2025 offengelegt werden",
+                  "url": "https://www.weu.be.ch/de/start/themen/wirtschaft-und-arbeit/wirtschaftsstandort/wirtschaftsdaten/formularpflicht-vormietzins.html"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-bern-grosse-lawinengefahr-berner-oberland-wallis",
+              "slug": "bern-grosse-lawinengefahr-berner-oberland-wallis",
+              "title": "Nach Sturm Eric: Grosse Lawinengefahr in Teilen des Berner Oberlands und im Wallis",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "regional",
+              "icon": "🏔️",
+              "edition": "midday",
+              "kurz": "Das SLF stuft heute 18 Regionen in die zweithöchste Lawinengefahrenstufe 4 ein, darunter Jungfrau–Schilthorn.",
+              "summary": "Nach Sturm Eric warnt das Institut für Schnee- und Lawinenforschung (SLF) am Samstag in 18 Regionen der Schweiz vor grosser Lawinengefahr, der zweithöchsten Stufe 4. Betroffen sind Gebiete im Berner Oberland, im Wallis und in den Waadtländer Alpen. In den meisten übrigen Alpenregionen gilt laut dem aktuellen Tagesbulletin die Stufe 3.",
+              "gegenstimme": "Eine ausdrückliche Gegenposition zur Warnung liegt nicht vor. Das SLF selbst differenziert regional: In Teilen des Berner Oberlands wie Grindelwald, Lauterbrunnen und Adelboden gilt nur Stufe 3, in den Berner Voralpen Stufe 2. Auch bei Stufe 3 bleibt Schneesport abseits gesicherter Pisten laut SLF jedoch kritisch.",
+              "sources": [
+                {
+                  "name": "SLF: Lawinenbulletin und Schneesituation",
+                  "url": "https://www.slf.ch/de/lawinenbulletin-und-schneesituation/"
+                },
+                {
+                  "name": "Plattform J (Keystone-SDA): Grosse Lawinengefahr vom Berner Oberland bis ins Wallis",
+                  "url": "https://www.plattformj.ch/artikel/249971/"
+                },
+                {
+                  "name": "SLF: Lawinengefahrenstufen",
+                  "url": "https://www.slf.ch/de/lawinenbulletin-und-schneesituation/wissen-zum-lawinenbulletin/gefahrenstufen/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-skyguide-funkstoerung-westschweizer-luftraum",
+              "slug": "skyguide-funkstoerung-westschweizer-luftraum",
+              "title": "Funkstörung bei Skyguide: Kapazität im Westschweizer Luftraum zeitweise um 40 Prozent gesenkt",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "schweiz",
+              "icon": "✈️",
+              "edition": "midday",
+              "kurz": "Skyguide führt die Störung auf extremes Wetter zurück und schliesst einen Cyberangriff aus.",
+              "summary": "Die Schweizer Flugsicherung Skyguide hat am Samstagmorgen die Kapazität im gesamten westlichen Schweizer Luftraum vorsorglich um 40 Prozent reduziert. Technische Störungen auf mehreren Funkfrequenzen in Genf beeinträchtigten die Kommunikation mit Flugzeugen. Nach Angaben von Skyguide war die Sicherheit des Flugverkehrs gewährleistet.",
+              "gegenstimme": "Skyguide betont, die Sicherheit sei jederzeit gewährleistet gewesen, und führt die heutige Störung auf extreme Wetterbedingungen zurück. Dem stehen wiederholte Ausfälle im vergangenen Jahr gegenüber: Die Eidgenössische Finanzkontrolle hatte laut aeroTELEGRAPH bereits 2026 Handlungsbedarf beim Notfallmanagement der Flugsicherung festgestellt.",
+              "sources": [
+                {
+                  "name": "Swissinfo (Keystone-SDA): Skyguide meldet technische Störung am Genfer Flughafen",
+                  "url": "https://www.swissinfo.ch/ger/skyguide-meldet-technische-st%c3%b6rung-am-genfer-flughafen/92623373"
+                },
+                {
+                  "name": "20 Minuten: Flugfunk in Genf funktioniert wieder – Skyguide erhöht Kapazität",
+                  "url": "https://www.20min.ch/story/schweizer-luftraum-technische-stoerung-bei-skyguide-beeintraechtigt-flugverkehr-103695356"
+                },
+                {
+                  "name": "Watson: Wegen Sturm Eric – technische Störung im Schweizer Luftraum",
+                  "url": "https://www.watson.ch/schweiz/luftfahrt/464834127-stoerung-im-schweizer-luftraum-verspaetungen-am-flughafen-genf"
+                },
+                {
+                  "name": "aeroTELEGRAPH: Schweizer Flugsicherung reduziert Kapazität",
+                  "url": "https://www.aerotelegraph.com/sicherheit/technische-stoerungen-bei-skyguide-flugverkehr-in-der-schweiz-beeintraechtigt/vm659cq"
+                },
+                {
+                  "name": "Le Temps: Radio outages hit airspace over western Switzerland",
+                  "url": "https://www.letemps.ch/en/switzerland/radio-outages-hit-airspace-over-western-switzerland"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-zuerich-bahnhofstrasse-rammbock-einbruch-piaget",
+              "slug": "zuerich-bahnhofstrasse-rammbock-einbruch-piaget",
+              "title": "Zürich: Unbekannte rammen mit Auto Schaufenster eines Luxusjuweliers an der Bahnhofstrasse",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "schweiz",
+              "icon": "🚔",
+              "edition": "midday",
+              "kurz": "Die Täter flohen in einem zweiten Auto; zur Herkunft der Beteiligten und zum Wert der Beute gibt es keine Angaben.",
+              "summary": "Unbekannte sind am Samstag kurz vor 5 Uhr mit einem Auto in das Schaufenster des Juweliers Piaget an der Zürcher Bahnhofstrasse 38 gefahren und eingedrungen. Sie flüchteten anschliessend in einem dunklen Personenwagen. Die Stadtpolizei Zürich macht keine Angaben zum Wert der Beute und sucht Zeugen.",
+              "gegenstimme": "Eine Stellungnahme von Piaget liegt in den eingesehenen Berichten nicht vor. Das zurückgelassene Auto trug laut 20 Minuten ausländische Kennzeichen. Die Polizei nennt weder die Nationalität noch den Aufenthaltsstatus der Täter; vom Kennzeichen lässt sich darauf nicht schliessen.",
+              "sources": [
+                {
+                  "name": "20 Minuten: Rammbock-Einbruch bei Juwelier an Zürcher Bahnhofstrasse",
+                  "url": "https://www.20min.ch/story/trambetrieb-eingeschraenkt-groesserer-polizeieinsatz-an-der-zuercher-bahnhofstrasse-103695343"
+                },
+                {
+                  "name": "Swissinfo (Keystone-SDA): Rammbock-Einbruch in Schmuckgeschäft an Zürcher Bahnhofstrasse",
+                  "url": "https://www.swissinfo.ch/ger/rammbock-einbruch-in-schmuckgesch%c3%a4ft-an-z%c3%bcrcher-bahnhofstrasse/92623887"
+                },
+                {
+                  "name": "Watson: Einbruch in Juweliergeschäft – Zürcher Bahnhofstrasse abgesperrt",
+                  "url": "https://www.watson.ch/schweiz/polizeirapport/454342745-einbruch-in-juweliergeschaeft-zuercher-bahnhofstrasse-abgesperrt"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-schweiz-wolfsabschuesse-streit-um-75-getoetete-tiere",
+              "slug": "schweiz-wolfsabschuesse-streit-um-75-getoetete-tiere",
+              "title": "Schweiz: Streit um mindestens 75 abgeschossene Wölfe in laufender Regulierungsperiode",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "schweiz",
+              "icon": "🐺",
+              "edition": "midday",
+              "kurz": "Die Gruppe Wolf Schweiz hält die Abschüsse für zu hoch; das Bundesamt für Umwelt widerspricht.",
+              "summary": "In der Schweiz wurden seit Beginn der aktuellen Wolfsregulierung mindestens 75 Wölfe getötet, die meisten im Wallis und in Graubünden. Die Gruppe Wolf Schweiz hält die Zahl der Abschüsse für zu hoch, wie sie gegenüber SRF erklärte. Das Bundesamt für Umwelt (BAFU) weist die Einschätzung zurück, dass damit der Wolfsbestand gefährdet werde.",
+              "gegenstimme": "David Gerke von der Gruppe Wolf Schweiz schätzt, dass jährlich 25 bis knapp über 30 Prozent der Wölfe geschossen werden, und hält etwa 22 Prozent für langfristig verträglich. Das BAFU orientiert sich nicht an solchen Prozentwerten; entscheidend sei, dass die Regulierung den Wolf nicht gefährde. Der Zweck der Regulierung ist laut BAFU, künftige Schäden an Nutztieren zu mindern.",
+              "sources": [
+                {
+                  "name": "SRF: Wäre die Schweiz eine Insel, könnte der Wolf aussterben",
+                  "url": "https://www.srf.ch/news/schweiz/wolfsabschuesse-schiesst-die-schweiz-zu-viele-woelfe-ab"
+                },
+                {
+                  "name": "BAFU: Vierte präventive Regulierung von Wolfsrudeln",
+                  "url": "https://www.bafu.admin.ch/de/regulierung-wolfsrudel"
+                },
+                {
+                  "name": "IG Wild beim Wild: Wolfsabschüsse Schweiz 2026/27 nach Kantonen",
+                  "url": "https://wildbeimwild.com/wolfsabschuesse-schweiz/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-zugersee-belueftung-stockt-abstimmung-schwyz",
+              "slug": "zugersee-belueftung-stockt-abstimmung-schwyz",
+              "title": "Zugersee: Geplante Belüftung stockt, Schwyz stimmt im Februar über Kostenbeteiligung ab",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "politik",
+              "icon": "🌊",
+              "edition": "midday",
+              "kurz": "Der Kanton Zug will 12,6 Millionen Franken in eine Belüftungsanlage investieren; der Schwyzer Kantonsrat lehnte eine Beteiligung ab.",
+              "summary": "Die geplante künstliche Belüftung des Zugersees stockt, weil sich der Kanton Schwyz nicht an den Kosten beteiligen will. Der Kanton Zug schätzt den Bau laut SRF auf 12,6 Millionen Franken, zuzüglich Betriebskosten. Am 28. Februar stimmt die Schwyzer Bevölkerung über eine Initiative ab, die eine Beteiligung des Kantons verlangt.",
+              "gegenstimme": "Die vorberatende Umweltkommission des Schwyzer Kantonsrats empfiehlt die Ablehnung der Initiative: Sie zweifelt an der Wirkung der Belüftung, sieht keinen akuten Handlungsbedarf und kritisiert, dass die Massnahme nicht beim Nährstoffeintrag ansetze. Im Kanton Zug bereitet ein weiteres Komitee eine Initiative für eine Alternative vor, bei der Tiefenwasser entnommen und gereinigt wird.",
+              "sources": [
+                {
+                  "name": "SRF: Zukunft des Zugersees – künstliche Belüftung bleibt Plan A",
+                  "url": "https://www.srf.ch/news/schweiz/phosphor-und-kaum-sauerstoff-der-zugersee-soll-belueftet-werden-die-umsetzung-stockt"
+                },
+                {
+                  "name": "Kanton Schwyz: RUVEKO beantragt Ablehnung der Zugersee-Initiative",
+                  "url": "https://www.sz.ch/kanton/medien-und-datenschutz/medienmitteilungen/detailseite.html/8756-8757-8803-10391-10392/news/26271"
+                },
+                {
+                  "name": "Kanton Schwyz: Der Zugersee wird mit Druckluft saniert (2024)",
+                  "url": "https://www.sz.ch/kanton/medien-und-datenschutz/medienmitteilungen/detailseite.html/8756-8757-8803-10391-10392/news/21523"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-tesla-schweizer-kunden-hardware-3-widerstand",
+              "slug": "tesla-schweizer-kunden-hardware-3-widerstand",
+              "title": "Tesla: Schweizer Besitzer älterer Autos organisieren sich wegen fehlendem Fahrassistenten",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "tech",
+              "icon": "🚗",
+              "edition": "midday",
+              "kurz": "Rund 253 Betroffene haben sich auf einer Plattform zusammengeschlossen; der neue Fahrassistent ist hier nur für neuere Teslas zugelassen.",
+              "summary": "Schweizer Besitzer älterer Tesla-Fahrzeuge haben sich auf der Plattform teslahw3.ch zusammengeschlossen und verlangen eine Antwort des Herstellers. Der seit Dezember 2026 in der Schweiz zugelassene Fahrassistent Tesla Assisted Driving funktioniert hier nur in Autos mit der neueren Hardware 4. Watson schätzt die Zahl der Schweizer Teslas mit älterer Hardware auf rund 33'000, mehr als die Hälfte aller Teslas im Land.",
+              "gegenstimme": "Tesla hatte 2016 und 2019 laut von der Kundeninitiative dokumentierten Unterlagen erklärt, seine Fahrzeuge seien für künftiges autonomes Fahren ausgerüstet. Im April 2026 räumte Elon Musk ein, dass ältere Autos dafür eine Nachrüstung brauchen. Tesla beantwortete Anfragen von Watson im Dezember zunächst nicht; eine aktuelle Stellungnahme zur Schweizer Initiative liegt nicht vor.",
+              "sources": [
+                {
+                  "name": "Tesla HW3 Schweiz: Plattform betroffener Kunden",
+                  "url": "https://teslahw3.ch/"
+                },
+                {
+                  "name": "Watson: Tesla kann ein altes Versprechen nicht einlösen",
+                  "url": "https://www.watson.ch/schweiz/auto/994766293-teslas-fahrassistent-funktioniert-auf-aelteren-modellen-nicht"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-deutschland-digitale-wallet-d-you-gestartet",
+              "slug": "deutschland-digitale-wallet-d-you-gestartet",
+              "title": "Deutschland startet staatliche digitale Ausweis-App d-you trotz Sicherheitsbedenken",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "tech",
+              "icon": "📱",
+              "edition": "midday",
+              "kurz": "Die freiwillige App ist seit Samstag verfügbar; das deutsche Cybersicherheitsamt stuft sie nur eingeschränkt als sicher ein.",
+              "summary": "Die deutsche Bundesregierung hat am Samstag ihre digitale Brieftasche d-you offiziell gestartet. Mit der kostenlosen und freiwilligen App können Nutzer unter anderem Personalausweis und Führerschein auf dem Smartphone speichern und sich online ausweisen. Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hatte zuvor Nachbesserungen gefordert.",
+              "gegenstimme": "Digitalminister Karsten Wildberger (CDU) spricht von einem wichtigen Schritt zu einem modernen digitalen Staat und versichert, die Bürger behielten die Kontrolle über ihre Daten. Das BSI hält die App nur unter Auflagen und bis zum Vertrauensniveau «substanziell» für ausreichend sicher. Beim Chaos Communication Congress wurde zudem gezeigt, wie Dritte ohne Wissen der berechtigten Person eine gültige zweite Wallet nutzen könnten.",
+              "sources": [
+                {
+                  "name": "heise online: D-You-Wallet der Bundesregierung offiziell gestartet",
+                  "url": "https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html"
+                },
+                {
+                  "name": "Deutsche Bundesregierung: Digitale Brieftasche d-you",
+                  "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-usa-chip-exportgesetz-china-in-kraft",
+              "slug": "update-usa-chip-exportgesetz-china-in-kraft",
+              "title": "Update USA: Schärferes Gesetz zu Chip-Exporten nach China ist ohne Trumps Unterschrift in Kraft",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "wirtschaft",
+              "icon": "🔌",
+              "edition": "midday",
+              "kurz": "Das US-Gesetz verschärft die Kontrolle über KI-Chips und Maschinen zur Chipfertigung; China droht mit Gegenmassnahmen.",
+              "summary": "In den USA ist das neue Gesetz zur Beschränkung von Chip-Exporten nach China in Kraft getreten, ohne dass Präsident Donald Trump es unterzeichnet hat. Unternehmen müssen künftig Chips nachverfolgen, um Schmuggel zu verhindern, und die Beschränkungen für Maschinen zur Chipfertigung werden verschärft. China warnt, das Gesetz werde die bilateralen Beziehungen schwer beeinträchtigen, und droht mit Gegenmassnahmen.",
+              "gegenstimme": "Der US-Kongress verabschiedete das Gesetz einstimmig, um Chinas Zugang zu fortschrittlicher Chiptechnologie zu begrenzen. Die Regierung Trump wollte dagegen einen neuen Handelskrieg vermeiden, um den Zugang zu seltenen Erden und den Absatz amerikanischer Agrarprodukte zu sichern. Auch ASML und die EU kritisierten die Vorgaben für Chipfertigungsmaschinen.",
+              "sources": [
+                {
+                  "name": "Reuters via Yahoo Finance: US restricts China's access to AI chips following Nvidia scandal",
+                  "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
+                },
+                {
+                  "name": "Semiconductor News: U.S. chip export law takes effect without Trump's signature",
+                  "url": "https://semiconductor.news/policy/us-chip-export-law-january-1/"
+                },
+                {
+                  "name": "South China Morning Post: Inside the US chip bill",
+                  "url": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-iran-verbietet-oeltankern-anlegen-golfregion",
+              "slug": "update-iran-verbietet-oeltankern-anlegen-golfregion",
+              "title": "Update Iran-Krieg: Revolutionsgarden verbieten Öltankern das Anlegen in der Golfregion",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "wirtschaft",
+              "icon": "🛢️",
+              "edition": "midday",
+              "kurz": "Ab 14.30 Uhr Schweizer Zeit erklärt der Iran Ölterminals, die weiterhin Tanker abfertigen, zu «legitimen Zielen».",
+              "summary": "Die iranischen Revolutionsgarden haben angekündigt, dass ab Samstag, 14.30 Uhr Schweizer Zeit, keine Öltanker mehr an Terminals im Persischen Golf und im Golf von Oman anlegen dürfen. Terminals, die sich nicht daran halten, bezeichnen sie als «legitime Ziele». Sie begründen dies mit den erneuten Angriffen der USA und Israels auf den Iran.",
+              "gegenstimme": "Die Revolutionsgarden werfen den USA und Israel vor, zivile Persönlichkeiten sowie Brücken und Stromanlagen angegriffen zu haben, und berufen sich auf ein Recht zur Vergeltung. Die USA und Israel begründen ihre Angriffe laut früheren Berichten mit angeblichen iranischen Bedrohungen. Eine unabhängige Überprüfung der einzelnen Vorwürfe liegt nicht vor.",
+              "sources": [
+                {
+                  "name": "Tasnim: No tankers docking at region's oil terminals, IRGC warns",
+                  "url": "https://www.tasnimnews.ir/en/news/2027/01/02/3786961/no-tankers-docking-at-region-s-oil-terminals-irgc-warns"
+                },
+                {
+                  "name": "Rudaw: Iran threatens to strike Gulf oil terminals",
+                  "url": "https://www.rudaw.net/english/categories/iran/1080876/iran-threatens-to-strike-gulf-oil-terminals-as-us-israeli-attacks-intensify"
+                },
+                {
+                  "name": "Washington Examiner: IRGC announces prohibition on the docking of all oil tankers",
+                  "url": "https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/"
+                },
+                {
+                  "name": "Lloyd's List: US suspends Hormuz transit support as Iran threatens Gulf oil terminals",
+                  "url": "https://www.lloydslist.com/LL1159726/US-suspends-Hormuz-transit-support-as-Iran-threatens-Gulf-oil-terminals"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-us-botschaft-riyad-drohnen-getroffen",
+              "slug": "update-us-botschaft-riyad-drohnen-getroffen",
+              "title": "Update Iran-Krieg: Drohnen treffen US-Botschaft in Riad, auch US-Vertretung in Bagdad angegriffen",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "international",
+              "icon": "💥",
+              "edition": "midday",
+              "kurz": "In Riad brach laut anonymen Quellen ein Feuer aus; wer die Drohnen abfeuerte, ist offiziell nicht bestätigt.",
+              "summary": "Die US-Botschaft in der saudi-arabischen Hauptstadt Riad ist am Samstag von Drohnen getroffen worden. Westliche Diplomaten sagten der Nachrichtenagentur AFP, es habe drei Treffer gegeben; einer von ihnen berichtete von einem Brand. Auch die US-Botschaft in Bagdad wurde laut der irakischen Führung Ziel mehrerer Drohnenangriffe.",
+              "gegenstimme": "Die USA ordnen die Angriffe in ihre Warnung vor iranischen Anschlägen auf US-Einrichtungen ein, haben aber laut den eingesehenen Berichten keine offizielle Zuweisung veröffentlicht. Der Iran erklärte laut SRF allgemein, seine Vergeltungsangriffe hätten US-Militäreinrichtungen gegolten. Zu den Botschaften liegt keine iranische Stellungnahme vor.",
+              "sources": [
+                {
+                  "name": "L'Orient Today (AFP): US Embassy in Riyadh struck by drones",
+                  "url": "https://today.lorientlejour.com/article/1559413/us-embassy-in-riyadh-struck-by-drones.html"
+                },
+                {
+                  "name": "Siasat (AP/AFP): US embassies in Riyadh, Baghdad attacked as Iran war flares again",
+                  "url": "https://www.siasat.com/us-embassy-in-riyadh-hit-fire-reported-as-saudi-arabia-issues-alert-3612170/"
+                },
+                {
+                  "name": "US-Botschaft Saudi-Arabien: Security Alert, 2. Januar 2027",
+                  "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-january-2-2027/"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-iran-zypern-raketenalarm-griechenland-fregatte",
+              "slug": "update-iran-zypern-raketenalarm-griechenland-fregatte",
+              "title": "Update Iran-Krieg: Raketenalarm auf Zypern, Griechenland schickt eine Fregatte",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "international",
+              "icon": "🚨",
+              "edition": "midday",
+              "kurz": "Drei Flugkörper sollen am Morgen aus dem Iran Richtung Zypern geflogen sein; Einschläge wurden nicht gemeldet.",
+              "summary": "Auf Zypern wurden die Bewohner von Limassol am Samstag um 6.27 Uhr Ortszeit per SMS vor einer akuten Sicherheitsbedrohung gewarnt und aufgefordert, Schutz zu suchen. Laut zyprischen Medien, die sich auf Quellen im Verteidigungsministerium berufen, flogen drei Flugkörper aus dem Iran Richtung Insel. Der griechische Premierminister Kyriakos Mitsotakis kündigte daraufhin an, die Fregatte «Nearchos» nach Zypern zu entsenden.",
+              "gegenstimme": "Die zyprische Regierung hat sich nicht konkret zum Vorfall geäussert; ihr Sprecher erklärte lediglich, die Behörden stimmten sich eng ab und träfen alle nötigen Massnahmen. Eine Stellungnahme des Iran zu den angeblichen Raketen Richtung Zypern enthalten die eingesehenen Berichte nicht.",
+              "sources": [
+                {
+                  "name": "dpa: Three Iranian missiles reportedly targeted Cyprus",
+                  "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:270102-930-230363"
+                },
+                {
+                  "name": "20 Minuten: Zypern – Raketen aus dem Iran sollen auf die Insel zugeflogen sein",
+                  "url": "https://www.20min.ch/story/militaerbasis-im-fokus-drei-iranische-raketen-sollen-richtung-zypern-geflogen-sein-103695403"
+                },
+                {
+                  "name": "Cyprus Mail: Missile threat concludes at Akrotiri",
+                  "url": "https://cyprus-mail.com/2027/01/02/missile-threat-declared-at-akrotiri"
+                },
+                {
+                  "name": "BBC: Burnham urged alternative to Iran strikes in Trump call",
+                  "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+                }
+              ]
+            },
+            {
+              "id": "2027-01-02-update-usa-geheimdienste-iran-chemiewaffen",
+              "slug": "update-usa-geheimdienste-iran-chemiewaffen",
+              "title": "Update Iran-Krieg: US-Geheimdienstchefs werfen dem Iran beschleunigte Entwicklung von Chemiewaffen vor",
+              "date": "2027-01-02",
+              "time": "12:11",
+              "category": "politik",
+              "icon": "☣️",
+              "edition": "midday",
+              "kurz": "Die US-Geheimdienste veröffentlichen keine Belege für ihre Vorwürfe; laut CNN-Quellen gab es keine unmittelbare Bedrohung.",
+              "summary": "Der Direktor der nationalen US-Geheimdienste, Jay Clayton, und CIA-Direktor John Ratcliffe haben dem Iran am Samstag vorgeworfen, seit November 2026 die Entwicklung von Sprengköpfen mit chemischen Kampfstoffen zu beschleunigen. Ziel sei gewesen, innerhalb von Monaten einsetzbare Raketen zu entwickeln. Belege fügten die beiden ihrer gemeinsamen Erklärung laut Reuters nicht bei.",
+              "gegenstimme": "Der designierte Vorsitzende des Geheimdienstausschusses im US-Repräsentantenhaus, der Demokrat Jim Himes, sagte, er habe nichts gesehen, was auf eine unmittelbare Bedrohung hindeute. Der Iran bestreitet wiederholt, Chemiewaffen zu entwickeln. Präsident Donald Trump erklärte, er habe die absolute Pflicht gehabt zu handeln.",
+              "sources": [
+                {
+                  "name": "Reuters via Al-Monitor: US intelligence chiefs say Iran accelerating chemical weapons development",
+                  "url": "https://www.al-monitor.com/originals/2027/01/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development"
+                },
+                {
+                  "name": "CNN: Iran is developing chemical weapons, but intel shows no imminent threat, sources say",
+                  "url": "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons"
+                },
+                {
+                  "name": "Iran International: US embassy in Riyadh hit at least twice as Iran war spreads",
+                  "url": "https://iranintl.com/en/202701025167"
                 }
               ]
             }
